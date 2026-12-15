@@ -21,6 +21,7 @@ local RECIPES = table.clone(Pets.list)
 table.move(Pets.shelved, 1, #Pets.shelved, #RECIPES + 1, RECIPES)
 local PetBuilder = require(Shared:WaitForChild("PetBuilder"))
 local PetSymmetry = require(script.Parent:WaitForChild("PetSymmetry"))
+local Breath = require(script.Parent:WaitForChild("Breath")) :: any
 local PetAnim = require(Shared:WaitForChild("Logic"):WaitForChild("PetAnim"))
 local Archetypes = require(Shared:WaitForChild("Config"):WaitForChild("Archetypes"))
 
@@ -1028,10 +1029,13 @@ local function heldByEdge(model: Model): { string }
 	return out
 end
 
-return function(t: any)
+return function(runner: any)
+	-- each test starts with a breath, and the long loops take one too (tests/Breath)
+	local t = Breath.tests(runner)
 	t.test("EVO-01 final anatomy keeps every part attached, clear of the eyes and free of seams", function()
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local m = PetBuilder.build(sp.id, "normal", { stars = 5, sparkle = false })
 			local function check(label: string, errors: { string })
 				if #errors > 0 then
@@ -1066,6 +1070,7 @@ return function(t: any)
 		local counts = {}
 		local over = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local ok, res = pcall(PetBuilder.build, sp.id)
 			if not ok then
 				error(`{sp.id} failed: {res}`)
@@ -1086,6 +1091,7 @@ return function(t: any)
 
 	t.test("every variant builds for every species within budget", function()
 		for _, sp in RECIPES do
+			Breath.take()
 			for _, v in PetBuilder.VARIANTS do
 				local model = PetBuilder.build(sp.id, v)
 				if #partsOf(model) > PetBuilder.MAX_PARTS then
@@ -1100,6 +1106,7 @@ return function(t: any)
 		-- owner 2026-12-04: no ovals or balls (no SpecialMesh, Ball or Cylinder), every species and variant
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			for _, v in PetBuilder.VARIANTS do
 				local model = PetBuilder.build(sp.id, v, { sparkle = false })
 				for _, d in model:GetDescendants() do
@@ -1122,6 +1129,7 @@ return function(t: any)
 		-- variants only recolour, so the normal build carries every species' geometry
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id)
 			local found = zFights(model)
 			if #found > 0 then
@@ -1220,6 +1228,7 @@ return function(t: any)
 		local bad = {}
 		local used: { [string]: boolean } = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			for _, v in PetBuilder.VARIANTS do
 				local model = PetBuilder.build(sp.id, v, { sparkle = false })
 				local floating, badDetached, broken = floatingParts(model, FLOATING_OK[sp.id])
@@ -1256,6 +1265,7 @@ return function(t: any)
 		-- variants only repaint, so the default build of each species stands for all of them
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id, nil, { sparkle = false })
 			local edged = heldByEdge(model)
 			if #edged > 0 then
@@ -1305,6 +1315,7 @@ return function(t: any)
 	t.test("every recipe value in the catalogue has a builder", function()
 		local missing = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			if not contains(PetBuilder.PLANS, sp.plan) then
 				table.insert(missing, `{sp.id}: plan {sp.plan}`)
 			end
@@ -1348,6 +1359,7 @@ return function(t: any)
 		local seen: { [string]: boolean } = {}
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			for _, fx in sp.fx do
 				if seen[fx] then
 					continue
@@ -1378,6 +1390,7 @@ return function(t: any)
 	t.test("model contract: anchored, no collision or queries, pivot at bottom centre facing -Z", function()
 		local target = CFrame.new(10, 5, -20) * CFrame.Angles(0, math.rad(30), 0)
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id, nil, { cframe = target })
 			local pp = model.PrimaryPart
 			if not pp or pp.Name ~= "Body" then
@@ -1410,6 +1423,7 @@ return function(t: any)
 		local bad = {}
 		local oneEyed = 0
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id)
 			if sp.p.eye then
 				oneEyed += 1
@@ -1628,6 +1642,7 @@ return function(t: any)
 		local seen: { [string]: string } = {}
 		local twins = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id, nil, { scale = 1 / PetBuilder.speciesScale(sp.id) })
 			local sizes = {}
 			for _, part in partsOf(model) do
@@ -1648,6 +1663,7 @@ return function(t: any)
 	t.test("sizes are sane per body plan", function()
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id)
 			local s = PetBuilder.speciesScale(sp.id)
 			local lo, hi = boundsIn(model, pivotOf(model))
@@ -1669,6 +1685,7 @@ return function(t: any)
 	t.test("no two species of one plan share colours or structure", function()
 		local byPlan: { [string]: { { id: string, colors: string, shape: string } } } = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			local model = PetBuilder.build(sp.id)
 			local list = byPlan[sp.plan] or {}
 			byPlan[sp.plan] = list
@@ -1743,6 +1760,7 @@ return function(t: any)
 		local bad = {}
 		local count = 0
 		for _, sp in RECIPES do
+			Breath.take()
 			if not isWinged(sp) then
 				continue
 			end
@@ -1800,6 +1818,7 @@ return function(t: any)
 	t.test("wings are flat and clean: panels never overlap, the wings mirror, every part hangs on", function()
 		local bad = {}
 		for _, sp in RECIPES do
+			Breath.take()
 			if not isWinged(sp) then
 				continue
 			end
@@ -1939,6 +1958,7 @@ return function(t: any)
 			model:Destroy()
 		end
 		for _, sp in RECIPES do
+			Breath.take()
 			check(sp.id, nil, 2.6)
 			for _, v in PetBuilder.VARIANTS do
 				check(sp.id, v, 1)

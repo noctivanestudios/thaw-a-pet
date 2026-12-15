@@ -1961,3 +1961,10 @@ before taking a whole row.
 
 - **What happened.** `CoplanarLint.resolveDecor` pulled a frost cap's underside up and its stone's top down, 0.07 apart. Each move was small and legal on its own, but together they split the prop.
 - **Rule.** A fixer that moves geometry checks the invariants of the other lints (ConnectLint's pieces) before it moves anything. Reproduce Studio-only layout failures offline with `LUNE_RANDOM_SALT` streams.
+
+## 2026-12-15: Studio suite on dev (five-star forms, rev 211, timeouts, QA silence)
+
+- **Content changes left their pins behind.** The 2026-12-14 five-star forms and rev 211's guardians broke nine expectations (part budgets, owl width, AuroraFin, Heartwood 152/107, tool talents 17) that nobody ran in Studio. Rule: a change that adds parts, species or talents runs the specs that name them (grep the species id) in the same commit.
+- **A spec can time out from its total, not one loop.** FocusFrame, PetBuilder and SkyKeepClear each ran 30-40 s without yielding; Studio stops the thread after about 10 s and the run never returns. Long specs use `tests/Breath.luau`.
+- **A timeout hides failures behind it.** SkyKeepClear check 1 fails in Studio once the spec can finish: the engine's Random builds a wider crown than Lune's, so offline passed. Geometry envelopes must pass in Studio, not only offline.
+- **An attribute on a service does not replicate.** `ReplicatedFirst:SetAttribute("ScratchSilence")` was visible to the server only, so the client guard never ran. Flags the client needs are child Instances.

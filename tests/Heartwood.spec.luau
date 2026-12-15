@@ -5,7 +5,8 @@
 -- event-only fixture species: 84 of 120, 85 of 121, 104 of 148; and with today's catalogue, whose set
 -- and target the spec works out from Config/Pets at run time (chain-zone species less inner-only and
 -- event-only ones, ceil(HeartwoodLogic.PERCENT %): 104 of 148 after BST-00; spec rev 159, the Mimic Crate
--- shelved: 103 of 147; four fairies added: 106 of 151, Kilncoil: 107 of 152). Traded and comet finds count (the album's found flag); an inner-only, event-only
+-- shelved: 103 of 147; four fairies added: 106 of 151, Kilncoil: 107 of 152; rev 211's thirteen guardians
+-- #157-#169 in the chain zones: 116 of 165). Traded and comet finds count (the album's found flag); an inner-only, event-only
 -- or shelved species neither counts nor raises the set.
 -- AC2 (unit): never re-locks (a stamped profile stays open when the set grows); sanitize keeps only known
 -- area ids with whole-number values (HeartwoodLogic and Data/Migrate's load path); the load check stamps a
@@ -185,9 +186,10 @@ return function(t: any)
 		t.expect(table.concat(missing, ",")).toBe("")
 		t.expect(table.concat(leaked, ",")).toBe("")
 		t.expect(HeartwoodLogic.target(nToday)).toBe(liveNeed)
-		-- Kilncoil joins the Overworld set without changing earlier sightings.
-		t.expect(nToday).toBe(152)
-		t.expect(liveNeed).toBe(107)
+		-- Kilncoil joins the Overworld set without changing earlier sightings; rev 211 (9e4f8864) adds the
+		-- thirteen guardians #157-#169, all in chain zones (152 -> 165, target 107 -> 116).
+		t.expect(nToday).toBe(165)
+		t.expect(liveNeed).toBe(116)
 		t.expect(setToday.kilncoil).toBe(true)
 		t.expect(setToday.mimic_crate).toBe(nil)
 		t.expect(setToday.sir_briar).toBe(true)
@@ -268,14 +270,19 @@ return function(t: any)
 
 	-- AC2 ---------------------------------------------------------------------------------------------------
 
-	t.test("Kilncoil never relocks Heartwood for a player stamped at 106 finds", function()
+	t.test("Kilncoil never relocks Heartwood for a player stamped at the set's target without it", function()
 		local previous = { list = {}, conditions = today.conditions }
 		for _, sp in today.list do
 			if sp.id ~= "kilncoil" then
 				table.insert(previous.list, sp)
 			end
 		end
-		local player = profileFound(idsOf(previous), 106)
+		-- the target without Kilncoil (106 of 151 when it was added; 115 of 164 since rev 211's guardians)
+		-- is one below today's, so the stamped player falls short of the grown set
+		local _, nPrevious = HeartwoodLogic.set(previous)
+		local previousNeed = HeartwoodLogic.target(nPrevious)
+		t.expect(previousNeed).toBe(liveNeed - 1)
+		local player = profileFound(idsOf(previous), previousNeed)
 		t.expect(HeartwoodLogic.shouldStamp(player, previous)).toBe(true)
 		t.expect(HeartwoodLogic.stamp(player, 1765190000)).toBe(true)
 		HeartwoodLogic.sanitize(player)

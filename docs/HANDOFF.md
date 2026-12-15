@@ -1,5 +1,11 @@
 # Handoff — Thaw a Pet!
 
+## 2026-12-15 | Studio suite failures on dev resolved
+
+- Per-failure causes and fixes: `docs/qa/2026-12-15-dev-studio-suite.md` (Resolutions). None came from the reconcile; most were expectations left behind by the 2026-12-14 five-star forms and rev 211 guardians.
+- Source changes: glow_newt slide ease 2.36 (`PetAnim`), Heartwood envelope reach 336 (`HeartwoodLayout`), QA silence that reaches the client (`Effects/SilentSession`, `init.server`, `init.client`); new `tests/Breath.luau` keeps the long specs under Studio's script timeout.
+- Open: SeamLayout TRC-04-AC2 (narrow ice faces since `WORLD_SCALE` 1.5) needs an owner decision; Studio re-run of SalamanderArt, SkyKeepClear and the silent session from a fresh QA build.
+
 ## 2026-12-15 | Serving tree reconciled onto dev, receipt redelivery fixed
 
 - `dev` now carries the 414 uncommitted edits of the old Studio serving tree `integration-10` (snapshot branch `archive/integration-10-wip`, 313e27d1). Conflict calls: owner-visible serving values kept for pet proportions, the Longsnout and Quarry Shrew snouts and the mint shell (they override dev silhouette commits on the hedgehog, Rollshell, Coal Piglet, Forge Golem Pup and two others; owner to review); serving reward queue, mastery promotion, `rushRecoveryStep`, seal motion test and rush tuning (TELL 0.9 → 0.6) merged with dev; SanctionWave from `fix/wave-poll-435` (60b4034b) plus the verify435 regression. The rest of `fix/wave-poll-435` (WaveWorker, WavePorts, admin WaveKind) is still unmerged; bans stay off.

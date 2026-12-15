@@ -16,10 +16,32 @@ return function(t: any)
 				local sky = PetBuilder.build("aurora_leviathan", variant, options)
 				local temple = PetBuilder.build("templeback", variant, options)
 				local horse = PetBuilder.build("halo_unicorn", variant, options)
-				-- The ribbon rises again near the tail and sways to both sides.
-				local front, low, crest = part(sky, "AuroraFin"), part(sky, "AuroraFin3"), part(sky, "AuroraFin4")
-				t.expect(crest.Size.Y > low.Size.Y and front.Size.Y > low.Size.Y).toBe(true)
-				t.expect(front.CFrame.UpVector.X * crest.CFrame.UpVector.X < 0).toBe(true)
+				if stars == 0 then
+					-- The ribbon rises again near the tail and sways to both sides.
+					local front, low, crest = part(sky, "AuroraFin"), part(sky, "AuroraFin3"), part(sky, "AuroraFin4")
+					t.expect(crest.Size.Y > low.Size.Y and front.Size.Y > low.Size.Y).toBe(true)
+					t.expect(front.CFrame.UpVector.X * crest.CFrame.UpVector.X < 0).toBe(true)
+				else
+					-- At five stars the veil splits into a rear fan (AscendedApex, 907b1e80): the ribbon is
+					-- retired, the streams rise over the back from behind the body, as many on each side.
+					local body = part(sky, "Body")
+					local top = body.CFrame.Position.Y + body.Size.Y / 2
+					local sides, peak = { [-1] = 0, [1] = 0 }, -math.huge
+					for _, p in sky:GetChildren() do
+						if p:IsA("BasePart") then
+							t.expect(string.match(p.Name, "^AuroraFin") == nil).toBe(true)
+							if string.match(p.Name, "^Stream%d*$") then
+								local at = p.CFrame.Position
+								t.expect(at.Z > body.CFrame.Position.Z).toBe(true)
+								local side = if at.X < 0 then -1 else 1
+								sides[side] += 1
+								peak = math.max(peak, at.Y)
+							end
+						end
+					end
+					t.expect(sides[-1] >= 3 and sides[-1] == sides[1]).toBe(true)
+					t.expect(peak > top).toBe(true)
+				end
 				-- Both slopes overhang the tier just above the plinth.
 				for _, suffix in { "", "2" } do
 					local eave = part(temple, "TempleRoof" .. suffix)

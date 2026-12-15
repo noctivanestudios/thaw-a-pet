@@ -402,6 +402,14 @@ return function(t: any)
 			midnight_puma = "mastery",
 			obsidian_drake = "mastery",
 			clockwork_centipede = "mastery", -- rev 148
+			-- rev 211 (e421f490): the guardians' tool talents
+			caldera_titan = "capacity",
+			thorn_regent = "capacity",
+			moonveil_ray = "cooling",
+			aurora_jelly = "cooling",
+			pale_crown_wyrm = "emergency",
+			sundial_mantis = "mastery",
+			veiled_eye = "mastery",
 		}
 		local tool = 0
 		for sp, kind in Talents.BY_SPECIES do
@@ -410,7 +418,7 @@ return function(t: any)
 				t.expect(`{sp} {kind}`).toBe(`{sp} {want[sp]}`)
 			end
 		end
-		t.expect(tool).toBe(17) -- rev 202 adds Kilncoil
+		t.expect(tool).toBe(24) -- rev 202 adds Kilncoil; rev 211 the seven guardian tool talents
 		for sp, kind in want do
 			t.expect(`{sp} {Talents.kindOf(sp)}`).toBe(`{sp} {kind}`)
 			t.expect(PetsConfig.byId[sp] ~= nil).toBe(true)

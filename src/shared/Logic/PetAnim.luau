@@ -1230,8 +1230,10 @@ function PetAnim.pose(rt: Runtime, _mode: Mode, low: boolean)
 	local sl = st.slide * st.slide * (3 - 2 * st.slide) -- 0 .. 1 into the belly slide, eased both ends
 	-- The newt's short legs keep the belly up until late in the fold.
 	if rig.species == "glow_newt" then
-		-- Start tucking earlier so the drop spans both steps at 10 Hz.
-		sl = 1 - (1 - sl) ^ 2.25
+		-- Start tucking earlier so the drop spans both steps at 10 Hz. 2.36, not 2.25: the five-star
+		-- frill fan (AscendedWild) makes the evolved newt 1.33x taller, so its walking bob is larger and
+		-- met the second step of the drop (27 parts popped in SalamanderArt); 2.36 keeps both forms clean.
+		sl = 1 - (1 - sl) ^ 2.36
 	end
 	-- Fold the paws within the same per-rig joint limits used for the slide.
 	-- The hind legs tuck forward while sitting, the front pair reach on a stretch.

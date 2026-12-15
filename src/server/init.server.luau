@@ -10,6 +10,24 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local ServerStorage = game:GetService("ServerStorage")
 local Workspace = game:GetService("Workspace")
 
+-- Local QA silence (client Effects/SilentSession): the local QA place opts in with a ScratchSilence
+-- attribute on ReplicatedFirst, which does not replicate. A Studio file place (PlaceId and GameId 0)
+-- mirrors it as a child that reaches every client before it joins; a published place skips this.
+do
+	local first = game:GetService("ReplicatedFirst")
+	if
+		game.PlaceId == 0
+		and game.GameId == 0
+		and game:GetService("RunService"):IsStudio()
+		and first:GetAttribute("ScratchSilence") == true
+		and first:FindFirstChild("ScratchSilence") == nil
+	then
+		local flag = Instance.new("Configuration")
+		flag.Name = "ScratchSilence"
+		flag.Parent = first
+	end
+end
+
 local Net = require(ReplicatedStorage.Shared.Net)
 
 Players.CharacterAutoLoads = false

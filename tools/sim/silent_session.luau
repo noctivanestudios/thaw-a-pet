@@ -13,11 +13,19 @@ local service = {
 		return { Config = {}, Logic = {} }
 	end,
 }
+-- the client's muted containers (a fake Instance tree: sounds and their Volume signals)
+local roots = {}
 function game:GetService(id)
-	return if id == "ReplicatedFirst" then first else service
+	return if id == "ReplicatedFirst" then first elseif service.client and roots[id] then roots[id] else service
+end
+function game:IsLoaded()
+	return true
 end
 function service:IsStudio()
 	return self.studio
+end
+function service:IsClient()
+	return self.client
 end
 function first:FindFirstChild(name)
 	return name == "ScratchSilence" and self.marker or nil
@@ -81,4 +89,91 @@ local music = load("Controllers/FeedbackMusicController", env)
 music.setEvent("comet", true)
 assert(music.current() == nil)
 assert(made == 0, "a playback source was attempted despite silence")
-print(cases, "session cases, 0 source creations for SFX, preload, feedback and music")
+
+-- QA 2026-12-15: on a silent client every Sound and AudioPlayer is held at Volume 0, the ones there
+-- before the guard runs, the ones made later (the default character sounds at 0.65) and any raise.
+local function signal()
+	local fns = {}
+	return {
+		Connect = function(_, fn)
+			table.insert(fns, fn)
+		end,
+		fire = function(...)
+			for _, fn in fns do
+				fn(...)
+			end
+		end,
+	}
+end
+local function sound(class, volume)
+	local changed = signal()
+	local obj = { class = class, changed = changed }
+	local proxy = setmetatable({}, {
+		__index = function(_, k)
+			if k == "Volume" then
+				return obj.volume
+			elseif k == "IsA" then
+				return function(_, c)
+					return c == obj.class
+				end
+			elseif k == "GetPropertyChangedSignal" then
+				return function()
+					return changed
+				end
+			end
+			return nil
+		end,
+		__newindex = function(_, k, v)
+			assert(k == "Volume")
+			local old = obj.volume
+			obj.volume = v
+			if old ~= v then
+				changed.fire()
+			end
+		end,
+	})
+	obj.volume = volume
+	return proxy
+end
+local early = sound("Sound", 0.5)
+local part = { IsA = function()
+	return false
+end }
+local function fill()
+	for _, id in { "Workspace", "SoundService", "Players", "ReplicatedStorage", "Lighting" } do
+		roots[id] = {
+			DescendantAdded = signal(),
+			GetDescendants = function()
+				return if id == "SoundService" then { early, part } else {}
+			end,
+		}
+	end
+	first.DescendantAdded = signal()
+	first.GetDescendants = function()
+		return {}
+	end
+end
+fill()
+service.studio, service.client, game.PlaceId, game.GameId = true, true, 0, 0
+first.marker, first.ready = true, false
+assert(load("Effects/SilentSession", { game = game }) == true)
+assert(early.Volume == 0, "a sound made before the guard kept its volume")
+local running = sound("Sound", 0.65)
+roots.Workspace.DescendantAdded.fire(running)
+local player = sound("AudioPlayer", 1)
+roots.SoundService.DescendantAdded.fire(player)
+roots.Workspace.DescendantAdded.fire(part)
+assert(running.Volume == 0 and player.Volume == 0, "a later source is audible")
+running.Volume = 0.65
+early.Volume = 0.3
+assert(running.Volume == 0 and early.Volume == 0, "a raised volume stayed")
+-- the same client in a published place, or without the flag, touches nothing
+for _, case in { { place = 1, marker = true }, { place = 0, marker = false } } do
+	fill()
+	game.PlaceId, first.marker = case.place, case.marker
+	local loud = sound("Sound", 0.65)
+	assert(load("Effects/SilentSession", { game = game }) == false)
+	roots.Workspace.DescendantAdded.fire(loud)
+	assert(loud.Volume == 0.65, "a sound was muted outside a silent session")
+end
+print(cases, "session cases, 0 source creations for SFX, preload, feedback and music; client mute holds")

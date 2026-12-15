@@ -578,10 +578,28 @@ return function(t: any)
 					)
 				end
 				expectRing(base, CatchLogic.DRAIN, CatchLogic.DRAIN_DELAY, baseRate)
+				-- The talent multiplies the fill rate before CatchLogic.fillRate's soft-contact taper
+				-- (rev f72027ca moved the knee to 3 s, so this 3 s starter hold sits on it): work the
+				-- boosted rate out through the same formula the server uses, from this run's inputs.
+				local Effects = require(e.server.Data.CompanionEffects) :: any
+				local function rateWith(m: number): number
+					return CatchLogic.fillRate(
+						prize.roll.rarity,
+						run.archetype,
+						zone.rules.gear,
+						profile.boots,
+						profile.net,
+						zone.index,
+						m * Effects.get().fill
+					)
+				end
+				t.expect(math.abs(rateWith(1) - baseRate) < 1e-9).toBe(true)
+				local boosted = rateWith(mult)
+				t.expect(boosted > baseRate).toBe(true)
 				profile.followers = { wide.id, steady.id }
 				profile.exhibit["1"] = talent.id
 				Bonuses.recompute(e.p)
-				expectRing(base * 1.05, 0.085, 1.5, baseRate * mult)
+				expectRing(base * 1.05, 0.085, 1.5, boosted)
 				-- The server must fill in the extra 5% band, then honour the whole grace.
 				standAt(1.025)
 				local start = run.ring

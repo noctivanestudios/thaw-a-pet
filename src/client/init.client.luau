@@ -62,6 +62,10 @@ task.spawn(function()
 	join.streamed = true
 end)
 
+-- Local QA silence before any controller (Effects/SilentSession: an opted-in Studio file place holds
+-- every sound at Volume 0 from here on; anywhere else it does nothing).
+require(script:WaitForChild("Effects"):WaitForChild("SilentSession"))
+
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Net = require(Shared:WaitForChild("Net"))
 local BootRetry = require(Shared:WaitForChild("Logic"):WaitForChild("BootRetry"))

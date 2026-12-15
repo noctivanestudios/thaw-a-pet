@@ -24,6 +24,7 @@ local TraceLogic = require(Shared.Logic.TraceLogic) :: any
 local BeamLogic = require(Shared.Logic.BeamLogic) :: any
 local SeamShapes = require(Shared.Logic.SeamShapes) :: any
 local HeaterModels = require(Shared.HeaterModels) :: any
+local Breath = require(script.Parent:WaitForChild("Breath")) :: any
 
 local FOV = 70
 -- every block size the game spawns: each zone's ice shape at each class's smallest and largest scale
@@ -116,7 +117,9 @@ local function flatN(face: any): Vector3
 	return (face.n * Vector3.new(1, 0, 1)).Unit
 end
 
-return function(t: any)
+return function(runner: any)
+	-- each test starts with a breath, and the long loops take one too (tests/Breath)
+	local t = Breath.tests(runner)
 	t.test("THAW focus frame: third person, the face at least 30 % of the view, the character beside it", function()
 		t.expect(FocusFrame.FACE_MIN >= 0.3).toBe(true)
 		local n = 0
@@ -145,6 +148,7 @@ return function(t: any)
 				local cls = IceClasses.get(case.cls)
 				local layouts = {}
 				for ri, r in Rarities.list do
+					Breath.take()
 					if (cls.weights[ri] or 0) > 0 then
 						for seed = 1, 2 do
 							table.insert(
@@ -166,6 +170,7 @@ return function(t: any)
 					table.insert(layouts, lay)
 				end
 				for _, yaw in YAWS do
+					Breath.take()
 					local cf = CFrame.new(20, case.size.Y / 2, -30) * CFrame.Angles(0, yaw, 0)
 					-- rev 69: any side face may be the trace face; faces 3 and 4 have the shapes of 1 and 2
 					for _, k in { 1, 2 } do
@@ -331,6 +336,7 @@ return function(t: any)
 			local cf = CFrame.new(20, size.Y / 2, -30) * CFrame.Angles(0, 0.45, 0)
 			local half = size / 2
 			for _, walk in { 16, 28, 39, 60 } do
+				Breath.take()
 				for a = 0, 15 do
 					local ang = a * math.pi / 8 + 0.1
 					local from = cf * Vector3.new(math.cos(ang) * 22, 0, math.sin(ang) * 22)
@@ -380,6 +386,7 @@ return function(t: any)
 		local cf = CFrame.new(0, 2, 0) * CFrame.Angles(0, 0.3, 0)
 		local rng = Random.new(159)
 		for _ = 1, 2000 do
+			Breath.take()
 			local size = Vector3.new(rng:NextNumber(2, 10), 4, rng:NextNumber(2, 10))
 			local pos = cf * Vector3.new(rng:NextNumber(-15, 15), 1, rng:NextNumber(-15, 15))
 			local k = rng:NextInteger(1, 4)
@@ -395,6 +402,7 @@ return function(t: any)
 		local cf = CFrame.new(0, 2, 0) * CFrame.Angles(0, -0.7, 0)
 		local rng = Random.new(1590)
 		for _ = 1, 1500 do
+			Breath.take()
 			local size = Vector3.new(rng:NextNumber(2, 10), 4, rng:NextNumber(2, 10))
 			local pos = cf * Vector3.new(rng:NextNumber(-14, 14), 1, rng:NextNumber(-14, 14))
 			local k = rng:NextInteger(1, 4)
@@ -461,6 +469,7 @@ return function(t: any)
 			local kept, oldKept = 0, 0
 			for _, size in sizes do
 				for _, yaw in YAWS do
+					Breath.take()
 					local cf = CFrame.new(20, size.Y / 2, -30) * CFrame.Angles(0, yaw, 0)
 					for k = 1, 4 do
 						local face = FocusFrame.face(cf, size, k)
@@ -541,6 +550,7 @@ return function(t: any)
 			local cf = CFrame.new(20, size.Y / 2, -30) * CFrame.Angles(0, 0.45, 0)
 			local half = size / 2
 			for _, walk in { 16, 28, 39, 60 } do
+				Breath.take()
 				local lagStuds = IceLogic.lagFor(walk)
 				for a = 0, 7 do
 					local ang = a * math.pi / 4 + 0.1
@@ -732,6 +742,7 @@ return function(t: any)
 		for _, case in SIZES do
 			local size = case.size
 			for _, yaw in YAWS do
+				Breath.take()
 				local cf = CFrame.new(20, size.Y / 2, -30) * CFrame.Angles(0, yaw, 0)
 				local face = FocusFrame.face(cf, size)
 				for _, side in { -1, 1 } do
@@ -787,6 +798,7 @@ return function(t: any)
 		for _, case in SIZES do
 			local size = case.size
 			for _, yaw in YAWS do
+				Breath.take()
 				local cf = CFrame.new(20, size.Y / 2, -30) * CFrame.Angles(0, yaw, 0)
 				for k = 1, 4 do
 					local face = FocusFrame.face(cf, size, k)
@@ -906,6 +918,7 @@ return function(t: any)
 			end
 			local cf = CFrame.new(20, case.size.Y / 2, -30) * CFrame.Angles(0, 0.45, 0)
 			for _, k in { 1, 2 } do
+				Breath.take()
 				local face = FocusFrame.face(cf, case.size, k)
 				local n = flatN(face)
 				for _, side in { -1, 1 } do
@@ -1019,6 +1032,7 @@ return function(t: any)
 		for _, case in SIZES do
 			local cf = CFrame.new(20, case.size.Y / 2, -30) * CFrame.Angles(0, 0.45, 0)
 			for k = 1, 2 do
+				Breath.take()
 				local face = FocusFrame.face(cf, case.size, k)
 				for _, side in { -1, 1 } do
 					for _, view in views do
@@ -1215,6 +1229,7 @@ return function(t: any)
 				local cls = IceClasses.get(case.cls)
 				local layouts = {}
 				for ri, r in Rarities.list do
+					Breath.take()
 					if (cls.weights[ri] or 0) > 0 then
 						table.insert(layouts, IceLogic.layout(r.id, ci * 7919 + 31 + ri, case.cls, case.biome))
 					end
@@ -1356,6 +1371,7 @@ return function(t: any)
 				-- a Divine Core on terrace 1's side band (top 8.06), its trace face toward terrace 2's riser
 				-- (x = +-26) 0.5 to 4 studs away; the player on terrace 2 (the Studio repro) or on terrace 1
 				for _, mirror in { 1, -1 } do
+					Breath.take()
 					for _, gap in { 0.5, 2, 4 } do
 						local x = mirror * (26 + gap + size.X / 2)
 						local cf = CFrame.new(x, 8.06 + size.Y / 2, 0) * CFrame.Angles(0, math.rad(90 * mirror), 0)
@@ -1726,6 +1742,7 @@ return function(t: any)
 		for _, case in SIZES do
 			local cf = CFrame.new(20, case.size.Y / 2, -30) * CFrame.Angles(0, 0.45, 0)
 			for k = 1, 2 do
+				Breath.take()
 				local face = FocusFrame.face(cf, case.size, k)
 				for _, side in { -1, 1 } do
 					-- a fresh layer: lines from just inside the near edge (where the heater reaches over
@@ -1952,6 +1969,7 @@ return function(t: any)
 			t.expect(#FocusFrame.nearBlocks(eye, face.centre, targets, { fHit }, fHit, visual)).toBe(0)
 			for _, gap in { 0.4, 1.5, 3, 5, 8 } do
 				for lat = -8, 8, 2 do
+					Breath.take()
 					for _, yaw in { 0, 0.35 } do
 						if yaw ~= 0 and gap < 1.5 then
 							continue -- a turned block that close would stand in this one
@@ -2092,6 +2110,7 @@ return function(t: any)
 			for _, case in SIZES do
 				local cf = CFrame.new(20, case.size.Y / 2, -30)
 				for k = 1, 2 do
+					Breath.take()
 					local face = FocusFrame.face(cf, case.size, k)
 					for _, side in { -1, 1 } do
 						framings += 1

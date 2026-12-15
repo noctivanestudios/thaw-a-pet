@@ -17,6 +17,7 @@ local Landmarks = require(Builders:WaitForChild("Landmarks")) :: any
 local Bounds = require(Builders:WaitForChild("Bounds")) :: any
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local HazardLogic = require(Shared:WaitForChild("Logic"):WaitForChild("HazardLogic")) :: any
+local SecretLogic = require(Shared:WaitForChild("Logic"):WaitForChild("SecretLogic")) :: any
 
 local function near(a: number, b: number): boolean
 	return math.abs(a - b) < 1e-6
@@ -137,7 +138,8 @@ return function(t: any)
 		end
 		t.expect(checked >= 20).toBe(true)
 		-- Lantern 4 stands outside the box, on the ground (owner 2026-12-09: the Hidden Shrine is gone from
-		-- the crater; its secret moves to the Heartwood)
+		-- the crater; its secret moves to the Heartwood). Location secrets are shelved for launch
+		-- (SecretLogic.ENABLED false, pinned by Secrets.spec): no lantern is built until they return.
 		local found = 0
 		for _, d in zone:GetDescendants() do
 			local kind = d:GetAttribute("PropKind")
@@ -149,7 +151,7 @@ return function(t: any)
 				found += 1
 			end
 		end
-		t.expect(found).toBe(1)
+		t.expect(found).toBe(if SecretLogic.ENABLED then 1 else 0)
 		root:Destroy()
 	end)
 end

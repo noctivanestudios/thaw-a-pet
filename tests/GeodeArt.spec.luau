@@ -28,7 +28,10 @@ return function(t: any)
 					t.expect(root.Y < top and top < tip.Y and tip.Y < peak.Y).toBe(true)
 				end
 				t.expect(part(model, "Crystal4").CFrame.Position.Z < shell.CFrame.Position.Z).toBe(true)
-				t.expect(model:GetAttribute("PartCount") <= 23).toBe(true)
+				-- the wild (frozen) form keeps its 23-part budget; the five-star form (the
+				-- AscendedWild forks on the shell, a3b6fa6f) is held to the builder's ceiling
+				local budget = if stars == 0 then 23 else PetBuilder.MAX_PARTS
+				t.expect(model:GetAttribute("PartCount") <= budget).toBe(true)
 				model:Destroy()
 			end
 		end

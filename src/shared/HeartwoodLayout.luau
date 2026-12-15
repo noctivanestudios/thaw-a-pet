@@ -120,9 +120,12 @@ HeartwoodLayout.ROOT_REACH = 112
 -- radius, that holds every part of the tree, trunk and crown (built 2026-12-10: top 629, the crown's widest
 -- pads 309 out). The sky keeps clear of it (owner 2026-12-10, Config/SkyData.KEEP_CLEAR: no cloud or
 -- aurora pillar through the tree). tests/SkyKeepClear.spec builds the tree and checks it fits, at most
--- TREE_SLACK loose, so a change to the tree's size fails there until these follow it.
+-- TREE_SLACK loose, so a change to the tree's size fails there until these follow it. Reach 336, not 320
+-- (Studio QA 2026-12-15): in the engine build the crown's glint volume (AuraCrown, 0.9 of the pads' box,
+-- whose centre sits about 42 studs off the trunk) reaches 334.8 out at a corner; the visible parts reach
+-- 298.9. The offline build (Lune's Random) reaches 317.1.
 HeartwoodLayout.TREE_TOP = 640
-HeartwoodLayout.TREE_REACH = 320
+HeartwoodLayout.TREE_REACH = 336
 HeartwoodLayout.TREE_SLACK = 24
 
 -- The court (R47, the Great Ice rises here): level and clear, in the roots' open wedge between the gate

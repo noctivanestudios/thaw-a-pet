@@ -18,7 +18,10 @@ return function(t: any)
 				local sail = model:FindFirstChild("Sail2") :: BasePart
 				t.expect(tip.CFrame.Y > head.CFrame.Y + 0.5).toBe(true)
 				t.expect(sail.CFrame.Y > head.CFrame.Y + 0.45).toBe(true)
-				t.expect((model:GetAttribute("PartCount") :: number) <= 23).toBe(true)
+				-- the wild (frozen) form keeps the Forge ice budget; the five-star form (the
+				-- AscendedWild head fins, a3b6fa6f) is held to the builder's ceiling
+				local budget = if stars == 0 then 23 else PetBuilder.MAX_PARTS
+				t.expect((model:GetAttribute("PartCount") :: number) <= budget).toBe(true)
 				model:Destroy()
 			end
 		end

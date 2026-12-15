@@ -34,6 +34,7 @@ local AuroraLogic = require(Shared.Logic.AuroraLogic)
 local Biomes = require(Shared.Config.Biomes)
 local HubLayout = require(Shared.HubLayout)
 local HL = require(Shared.HeartwoodLayout)
+local Breath = require(script.Parent:WaitForChild("Breath")) :: any
 
 -- the tree's envelope (check 1 proves it holds the built tree)
 local TREE = HL.TREE
@@ -247,7 +248,9 @@ end
 -- the sky rig's offset from the eye (a lag, under the 400-stud re-centre)
 local RIG_LAGS = { Vector3.zero, Vector3.new(0, -300, 0), Vector3.new(0, 200, 250), Vector3.new(-220, -150, -220) }
 
-return function(t: any)
+return function(runner: any)
+	-- each test starts with a breath, and the long loops take one too (tests/Breath)
+	local t = Breath.tests(runner)
 	-- 1 ----------------------------------------------------------------------------------------------------
 	t.test("1. the tree's envelope in the shared layout holds the built tree, snugly; the sky reads it", function()
 		local problems = {}
@@ -317,11 +320,13 @@ return function(t: any)
 		local problems = {}
 		local spots = heartwoodSpots()
 		for _, p in approachSpots() do
+			Breath.take()
 			table.insert(spots, p)
 		end
 		local samples, near = 0, 0
 		for _, seed in SEEDS do
 			for _, c in clouds(seed) do
+				Breath.take()
 				for _, p in spots do
 					for _, eye in EYES do
 						local cam = Vector3.new(p.X, p.Y + eye, p.Z)
@@ -365,11 +370,13 @@ return function(t: any)
 		local problems = {}
 		local spots = heartwoodSpots()
 		for _, p in approachSpots() do
+			Breath.take()
 			table.insert(spots, p)
 		end
 		local hidden = 0
 		for _, seed in SEEDS do
 			for _, c in clouds(seed) do
+				Breath.take()
 				for _, p in spots do
 					for _, eye in EYES do
 						local cam = Vector3.new(p.X, p.Y + eye, p.Z)
@@ -398,6 +405,7 @@ return function(t: any)
 		check(problems, hidden > 0, "no cloud near the tree was ever dimmed")
 		for _, seed in SEEDS do
 			for _, p in farSpots() do
+				Breath.take()
 				for _, eye in EYES do
 					local cam = Vector3.new(p.X, p.Y + eye, p.Z)
 					for _, time in TIMES do
@@ -476,6 +484,7 @@ return function(t: any)
 		for _, seed in { SEEDS[1], SEEDS[2] } do
 			local list = clouds(seed)
 			for wi, walk in walks do
+				Breath.take()
 				for ti = 1, 3 do
 					local time0 = TIMES[(wi * 3 + ti) % #TIMES + 1]
 					local n = math.ceil(walk.seconds / DT)
@@ -532,6 +541,7 @@ return function(t: any)
 		local pillars = AuroraLogic.pillars()
 		local dimmed, marched = 0, 0
 		for _, p in worldSpots() do
+			Breath.take()
 			for _, eye in EYES do
 				local cam = Vector3.new(p.X, p.Y + eye, p.Z)
 				for _, lag in RIG_LAGS do
@@ -594,6 +604,7 @@ return function(t: any)
 		table.insert(spots, Vector3.new(HL.RECT.minX + 10, 0, HL.RECT.minZ + 10))
 		local hidden, kept, total = 0, 0, 0
 		for _, p in spots do
+			Breath.take()
 			for _, eye in { 6, 200 } do
 				local cam = Vector3.new(p.X, p.Y + eye, p.Z)
 				for _, pl in pillars do
