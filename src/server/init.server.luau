@@ -250,6 +250,27 @@ start("StaffAccess", require(Systems.StaffAccess).start)
 start("AdminInbox", AdminInbox.start)
 local AdminAgent = require(Systems.AdminAgent)
 start("AdminAgent", AdminAgent.start)
+-- EXP-01 Living Field (experiment branch exp/living-field): the Studio-only flag (QA `livingField`),
+-- the session meter, then one module per pillar; a pillar registers its hooks only while the flag is on.
+-- Required inside `start`, so a pillar's error never stops the bootstrap.
+start("Experiments", function()
+	require(Systems.Experiments).start()
+end)
+start("ExpMeter", function()
+	require(Systems.ExpMeter).start()
+end)
+start("ExpSoak", function() -- S1 P4 optional precision
+	require(Systems.ExpSoak).start()
+end)
+start("WarmField", function() -- S2 P1 warm ground
+	require(Systems.WarmField).start()
+end)
+start("PackHelp", function() -- S3 P2 the pack helps
+	require(Systems.PackHelp).start()
+end)
+start("ExpMeet", function() -- S4 P3 calm meeting
+	require(Systems.ExpMeet).start()
+end)
 start("QA", QA.start)
 
 -- CharacterAdded binds the life immediately. Place the rig only after the engine spawn.

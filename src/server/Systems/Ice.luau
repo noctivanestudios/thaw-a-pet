@@ -211,6 +211,21 @@ function Ice.onShareProgress(callback: (Block) -> ())
 	table.insert(shareProgressHooks, callback)
 end
 
+-- EXP-01 Living Field (Systems/Experiments): a player took a new reservation. Runs in onBegin after the
+-- attempt's tool and mode are set (startAttempt) and before its first traceSync, so a hook's change to
+-- the melt `state` reaches the client in that sync. Protected; must not yield. Returns the removal. The
+-- pillars register only while the flag is on (Experiments.whileOn): with it off the list is empty.
+local attemptHooks: { (Player, Block, TraceLogic.State) -> () } = {}
+function Ice.onAttempt(callback: (Player, Block, TraceLogic.State) -> ()): () -> ()
+	table.insert(attemptHooks, callback)
+	return function()
+		local i = table.find(attemptHooks, callback)
+		if i then
+			table.remove(attemptHooks, i)
+		end
+	end
+end
+
 function Ice.get(id: string): Block?
 	return blocks[id]
 end
@@ -1755,6 +1770,18 @@ local function onBegin(player: Player, blockId: any, face: any, entry: any, powe
 			TraceLogic.settle(block.melt :: TraceLogic.State)
 			checkComplete(player, block)
 			return true
+		end
+		-- EXP-01: the experiment's attempt hooks (Ice.onAttempt; none while the flag is off)
+		if #attemptHooks > 0 then
+			for _, hook in table.clone(attemptHooks) do
+				local hooked, err = pcall(function(): any
+					hook(player, block, state)
+					return nil
+				end)
+				if not hooked then
+					warn(`[Ice] attempt hook failed: {err}`)
+				end
+			end
 		end
 		-- the client predicts with its own snapshot; this makes its layers and numbers the server's
 		sendSync(player, block)
