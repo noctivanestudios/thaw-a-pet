@@ -894,6 +894,38 @@ local function evolvableStars(stars: any): boolean
 	return isFinite(stars) and stars == math.floor(stars) and stars >= 1 and stars < PetLogic.MAX_STAR
 end
 
+-- One pass over the whole inventory, including partners hidden by a filter.
+-- Pick and sort the actual ingredients only when the player inspects a pet.
+function PetLogic.evolveReady(pets: { [string]: any }, guards: Guards): { [string]: boolean }
+	local ready: { [string]: boolean } = {}
+	if guards.hold then
+		return ready
+	end
+	local groups: { [string]: { string } } = {}
+	for id, pet in pets do
+		if not evolvableStars(pet.stars) or PetLogic.evolveBlock(pet, id, guards.trade) then
+			continue
+		end
+		local key = PetLogic.evolveKey(pet)
+		local group = groups[key]
+		if not group then
+			group = {}
+			groups[key] = group
+		end
+		if #group < PetLogic.EVOLVE_INPUTS then
+			table.insert(group, id)
+			if #group == PetLogic.EVOLVE_INPUTS then
+				for _, partner in group do
+					ready[partner] = true
+				end
+			end
+		else
+			ready[id] = true
+		end
+	end
+	return ready
+end
+
 -- A client-sent evolution request: a plain array of exactly EVOLVE_INPUTS distinct uid strings.
 function PetLogic.parseEvolve(value: any): ({ string }?, string?)
 	if type(value) ~= "table" then

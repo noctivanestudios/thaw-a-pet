@@ -1690,9 +1690,6 @@ end
 
 function BestiaryController.init()
 	HudController.registerPanel(PANEL, build)
-end
-
-function BestiaryController.start(_snapshot: { [string]: any })
 	Net.event("Notify").OnClientEvent:Connect(function(kind, payload)
 		if type(payload) ~= "table" then
 			return
@@ -1700,11 +1697,15 @@ function BestiaryController.start(_snapshot: { [string]: any })
 		if kind == "milestone" and type(payload.items) == "table" then
 			for _, item in payload.items do
 				if type(item) == "table" then
-					HudController.toast(milestoneText(item), "good")
+					local destination = if (tonumber(item.rush) or 0) > 0 then "items" else nil
+					HudController.reward(milestoneText(item), "Album", destination)
 				end
 			end
 		end
 	end)
+end
+
+function BestiaryController.start(_snapshot: { [string]: any })
 	HudController.onClose(function()
 		if built and isOpen() then
 			clearPreview()

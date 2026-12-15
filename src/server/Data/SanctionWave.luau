@@ -30,12 +30,11 @@ end
 
 -- p.case and p.role are trusted, fail-closed server lookups. A lookup
 -- outage throws and cannot be mistaken for a confirmed or overturned case.
-function Wave.prepare(p: any, id: string, actor: number, due: number, reason: string, typed: string?, entries: any): any
+function Wave.preview(p: any, id: string, actor: number, due: number, entries: any): any
 	key(id)
 	if
 		not Gate.userId(actor)
 		or not Gate.CHANNELS[p.channel]
-		or not Gate.commitOk(p.channel, reason, typed)
 		or not Rbac.can(p.role(actor), "place", "wave", actor, nil, nil)
 		or type(due) ~= "number"
 		or due % 1 ~= 0
@@ -48,6 +47,7 @@ function Wave.prepare(p: any, id: string, actor: number, due: number, reason: st
 	end
 	local seen: any = {}
 	local rows: any = {}
+	-- Reject malformed batches before any case lookups can yield.
 	for i, e in entries do
 		if
 			type(i) ~= "number"
@@ -61,19 +61,37 @@ function Wave.prepare(p: any, id: string, actor: number, due: number, reason: st
 		then
 			return nil
 		end
+		seen[e.u] = true
+	end
+	for i = 1, #entries do
+		if not entries[i] then
+			return nil
+		end
+	end
+	for i, e in entries do
 		local c = p.case(e.u, e.case)
 		local row =
 			{ u = e.u, case = e.case, dur = e.dur, code = e.code, confirmedBy = if c then c.confirmedBy else nil }
-		if not approved(p, actor, row) then
+		if (e.confirmedBy ~= nil and e.confirmedBy ~= row.confirmedBy) or not approved(p, actor, row) then
 			return nil
 		end
-		seen[e.u] = true
 		rows[i] = row
 	end
 	for i = 1, #entries do
 		if rows[i] == nil then
 			return nil
 		end
+	end
+	return rows
+end
+
+function Wave.prepare(p: any, id: string, actor: number, due: number, reason: string, typed: string?, entries: any): any
+	if not Gate.commitOk(p.channel, reason, typed) then
+		return nil
+	end
+	local rows = Wave.preview(p, id, actor, due, entries)
+	if not rows then
+		return nil
 	end
 	return { state = "scheduled", due = due, by = actor, reason = reason, entries = rows, results = {}, rev = 1 }
 end
@@ -237,6 +255,9 @@ local function process(p: any, id: string, token: string): string
 					save()
 					renew()
 				end
+				if p.beginBatch then
+					p.beginBatch()
+				end
 				local ready, rejected = {}, {}
 				local users, refs, batch = {}, {}, {}
 				-- Earlier entries may have been overturned while later writes yielded.
@@ -299,7 +320,12 @@ local function process(p: any, id: string, token: string): string
 				for _, e in rejected do
 					if not approved(p, w.by, e) then
 						withdraw(e)
+					elseif outcome(e).attempts < 4 then
+						-- No platform call was made. Revalidate on the next bounded
+						-- round, under the same idempotent local request.
+						set(e, "retry")
 					else
+						withdraw(e)
 						set(e, "review")
 					end
 				end

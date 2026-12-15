@@ -2,7 +2,7 @@
 -- Quick follow in the Pets panel (GAME_SPEC rev 126, §8 Quick follow; owner 2026-12-06: "I need to
 -- follow and unfollow pets quickly. Now I have to scroll a long time to find the pets to unfollow, to
 -- follow new ones"). Pure: what a tap on the Following strip or on a card's follow toggle asks the
--- server for. The client only sends intent (`PetFollow`); the server checks everything again (R40).
+-- server for. The pedestal stores the exhibited pet. The server checks every move again (R40).
 -- * Strip: one tile per owned follow slot, the followers in follow order, then empty slots ("+").
 --   A follower tile: tap = unfollow (store) at once. An empty tile does nothing.
 -- * Card toggle: a follower stops following; a pet in a trade is refused ("trade"); with a free slot the
@@ -40,7 +40,7 @@ export type Ctx = {
 -- One strip tile: a follower (`id`) or an empty owned slot (`id` nil); `offered`: in a trade.
 export type Tile = { id: string?, offered: boolean }
 
-export type Action = "none" | "follow" | "unfollow" | "swap" | "pick" | "cancel" | "blocked"
+export type Action = "none" | "follow" | "unfollow" | "store" | "swap" | "pick" | "cancel" | "blocked"
 
 -- `id`: the pet to follow or unfollow (follow, unfollow, swap, pick); `replace`: the follower a swap
 -- stores; `reason`: a UiText.followReason key (blocked).
@@ -86,11 +86,11 @@ function QuickFollow.swapValid(ctx: Ctx, id: string?): boolean
 end
 
 -- A tap on the follow toggle of pet `id`'s card; `swapId`: the pet swap mode waits for, if any.
-function QuickFollow.toggle(ctx: Ctx, id: string, swapId: string?): Decision
+function QuickFollow.toggle(ctx: Ctx, id: string, swapId: string?, onShow: boolean?): Decision
 	if not ctx.owned(id) then
 		return decision("none")
 	end
-	if swapId == id then
+	if swapId == id or (onShow and swapId ~= nil) then
 		return decision("cancel")
 	end
 	if ctx.trade[id] then
@@ -98,6 +98,9 @@ function QuickFollow.toggle(ctx: Ctx, id: string, swapId: string?): Decision
 	end
 	if isFollowing(ctx, id) then
 		return decision("unfollow", id)
+	end
+	if onShow then
+		return decision("store", id)
 	end
 	if #ctx.followers < ctx.slots then
 		return decision("follow", id)

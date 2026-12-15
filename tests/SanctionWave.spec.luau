@@ -68,6 +68,27 @@ local function fixture(n: number): any
 	return w
 end
 return function(t: any)
+	t.test("SAFE-10 stale final reads retry, repeated invalidations retire only the unsent fallback", function()
+		for _, invalidations in { 1, 4 } do
+			local w = fixture(1)
+			local batches = 0
+			w.beginBatch = function()
+				batches += 1
+			end
+			local current = w.dispatchable
+			w.dispatchable = function(...)
+				return batches > invalidations and current(...)
+			end
+			assert(Wave.schedule(w, "stale", 301, 100, "confirmed cases", nil, w.entries))
+			t.expect(Wave.run(w, "stale", "worker")).toBe("done")
+			local sent = invalidations == 1
+			t.expect(batches).toBe(if sent then 2 else 4)
+			t.expect(#w.calls).toBe(if sent then 1 else 0)
+			t.expect(B.banned(w.bans.dump()[B.key(1)], w.t)).toBe(sent)
+			t.expect(w.store.dump().wave_stale.results["1"].status).toBe(if sent then "banned" else "review")
+		end
+	end)
+
 	t.test("SAFE-10 a dropped wave ping still runs at due time, then only compact counts remain", function()
 		local w = fixture(2)
 		w.guid = function()

@@ -398,6 +398,8 @@ return function(t: any)
 		t.expect(ExhibitLogic.slotOf({ ["7"] = "X" }, "Y")).toBe(nil)
 		-- remove: a whole slot that holds a pet
 		t.expect((ExhibitLogic.checkRemove({ ["3"] = "A" }, 3))).toBe(true)
+		t.expect((ExhibitLogic.checkRemove({ ["3"] = "A" }, 3, "A"))).toBe(true)
+		t.expect(select(2, ExhibitLogic.checkRemove({ ["3"] = "B" }, 3, "A"))).toBe("stale")
 		t.expect(select(2, ExhibitLogic.checkRemove({ ["3"] = "A" }, 4))).toBe("empty")
 		t.expect(select(2, ExhibitLogic.checkRemove({ ["3"] = "A" }, NAN))).toBe("args")
 		t.expect(select(2, ExhibitLogic.checkRemove({ ["3"] = "A" }, 3.5))).toBe("args")

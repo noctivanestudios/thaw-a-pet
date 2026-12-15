@@ -13,7 +13,6 @@
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local Net = require(ReplicatedStorage.Shared.Net)
 local Biomes = require(ReplicatedStorage.Shared.Config.Biomes)
 local PetsConfig = require(ReplicatedStorage.Shared.Config.Pets)
 local AlbumLogic = require(ReplicatedStorage.Shared.Logic.AlbumLogic)
@@ -95,7 +94,7 @@ function Album.check(player: Player): { string }
 	Exhibit.refresh(player) -- income/s with the new bonus
 	Sync.markDirty(player)
 	PlayerData.save(player)
-	Net.event("Notify"):FireClient(player, "milestone", { items = items })
+	Sync.reward(player, "milestone", { items = items })
 	return ids
 end
 

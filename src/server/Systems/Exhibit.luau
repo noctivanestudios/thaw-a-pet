@@ -14,7 +14,7 @@
 --
 -- Remote ExhibitAction(action, petId?, slot?), rate 6/s burst 10, argument specs checked by Guard:
 --   place(uid, slot)  owned, not in a trade, slot active (a pet on that slot goes off show)
---   remove(nil, slot) the slot holds a pet
+--   remove(petId?, slot) the slot still holds the requested pet
 --   auto()            the strongest pets on the active slots (rev 55: BonusLogic.showBest, R36; rev
 --                     129: the members of active base huddles stay)
 --   collect()         at the base (ExhibitLogic.atCollector from Movement.check's validated
@@ -573,7 +573,7 @@ local function handle(player: Player, action: any, petId: any, slot: any): (bool
 		tell(player, { action = "place", slot = slot, replaced = replaced })
 		return true
 	elseif action == "remove" then
-		local ok, reason = ExhibitLogic.checkRemove(profile.exhibit, slot)
+		local ok, reason = ExhibitLogic.checkRemove(profile.exhibit, slot, petId)
 		if not ok then
 			return false, if reason == "empty" then "quiet" else reason
 		end

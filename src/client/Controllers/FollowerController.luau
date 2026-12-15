@@ -144,7 +144,7 @@ FollowerController.RANK_EVERY = 0.25 -- seconds between picks of the nearest ful
 FollowerController.FRAME_SAMPLES = 600 -- step times kept for `budget` (about 10 s at 60 FPS)
 -- rev 72 rest slots off the camera line (own followers)
 FollowerController.REST_STEP = 5 -- degrees: the camera direction a rest layout is asked for, stepped
-FollowerController.REST_DWELL = 0.3 -- seconds a standing follower stays faded before the layout follows the camera
+FollowerController.REST_DWELL = 0.65 -- let short camera pans pass without moving the pack
 FollowerController.REST_SPEED = 40 -- studs/s: a longer step to a rest slot takes longer than the grow
 FollowerController.REST_MAX_TIME = 0.45 -- seconds: the longest glide to the rest slots
 
@@ -663,8 +663,7 @@ end
 
 -- Rev 72: asks for the own owner's rest layout (full boxes, the strip toward the camera at `angle` in
 -- REST_STEP steps). Returns whether pet.slotFull holds it now (memoised or already there), and whether
--- the ask changed it. Otherwise a job is queued (`first`: at the front) and slotFull is cleared until
--- it ends (finishLayout puts the pets on it).
+-- the ask changed it. While the job runs keep the current slots, including on a camera pan.
 local function askRest(view: View, angle: number?, first: boolean): (boolean, boolean)
 	local step = FollowerController.REST_STEP
 	local stepped = if angle then math.round(angle / step) * step else nil
@@ -681,10 +680,17 @@ local function askRest(view: View, angle: number?, first: boolean): (boolean, bo
 		end
 	end
 	local list: { FollowFormation.Pet } = {}
+	local previous: { FollowFormation.Slot } = {}
+	local anchors: { string } = {}
 	for i, pet in view.pets do
 		list[i] = { w = pet.capW * pet.ratio, l = pet.capL * pet.ratio, key = pet.key }
+		local slot = pet.slot or pet.slotCap
+		if slot then
+			table.insert(previous, slot)
+			table.insert(anchors, string.format("%.4f,%.4f", slot.pos.X, slot.pos.Y))
+		end
 	end
-	local id = layoutId(list) .. want
+	local id = layoutId(list) .. want .. "/" .. table.concat(anchors, "|")
 	local hit = if #list == 0 then {} else layoutMemo[id]
 	if hit then
 		restStats.memo += 1
@@ -695,7 +701,7 @@ local function askRest(view: View, angle: number?, first: boolean): (boolean, bo
 		return true, true
 	end
 	for _, pet in view.pets do
-		pet.slotFull = nil
+		pet.slotFull = pet.slot
 	end
 	local task: LayoutTask = {
 		view = view,
@@ -704,7 +710,7 @@ local function askRest(view: View, angle: number?, first: boolean): (boolean, bo
 		rest = want,
 		id = id,
 		gen = view.layoutGen,
-		job = FollowFormation.layoutJob(list, if stepped then FollowFormation.strip(stepped) else nil),
+		job = FollowFormation.layoutJob(list, if stepped then FollowFormation.strip(stepped) else nil, previous),
 	}
 	table.insert(layoutQueue, ownSlot(first), task)
 	return false, true
@@ -727,17 +733,13 @@ local function relayout(view: View)
 		view.restWant, view.restOk = nil, false
 		local stopped = not view.motion.moving
 		local angle = cameraAngleNow(view)
-		if stopped then
-			askRest(view, angle, true)
-		end
 		local slotsCap = layoutFor(view, cap, false, false)
-		if not stopped then
-			askRest(view, angle, false)
-		end
 		for i, pet in view.pets do
 			pet.slotCap = slotsCap[i]
+			pet.slot = slotsCap[i]
 			setK(pet)
 		end
+		askRest(view, angle, stopped)
 		view.restGlide = stopped and view.restOk
 		useSlots(view)
 		return

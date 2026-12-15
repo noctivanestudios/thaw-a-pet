@@ -26,6 +26,7 @@ local UiSizes = require(script.Parent.UiSizes)
 local AchievementLogic = require(script.Parent.AchievementLogic)
 local Biomes = require(script.Parent.Parent.Config.Biomes)
 local UiText = require(script.Parent.Parent.Config.UiText)
+local Style = require(script.Parent.Parent.Config.Style)
 local Format = require(script.Parent.Parent.Format)
 
 local AchievementsLayout = {}
@@ -175,6 +176,55 @@ function AchievementsLayout.toastText(payload: any): string?
 		return string.format(A.toastTitle, item.name, r.name)
 	end
 	return string.format(A.done, item.name)
+end
+
+export type Notice = { text: string, icon: string, section: string? }
+
+-- Keep the one-line summary for callers that need it. The live HUD presents every grant,
+-- including the reward behind a secret. Names come from the grant or its catalogue entry.
+function AchievementsLayout.rewardNotices(payload: any): { Notice }
+	local out: { Notice } = {}
+	if type(payload) ~= "table" or payload.test == true or type(payload.items) ~= "table" then
+		return out
+	end
+	for _, item in payload.items do
+		if type(item) ~= "table" or type(item.name) ~= "string" then
+			continue
+		end
+		local r = if type(item.reward) == "table" then item.reward else {}
+		local k = r.kind
+		local name = if type(r.name) == "string" then r.name else nil
+		local section: string? = nil
+		local icon = "Achievements"
+		local title = item.name
+		local detail = ""
+		if k == "beam" or k == "decor" or k == "title" then
+			local entry = if k == "beam" then Style.lookById[r.id] elseif k == "decor" then Style.itemById[r.id] else nil
+			local display: string = name or (if entry then entry.name else item.name)
+			local target = if k == "beam" then "beams" elseif k == "decor" then "decor" else "titles"
+			name, section = display, target
+			icon = if k == "beam" then "Crystal" elseif k == "decor" then "Home" else "Achievements"
+			title = if k == "beam" then "New beam look" elseif k == "decor" then "New pen decor" else "New title"
+			detail = display .. "\nItems | Style | " .. UiText.style[target]
+		elseif k == "boost" and type(r.minutes) == "number" then
+			section, icon = "items", "Boost"
+			detail = string.format(A.toastEarned, r.minutes)
+		elseif k == "coins" and type(r.coins) == "number" and r.coins > 0 then
+			icon = "Coin"
+			detail = "+" .. Format.coins(r.coins) .. " Coins"
+		end
+		if item.scope == "secret" then
+			title = string.format(A.toastSecret, item.name)
+		elseif section and section ~= "items" and item.name ~= name then
+			title ..= " | " .. item.name
+		end
+		table.insert(out, {
+			text = if detail ~= "" then title .. "\n" .. detail else title,
+			icon = icon,
+			section = section,
+		})
+	end
+	return out
 end
 
 -- Whether a toast payload carries a title (the feedback plays the title cue instead of the milestone).

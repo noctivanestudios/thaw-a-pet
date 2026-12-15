@@ -293,6 +293,9 @@ render = function()
 		end
 	else
 		renderCards(layout)
+		if filter == "All" then
+			Hud.seenReward("items")
+		end
 	end
 	if view ~= oldView or (view == "confirmation" and oldHeight ~= confirmationHeight) then
 		Hud.refreshPanelLayout()
@@ -398,7 +401,7 @@ local function onNotify(kind: string, payload: any)
 			table.insert(purchaseQueue, key)
 			showNextPurchase()
 		else
-			Hud.toast(`Voucher added: {definition.name}`, "good")
+			Hud.reward(`Voucher added: {definition.name}\nItems`, "Items", "items")
 		end
 	elseif kind == "itemUsed" and key and definition then
 		Hud.toast(`Used {definition.name}`, "good")
@@ -585,7 +588,7 @@ function VouchersController.start(snapshot: { [string]: any })
 			if count == 1 then
 				onNotify("purchase", { key = snapshot.recoveredKey })
 			else
-				Hud.toast(`{count} vouchers added to Items`, "good")
+				Hud.reward(`{count} vouchers added to Items`, "Items", "items")
 			end
 		end)
 	end

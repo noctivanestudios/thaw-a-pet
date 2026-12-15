@@ -216,7 +216,7 @@ S(
 	"uncommon",
 	"quad",
 	{ "#7A5A3E", "#E2C9A6", "#2B1D12" },
-	{ ll = 0.4, bl = 0.87, bh = 1.08, ears = "tiny", tail = "none", snout = "long", bw = 1.15, hs = 0.82, hd = 0.61 },
+	{ ll = 0.5, bl = 1.01, bh = 1.06, ears = "tiny", tail = "none", snout = "long", bw = 1.15, hs = 0.82, hd = 0.61 },
 	{ "quills" },
 	"A low hedgehog with bark-brown quills",
 	"Rolls under fallen logs"
@@ -279,8 +279,8 @@ S(
 	"Perches high on birches"
 )
 S("dambuilder", "Dambuilder Beaver", "rare", "quad", { "#8A5A33", "#C9A27A", "#F2F2E8" }, {
-	ll = 0.5,
-	bl = 1.05,
+	ll = 0.59,
+	bl = 1.17,
 	bw = 1.2,
 	bh = 1.2,
 	hs = 0.95,
@@ -378,9 +378,9 @@ S("cheeky_gopher", "Cheeky Gopher", "common", "quad", { "#9C6B3E", "#E3C49E", "#
 	pawTurn = 0,
 }, { "cheek_pouches", "buck_teeth", "big_claws" }, "Stuffed cheek pouches", "Hoards seeds by the rails")
 S("rollshell", "Rollshell Armadillo", "uncommon", "quad", { "#C9AE8E", "#EADCC6", "#9C7F60" }, {
-	ll = 0.42,
-	bl = 0.92,
-	bh = 1.1,
+	ll = 0.61,
+	bl = 1.22,
+	bh = 0.99,
 	hs = 0.88,
 	hw = 0.78,
 	hh = 0.85,
@@ -388,6 +388,7 @@ S("rollshell", "Rollshell Armadillo", "uncommon", "quad", { "#C9AE8E", "#EADCC6"
 	ears = "nub",
 	tail = "taper",
 	snout = "taper",
+	darkNose = true,
 }, { "banded_shell" }, "Banded armour from neck to tail", "Curls up when startled")
 S("quarry_shrew", "Quarry Shrew", "uncommon", "quad", { "#7C6A5C", "#C2B2A2", "#E58AA0" }, {
 	s = 0.8,
@@ -435,7 +436,8 @@ S("scaleroll", "Scaleroll Pangolin", "rare", "quad", { "#A0764E", "#E0C3A0", "#5
 	hd = 0.62,
 	ears = "none",
 	tail = "thick",
-	snout = "cone",
+	snout = "long",
+	darkNose = true,
 	belly = "under",
 }, { "scales" }, "Low back of overlapping scales and a thick tail", "Rolls along the lowest terrace")
 S(
@@ -826,7 +828,7 @@ S(
 	"legendary",
 	"quad",
 	{ "#5A3E2A", "#8A6A4E", "#D8C8A8" },
-	{ ll = 1.5, bl = 1.2, bh = 1.1, ears = "floppy", tail = "stub", snout = "trunk", s = 1.3 },
+	{ ll = 1.5, bl = 1.2, bh = 1.1, ears = "floppy", tail = "stub", snout = "muzzle", darkNose = true, s = 1.3 },
 	{ "palm_antlers", "dewlap" },
 	"Wide palm antlers and a dangling dewlap",
 	"Wades the gorge stream"
@@ -891,12 +893,12 @@ S(
 	"Bubbles in the lava cracks"
 )
 S("coal_piglet", "Coal Piglet", "uncommon", "quad", { "#3A3A40", "#6A6A72", "#FF7A3D" }, {
-	ll = 0.45,
+	ll = 0.54,
 	bw = 1.15,
 	ears = "floppy",
 	tail = "curl",
 	snout = "flat",
-	bl = 0.87,
+	bl = 1.01,
 	bh = 1.07,
 	hw = 1.13,
 	hh = 0.95,
@@ -936,8 +938,8 @@ S(
 	"Pumps air into the forge"
 )
 S("forge_golem_pup", "Forge Golem Pup", "rare", "quad", { "#4A4A52", "#7A7A84", "#FF8A3C" }, {
-	ll = 0.66,
-	bl = 0.91,
+	ll = 0.71,
+	bl = 1.1,
 	bw = 1.32,
 	bh = 1.2,
 	legD = 0.63,
@@ -1372,13 +1374,13 @@ S(
 	"Swims through the aurora"
 )
 S("eclipse_owlbear", "Eclipse Owlbear", "transcendent", "quad", { "#3A3442", "#6A6278", "#F2C14E" }, {
-	ll = 0.65,
+	ll = 0.71,
 	legD = 0.85,
-	bl = 1.15,
+	bl = 1.28,
 	bw = 1.6,
 	bh = 1.35,
 	hs = 1.25,
-	hd = 0.3,
+	hd = 0.21,
 	shoulder = 0.28,
 	ears = "nub",
 	tail = "none",

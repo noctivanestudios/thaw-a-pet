@@ -789,6 +789,57 @@ local function orderOf(pets: { Pet }): { number }
 	return order
 end
 
+-- Keep unobstructed followers parked. For a blocked pet prefer a short step on
+-- its own side, even when the opposite side is closer to the owner.
+local function adjustRest(pets: { Pet }, strip: Strip?, previous: { Slot }): { Slot }?
+	if #previous ~= #pets or #pets > FollowFormation.MAX then
+		return nil
+	end
+	local placed: { Placed } = {}
+	local slots: { Slot } = {}
+	local order = orderOf(pets)
+	local function reserve(i: number, pos: Vector2)
+		local p = pets[i]
+		local slot = table.clone(previous[i])
+		slot.pos = pos
+		slot.angle = math.deg(math.atan2(pos.X, pos.Y))
+		slot.edge = FollowFormation.edgeOf(pos, p.w, p.l)
+		slot.room = slot.edge <= FollowFormation.EDGE
+		slot.clear, slot.crowded = true, false
+		slots[i] = slot
+		table.insert(placed, { pos = pos, x = pos.X, z = pos.Y, w = p.w, l = p.l })
+	end
+	for _, i in order do
+		local p, pos = pets[i], previous[i].pos
+		if FollowFormation.edgeOf(pos, p.w, p.l) <= FollowFormation.EDGE_MAX and fits(pos, p.w, p.l, placed, strip) then
+			reserve(i, pos)
+		end
+	end
+	for _, i in order do
+		if slots[i] then
+			continue
+		end
+		local p, from = pets[i], previous[i].pos
+		local best: Vector2? = nil
+		local cost = math.huge
+		for _, angle in sweep(previous[i].angle) do
+			local pos = onLine(angle, p.w, p.l, placed, FollowFormation.EDGE_MAX, 0, strip)
+			if pos then
+				local cross = if from.X * pos.X < 0 then 4 else 0
+				local distance = (pos - from).Magnitude + cross
+				if distance < cost then
+					best, cost = pos, distance
+				end
+			end
+		end
+		if not best then
+			return nil -- only a complete repack can make room
+		end
+		reserve(i, best)
+	end
+	return slots
+end
+
 -- Rev 72: with a strip, a try with fewer pets on it wins before one with fewer beyond EDGE (the owner
 -- chose pets beside the player over pets near it but on the camera line).
 local function layoutCore(pets: { Pet }, strip: Strip?): { Slot }
@@ -872,7 +923,7 @@ export type Job = {
 	co: thread,
 }
 
-function FollowFormation.layoutJob(pets: { Pet }, strip: Strip?): Job
+function FollowFormation.layoutJob(pets: { Pet }, strip: Strip?, previous: { Slot }?): Job
 	local list = table.clone(pets)
 	return {
 		slots = nil,
@@ -884,6 +935,12 @@ function FollowFormation.layoutJob(pets: { Pet }, strip: Strip?): Job
 		pets = list,
 		strip = strip,
 		co = coroutine.create(function(): { Slot }
+			if previous then
+				local stable = adjustRest(list, strip, previous)
+				if stable then
+					return stable
+				end
+			end
 			return layoutCore(list, strip)
 		end),
 	}

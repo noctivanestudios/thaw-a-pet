@@ -125,7 +125,7 @@ local function pursue(arch: string, zoneIndex: number, seed: number, opts: Opts?
 		home = Vector3.zero,
 		boundsCentre = Vector3.zero,
 		boundsHalf = Vector2.new(5000, 5000),
-		speedMult = CatchLogic.zoneSpeed(zoneIndex),
+		speedMult = CatchLogic.zoneSpeed(zoneIndex, arch),
 		space = CatchLogic.chaseSpace(zoneIndex), -- Polar and the Sanctuary chase in 2.4 x the room
 		maxSpeed = cap,
 		trickRate = b.rules.trickRate,
@@ -325,7 +325,7 @@ return function(t: any)
 			for _, z in zigs do
 				table.insert(moved, z.moved)
 			end
-			t.expect(#zigs >= 8).toBe(true)
+			assert(#zigs >= 8, `zone {zi}: only {#zigs} zigzags in six pursuits`)
 			if REPORT then
 				print(string.format("zig zone %d: median moved %.1f", zi, median(moved)))
 			end
@@ -364,7 +364,7 @@ return function(t: any)
 					home = Vector3.zero,
 					boundsCentre = Vector3.zero,
 					boundsHalf = Vector2.new(5000, 5000),
-					speedMult = CatchLogic.zoneSpeed(zi),
+					speedMult = CatchLogic.zoneSpeed(zi, case.arch),
 					space = CatchLogic.chaseSpace(zi),
 					maxSpeed = cap,
 					trickRate = b.rules.trickRate,

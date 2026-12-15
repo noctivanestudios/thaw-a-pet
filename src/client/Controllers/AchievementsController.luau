@@ -3,15 +3,14 @@
 -- spec rev 111, rev 117). Replaces NotesController (rev 85's Field Notes panel). The server owns every
 -- achievement (Systems/Achievements, no remote); this controller only draws the `achievements` view of
 -- the state snapshot (Logic/AchievementLogic.View: a locked zone sends only its row count, a secret row
--- or an unfound secret only its place) and shows the merged toast.
+-- or an unfound secret only its place) and queues each reward for the HUD.
 -- * Panel: opened by the Achievements rail button (trophy, caption "Trophies", no count badge, owner rev
 --   107); nothing opens by itself. Its segments Zones | General | Secrets are the card's header tabs
 --   (HudController.setTabs; Secrets only while a secret is listed); the rail button opens the segment
 --   last used this session (HudController.setRailTarget). Zones opens on the zone the player stands in
 --   (in the hub: the newest unlocked zone). Rects and texts: Logic/AchievementsLayout.
 -- * Rows are selectable for the gamepad (segments -> chips -> rows) and do nothing when pressed.
--- * Toast: one per Notify("achievement") payload; several completions of one server frame arrive
---   together and merge into "N trophies" (spec rev 158); a Studio test fixture's payload shows nothing.
+-- * One notification per grant, even when several arrive together. Studio fixtures stay silent.
 
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
@@ -515,9 +514,8 @@ local function onNotify(kind: any, payload: any)
 	if kind ~= "achievement" then
 		return
 	end
-	local text = AchievementsLayout.toastText(payload)
-	if text then
-		HudController.toast(text, "good")
+	for _, notice in AchievementsLayout.rewardNotices(payload) do
+		HudController.reward(notice.text, notice.icon, notice.section)
 	end
 end
 

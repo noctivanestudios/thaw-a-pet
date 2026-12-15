@@ -63,6 +63,7 @@ export type Outcome = {
 	-- Rev 45 (owner): no one-line Spark explainer on the first card.
 	best: boolean?,
 	personal: Mastery.Highlight?,
+	mastery: Mastery.Promotion?,
 	-- the catch's ordinal: the owner's `stats.freed` right after this grant (Codex audit 2026-12-04 #2:
 	-- the FTUE counts a live catch by it, whichever of BlockCracked and StateSync arrives first)
 	n: number?,
@@ -73,12 +74,19 @@ export type Outcome = {
 function Rewards.reveal(
 	outcome: Outcome?,
 	chased: boolean?
-): { best: boolean?, n: number?, personal: Mastery.Highlight?, chased: boolean? }
+): {
+	best: boolean?,
+	n: number?,
+	personal: Mastery.Highlight?,
+	mastery: Mastery.Promotion?,
+	chased: boolean?,
+}
 	return {
 		chased = if chased and outcome and outcome.granted then true else nil,
 		best = if outcome and outcome.best then true else nil,
 		n = if outcome then outcome.n else nil,
 		personal = if outcome then outcome.personal else nil,
+		mastery = if outcome and outcome.granted then outcome.mastery else nil,
 	}
 end
 
@@ -206,12 +214,13 @@ function Rewards.grant(prize: Prize, chaseSeconds: number?): (boolean, string?, 
 	local follows = false
 	local ordinal: number? = nil
 	local personal: Mastery.Highlight? = nil
+	local mastery: Mastery.Promotion? = nil
 	if profile then
 		-- rev 63 (§9, FTU-01): the profile's first caught pet follows; the fill below skips followers,
 		-- so the exhibit stays empty until the second pet
 		follows = PlaceLogic.followFirstCatch(profile, record.id)
 		profile.stats.freed += 1
-		personal = Mastery.caught(profile, record)
+		personal, mastery = Mastery.caught(profile, record)
 		ordinal = profile.stats.freed
 		SparkLogic.countCatch(profile.stats, record.sk) -- §5 stats.byGrade (rev 39)
 		-- §5 title counters (R23, TTL-01): byRarity, byVariant, weatherFreed (the server's weather)
@@ -256,6 +265,7 @@ function Rewards.grant(prize: Prize, chaseSeconds: number?): (boolean, string?, 
 			best = best,
 			n = ordinal,
 			personal = personal,
+			mastery = mastery,
 		}
 end
 

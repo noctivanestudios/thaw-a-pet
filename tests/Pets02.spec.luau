@@ -130,6 +130,31 @@ local function fixture(): any
 end
 
 return function(t: any)
+	t.test("PET-02 evolution highlights agree with offers across filters, locks and trades", function()
+		local profile = fixture()
+		local all = profile.pets
+		profile.exhibit["1"], profile.followers[1] = "A", "C"
+		local g = PetLogic.guards(profile, {})
+		t.expect(next(PetLogic.evolveReady(all, g))).toBe(nil)
+		all.B.lk = false
+		for _, id in { "extra", "locked", "bound", "held", "trade", "max", "color", "other" } do
+			all[id] = table.clone(all.A)
+			all[id].id = id
+		end
+		all.locked.lk, all.bound.bd, all.held.fz = true, true, true
+		g.trade.trade = true
+		all.max.stars, all.color.va, all.other.sp = PetLogic.MAX_STAR, "golden", "other_species"
+		local ready = PetLogic.evolveReady(all, g)
+		t.expect(count(ready)).toBe(4)
+		for id in all do
+			t.expect(ready[id] == true).toBe(PetLogic.evolvePicks(all, id, g.trade).ids ~= nil)
+		end
+		all.A.lk, all.B.lk = true, true
+		t.expect(next(PetLogic.evolveReady(all, g))).toBe(nil)
+		all.A.lk, all.B.lk, g.hold = false, false, true
+		t.expect(next(PetLogic.evolveReady(all, g))).toBe(nil)
+	end)
+
 	t.test("PET-02-AC1 unit: one locked of 3 identical ★1 is rejected; unlocked they give one ★2", function()
 		local profile = fixture()
 		local plan, why = PetLogic.planEvolve(profile, { "A", "B", "C" })

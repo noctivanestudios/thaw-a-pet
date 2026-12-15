@@ -169,17 +169,12 @@ function TitleController.init()
 		if kind ~= "title" or type(payload) ~= "table" or type(payload.ids) ~= "table" then
 			return
 		end
-		local names: { string } = {}
 		for _, id in payload.ids do
 			local t = if type(id) == "string" then Titles.byId[id] else nil
 			if t then
-				table.insert(names, t.name)
+				local text = string.format(T.unlocked, t.name) .. "\nItems | Style | Titles"
+				HudController.reward(text, "Achievements", "titles")
 			end
-		end
-		if #names == 1 then
-			HudController.toast(string.format(T.unlocked, names[1]), "good")
-		elseif #names > 1 then
-			HudController.toast(string.format(T.unlockedMany, #names), "good")
 		end
 	end)
 end

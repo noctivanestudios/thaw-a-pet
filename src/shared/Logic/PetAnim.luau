@@ -57,7 +57,7 @@ PetAnim.PLAN_FAMILY = {
 	frog = "slime",
 	owl = "bird",
 	crab = "quadruped",
-	seal = "slime",
+	seal = "heavy", -- grounded belly slide, articulated head and flippers
 	blob = "slime",
 	penguin = "bird",
 	star = "slime",
@@ -1209,7 +1209,7 @@ function PetAnim.pose(rt: Runtime, _mode: Mode, low: boolean)
 		local c = rt.companion
 		rt.staticLids = c ~= nil and c.phase == "sleep"
 		local b = PetAnim.LOW_BOB * (0.5 + 0.5 * math.sin(2 * math.pi * PetAnim.LOW_HZ * st.t + st.seed * 6.28))
-		rt.base = CFrame.new(0, b * st.amp, 0)
+		rt.base = if rig.plan == "seal" then CFrame.identity else CFrame.new(0, b * st.amp, 0)
 		return
 	end
 	local A = PetAnim.AMP
@@ -1296,6 +1296,10 @@ function PetAnim.pose(rt: Runtime, _mode: Mode, low: boolean)
 		upY = A.bob * H * m * stride * math.sin(ph) ^ 2
 			+ A.breath * H * idle * (0.5 + 0.5 * math.sin(2 * math.pi * 0.3 * t))
 		baseY = happyHop
+	elseif rig.plan == "seal" then
+		-- Paddle along the ice. Even catch-up and greeting use the fins
+		-- and head, never a vertical launch or the slime squash cycle.
+		upYaw = rad(2) * m * math.sin(ph)
 	elseif family == "heavy" then
 		upRoll = A.sway * rig.sway * (m * math.sin(ph) + idle * 0.4 * math.sin(2 * math.pi * 0.22 * t))
 		local legged = rig.byKind.leg ~= nil -- (no table per frame)

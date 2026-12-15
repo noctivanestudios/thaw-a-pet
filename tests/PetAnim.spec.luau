@@ -55,7 +55,7 @@ local TABLE = {
 	frog = "slime",
 	owl = "bird",
 	crab = "quadruped",
-	seal = "slime",
+	seal = "heavy",
 	blob = "slime",
 	penguin = "bird",
 	star = "slime",
@@ -445,6 +445,19 @@ return function(t: any)
 				end
 			end
 			assert(worst > 0.05 and worst < 0.3, `{id} mixed cadence corner step {worst}`)
+			pet.model:Destroy()
+		end
+	end)
+
+	t.test("seal followers paddle without bouncing or pulsing after their owner stops", function()
+		for _, id in { "tide_seal", "comet_seal", "walrus_pup" } do
+			local pet = setup(Pets.byId[id], 1, "follower")
+			local rt = pet.rt
+			for frame = 1, 150 do
+				PetAnim.update(rt, 1 / 30, if frame <= 30 then 14 else 0, "move", false, 1, CFrame.identity)
+				assert(not rt.squashing and math.abs(rt.base.Position.Y) < 0.001, id)
+				assert(math.abs(rt.upper.Position.Y) < 0.001, id)
+			end
 			pet.model:Destroy()
 		end
 	end)

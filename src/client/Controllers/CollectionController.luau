@@ -32,7 +32,7 @@
 --   unfollow, to follow new ones"; decisions in Logic/QuickFollow): the Following strip pinned at the
 --   top of the body (CollectionLayout.strip), one tile per owned follow slot with the follower's 3D icon
 --   (tap = PetFollow(uid, false)) or a plain "+" for an empty slot; a follow toggle on every card
---   (PetFollow(uid, true / false); a pet in a trade is refused; rev 152: shown at rest only while it
+--   (paw follows or unfollows, pedestal stores from base; a pet in a trade is refused; shown while it
 --   carries a state); with every slot taken: one slot swaps at once, more open swap mode (the
 --   tiles pulse, a tile sends PetFollow(new, true, tile), anything else cancels). The strip's tiles
 --   are the first selectable row. Following and base placement never change the grid order.
@@ -99,7 +99,8 @@ local PANEL = "Collection"
 
 local GAP = CollectionLayout.GAP
 local BUTTON = CollectionLayout.BUTTON
-local ART_H = 76 -- the card's 3D icon (owner 2026-12-04: faces were too small to read)
+local ART_H = CollectionLayout.CARD_ART
+local CARD_LINE = CollectionLayout.CARD_LINE
 local STAT_FONT = Enum.Font.BuilderSansBold -- Theme.font.bodyBold (chips, stat lines) for GetTextSize
 local TITLE_FONT = Enum.Font.FredokaOne -- Theme.font.display (the pet name)
 local STATUS_SECONDS = 3
@@ -108,6 +109,7 @@ local LOAD_MARGIN = 1.5 -- windows above / below the visible one whose cards get
 local UNLOAD_MARGIN = 4 -- icons farther than this many windows away are dropped
 local CONFIRM_ARM = 0.35 -- s: the confirm buttons ignore taps this soon after opening (double taps)
 local TURN_SPEED = 0.45 -- rad/s: the detail model's idle turn (as the Bestiary preview)
+local EVOLVE_FILL = Color3.fromHex("#287B69") -- keep the rarity rim and the selection outline
 
 type Card = {
 	id: string,
@@ -118,6 +120,7 @@ type Card = {
 	twinkle: Frame?, -- CNT-02: the variant twinkle beside the viewport, in `art` (PetDisplay.twinkleBeside)
 	nameLabel: TextLabel, -- rev 50: the nickname, else the species
 	income: TextLabel,
+	variantLabel: TextLabel,
 	badges: Frame,
 	starsText: TextLabel?, -- the stars badge's count, made the first time the pet has 2+ stars
 	lockBadge: Frame, -- spec rev 152: release mode only
@@ -764,7 +767,7 @@ local function makeCard(id: string, rec: any): Card
 	local nameLabel = Kit.label({
 		Name = "PetName",
 		Position = UDim2.fromOffset(8, ART_H + 4),
-		Size = UDim2.new(1, -16, 0, 24),
+		Size = UDim2.new(1, -16, 0, CARD_LINE),
 		TextSize = Theme.size.textMin,
 		TextTruncate = Enum.TextTruncate.AtEnd,
 		AutoLocalize = false, -- may be a nickname (rev 50)
@@ -772,10 +775,17 @@ local function makeCard(id: string, rec: any): Card
 		Parent = button,
 	})
 	-- spec rev 152: no rarity line (the rim carries the rarity colour; the detail names it)
+	local variantLabel = Kit.label({
+		Name = "Variant",
+		TextSize = Theme.size.textMin,
+		TextTruncate = Enum.TextTruncate.AtEnd,
+		Text = "",
+		Parent = button,
+	})
 	local income = Kit.label({
 		Name = "Income",
-		Position = UDim2.fromOffset(8, ART_H + 28),
-		Size = UDim2.new(1, -16, 0, 24),
+		Position = UDim2.fromOffset(8, ART_H + 4 + 2 * CARD_LINE),
+		Size = UDim2.new(1, -16, 0, CARD_LINE),
 		TextSize = Theme.size.textMin,
 		TextColor3 = P.coins,
 		TextTruncate = Enum.TextTruncate.AtEnd,
@@ -869,6 +879,7 @@ local function makeCard(id: string, rec: any): Card
 		twinkle = nil,
 		nameLabel = nameLabel,
 		income = income,
+		variantLabel = variantLabel,
 		badges = badges,
 		starsText = nil,
 		lockBadge = badge(badges, "Locked", "Lock", P.heat, 24, 1),
@@ -925,9 +936,7 @@ function CollectionController.syncToggle(id: string)
 end
 
 -- Stars badge (PET-02; CNT-02 look: Shared/PetDisplay.starBadge, the same plate as every view): a
--- drawn star and the count, first in the badge row, made only for pets with 2+ stars (most cards never
--- need one). 36 px wide, so all four badges (36 + 3 x 24 + 3 x 4 gaps = 120) fit the card's inner
--- width.
+-- Show the star count from two stars, or at any rank with a ready evolution.
 local function starsBadge(card: Card): TextLabel
 	local b = PetDisplay.starBadge(card.badges, 24, Theme.size.textMin, "Stars")
 	b.frame.LayoutOrder = 0
@@ -936,14 +945,18 @@ local function starsBadge(card: Card): TextLabel
 	return b.count
 end
 
-local function updateCard(card: Card, rec: any, g: PetLogic.Guards)
+local function updateCard(card: Card, rec: any, g: PetLogic.Guards, ready: boolean)
 	local block = PetLogic.releaseBlock(rec, card.id, g)
+	card.button.BackgroundColor3 = if ready then EVOLVE_FILL else P.panelLight
+	card.button:SetAttribute("EvolveReady", ready)
 	local stars = if type(rec.stars) == "number" then rec.stars else 1
-	if stars >= 2 or card.starsText then
+	if ready or stars >= 2 or card.starsText then
 		local count = card.starsText or starsBadge(card)
-		count.Text = tostring(stars)
+		count.Text = if ready then `{stars}+` else tostring(stars)
 		local plate = count.Parent :: Frame
-		plate.Visible = stars >= 2
+		local digits = math.ceil(Theme.size.textMin * 0.6) * (if ready then 2 else 1)
+		plate.Size = UDim2.fromOffset(PetLook.starWidth(24, digits), 24)
+		plate.Visible = ready or stars >= 2
 	end
 	-- spec rev 152 (owner: "overloaded"): the lock and the Spark grade show on cards in release mode
 	-- only, where they help pick (the detail shows both always); the grade then holds the top right
@@ -972,6 +985,11 @@ local function updateCard(card: Card, rec: any, g: PetLogic.Guards)
 			card.twinkle = nil
 		end
 	end
+	local variant = PetLook.variantOf(rec.va)
+	local lookVariant = Variants.byId[variant]
+	local variantName = T.variants[variant]
+	card.variantLabel.TextColor3 = lookVariant.highlight or lookVariant.swatch or P.textMuted
+	card.variantLabel.Text = variantName
 	local t, ti
 	if st.rowCards then
 		local R = CollectionLayout.rowCard(
@@ -983,7 +1001,17 @@ local function updateCard(card: Card, rec: any, g: PetLogic.Guards)
 		)
 		place(card.art, R.art)
 		place(card.nameLabel, R.name)
-		place(card.income, R.income)
+		local line = R.income
+		-- Keep the income readable when the release controls also occupy this row.
+		local short = line.w < 140
+		local variantW = if short then 28 else 72
+		if short then
+			card.variantLabel.Text = string.sub(variantName, 1, 2)
+		end
+		card.variantLabel.Position = UDim2.fromOffset(line.x, line.y)
+		card.variantLabel.Size = UDim2.fromOffset(variantW, line.h)
+		card.income.Position = UDim2.fromOffset(line.x + variantW + 4, line.y)
+		card.income.Size = UDim2.fromOffset(math.max(0, line.w - variantW - 4), line.h)
 		card.plate.frame.Position = UDim2.fromOffset(R.plate.x, R.plate.y)
 		card.lockBadge.Size = UDim2.fromOffset(CollectionLayout.ROW_LOCK, CollectionLayout.ROW_LOCK)
 		if R.stars and starsPlate then
@@ -998,9 +1026,11 @@ local function updateCard(card: Card, rec: any, g: PetLogic.Guards)
 		card.art.Position = UDim2.fromOffset(6, 4)
 		card.art.Size = UDim2.new(1, -12, 0, ART_H)
 		card.nameLabel.Position = UDim2.fromOffset(8, ART_H + 4)
-		card.nameLabel.Size = UDim2.new(1, -16, 0, 24)
-		card.income.Position = UDim2.fromOffset(8, ART_H + 28)
-		card.income.Size = UDim2.new(1, -16, 0, 24)
+		card.nameLabel.Size = UDim2.new(1, -16, 0, CARD_LINE)
+		card.variantLabel.Position = UDim2.fromOffset(8, ART_H + 4 + CARD_LINE)
+		card.variantLabel.Size = UDim2.new(1, -16, 0, CARD_LINE)
+		card.income.Position = UDim2.fromOffset(8, ART_H + 4 + 2 * CARD_LINE)
+		card.income.Size = UDim2.new(1, -16, 0, CARD_LINE)
 		card.lockBadge.Size = UDim2.fromOffset(CollectionLayout.BADGE_H, CollectionLayout.BADGE_H)
 		local widths = {}
 		for i, b in shown do
@@ -1599,7 +1629,8 @@ local function refreshActions()
 	local rec = st.focusId and pets()[st.focusId]
 	-- the place row (rev 60, R40): the current place highlighted and inert, the others move the pet
 	local id = st.focusId
-	local row = PlaceLogic.control(guards(), id, rec ~= nil, activeSlots())
+	local g = guards()
+	local row = PlaceLogic.control(g, id, rec ~= nil, activeSlots())
 	local places: { { place: PlaceLogic.Place, text: string, can: boolean } } = {
 		[PLACE_FOLLOW] = { place = "follow", text = T.follow, can = row.follow },
 		[PLACE_BASE] = { place = "show", text = T.base, can = row.base },
@@ -1620,7 +1651,7 @@ local function refreshActions()
 	end
 	b[ACT_LOCK].Text = if rec and rec.lk then T.unlock else T.lock
 	setEnabled(b[ACT_LOCK], rec ~= nil, P.button)
-	local offer = if rec and id then PetLogic.evolvePicks(pets(), id, tradeSet()) else nil
+	local offer = if rec and id and not g.hold then PetLogic.evolvePicks(pets(), id, g.trade) else nil
 	b[ACT_EVOLVE].Text = T.evolve
 	setEnabled(b[ACT_EVOLVE], offer ~= nil and offer.ids ~= nil and st.waitingSince == nil, P.good)
 	b[ACT_RELEASE].Text = T.release
@@ -1826,6 +1857,7 @@ local function refresh()
 	end
 	local all = pets()
 	local g = guards()
+	local ready = if st.mode == "single" then PetLogic.evolveReady(all, g) else {}
 	for id, card in st.cards do
 		if not all[id] then
 			card.button:Destroy()
@@ -1863,7 +1895,7 @@ local function refresh()
 		end
 		card.button.LayoutOrder = order[id] or 0
 		card.button.Visible = order[id] ~= nil
-		updateCard(card, rec, g)
+		updateCard(card, rec, g, ready[id] == true)
 	end
 	local total = 0
 	for _ in all do
@@ -2112,7 +2144,7 @@ end
 local function toStore(id: string)
 	local slot = ExhibitLogic.slotOf(exhibitMap(), id)
 	if slot then
-		Net.event("ExhibitAction"):FireServer("remove", nil, slot)
+		Net.event("ExhibitAction"):FireServer("remove", id, slot)
 	elseif guards().followers[id] then
 		Net.event("PetFollow"):FireServer(id, false)
 	end
@@ -2214,6 +2246,8 @@ local function quickApply(d: QuickFollow.Decision)
 		Net.event("PetFollow"):FireServer(id, true)
 	elseif action == "unfollow" and id then
 		Net.event("PetFollow"):FireServer(id, false)
+	elseif action == "store" and id then
+		toStore(id)
 	elseif action == "swap" and id and d.replace then
 		Net.event("PetFollow"):FireServer(id, true, d.replace)
 	elseif action == "blocked" then
@@ -2229,10 +2263,11 @@ local function quickApply(d: QuickFollow.Decision)
 	end
 end
 
--- A card's follow toggle: follow, unfollow, swap at once (one slot) or swap mode (QuickFollow.toggle).
+-- Tap the pedestal to store from the base. Paw taps keep the usual follow and swap rules.
 function CollectionController.tapFollow(id: string)
 	if quickReady() then
-		quickApply(QuickFollow.toggle(stripCtx(), id, st.swapId))
+		local onShow = ExhibitLogic.slotOf(exhibitMap(), id) ~= nil
+		quickApply(QuickFollow.toggle(stripCtx(), id, st.swapId, onShow))
 	end
 end
 
@@ -3404,8 +3439,11 @@ function CollectionController.start(_snapshot: { [string]: any })
 			if st.built then
 				st.pendingFocus = if type(payload.id) == "string" then payload.id else nil
 				setMode("single")
-				status(string.format(T.evolved, stars))
+				if isOpen() then
+					status(string.format(T.evolved, stars))
+				end
 			end
+			HudController.reward(string.format(T.evolved, stars), "Collection")
 		elseif kind == "exhibit" then
 			-- EXH-01: the server placed, took off or rearranged pets (the state sync follows)
 			if st.built and isOpen() then

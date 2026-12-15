@@ -36,7 +36,7 @@ local Economy = require(Shared.Config.Economy) :: any
 local EPS = 1e-6
 local RULE_GAP = 12 -- the owner's gap rule, as a literal
 local TOUCH = 48 -- the touch floor, as a literal
-local ART_H = 76 -- CollectionController's card icon height
+local ART_H = CollectionLayout.CARD_ART
 
 -- HUD device frames (tests/PetsPanel.spec): `page` = the detail is a page with Back.
 local DEVICES: { any } = {
@@ -298,9 +298,9 @@ return function(t: any)
 	t.test("FOL-05-AC2 card follow toggle: 48 px touch area at the card's top right, 12 px from the badges", function()
 		-- spec rev 152: the toggle holds the card's top right corner in the normal mode, where the cards
 		-- show no grade and no lock (release mode only) and no on-show badge (the toggle's pedestal): the
-		-- only badge is the stars plate (36 px), shown from two stars
+		-- stars plate, including the wider count with a ready-evolution plus
 		for _, cellW in { CollectionLayout.CELL_MIN, CollectionLayout.CELL_W, 180, CollectionLayout.CELL_MAX } do
-			for _, widths in { {}, { 36 } } do
+			for _, widths in { {}, { 36 }, { 47 } } do
 				local check = checker(t, `cell {cellW} badges {#widths}`)
 				local K = CollectionLayout.cardCorners(cellW, ART_H, 0, widths, false)
 				local hit, icon = K.toggle, K.toggleIcon
@@ -343,7 +343,12 @@ return function(t: any)
 			-- a follower tile unfollows; the follower's own toggle too
 			t.expect(d(QuickFollow.tapTile(ctx, 1, nil))).toBe("unfollow|a|nil|nil")
 			t.expect(d(QuickFollow.toggle(ctx, "a", nil))).toBe("unfollow|a|nil|nil")
-			-- one slot, full: the toggle swaps at once (nothing to choose); a pet on show too
+			-- The pedestal stores without displacing a follower, even with full slots.
+			t.expect(d(QuickFollow.toggle(ctx, "c", nil, true))).toBe("store|c|nil|nil")
+			t.expect(d(QuickFollow.toggle(ctx, "c", "b", true))).toBe("cancel|nil|nil|nil")
+			local offered = ctxOf(profile, { c = true })
+			t.expect(d(QuickFollow.toggle(offered, "c", nil, true))).toBe("blocked|c|nil|trade")
+			-- A paw still swaps with the only follower.
 			t.expect(d(QuickFollow.toggle(ctx, "b", nil))).toBe("swap|b|a|nil")
 			t.expect(d(QuickFollow.toggle(ctx, "c", nil))).toBe("swap|c|a|nil")
 			-- a free slot: follow
@@ -355,6 +360,7 @@ return function(t: any)
 			t.expect(d(QuickFollow.tapTile(ctx, 2, nil))).toBe("none|nil|nil|nil") -- an empty "+" tile
 			t.expect(d(QuickFollow.tapTile(ctx, 4, nil))).toBe("none|nil|nil|nil") -- no such tile
 			t.expect(d(QuickFollow.toggle(ctx, "b", nil))).toBe("follow|b|nil|nil")
+			t.expect(d(QuickFollow.toggle(ctx, "c", nil, true))).toBe("store|c|nil|nil")
 			-- every slot taken with 3 slots: pick (swap mode); the same toggle again cancels
 			profile.followers = { "a", "b", "d" }
 			ctx = ctxOf(profile)

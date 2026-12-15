@@ -183,7 +183,9 @@ CollectionLayout.CELL_MAX = 200 -- ... up to this
 -- 140 px name line holds 97% of the species names whole at 18 px (Studio, 2026-12-08)
 CollectionLayout.CELL_WIDE_MAX = 156
 CollectionLayout.CELL_STEP = 4
-CollectionLayout.CELL_H = 136 -- art, name and income lines
+CollectionLayout.CELL_H = 136
+CollectionLayout.CARD_LINE = 18
+CollectionLayout.CARD_ART = CollectionLayout.CELL_H - 8 - 3 * CollectionLayout.CARD_LINE -- name, variant, income
 -- PET-03 (spec rev 171): row cards where two CELL_H rows do not fit the list (`panel`, `rowCard`): the
 -- 44 px icon and two 18 px lines in 52 px, the follow toggle's 48 px tap area at the right end; a
 -- card ROW_MIN wide keeps a NAME_MIN line (4 + 44 + 12 + 140 + 48 = 248)

@@ -185,6 +185,35 @@ local function seamLines(cls: string): { { Vector2 } }
 end
 
 return function(t: any)
+	t.test("camera turns keep the clear members of a five-pet pack on their own spots", function()
+		local pets = {
+			{ w = 2.5, l = 3.5, key = "a" },
+			{ w = 2, l = 3, key = "b" },
+			{ w = 2, l = 2, key = "c" },
+			{ w = 3, l = 4, key = "d" },
+			{ w = 2, l = 2.5, key = "e" },
+		}
+		local before = FollowFormation.layout(pets, FollowFormation.strip(20))
+		local strip = FollowFormation.strip(25)
+		local job = FollowFormation.layoutJob(pets, strip, before)
+		while not FollowFormation.stepJob(job, 0.001) do
+			assert(job.slices < 1000, "rest solver did not complete")
+		end
+		assert(not job.err, tostring(job.err))
+		for i, pet in pets do
+			local slot = job.slots[i]
+			assert(slot.clear and not slot.crowded and slot.edge <= FollowFormation.EDGE_MAX, `invalid slot {i}`)
+			if not FollowFormation.onStrip(before[i].pos, pet.w, pet.l, strip) then
+				t.expect(slot.pos).toBe(before[i].pos)
+			end
+			for j = 1, i - 1 do
+				local q = pets[j]
+				local gap = FollowFormation.gapOf(slot.pos, pet.w, pet.l, job.slots[j].pos, q.w, q.l)
+				assert(gap >= FollowFormation.GAP - EPS, `pets {i} and {j} overlap`)
+			end
+		end
+	end)
+
 	t.test("FOL-03-AC1 every follower behind the face plane, apart, off every sight line and the thaw view", function()
 		local sets = petSets()
 		local sizes = blockSizes()

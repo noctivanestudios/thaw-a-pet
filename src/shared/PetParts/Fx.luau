@@ -1601,9 +1601,9 @@ H.held_shell = {
 		end)
 		local grip = A.hold + (A.body.LookVector * 0.35 - A.body.UpVector * 0.025) * k
 		local face = Kit.facing(grip, A.body.LookVector + Vector3.new(0, 0.25, 0), Vector3.yAxis)
-		box(ctx, "Clam", Color3.fromHex("#F3C6BE"), face, Vector3.new(0.94, 0.75, 0.18) * k, "shiny")
+		box(ctx, "Clam", Color3.fromHex("#A2E0DB"), face, Vector3.new(0.94, 0.75, 0.18) * k, "shiny")
 		-- ribs fanning from the hinge: one up the middle and one leaning to each side
-		local rib = Color3.fromHex("#D98F86")
+		local rib = Color3.fromHex("#34858E")
 		box(ctx, "ClamRidge", rib, face * CFrame.new(0, 0, -0.1 * k), Vector3.new(0.12, 0.6, 0.06) * k)
 		pair(function(s: number)
 			box(

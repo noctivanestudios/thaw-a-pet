@@ -719,23 +719,61 @@ function RevealController.show(record: any, coins: number?, isNew: boolean?, rev
 		plate.frame.AnchorPoint = Vector2.new(0.5, 0)
 		plate.frame.Position = UDim2.fromOffset(sparkRow.x + sparkRow.w / 2, sparkRow.y)
 	end
+	local T = UiText.bestiary
+	local promotion = type(reveal) == "table" and reveal.mastery
+	if promotion and T.mastery[promotion.level] then
+		local heading = string.format(T.masteryUp, sp.name, T.mastery[promotion.level])
+		local detail = if promotion.level == 1
+			then T.masteryStarted
+			elseif promotion.remaining then string.format(
+				T.masteryAdvanced,
+				promotion.remaining,
+				T.mastery[promotion.level + 1]
+			)
+			else T.masteryCompleted
+		HudController.reward(heading .. "\n" .. detail, "Album")
+	end
 	local coinsText = if coins and coins > 0 then `+{Format.short(coins)} Coins` else ""
-	table.insert(veiled, text(c, coinsText, L.coinsSize, Theme.palette.coins, Theme.font.bodyBold, L.coins))
+	local specimen: string? = nil
 	if isNew then
 		table.insert(veiled, cornerBadge(c, "New!", true, L, Theme.palette.good, Theme.palette.stroke))
 	elseif type(reveal) == "table" and reveal.personal then
 		local r = reveal.personal
-		local T = UiText.bestiary
 		local caption = if r.kind == "spark"
 			then string.format(T.recordSparkUp, SparkLogic.letter(r.before), SparkLogic.letter(r.after))
-			else string.format(
-				if r.kind == "largest" then T.recordLargest else T.recordSmallest,
-				SpecimenSize.label(r.after)
-			)
+			elseif r.kind == "largest" then T.recordLargest
+			else T.recordSmallest
+		if r.kind == "largest" or r.kind == "smallest" then
+			-- Keep the specimen band separate from the record relative to previous catches.
+			specimen = string.format(T.recordSpecimen, SpecimenSize.label(r.after))
+		end
 		local badge = cornerBadge(c, caption, true, L, Theme.palette.good, Theme.palette.stroke)
 		badge.Name = "PersonalRecord"
 		badge.TextColor3 = Theme.palette.stroke
 		table.insert(veiled, badge)
+	end
+	local function footer(value: string, color: Color3, rect: RevealLayout.Rect)
+		local label = text(c, value, L.coinsSize, color, Theme.font.bodyBold, rect)
+		label.TextWrapped = false
+		label.TextScaled = true
+		local limit = cap:Clone()
+		limit.MaxTextSize = L.coinsSize
+		limit.Parent = label
+		table.insert(veiled, label)
+		return label
+	end
+	local coinsRect = L.coins
+	if specimen then
+		local sizeRect = table.clone(L.coins)
+		if coinsText ~= "" then
+			sizeRect.w = math.floor((L.coins.w - L.gap) / 2)
+			coinsRect = table.clone(sizeRect)
+			coinsRect.x += sizeRect.w + L.gap
+		end
+		footer(specimen, Theme.palette.frost, sizeRect).Name = "SpecimenSize"
+	end
+	if coinsText ~= "" then
+		footer(coinsText, Theme.palette.coins, coinsRect)
 	end
 	if best and graded then
 		cornerBadge(c, UiText.spark.bestYet, false, L, SparkDisplay.colors.fill, SparkDisplay.colors.rim.bright)

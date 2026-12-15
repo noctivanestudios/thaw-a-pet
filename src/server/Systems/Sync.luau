@@ -19,6 +19,27 @@ local Sync = {}
 local THROTTLE = 0.15
 
 local dirty: { [Player]: boolean } = {}
+type GrantNotice = { kind: string, payload: { [string]: any } }
+local joining: { [Player]: { GrantNotice } } = {}
+local listening: { [Player]: boolean } = {}
+
+-- Only the current session's new grants. Client listeners connect in init, before GetProfile.
+-- Retrying that request must never replay the same unlocks or change the profile.
+function Sync.reward(player: Player, kind: string, payload: { [string]: any }, loadOnly: boolean?)
+	if player.Parent ~= Players then
+		return
+	end
+	if listening[player] then
+		if not loadOnly then
+			Net.event("Notify"):FireClient(player, kind, payload)
+		end
+	else
+		local list = joining[player] or {}
+		joining[player] = list
+		table.insert(list, { kind = kind, payload = payload })
+	end
+end
+
 local extras: { (Player, { [string]: any }) -> () } = {}
 
 -- Systems add their own derived fields (base id, album bonus, income/s) to the snapshot.
@@ -135,6 +156,10 @@ function Sync.petsFull(player: Player)
 end
 
 function Sync.start()
+	Players.PlayerRemoving:Connect(function(player)
+		joining[player] = nil
+		listening[player] = nil
+	end)
 	-- The client asks once after its controllers are ready; afterwards it only listens.
 	-- SAFE-01: through Guard (Net/Contracts: 1 a second, burst 3, no arguments). Guard answers a second call
 	-- while this one waits for the load nil and refuses it "busy" (one RemoteFunction call in flight per
@@ -149,6 +174,14 @@ function Sync.start()
 			return nil
 		end
 		local recovered = PlayerData.recoveredVouchers(player)
+		local notices = joining[player]
+		joining[player] = nil
+		listening[player] = true
+		if notices then
+			for _, notice in notices do
+				Net.event("Notify"):FireClient(player, notice.kind, notice.payload)
+			end
+		end
 		return {
 			state = Sync.snapshot(player),
 			pets = Provenance.publicPets(profile.pets),

@@ -401,12 +401,15 @@ function ExhibitLogic.place(exhibit: Exhibit, petId: string, slot: number): (Exh
 end
 
 -- Taking off: a whole slot 1..MAX ("args") that holds a pet ("empty": the UI was stale).
-function ExhibitLogic.checkRemove(exhibit: Exhibit, slot: any): (boolean, string?)
+function ExhibitLogic.checkRemove(exhibit: Exhibit, slot: any, expectedId: string?): (boolean, string?)
 	if not ExhibitLogic.isSlot(slot) then
 		return false, "args"
 	end
 	if exhibit[tostring(slot)] == nil then
 		return false, "empty"
+	end
+	if expectedId ~= nil and exhibit[tostring(slot)] ~= expectedId then
+		return false, "stale"
 	end
 	return true, nil
 end

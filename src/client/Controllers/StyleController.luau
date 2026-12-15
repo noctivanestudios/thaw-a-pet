@@ -312,6 +312,12 @@ local function refresh()
 		return
 	end
 	local state = ProfileController.state
+	if HudController.isOpen() == PANEL then
+		HudController.seenReward(part)
+		for i, b in segButtons do
+			HudController.rewardSection(b, StyleLayout.PARTS[i])
+		end
+	end
 	local key = table.concat({
 		part,
 		tostring(math.floor(w)),

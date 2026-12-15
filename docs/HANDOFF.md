@@ -1,5 +1,11 @@
 # Handoff — Thaw a Pet!
 
+## 2026-12-15 | Serving tree reconciled onto dev, receipt redelivery fixed
+
+- `dev` now carries the 414 uncommitted edits of the old Studio serving tree `integration-10` (snapshot branch `archive/integration-10-wip`, 313e27d1). Conflict calls: owner-visible serving values kept for pet proportions, the Longsnout and Quarry Shrew snouts and the mint shell (they override dev silhouette commits on the hedgehog, Rollshell, Coal Piglet, Forge Golem Pup and two others; owner to review); serving reward queue, mastery promotion, `rushRecoveryStep`, seal motion test and rush tuning (TELL 0.9 → 0.6) merged with dev; SanctionWave from `fix/wave-poll-435` (60b4034b) plus the verify435 regression. The rest of `fix/wave-poll-435` (WaveWorker, WavePorts, admin WaveKind) is still unmerged; bans stay off.
+- Receipt redelivery (`c7446572`): `PurchaseLogic.prune` only drops receipts past the 90-day retention; at 300 live receipts new receipts answer NotProcessedYet and product prompts close. Owner decision open: is that cap acceptable?
+- Offline: reconcile 510 passed / 0 failed / 34 skipped (Play-only); receipts 125 passed plus a 120-seed property test with 0 duplicate grants.
+
 ## 2026-12-15 | New GitHub repository and branch model
 
 The game now lives at `https://github.com/noctivanestudios/thaw-a-pet` (private) with `main`, `stage` and `dev` (rules: `AGENTS.md` "Git workflow"). All three start from one baseline commit with the tree of `integration/giants211` (`bbea92d2`), authored by `noctivanestudios`. QA images under `docs/qa` and `art/review/` (477 MB) were left out of Git.

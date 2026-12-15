@@ -354,7 +354,7 @@ local BOX_SNOUTS: { [string]: BoxSnout } = {
 		nose = Vector3.new(0.2, 0.15, 0.12),
 		noseY = 0,
 		noseZ = 0,
-		tip = Vector3.new(0.34, 0.28, 0.55),
+		tip = Vector3.new(0.41, 0.34, 0.35),
 	},
 }
 
@@ -431,10 +431,10 @@ function Features.snout(ctx: Ctx, A: Anatomy, kind: string)
 	elseif ctx.speciesId == "longsnout" then
 		-- Root the tapered muzzle under the eyes. The blunt end dips towards the soil.
 		local p0 = F * V(0, 0.02 * e, -0.08 * e)
-		local p1 = F * V(0, -0.19 * e, 0.48 * e)
-		local p2 = F * V(0, -0.61 * e, 1.04 * e)
+		local p1 = F * V(0, -0.17 * e, 0.43 * e)
+		local p2 = F * V(0, -0.47 * e, 0.93 * e)
 		Kit.seg(ctx, "Snout", "b", p0, p1, 0.52 * e)
-		Kit.seg(ctx, "Snout", "s", p1, p2, 0.38 * e)
+		Kit.seg(ctx, "Snout", "s", p1, p2, 0.43 * e)
 		local pad = Kit.facing(p2, p2 - p1, Vector3.yAxis)
 		Kit.box(ctx, "Nose", "a", pad, Vector3.new(0.5, 0.37, 0.2) * e)
 		Kit.pair(function(s: number)
@@ -446,8 +446,8 @@ function Features.snout(ctx: Ctx, A: Anatomy, kind: string)
 		-- A pale, pointed muzzle with a turned-up tip and splayed sensory whiskers.
 		local pad = F * T(0, -0.1 * e, 0.19 * e)
 		Kit.box(ctx, "Snout", "s", pad, Vector3.new(0.77, 0.48, 0.49) * e)
-		local tip = F * V(0, 0.13 * e, 0.94 * e)
-		Kit.seg(ctx, "Snout", "s", pad.Position + H.LookVector * 0.14 * e, tip, 0.29 * e)
+		local tip = F * V(0, 0.055 * e, 0.76 * e)
+		Kit.seg(ctx, "Snout", "s", pad.Position + H.LookVector * 0.14 * e, tip, 0.34 * e)
 		Kit.box(ctx, "Nose", "a", CFrame.new(tip) * rotOf(H), Vector3.new(0.29, 0.25, 0.21) * e)
 		Kit.pair(function(s: number)
 			for _, dy in { -1, 1 } do

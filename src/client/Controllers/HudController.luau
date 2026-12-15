@@ -27,6 +27,7 @@ local Format = require(ReplicatedStorage.Shared.Format)
 local HeatLogic = require(ReplicatedStorage.Shared.Logic.HeatLogic)
 local HudLayout = require(ReplicatedStorage.Shared.Logic.HudLayout)
 local VouchersLayout = require(ReplicatedStorage.Shared.Logic.VouchersLayout)
+local RewardQueue = require(ReplicatedStorage.Shared.Logic.RewardQueue)
 local ItemIcons = require(script.Parent.Parent.UI.ItemIcons)
 local ChipTip = require(ReplicatedStorage.Shared.Logic.ChipTip)
 local FocusGate = require(ReplicatedStorage.Shared.Logic.FocusGate)
@@ -243,6 +244,9 @@ local boostHolds: { [string]: boolean } = {}
 type HeldToast = { text: string, kind: ("info" | "good" | "bad")?, preview: ((ViewportFrame) -> ())? }
 local toastHolds: { [string]: boolean } = {}
 local heldToasts: { HeldToast } = {}
+local rewards = RewardQueue.new()
+local unseen = rewards.unseen
+local showingReward = false
 
 -- HUD text: 20 px (above the 18 px phone floor; plates sized to match; UiSizes.TEXT hud)
 local function textSize(): number
@@ -1356,6 +1360,55 @@ function HudController.setPanelHeading(heading: Frame?)
 	layoutCard()
 end
 
+-- NEW belongs to the destination. Opening Items alone does not acknowledge a new beam or title.
+local function newTag(button: GuiObject, on: boolean)
+	local old = button:FindFirstChild("NewReward")
+	if old then
+		if not on then
+			old:Destroy()
+		end
+	elseif on then
+		local tag = Kit.new("TextLabel", {
+			Name = "NewReward",
+			FontFace = Theme.font.display,
+			AnchorPoint = Vector2.new(1, 0.5),
+			Position = UDim2.new(1, 0, 0, 3),
+			Size = UDim2.fromOffset(46, 20),
+			BackgroundTransparency = 0,
+			BackgroundColor3 = P.coins,
+			TextColor3 = P.stroke,
+			TextXAlignment = Enum.TextXAlignment.Center,
+			TextSize = 18,
+			Text = "NEW",
+			ZIndex = 8,
+			Parent = button,
+		})
+		Kit.corner(tag, UDim.new(0, 7))
+	end
+end
+
+local function refreshNew()
+	if railButtons.Items then
+		newTag(railButtons.Items, next(unseen) ~= nil)
+	end
+	for _, button in tabButtons do
+		local panel = button:GetAttribute("Panel")
+		local styleNew = panel == "Style" and RewardQueue.styleNew(rewards)
+		newTag(button, styleNew or (panel == "Items" and unseen.items == true))
+	end
+end
+
+function HudController.seenReward(section: string)
+	if unseen[section] then
+		RewardQueue.seen(rewards, section)
+		refreshNew()
+	end
+end
+
+function HudController.rewardSection(button: GuiObject, section: string)
+	setDot(button, unseen[section] == true)
+end
+
 function HudController.layoutTabs()
 	if not card then
 		return
@@ -1399,6 +1452,7 @@ function HudController.layoutTabs()
 	for i = #rects + 1, #tabButtons do
 		tabButtons[i].Visible = false
 	end
+	refreshNew()
 end
 
 -- Mode, chips, toasts ------------------------------------------------------------------------------
@@ -1973,7 +2027,12 @@ function HudController.boostTipEvent(event: string?, id: string?): { [string]: a
 end
 
 -- A toast: a badge ("!" refused, "i" info, "+" good: kind never by colour alone) and one line.
-function HudController.toast(text: string, kind: ("info" | "good" | "bad")?, preview: ((ViewportFrame) -> ())?)
+local function drawToast(
+	text: string,
+	kind: ("info" | "good" | "bad")?,
+	icon: string?,
+	preview: ((ViewportFrame) -> ())?
+): Frame?
 	if next(toastHolds) ~= nil then
 		for i = #heldToasts, 1, -1 do
 			if heldToasts[i].text == text then
@@ -1984,7 +2043,7 @@ function HudController.toast(text: string, kind: ("info" | "good" | "bad")?, pre
 		while #heldToasts > 3 do
 			table.remove(heldToasts, 1)
 		end
-		return
+		return nil
 	end
 	local l = layout
 	-- one toast at a time on phones (bottom centre, between the touch controls), up to three elsewhere
@@ -2050,6 +2109,18 @@ function HudController.toast(text: string, kind: ("info" | "good" | "bad")?, pre
 		Parent = t,
 	})
 	Kit.corner(badge, UDim.new(0.5, 0))
+	if icon and Kit.icons[icon] then
+		badge.Text = ""
+		badge.BackgroundColor3 = P.panel
+		local box = Kit.new("Frame", {
+			Name = "RewardIcon",
+			Position = UDim2.fromOffset(2, 2),
+			Size = UDim2.new(1, -4, 1, -4),
+			BackgroundTransparency = 1,
+			Parent = badge,
+		})
+		Kit.icons[icon](box, P.coins, P.panel)
+	end
 	local iconSize = size + 6
 	if preview then
 		badge.Visible = false
@@ -2092,12 +2163,62 @@ function HudController.toast(text: string, kind: ("info" | "good" | "bad")?, pre
 					TweenService:Create(d, info, { TextTransparency = 1, BackgroundTransparency = 1 }):Play()
 				elseif d:IsA("ViewportFrame") then
 					TweenService:Create(d, info, { ImageTransparency = 1 }):Play()
+				elseif d:IsA("Frame") and d.BackgroundTransparency < 1 then
+					TweenService:Create(d, info, { BackgroundTransparency = 1 }):Play()
 				end
 			end
 			TweenService:Create(t, info, { BackgroundTransparency = 1 }):Play()
 			task.wait(0.45)
 			t:Destroy()
 		end
+	end)
+	return t
+end
+
+function HudController.toast(text: string, kind: ("info" | "good" | "bad")?, preview: ((ViewportFrame) -> ())?)
+	drawToast(text, kind, nil, preview)
+end
+
+local function rewardBlocked(): boolean
+	return next(toastHolds) ~= nil or openName ~= nil or HudController.mode() == "focus"
+end
+
+-- Never evict a warning for a reward. Retry if an urgent message or a reveal interrupted it.
+function HudController.reward(text: string, icon: string, section: string?)
+	RewardQueue.push(rewards, text, icon, section)
+	if section then
+		refreshNew()
+	end
+	if showingReward then
+		return
+	end
+	showingReward = true
+	task.defer(function()
+		local deadline = os.clock() + JoinRules.TIMEOUT + JoinRules.FADE
+		while not player:GetAttribute(JoinRules.LIFTED_ATTRIBUTE) and os.clock() < deadline do
+			task.wait(0.15)
+		end
+		while #rewards.pending > 0 do
+			if rewardBlocked() or toastsFrame:FindFirstChild("Toast") then
+				task.wait(0.15)
+				continue
+			end
+			local notice = rewards.pending[1]
+			local frame = drawToast(notice.text, "good", notice.icon)
+			if frame then
+				local start = os.clock()
+				while frame.Parent and not rewardBlocked() do
+					if RewardQueue.finish(rewards, notice, os.clock() - start) then
+						break
+					end
+					task.wait(0.1)
+				end
+				if frame.Parent and rewardBlocked() then
+					frame:Destroy()
+				end
+			end
+		end
+		showingReward = false
 	end)
 end
 

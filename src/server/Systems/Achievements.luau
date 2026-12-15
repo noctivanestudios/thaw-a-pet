@@ -26,14 +26,13 @@
 -- yield): Coins through Wallet (source "Milestone", sku = the id; the 36 carried Field Notes only),
 -- the rest written to the profile (style, earnedItems). A refused grant undoes the
 -- mark (one event short) and is logged. Then AchievementDone, the owner's toast (Notify "achievement",
--- every completion of one frame merged into one payload) and a save. A load completes state tiers
--- quietly and never pays Coins (no state tier pays Coins; Config/Achievements asserts it).
+-- every completion of one frame merged into one payload) and a save. Newly completed load tiers
+-- are buffered until GetProfile. No state tier pays Coins (Config/Achievements asserts it).
 
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
-local Net = require(ReplicatedStorage.Shared.Net)
 local Biomes = require(ReplicatedStorage.Shared.Config.Biomes)
 local AchievementsConfig = require(ReplicatedStorage.Shared.Config.Achievements)
 local TitlesConfig = require(ReplicatedStorage.Shared.Config.Titles)
@@ -104,7 +103,7 @@ local function flush(player: Player)
 	if not items or #items == 0 or player.Parent ~= Players then
 		return
 	end
-	Net.event("Notify"):FireClient(player, Achievements.NOTIFY, { items = items, test = fixtures[player] })
+	Sync.reward(player, Achievements.NOTIFY, { items = items, test = fixtures[player] })
 	local log = sent[player] or {}
 	sent[player] = log
 	table.insert(log, #items)
@@ -200,11 +199,13 @@ local function finish(player: Player, items: { Item }, quiet: boolean)
 	notifyGranted(player, items)
 	if not quiet then
 		announce(player, items)
+	else
+		Sync.reward(player, Achievements.NOTIFY, { items = items, test = fixtures[player] }, true)
 	end
 	PlayerData.save(player)
 end
 
--- Completes every state tier the profile meets now (quiet: a load, no toast).
+-- A quiet load only buffers new grants while the client is joining.
 function Achievements.check(player: Player, quiet: boolean?): { string }
 	local profile = PlayerData.get(player)
 	if not profile then
@@ -315,6 +316,8 @@ local function onTitles(player: Player, ids: { string }, quiet: boolean)
 	notifyGranted(player, items)
 	if not quiet then
 		announce(player, items)
+	elseif #items > 0 then
+		Sync.reward(player, Achievements.NOTIFY, { items = items, test = fixtures[player] }, true)
 	end
 end
 

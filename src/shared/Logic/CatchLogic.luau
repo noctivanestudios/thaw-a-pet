@@ -1693,6 +1693,30 @@ local function startLine(r: Runner, direction: Vector3)
 	r.hairpinTo = nil
 end
 
+-- After contact ends, coast using ordinary ground and wall steering. Keep the
+-- new heading for the return to free running, not the line from before the tell.
+function CatchLogic.rushRecoveryStep(r: Runner, w: World, dt: number, speed: number)
+	if dt <= 0 then
+		return
+	end
+	r.age += dt
+	r.phase += dt
+	r.started, r.blinked, r.pullRays, r.hop = nil, false, 0, 0
+	local pos, heading = stepTo(r.pos, r.heading, speed * dt, w.probe, w)
+	local y = settle(w, pos.X, pos.Z, r.pos.Y)
+	if y then
+		r.speed = (pos - r.pos).Magnitude / dt
+		r.pos = Vector3.new(pos.X, y, pos.Z)
+		r.supported = r.pos
+	else
+		-- Turn along a ledge rather than repeatedly trying the same missing floor.
+		heading = Vector3.new(-heading.Z, 0, heading.X)
+		r.speed = 0
+	end
+	r.heading = heading
+	startLine(r, heading)
+end
+
 -- The fixed stun lane can leave a runner cutting across the same side of the
 -- block or its moving owner after each tell. Break a three-quarter orbit on
 -- open ground, keeping the normal line if the detour would hit an obstacle.

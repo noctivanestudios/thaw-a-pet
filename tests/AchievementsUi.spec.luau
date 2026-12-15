@@ -25,6 +25,7 @@ local HudLayout = require(Shared.Logic.HudLayout) :: any
 local HuddlesLayout = require(Shared.Logic.HuddlesLayout) :: any
 local TitlesLayout = require(Shared.Logic.TitlesLayout) :: any
 local StyleLogic = require(Shared.Logic.StyleLogic) :: any
+local RewardQueue = require(Shared.Logic.RewardQueue)
 local Biomes = require(Shared.Config.Biomes) :: any
 local UiText = require(Shared.Config.UiText) :: any
 local Server = game:GetService("ServerScriptService"):WaitForChild("Server")
@@ -552,6 +553,54 @@ return function(t: any)
 				t.expect(`{a.id}:{Biomes.byId[a.after].index > Biomes.byId[a.zone].index}`).toBe(`{a.id}:true`)
 			end
 		end
+	end)
+
+	t.test("Reward queue retries interrupted grants and keeps unread categories independent", function()
+		local state = RewardQueue.new()
+		RewardQueue.push(state, "A", "Crystal", "beams")
+		RewardQueue.push(state, "B", "Home", "decor")
+		RewardQueue.push(state, "C", "Boost", "items")
+		RewardQueue.push(state, "C", "Boost", "items")
+		local first = state.pending[1]
+		t.expect(RewardQueue.finish(state, first, 0.5)).toBe(false)
+		t.expect(#state.pending).toBe(4)
+		t.expect(state.pending[1] == first).toBe(true)
+		t.expect(RewardQueue.finish(state, first, 3)).toBe(true)
+		t.expect(RewardQueue.finish(state, first, 3)).toBe(false)
+		t.expect(state.pending[1].text).toBe("B")
+		t.expect(#state.pending).toBe(3)
+		RewardQueue.seen(state, "beams")
+		t.expect(RewardQueue.styleNew(state)).toBe(true)
+		RewardQueue.seen(state, "decor")
+		t.expect(RewardQueue.styleNew(state)).toBe(false)
+		t.expect(state.unseen.items).toBe(true)
+	end)
+
+	t.test("ACH-02 live rewards keep every grant, destination, amount and secret in order", function()
+		local notices = AchievementsLayout.rewardNotices
+		local items: { any } = {
+			{ name = "Open House", reward = { kind = "decor", id = "birchStump" } },
+			{ name = "Hollow Log", scope = "secret", reward = { kind = "beam", id = "birchDawn" } },
+			{ name = "Rare Looks", reward = { kind = "title", name = "Golden Touch" } },
+			{ name = "Birch Naturalist", reward = { kind = "boost", id = "incomeRush10", minutes = 10 } },
+			{ name = "Five Friends", reward = { kind = "coins", coins = 30 } },
+		}
+		local lines = notices({ items = items })
+		t.expect(#lines).toBe(5)
+		t.expect(lines[1].text).toBe("New pen decor | Open House\nBirch Stump Stool\nItems | Style | Decor")
+		t.expect(lines[1].section).toBe("decor")
+		t.expect(lines[2].text).toBe("Secret found: Hollow Log\nBirch Dawn\nItems | Style | Beams")
+		t.expect(lines[2].section).toBe("beams")
+		t.expect(lines[3].text).toBe("New title | Rare Looks\nGolden Touch\nItems | Style | Titles")
+		t.expect(lines[3].section).toBe("titles")
+		t.expect(lines[4].text).toBe("Birch Naturalist\nIncome Rush 10 min added to Items")
+		t.expect(lines[4].section).toBe("items")
+		t.expect(lines[5].text).toBe("Five Friends\n+30 Coins")
+		t.expect(lines[5].icon).toBe("Coin")
+		t.expect(lines[5].section == nil).toBe(true)
+		t.expect(#notices({ items = items, test = true })).toBe(0)
+		local malformed: { any } = { false, {}, items[1] }
+		t.expect(#notices({ items = malformed })).toBe(1)
 	end)
 
 	t.test("ACH-02 toast texts: one per completion, merged, titles inside, fixtures silent", function()

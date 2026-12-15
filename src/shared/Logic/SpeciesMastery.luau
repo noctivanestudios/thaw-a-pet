@@ -52,7 +52,8 @@ end
 
 -- Called only inside the successful grant. One highlight per card, all records updated.
 export type Highlight = { kind: string, before: number, after: number }
-function Mastery.caught(profile: any, pet: any): Highlight?
+export type Promotion = { level: number, remaining: number? }
+function Mastery.caught(profile: any, pet: any): (Highlight?, Promotion?)
 	local r = ensure(profile, pet.sp)
 	local highlight: Highlight? = nil
 	r.count += 1
@@ -74,7 +75,15 @@ function Mastery.caught(profile: any, pet: any): Highlight?
 		end
 		r.spark = pet.sk
 	end
-	return highlight
+	-- A new rank and a personal record can come from the same catch.
+	local species = Pets.byId[pet.sp]
+	local levels = if species then thresholds[species.rarity] else nil
+	local level = if levels then table.find(levels, r.count) else nil
+	if levels and level then
+		local target = levels[level + 1]
+		return highlight, { level = level, remaining = if target then target - r.count else nil }
+	end
+	return highlight, nil
 end
 
 function Mastery.evolved(profile: any, id: string)

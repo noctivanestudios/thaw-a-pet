@@ -5,7 +5,7 @@ local CatchLogic = require(script.Parent.CatchLogic)
 local PetLogic = require(script.Parent.PetLogic)
 local Pets = require(script.Parent.Parent.Config.Pets)
 local Encounter = {}
-Encounter.TELL = 0.9
+Encounter.TELL = 0.6
 Encounter.REST = 1.15
 Encounter.RADIUS = 2
 Encounter.IMMUNITY = 6
@@ -70,10 +70,14 @@ function Encounter.lane(move: Move, pos: Vector3, feet: Vector3, facing: Vector3
 		return nil
 	end
 	local heading = if gap > 0.05 then d.Unit else facing
+	-- Keep the original trigger distance. Commit farther past the marked
+	-- position, so a point-blank rush also has a visible follow-through.
+	-- The longest lane fits the client's 12 two-stud warning tiles.
+	local extra = if move.kind == "charge" then 9 elseif move.kind == "tumble" then 6 else 4
 	return {
 		from = pos,
 		direction = heading,
-		length = math.min(move.reach, gap + 4),
+		length = math.min(move.reach, gap + 4) + extra,
 		travelled = 0,
 		speed = speed,
 		phase = "rushTell",
@@ -131,6 +135,9 @@ function Encounter.plan(
 		lane.length =
 			math.min(lane.length, probe(r.pos, lane.direction, lane.length + CatchLogic.BODY) - CatchLogic.BODY)
 	end
+	if CatchLogic.room(r.pos + lane.direction * lane.length, w) < 0 then
+		lane.length = math.min(lane.length, CatchLogic.run(r.pos, lane.direction, w))
+	end
 	if lane.length < 1 or CatchLogic.room(r.pos + lane.direction * lane.length, w) < 0 then
 		return nil, now + 0.35
 	end
@@ -141,6 +148,14 @@ end
 -- enter recovery on that tick while still crossing the owner's feet.
 function Encounter.advance(lane: Lane, r: CatchLogic.Runner, w: CatchLogic.World, dt: number, now: number): number?
 	dt = math.min(dt, CatchLogic.MAX_STEP)
+	if lane.phase == "rushRest" then
+		-- Slow enough to catch, then pick up speed again. No contact sweep
+		-- beyond the marked lane, even when the runner brushes past a player.
+		local remaining = math.clamp((lane.untilTime - now) / Encounter.REST, 0, 1)
+		local pace = 0.22 + 0.34 * (2 * remaining - 1) ^ 2
+		CatchLogic.rushRecoveryStep(r, w, dt, lane.speed * pace)
+		return nil
+	end
 	if lane.phase == "rushTell" and now >= lane.untilTime then
 		lane.phase = "rush"
 	end

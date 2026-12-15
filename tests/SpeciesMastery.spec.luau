@@ -105,6 +105,35 @@ return function(t: any)
 		end
 	end)
 
+	t.test("ALB-02 announce each rank once, including catches with a size record", function()
+		local seen = {}
+		for _, sp in Catalogue.list do
+			if seen[sp.rarity] then
+				continue
+			end
+			seen[sp.rarity] = true
+			local p = {}
+			local previous = 0
+			for count = 1, 251 do
+				local item = pet(if count == 1 then 0.8 else 0.9, 4, "normal")
+				item.sp, item.rarity = sp.id, sp.rarity
+				local record, promotion = Mastery.caught(p, item)
+				local level, target = Mastery.rank(sp.rarity, count)
+				if count == 2 then
+					t.expect(record.kind).toBe("largest")
+				end
+				if level > previous then
+					t.expect(promotion.level).toBe(level)
+					t.expect(promotion.remaining).toBe(if target then target - count else nil)
+				else
+					t.expect(promotion).toBe(nil)
+				end
+				previous = level
+			end
+			t.expect(previous).toBe(5)
+		end
+	end)
+
 	local function starfallLedger(version: number?)
 		return {
 			v = version,
@@ -215,6 +244,10 @@ return function(t: any)
 		local prize = Rewards.create(player, pet(1, 4, "normal"), "thaw")
 		local ok, _, outcome = Rewards.grant(prize)
 		t.expect(ok).toBe(true)
+		local previous = Mastery.rank(Catalogue.byId[id].rarity, n)
+		local current = Mastery.rank(Catalogue.byId[id].rarity, n + 1)
+		local promotion = Rewards.reveal(outcome).mastery
+		t.expect(promotion and promotion.level).toBe(if current > previous then current else nil)
 		t.expect(Rewards.grant(prize)).toBe(false)
 		local discarded = Rewards.create(player, pet(2.6, 9, "frost"), "thaw")
 		Rewards.discard(discarded, "expired")
