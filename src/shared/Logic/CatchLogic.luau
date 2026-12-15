@@ -1539,6 +1539,38 @@ local function stepTo(from: Vector3, h: Vector3, step: number, probe: Probe?, w:
 	return pos, heading
 end
 
+-- EXP-01 Living Field S4 (Logic/MeetLogic, the calm meeting; Sandbox exp-living-field/PLAN.md): one plain
+-- walking step of `speed` studs/s along the horizontal `dir` by the chase's own rules, stepTo (collision,
+-- leash, zone) and settle (walkable ground: a ledge or a gap is a wall), round them by the lines `steer`
+-- tries (DETOUR) when the straight step is refused or wedged. No steering, tricks or tiring. It is drawn
+-- facing `face` (default: the way it went, or `dir` when it stood). True when it moved.
+local WALK_LINES = { 0, table.unpack(DETOUR) }
+function CatchLogic.walkStep(r: Runner, w: World, dt: number, dir: Vector3, speed: number, face: Vector3?): boolean
+	dt = math.clamp(dt, 0, CatchLogic.MAX_STEP)
+	local from, want = r.pos, flat(dir)
+	local step = if speed == speed then math.max(0, speed) * dt else 0
+	local moved = false
+	if step > 1e-3 then
+		for _, off in WALK_LINES do
+			local pos = stepTo(from, rotate(want, off), step, w.probe, w)
+			local y = settle(w, pos.X, pos.Z, from.Y)
+			if y and hdist(pos, from) >= 0.25 * step then
+				r.pos = Vector3.new(pos.X, y, pos.Z)
+				r.supported = r.pos
+				moved = true
+				break
+			end
+		end
+	end
+	r.heading = flat(face or (if moved then r.pos - from else want))
+	r.speed = if moved then hdist(r.pos, from) / math.max(dt, 1e-3) else 0
+	r.started, r.blinked, r.vanished, r.hop, r.pullRays = nil, false, false, 0, 0
+	r.onSlick = w.slick ~= nil and w.slick(r.pos.X, r.pos.Z)
+	r.age += dt
+	r.phase += dt
+	return moved
+end
+
 -- Escape styles and twists (rev 73) ----------------------------------------------------------------
 
 -- The zone's trick rate (R27): every trick interval is divided by it (1 when unset or unusable).

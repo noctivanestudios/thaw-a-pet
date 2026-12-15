@@ -48,6 +48,13 @@
 --   --lock camera|hold|break|free  --react S          probe only: when the owner's controls come back after the
 --                                                     crack (default camera: with movement) and how long the bot
 --                                                     then takes to move (default REACT 0.5 s)
+--   --meet [--runs N --zones 1,8 --rarity rare --arch heavy]   EXP-01 Living Field S4 (Logic/MeetLogic): the
+--                                                     calm meeting that replaces the chase behind the
+--                                                     experiment flag, on the same obstacle fields: per
+--                                                     zone, temperament and owner (still, rush, approach,
+--                                                     careless) the share met, median and p90 seconds from
+--                                                     the crack, startles; exit 1 unless every still and
+--                                                     approach owner meets within its ring time + 45 s
 --   --lag                                             CAT-03-AC8 jitter report (tests/LagModel.luau),
 --                                                     before and after the drawn-lag cap, then the chase
 --                                                     start and owner hops (QA 2026-12-05 eve), then exits
@@ -222,6 +229,8 @@ do
 			i += 1
 		elseif k == "--lag" then
 			opts.lag = true
+		elseif k == "--meet" then
+			opts.meet = true
 		elseif k == "--loops" then
 			opts.loops = true
 		elseif k == "--debug" then
@@ -2236,6 +2245,217 @@ local function fmt(x, digits)
 		return "-"
 	end
 	return string.format(`%.{digits or 1}f`, x)
+end
+
+-- EXP-01 Living Field S4 (--meet): the calm meeting (Logic/MeetLogic, Systems/Catch run.meet) on the chase's
+-- obstacle fields. The tick runs in the server's order: breakout (Config/Breakout, the longest class), then the
+-- pet steps from the owner read last tick, then the ring tick reads the owner and fills (no Net beyond the
+-- zone's gear, no help). Owners (their controls back with the camera, REACT later): still - stands where they
+-- thawed it; rush - from there, always walks straight at it; approach - back from 35-45 studs off, walks up and
+-- stops 24 studs off (outside every startle range), walks again past 32; careless - back from as far, walks up
+-- to 8 studs (startles it), walks again past 30.
+if opts.meet then
+	local MeetLogic = env.require(Shared.Logic.MeetLogic)
+	local LivingField = env.require(Shared.Config.LivingField)
+	-- s: every still and approach owner meets within its ring's own fill time plus this (the gate)
+	local MEET_SLACK = 45
+	local BOTS = { "still", "approach", "careless", "rush" }
+	local function meetOnce(seed, archetype, zoneIndex, rarity, bot)
+		local rng = env.Random.new(seed)
+		local zone = EconomyData.zones[zoneIndex]
+		local gear = math.max(0, zone.gear - opts.behind)
+		local walk, boots = ownerStats(gear)
+		local radius = CatchLogic.netRadius(gear)
+		local rate = CatchLogic.fillRate(rarity, archetype, zone.gear, boots, gear, zoneIndex)
+		local due = math.min(MAX_T, 1 / math.max(rate * LivingField.Meet.FILL, 1e-6) + MEET_SLACK)
+		local slick = zoneIndex == SLICK_ZONE
+		local home
+		repeat
+			home = Vector3.new(rng:NextNumber(-HX + 19, HX - 19), 0, rng:NextNumber(-HZ + 30, HZ - 30))
+		until not slick or not SlickLogic.blocks(sheets, home, SIM_BLOCK_MAX_RADIUS)
+		local field = newField(rng, home, env.Random.new(seed * 31 + 7), if slick then sheets else nil)
+		local boundsCentre, boundsHalf = CatchLogic.bounds(home, CENTRE, Vector2.new(2 * HX, 2 * HZ))
+		-- the thaw stance a few studs off the block; approach and careless owners come back from 35-45 studs off
+		local owner
+		local far = bot == "approach" or bot == "careless"
+		repeat
+			local a = rng:NextNumber(0, 2 * math.pi)
+			owner = home
+				+ Vector3.new(math.cos(a), 0, math.sin(a))
+					* (if far then rng:NextNumber(35, 45) else rng:NextNumber(4, 8))
+		until pushOut(field, owner, OWNER_BODY) == owner
+		local world = {
+			owner = owner,
+			others = {},
+			home = home,
+			boundsCentre = boundsCentre,
+			boundsHalf = boundsHalf,
+			speedMult = CatchLogic.zoneSpeed(zoneIndex, archetype),
+			maxSpeed = CatchLogic.speedCap(zone.gear),
+			ownerWalk = walk,
+			probe = function(o, d, range)
+				return cast(field, o, d, range)
+			end,
+			trickRate = Biomes.list[zoneIndex].rules.trickRate,
+			space = CatchLogic.chaseSpace(zoneIndex),
+			slick = if slick then onSlick else nil,
+			reach = radius,
+		}
+		local r = CatchLogic.newRunner(home, home - owner)
+		local m = MeetLogic.new(archetype, 0)
+		local steerRng = env.Random.new(seed + 77)
+		local trail = {}
+		CatchLogic.record(trail, 0, home)
+		local ring, t = 0, 0
+		local walking = nil
+		local unlock = Breakout.CAMERA_HOLD + REACT
+		local stopAt, resume = 24, 32
+		if bot == "careless" then
+			stopAt, resume = 8, 30
+		end
+		local inside, farFor = 0, 0
+		while t < MAX_T do
+			t += DT
+			-- the owner
+			if t >= unlock and bot ~= "still" then
+				local d = (r.pos - owner) * Vector3.new(1, 0, 1)
+				local dist = d.Magnitude
+				local go
+				if bot == "rush" then
+					go = dist > 1.5
+				else
+					if walking == nil then
+						walking = dist > stopAt
+					end
+					if walking and dist <= stopAt then
+						walking = false
+					elseif not walking and dist > resume then
+						walking = true
+					end
+					go = walking
+				end
+				if go and dist > 1e-3 then
+					owner = pushOut(field, owner + d / dist * math.min(dist, walk * DT), OWNER_BODY)
+				end
+			end
+			world.owner = owner
+			local _, movingDt = CatchLogic.breakoutTime(t, DT, nil)
+			if movingDt > 0 then
+				MeetLogic.step(m, r, world, movingDt, steerRng)
+				for _, c in field.circles do
+					local dx, dz = r.pos.X - c.x, r.pos.Z - c.z
+					if dx * dx + dz * dz < c.r * c.r then
+						inside += 1
+						break
+					end
+				end
+			end
+			CatchLogic.record(trail, t, r.pos, r.blinked)
+			MeetLogic.sense(m, owner, r.pos, false, t)
+			if CatchLogic.breakout(t, nil) ~= "break" then
+				local near = CatchLogic.nearOwner(r.pos, trail, t, owner, radius, LOOK_BACK)
+				ring = MeetLogic.fill(ring, near and MeetLogic.accepts(m), DT, rate, r.vanished)
+			end
+			if ring >= 1 then
+				return { met = true, t = t, due = due, startles = m.startles, inside = inside }
+			end
+			-- the far safety (the only re-freeze of a meeting)
+			farFor = if (r.pos - owner).Magnitude > CatchLogic.refreezeDist(world.space) then farFor + DT else 0
+			if farFor >= CatchLogic.FAR_GRACE then
+				return { met = false, why = "far", t = t, due = due, startles = m.startles, inside = inside }
+			end
+		end
+		return { met = false, why = "limit", t = t, due = due, startles = m.startles, inside = inside }
+	end
+	local archs = opts.archetypes or { "runner", "jumper", "heavy", "trickster", "flyer", "phantom" }
+	local runs = opts.runs
+	local fails = {}
+	local stillAll = {}
+	print(
+		string.format(
+			"EXP-01 S4 calm meeting | %s | %d runs a cell | seconds from the crack (breakout included)",
+			opts.rarity,
+			runs
+		)
+	)
+	print("| zone | temperament | owner | met | median | p90 | startles/run |")
+	print("|---|---|---|---|---|---|---|")
+	for _, zoneIndex in opts.zones do
+		local zoneStill = {}
+		for _, arch in archs do
+			for _, bot in BOTS do
+				local times, met, startles, inside = {}, 0, 0, 0
+				for seed = 1, runs do
+					local res = meetOnce(seed, arch, zoneIndex, opts.rarity, bot)
+					startles += res.startles
+					inside += res.inside
+					if res.met then
+						met += 1
+						table.insert(times, res.t)
+						if bot == "still" then
+							table.insert(zoneStill, res.t)
+							table.insert(stillAll, res.t)
+						end
+					end
+					if (bot == "still" or bot == "approach") and (not res.met or res.t > res.due) then
+						table.insert(
+							fails,
+							string.format(
+								"zone %d %s %s seed %d: %s at %.1f s",
+								zoneIndex,
+								arch,
+								bot,
+								seed,
+								res.why or "late",
+								res.t
+							)
+						)
+					end
+				end
+				if inside > 0 then
+					table.insert(
+						fails,
+						string.format("zone %d %s %s: %d ticks inside an obstacle", zoneIndex, arch, bot, inside)
+					)
+				end
+				print(
+					string.format(
+						"| %d | %s | %s | %d%% | %s | %s | %.1f |",
+						zoneIndex,
+						arch,
+						bot,
+						math.floor(100 * met / runs + 0.5),
+						fmt(pct(times, 0.5)),
+						fmt(pct(times, 0.9)),
+						startles / runs
+					)
+				)
+			end
+		end
+		print(
+			string.format(
+				"zone %d: median still-owner meeting (all temperaments) %s s",
+				zoneIndex,
+				fmt(pct(zoneStill, 0.5))
+			)
+		)
+	end
+	print(
+		string.format(
+			"all zones: median still-owner meeting %s s, p90 %s s",
+			fmt(pct(stillAll, 0.5)),
+			fmt(pct(stillAll, 0.9))
+		)
+	)
+	if #fails > 0 then
+		print(string.format("FAIL %d:", #fails))
+		for i = 1, math.min(#fails, 20) do
+			print("  " .. fails[i])
+		end
+		process.exit(1)
+	end
+	print(`PASS: every still and approach owner met within its ring time + {MEET_SLACK} s; no pet inside an obstacle`)
+	process.exit(0)
 end
 
 -- perf: 10 runners steered together, probe calls and time per tick ----------------------------------

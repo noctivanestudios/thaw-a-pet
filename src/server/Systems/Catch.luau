@@ -71,6 +71,8 @@ local Effects = require(script.Parent.Parent.Data.CompanionEffects)
 local Perks = require(script.Parent.Perks)
 local Focus = require(script.Parent.Focus)
 local KillSwitch = require(script.Parent.KillSwitch)
+local MeetLogic = require(ReplicatedStorage.Shared.Logic.MeetLogic) -- EXP-01 S4 (Systems/ExpMeet)
+local PetLogic = require(ReplicatedStorage.Shared.Logic.PetLogic)
 
 local Catch = {}
 
@@ -136,12 +138,30 @@ type Run = {
 	lastCheck: Vector3?,
 	lastCheckTime: number?,
 	cls: string?, -- the cracked block's ice class: how long it breaks out (rev 162b, Config/Breakout)
+	-- EXP-01 Living Field S4: a calm meeting instead of the chase (Logic/MeetLogic), set at release while
+	-- Systems/ExpMeet holds Catch.useMeet (the experiment flag; Studio only). nil: the chase as always.
+	meet: MeetLogic.Meet?,
 }
 
 type Freeze = { at: number, why: string, cframe: CFrame, size: Vector3, toward: Vector3 }
 
 local runs: { [Player]: Run } = {}
 local folder: Folder
+
+-- EXP-01 Living Field S4 (Systems/ExpMeet, through Experiments.whileOn): while held, a new release meets
+-- calmly (Logic/MeetLogic) instead of the chase: no encounter, stun, crossing or flight, MeetLogic's steering
+-- and fill, no timeout re-freeze. A run keeps the mode it was released in. Returns the release.
+local meetHolds = 0
+function Catch.useMeet(): () -> ()
+	meetHolds += 1
+	local held = true
+	return function()
+		if held then
+			held = false
+			meetHolds -= 1
+		end
+	end
+end
 
 function Catch.active(player: Player): boolean
 	return runs[player] ~= nil
@@ -640,6 +660,11 @@ local function grant(run: Run)
 			run.inRangeFor
 		)
 	)
+	local meet = run.meet
+	if meet then
+		-- EXP-01 S4: how the calm meeting went (Studio playtests)
+		print(`[catch] EXP-01 meeting: {meet.startles} startles, {meet.blinks} blinks, {meet.hops} hops`)
+	end
 	for _, fn in caughtListeners do
 		task.spawn(fn, run.owner, info)
 	end
@@ -1139,6 +1164,10 @@ local function refreshRing(run: Run, profile: PlayerData.Profile)
 	run.grace = StatLogic.compute("ringGrace", CatchLogic.DRAIN_DELAY, perks :: any)
 	run.ringNet, run.ringBoots = profile.net, profile.boots
 	run.ringPets, run.ringLive = perks.bonus, perks.live
+	if run.meet then
+		-- EXP-01 S4: the Steady skill (the only "ringDrain" source) calms a meeting faster by its drain cut
+		run.meet.steady = math.clamp(1 - StatLogic.compute("ringDrain", 1, perks :: any), 0, 1)
+	end
 end
 
 -- The ring and the re-freeze clocks for one tick (the owner has a character and a loaded profile).
@@ -1175,6 +1204,13 @@ local function ringTick(
 		local rewind = CatchLogic.rewind(owner:GetNetworkPing())
 		near = CatchLogic.nearOwner(r.pos, run.trail, now, at, radius, rewind)
 		beyond = below == nil and Vector2.new(r.pos.X - checkedAt.X, r.pos.Z - checkedAt.Z).Magnitude <= radius
+		if run.meet then
+			-- EXP-01 S4: the meeting reads the owner only from this validated position (and its jump)
+			local up = MeetLogic.airborne(checkedAt.Y, if below then below.Position.Y else nil)
+			MeetLogic.sense(run.meet, checkedAt, r.pos, up, now)
+		end
+	elseif run.meet then
+		MeetLogic.sense(run.meet, nil, r.pos, false, now)
 	end
 	for _, fn in reachListeners do
 		task.spawn(fn, owner, beyond, dt)
@@ -1183,19 +1219,36 @@ local function ringTick(
 	local humanoid = owner.Character and owner.Character:FindFirstChildOfClass("Humanoid")
 	local alive = humanoid ~= nil and humanoid.Health > 0
 	local ringNear = near and alive and not panelOpen[owner]
+	local meet = run.meet
+	-- EXP-01 S4: a meeting fills only while its owner is calm (MeetLogic.accepts) and never drains
+	local filling = ringNear and (meet == nil or MeetLogic.accepts(meet))
 	if ringNear then
 		run.inRangeFor += dt
 	end
 	if valid and (ringNear or not near) then
-		run.ring = CatchLogic.stepRing(run.ring, ringNear, run.outFor, dt, run.rate, r.vanished, run.drain, run.grace)
+		run.ring = if meet
+			then MeetLogic.fill(run.ring, filling, dt, run.rate, r.vanished)
+			else CatchLogic.stepRing(
+				run.ring,
+				ringNear,
+				run.outFor,
+				dt,
+				run.rate,
+				r.vanished,
+				run.drain,
+				run.grace
+			)
 	end
 	local why = nil
 	if clocks then
 		local dist = Vector3.new(r.pos.X - ownerPos.X, 0, r.pos.Z - ownerPos.Z).Magnitude
 		why = CatchLogic.refreezeStep(run :: any, valid == true, near, r.vanished, dist, dt, run.world.space)
+		if meet then
+			why = MeetLogic.refreezeWhy(why) -- no timeout: only the far safety
+		end
 	end
 	run.part:SetAttribute("Ring", math.floor(run.ring * 100) / 100)
-	run.part:SetAttribute("InRange", ringNear)
+	run.part:SetAttribute("InRange", filling)
 
 	if alive and run.ring >= 1 then
 		grant(run)
@@ -1513,7 +1566,15 @@ local function tick(run: Run, dt: number, rp: RaycastParams)
 		table.clear(stun.distances)
 		table.clear(stun.feet)
 	end
-	if not rush then
+	local meet = run.meet
+	if meet then
+		-- EXP-01 S4: the calm meeting steps the pet (its owner read by the last ringTick); the pack and Steady help
+		if profile then
+			local followers = (profile :: any).followers
+			meet.help = MeetLogic.help(if type(followers) == "table" then #followers else 0, meet.steady)
+		end
+		MeetLogic.step(meet, r, world, dt, run.rng)
+	elseif not rush then
 		if telling and stun and stun.lane then
 			CatchLogic.stunTellStep(r, world, dt, stun.lane.direction, stun.speed)
 		else
@@ -1532,7 +1593,12 @@ local function tick(run: Run, dt: number, rp: RaycastParams)
 	publish(run)
 	CatchLogic.record(run.trail, now, r.pos, r.blinked) -- a blink cuts the trail (rev 73)
 	-- the trick the client draws (rev 73): sent when it changes, with its mark and timing
-	local state, mark, top = CatchLogic.state(r)
+	local state, mark, top
+	if meet then
+		state, mark, top = MeetLogic.state(meet, r)
+	else
+		state, mark, top = CatchLogic.state(r)
+	end
 	-- Keep the marker until judgement, but slow the runner only during the server tell.
 	local lane = if stun then stun.lane else nil
 	if rush then
@@ -1594,6 +1660,16 @@ local function release(prize: Rewards.Prize): (boolean, string?, Rewards.Outcome
 		and not StunLogic.allowed(Biomes.get(biomeId).index, ZoneLogic.areaAt(at) == biomeId, profile.stats.freed)
 	then
 		twist = nil
+	end
+	-- EXP-01 S4: while Systems/ExpMeet holds the meeting, the pet meets its owner calmly (no flight, no stun)
+	local meet: MeetLogic.Meet? = nil
+	if meetHolds > 0 then
+		-- its half length (its body is kept over its distances); a failed measure never costs the prize
+		local ok, box = pcall(PetLogic.worldBox, sp.id, prize.roll.sz)
+		meet = MeetLogic.new(archetype, if ok and box then math.max(box.X, box.Z) / 2 else 0)
+		if twist == "flight" or twist == "stun" then
+			twist = nil
+		end
 	end
 	local part = Instance.new("Part")
 	part.Name = "Runner_" .. prize.id
@@ -1679,12 +1755,13 @@ local function release(prize: Rewards.Prize): (boolean, string?, Rewards.Outcome
 		errors = 0,
 		fails = 0,
 		cls = prize.cls,
-		encounter = Encounters.new(sp.id, prize.roll.sz, archetype),
+		encounter = if meet then nil else Encounters.new(sp.id, prize.roll.sz, archetype),
 		stun = if twist == "stun"
 			then { distances = {}, feet = {}, lane = nil, tells = 0, hits = 0, nextTell = 0, speed = 0 }
 			else nil,
+		meet = meet,
 	}
-	if not seenRush[owner] and not run.encounter and not run.stun then
+	if not seenRush[owner] and not run.encounter and not run.stun and not run.meet then
 		run.crossing = Crossing.species(biomeId, prize.src, profile.stats.freed, profile.stats.playSeconds)
 	end
 	refreshRing(run, profile)
