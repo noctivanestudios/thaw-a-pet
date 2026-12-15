@@ -6,7 +6,7 @@ The game now lives at `https://github.com/noctivanestudios/thaw-a-pet` (private)
 
 Full pre-move history, every old branch and the uncommitted state of `integration-10` (414 entries, the serving Rojo tree) and `combined198` (141) are archived in `C:/Noctivane/Backups/thaw-a-pet/2026-12-15/` (`thaw-a-pet-all.bundle`, `<tree>.tracked.patch`, `<tree>.untracked.tgz`, `<tree>.HEAD`). Old commit hashes below refer to that bundle.
 
-Open before new work: reconcile the serving tree `integration-10` (91 `src` files differ from this baseline, receipt fix `de529784` missing there) onto a `fix/` branch from `dev`; close the same-timestamp receipt redelivery case; decide on the 183 unmerged local branches (for example `fix/wave-poll-435`, `fix/exhibit-426`, `fix/late-curve-432`). Release work stays paused until the owner resumes it.
+Open before new work: reconcile the serving tree `integration-10` (91 `src` files differ from this baseline, receipt fix `de529784` missing there) onto a `fix/` branch from `dev`; merge `fix/receipt-redelivery` (same-timestamp receipt redelivery, see below); decide on the 183 unmerged local branches (for example `fix/wave-poll-435`, `fix/exhibit-426`, `fix/late-curve-432`). Release work stays paused until the owner resumes it.
 
 ## 2026-12-14 | Howl Wolf pose and Moonveil Ray ★5
 
@@ -86,7 +86,7 @@ Owner-directed art and companion work only. General release work remains paused 
 
 [Pre-fix reproduction](qa/2026-12-13-receipt-capacity.md) found 9/9 duplicates at 300 confirmed receipts after an unconfirmed save. The integration fix restores evictions on refusal, exception and stale confirmation and protects the incoming ID on ties. All 18 capacity cases and 52 focused tests passed in isolation. Independent QA also passed 12 suspended-save checks. These were offline fixtures.
 
-**Separate edge case remains open.** QA reported 3/3 duplicates with 300 settled IDs `old001` through `old300` sharing one timestamp. Accept active A, then B at the same timestamp, then redeliver A. B can evict A by lexical order and A pays again. B was tested as active, retired Starter and retired Charge. Staggered controls passed. Independent review stopped before determining whether this predated the fix. Preserve a failing regression first. Require replay to leave issued units and lifetime bought counts unchanged, including after reload. Retest the rollback matrix and pending grants before selective sync. No real transactions.
+**Same-timestamp edge case: fixed on `fix/receipt-redelivery`, awaiting merge and a Studio batch.** Receipts now leave only after the 90-day retention. A full ledger answers NotProcessedYet and closes product prompts ([follow-up](qa/2026-12-13-receipt-capacity.md#follow-up-15-december-2026-same-timestamp-redelivery-branch-fixreceipt-redelivery)). Original report: QA reported 3/3 duplicates with 300 settled IDs `old001` through `old300` sharing one timestamp. Accept active A, then B at the same timestamp, then redeliver A. B can evict A by lexical order and A pays again. B was tested as active, retired Starter and retired Charge. Staggered controls passed. Independent review stopped before determining whether this predated the fix. Preserve a failing regression first. Require replay to leave issued units and lifetime bought counts unchanged, including after reload. Retest the rollback matrix and pending grants before selective sync. No real transactions.
 
 ### What was measured
 

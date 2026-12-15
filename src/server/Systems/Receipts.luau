@@ -7,7 +7,9 @@
 --   1. unknown or placeholder product, buyer not on this server, no profile -> NotProcessedYet (a
 --      retired product: see below);
 --   2. PurchaseId already in the profile ledger -> PurchaseGranted, nothing granted again;
---   3. the handler's `check` refuses (e.g. collection full) -> NotProcessedYet, nothing recorded;
+--   3. the ledger holds MAX_RECEIPTS live receipts (PurchaseLogic.ledgerFull) or the handler's `check`
+--      refuses (e.g. collection full) -> NotProcessedYet, nothing recorded. A live receipt is never
+--      evicted to make room: Roblox may still redeliver it, and an evicted PurchaseId would pay again;
 --   4. record PurchaseId + a pending grant in the profile, then save and wait for the save whose
 --      stored data holds that PurchaseId;
 --   5. save failed or not confirmed in time -> remove both from the profile again, NotProcessedYet;
@@ -22,7 +24,8 @@
 --
 -- Retired products (Products.retired, spec rev 128: the Starter Pack and Thaw Charge; "we do not sell
 -- pets"): a receipt for one grants nothing. It records its PurchaseId (no pending grant), saves, and
--- returns PurchaseGranted once the save holds it; a duplicate is PurchaseGranted at once. Why not
+-- returns PurchaseGranted once the save holds it (NotProcessedYet while the ledger is full, step 3, or
+-- the save fails); a duplicate is PurchaseGranted at once. Why not
 -- NotProcessedYet: Roblox never refunds an unresolved developer product purchase and offers it to
 -- ProcessReceipt again at every join and every later purchase (MarketplaceService.ProcessReceipt,
 -- "Unresolved Developer Product Purchases", "Retries and Timeouts"), so refusing would loop forever and
@@ -143,7 +146,7 @@ end
 -- A thrown save must unwind the tentative receipt just like a refusal.
 -- Otherwise a retry in the same session acknowledges an unconfirmed purchase.
 local function persist(env: Env, player: any, ledger: PurchaseLogic.Ledger, purchaseId: string): boolean
-	-- Keep eviction in the same transaction as its replacement. The per-player lock
+	-- Keep the pruning of expired receipts in the same transaction as the new one. The per-player lock
 	-- serializes receipt writers. Restore in place so observers retain the same ledger.
 	local before = table.clone(ledger.purchases)
 	PurchaseLogic.prune(ledger, ledger.purchases[purchaseId], purchaseId)
@@ -178,6 +181,10 @@ local function processLocked(
 		applyPending(env, player, profile, purchaseId)
 		return GRANTED, "duplicate"
 	end
+	local now = env.now()
+	if PurchaseLogic.ledgerFull(ledger, now) then
+		return NOT_YET, "ledger full"
+	end
 	if handler.check then
 		local ok, reason = handler.check(player, profile, offer)
 		if not ok then
@@ -185,7 +192,7 @@ local function processLocked(
 		end
 	end
 	local amount = if handler.stage then handler.stage(player, profile, offer) else nil
-	PurchaseLogic.record(ledger, purchaseId, offer.key, env.now(), amount)
+	PurchaseLogic.record(ledger, purchaseId, offer.key, now, amount)
 	if not persist(env, player, ledger, purchaseId) then
 		return NOT_YET, "save failed"
 	end
@@ -213,7 +220,11 @@ local function processRetiredLocked(info: any, env: Env, retired: Products.Retir
 		ledger.pendingGrants[purchaseId] = nil
 		return GRANTED, "duplicate"
 	end
-	PurchaseLogic.recordResolved(ledger, purchaseId, env.now())
+	local now = env.now()
+	if PurchaseLogic.ledgerFull(ledger, now) then
+		return NOT_YET, "ledger full"
+	end
+	PurchaseLogic.recordResolved(ledger, purchaseId, now)
 	if not persist(env, player, ledger, purchaseId) then
 		return NOT_YET, "save failed"
 	end

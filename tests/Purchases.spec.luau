@@ -255,9 +255,12 @@ return function(t: any)
 					return if productId == 923456 then Products.retiredByKey.charge else nil
 				end
 				local ledger = state.profile.purchases
+				-- 299 live receipts and one past the retention: the new one fits, and its save would prune
 				for i = 1, PurchaseLogic.MAX_RECEIPTS do
 					ledger[tostring(i)] = state.clock - i
 				end
+				ledger[tostring(PurchaseLogic.MAX_RECEIPTS)] = state.clock - PurchaseLogic.RETENTION_SECONDS - 1
+				local expected = table.clone(ledger)
 				local save = env.save
 				env.save = function(_, confirmed)
 					if failure == "throw" then
@@ -265,13 +268,12 @@ return function(t: any)
 					end
 					return failure == "stale" and confirmed({ purchases = {} })
 				end
-				t.expect((Receipts.process(receipt(-9119, "retry", product), env))).toBe(NOT_YET)
+				local _, failed = Receipts.process(receipt(-9119, "retry", product), env)
+				t.expect(failed).toBe("save failed")
 				t.expect(ledger.retry).toBe(nil)
 				t.expect(state.profile.pendingGrants.retry).toBe(nil)
 				env.save = save
-				for i = 1, PurchaseLogic.MAX_RECEIPTS do
-					t.expect(ledger[tostring(i)]).toBe(state.clock - i)
-				end
+				t.expect(ledger).toEqual(expected)
 				local _, why = Receipts.process(receipt(-9119, tostring(PurchaseLogic.MAX_RECEIPTS), TOKEN_ID), env)
 				t.expect(why).toBe("duplicate")
 				t.expect(state.profile.tokens).toBe(0)
@@ -279,7 +281,7 @@ return function(t: any)
 		end
 	end)
 
-	t.test("a new retired receipt survives same-second ties at capacity", function()
+	t.test("a full ledger of same-second receipts evicts none: new receipts wait until the retention ends", function()
 		local env, state = world(-9119)
 		env.retiredForProduct = function()
 			return Products.retiredByKey.charge
@@ -287,13 +289,26 @@ return function(t: any)
 		for i = 1, PurchaseLogic.MAX_RECEIPTS do
 			state.profile.purchases["old" .. i] = state.clock
 		end
+		local before = table.clone(state.profile.purchases)
+		for _, info in { receipt(-9119, "A", 923456), receipt(-9119, "B", TOKEN_ID) } do
+			local d, why = Receipts.process(info, env)
+			t.expect(d).toBe(NOT_YET)
+			t.expect(why).toBe("ledger full")
+		end
+		t.expect(state.profile.purchases).toEqual(before)
+		t.expect(state.saves).toBe(0)
+		-- every old receipt is still a duplicate
+		t.expect(select(2, Receipts.process(receipt(-9119, "old1", TOKEN_ID), env))).toBe("duplicate")
+		-- once they pass the retention, the waiting receipt settles and they go with its save
+		state.clock += PurchaseLogic.RETENTION_SECONDS + 1
 		local info = receipt(-9119, "A", 923456)
 		t.expect((Receipts.process(info, env))).toBe(GRANTED)
 		t.expect(state.stored.purchases.A).toBe(state.clock)
-		t.expect(count(state.stored.purchases)).toBe(PurchaseLogic.MAX_RECEIPTS)
+		t.expect(count(state.stored.purchases)).toBe(1)
 		local _, why = Receipts.process(info, env)
 		t.expect(why).toBe("duplicate")
 		t.expect(state.saves).toBe(1)
+		t.expect(state.profile.tokens).toBe(0)
 	end)
 
 	t.test("throwing saves leave neither a duplicate nor a recoverable grant, including retired receipts", function()
@@ -534,7 +549,7 @@ return function(t: any)
 	end)
 
 	-- Ledger bounds -----------------------------------------------------------------------------
-	t.test("ledger: 90-day retention, at most 300 receipts, pending grants never dropped", function()
+	t.test("ledger: 90-day retention, at most 300 live receipts, none evicted, pending grants never dropped", function()
 		local now = 100000000
 		local day = 24 * 3600
 		local ledger: any = { purchases = {}, pendingGrants = {} }
@@ -546,14 +561,29 @@ return function(t: any)
 		t.expect(ledger.purchases.old).toBe(nil)
 		t.expect(ledger.purchases.oldPending ~= nil).toBe(true)
 		t.expect(ledger.purchases.recent ~= nil).toBe(true)
-		for i = 1, 400 do
+		-- 2 live so far (recent, oldPending); 298 more fill the ledger
+		t.expect(PurchaseLogic.liveCount(ledger, now)).toBe(2)
+		for i = 1, PurchaseLogic.MAX_RECEIPTS - 3 do
 			ledger.purchases[`r{i}`] = now - 400 + i
 		end
-		PurchaseLogic.prune(ledger, now)
-		t.expect(count(ledger.purchases)).toBe(PurchaseLogic.MAX_RECEIPTS)
-		t.expect(ledger.purchases.oldPending ~= nil).toBe(true)
-		t.expect(ledger.purchases.r400 ~= nil).toBe(true) -- newest kept
-		t.expect(ledger.purchases.recent).toBe(nil) -- oldest dropped first
+		t.expect(PurchaseLogic.ledgerFull(ledger, now)).toBe(false)
+		ledger.purchases.last = now
+		t.expect(PurchaseLogic.ledgerFull(ledger, now)).toBe(true)
+		-- a ledger over the bound (an older build) loses nothing that is live, nor a receipt another
+		-- server stamped ahead of this server's clock
+		for i = 1, 99 do
+			ledger.purchases[`over{i}`] = now
+		end
+		ledger.purchases.ahead = now + 3600
+		t.expect(PurchaseLogic.prune(ledger, now)).toBe(0)
+		t.expect(count(ledger.purchases)).toBe(PurchaseLogic.MAX_RECEIPTS + 100)
+		-- receipts leave only by age
+		t.expect(PurchaseLogic.prune(ledger, now + day)).toBe(0) -- `recent` is exactly 90 days old
+		t.expect(PurchaseLogic.prune(ledger, now + day + 1)).toBe(1) -- `recent`
+		t.expect(PurchaseLogic.ledgerFull(ledger, now + day + 1)).toBe(true)
+		PurchaseLogic.prune(ledger, now + 91 * day)
+		t.expect(count(ledger.purchases)).toBe(1) -- oldPending
+		t.expect(PurchaseLogic.ledgerFull(ledger, now + 91 * day)).toBe(false)
 		t.expect(PurchaseLogic.MAX_RECEIPTS > 150).toBe(true)
 	end)
 

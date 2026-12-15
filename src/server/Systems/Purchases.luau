@@ -249,6 +249,8 @@ function Purchases.refusal(player: Player, offer: Products.Offer?): string?
 		oneTimeDone = offer ~= nil
 			and (profile.oneTime[offer.key] == true or PurchaseLogic.hasPendingKey(profile :: any, offer.key)),
 		inProgress = offer ~= nil and offer.kind == "product" and held(player, offer.key),
+		-- a receipt bought now could not settle until older ones pass the 90-day retention
+		receiptsFull = PurchaseLogic.ledgerFull(profile :: any, os.time()),
 		now = os.time(),
 		voucherCount = if offer then profile.vouchers[offer.key] else nil,
 	})

@@ -78,7 +78,9 @@ local function inspect(n: number, key: string, fault: string): number
 	)
 	issue = fault
 	local denied, why = send(n + 1, productIds[key])
-	assert(denied == "NotProcessedYet" and why == "save failed", why)
+	-- since the same-timestamp fix a full ledger refuses before any save ("ledger full")
+	local refusal = if n >= Purchase.MAX_RECEIPTS then "ledger full" else "save failed"
+	assert(denied == "NotProcessedYet" and why == refusal, why)
 	assert(
 		profile.purchases[`fixture-{n + 1}`] == nil and next(profile.pendingGrants) == nil,
 		"new receipt survived failed save"

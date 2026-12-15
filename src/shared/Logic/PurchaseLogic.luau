@@ -4,7 +4,8 @@
 -- tests call the same functions with plain tables.
 --
 -- Receipt ledger in the profile (§5):
---   purchases[PurchaseId] = os.time() the receipt was recorded (kept 90 days, at most 300 entries)
+--   purchases[PurchaseId] = os.time() the receipt was recorded (kept 90 days; at most 300 live entries:
+--     a new receipt waits as NotProcessedYet while 300 are live, a live one is never evicted)
 --   pendingGrants[PurchaseId] = { k = offer key, at = time, n = staged amount? } while its goods are
 --     not applied yet. A receipt is recorded together with its pending grant, saved, and only then
 --     applied; a pending grant left by a crash is applied when the profile loads again.
@@ -17,7 +18,7 @@ local DailyLogic = require(script.Parent.DailyLogic)
 local PurchaseLogic = {}
 
 PurchaseLogic.RETENTION_SECONDS = 90 * 24 * 3600 -- §4 Shop: age-based retention 90 days
-PurchaseLogic.MAX_RECEIPTS = 300 -- count bound on top of the age bound (SHP-01-AC1 needs > 150)
+PurchaseLogic.MAX_RECEIPTS = 300 -- live receipts held at most (save size; SHP-01-AC1 needs > 150)
 PurchaseLogic.MAX_PURCHASE_ID = 128 -- characters
 PurchaseLogic.BOOST_MAX_SECONDS = 4 * 3600 -- R14: timed boosts store at most 4 h
 PurchaseLogic.FESTIVAL_MAX_SECONDS = 2 * 3600 -- §4 Festival: extends, max 2 h
@@ -85,45 +86,49 @@ function PurchaseLogic.hasReceipt(ledger: Ledger, purchaseId: string): boolean
 	return ledger.purchases[purchaseId] ~= nil
 end
 
--- Drops receipts older than the retention and the oldest beyond MAX_RECEIPTS. A receipt whose grant
--- is still pending is never dropped. Returns how many were removed.
+-- True while Roblox may still redeliver this receipt: settled within the retention (§4 Shop), its time
+-- in the future (another server's clock ahead), or its grant still pending.
+local function live(ledger: Ledger, id: string, at: any, now: number): boolean
+	return ledger.pendingGrants[id] ~= nil or (finite(at) and now - at <= PurchaseLogic.RETENTION_SECONDS)
+end
+
+-- Drops receipts older than the retention; nothing else, so the result does not depend on the order
+-- receipts arrived in, on equal timestamps or on how full the ledger is. MAX_RECEIPTS is enforced
+-- before a receipt is recorded (`ledgerFull`), never by evicting a live receipt: an evicted PurchaseId
+-- that is redelivered later would be granted again. A receipt whose grant is still pending is never
+-- dropped. `protectId` (the receipt being saved) is never dropped either. Returns how many were removed.
 function PurchaseLogic.prune(ledger: Ledger, now: number, protectId: string?): number
 	local removed = 0
-	local kept: { { id: string, at: number } } = {}
 	for id, at in ledger.purchases do
-		if ledger.pendingGrants[id] ~= nil or id == protectId then
-			continue
-		end
-		if not finite(at) or now - at > PurchaseLogic.RETENTION_SECONDS then
+		if id ~= protectId and not live(ledger, id, at, now) then
 			ledger.purchases[id] = nil
 			removed += 1
-		else
-			table.insert(kept, { id = id, at = at })
-		end
-	end
-	local total = #kept
-	if protectId and ledger.pendingGrants[protectId] == nil and ledger.purchases[protectId] ~= nil then
-		total += 1
-	end
-	for _ in ledger.pendingGrants do
-		total += 1
-	end
-	if total > PurchaseLogic.MAX_RECEIPTS then
-		table.sort(kept, function(a, b)
-			if a.at ~= b.at then
-				return a.at < b.at
-			end
-			return a.id < b.id
-		end)
-		local i = 1
-		while total > PurchaseLogic.MAX_RECEIPTS and i <= #kept do
-			ledger.purchases[kept[i].id] = nil
-			removed += 1
-			total -= 1
-			i += 1
 		end
 	end
 	return removed
+end
+
+-- Live receipts (those `prune` keeps) plus pending grants without a receipt entry.
+function PurchaseLogic.liveCount(ledger: Ledger, now: number): number
+	local n = 0
+	for id, at in ledger.purchases do
+		if live(ledger, id, at, now) then
+			n += 1
+		end
+	end
+	for id in ledger.pendingGrants do
+		if ledger.purchases[id] == nil then
+			n += 1
+		end
+	end
+	return n
+end
+
+-- True when no new receipt fits: MAX_RECEIPTS live receipts are held. The router then answers
+-- NotProcessedYet (Roblox redelivers the receipt later; it fits once older ones pass the retention)
+-- and the shop refuses product prompts, so nobody pays into a full ledger.
+function PurchaseLogic.ledgerFull(ledger: Ledger, now: number): boolean
+	return PurchaseLogic.liveCount(ledger, now) >= PurchaseLogic.MAX_RECEIPTS
 end
 
 -- Records a receipt with its pending grant (before the save that makes it durable).
@@ -251,6 +256,8 @@ export type PromptContext = {
 	-- a prompt for this product is open or its receipt is not resolved yet: one at a time, so a
 	-- one-time offer cannot be bought twice and a boost cap is checked against the settled end time
 	inProgress: boolean?,
+	-- the receipt ledger holds MAX_RECEIPTS live receipts (`ledgerFull`): a new receipt could not settle
+	receiptsFull: boolean?,
 	voucherCount: number?,
 	now: number?,
 	boostUntil: number?, -- current end of this offer's timed boost
@@ -277,6 +284,9 @@ function PurchaseLogic.promptRefusal(offer: Products.Offer?, ctx: PromptContext)
 	end
 	if ctx.inProgress then
 		return "in progress"
+	end
+	if ctx.receiptsFull then
+		return "unavailable"
 	end
 	if offer.grant == "voucher" then
 		return if (ctx.voucherCount or 0) >= 999 then "vouchers full" else nil
