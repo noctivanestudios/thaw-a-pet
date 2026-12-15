@@ -1,0 +1,600 @@
+{
+  "build": "0bb38b47",
+  "pre": {
+    "sources": 690,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 690
+  },
+  "suites": {
+    "Qlt02.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 13,
+      "fail": 0
+    },
+    "QuickFollow.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 6,
+      "fail": 0
+    },
+    "Lighting.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 6,
+      "fail": 0
+    },
+    "QA.spec": {
+      "skip": 0,
+      "bad": [
+        {
+          "skipped": false,
+          "err": "expected true, got false",
+          "name": "QA.spec > audit 05c #3 engine: runTests refuses an unknown or unlisted target and a second run",
+          "ok": false
+        }
+      ],
+      "pass": 4,
+      "fail": 1
+    },
+    "PetFollow.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 2,
+      "fail": 0
+    },
+    "FollowFormation.spec": {
+      "pass": 11,
+      "fail": 0,
+      "skip": 0,
+      "seconds": 3.9382888000109233
+    }
+  },
+  "onboarding": {
+    "start": {
+      "seconds": 3.813,
+      "target": "moss_bun",
+      "distance": 170.77853393554688,
+      "heat": 10,
+      "chip": "Follow the arrows to a frozen pet",
+      "hand": false,
+      "caught": 0,
+      "freed": 0,
+      "touring": false
+    },
+    "p1": {
+      "seconds": 25.012,
+      "target": "moss_bun",
+      "distance": 7.5203328132629395,
+      "heat": 10,
+      "chip": "Click the ice to start thawing",
+      "aim": [
+        922,
+        528
+      ],
+      "hand": true,
+      "caught": 0,
+      "freed": 0,
+      "touring": false
+    },
+    "trace1": {
+      "seconds": 28.262,
+      "target": "moss_bun",
+      "distance": 7.5203328132629395,
+      "heat": 10,
+      "chip": "Hold and trace the crack slowly",
+      "aim": [
+        1689,
+        726
+      ],
+      "hand": true,
+      "caught": 0,
+      "freed": 0,
+      "touring": false,
+      "seam": {
+        "layer": 1,
+        "focus": true,
+        "progress": 0,
+        "rows": [
+          {
+            "length": 2.6699459761320576,
+            "held": false,
+            "melted": 0,
+            "closed": false
+          },
+          {
+            "length": 2.483979912273348,
+            "held": false,
+            "melted": 0,
+            "closed": false
+          }
+        ],
+        "need": 0.26216907834079334,
+        "confirmed": true
+      }
+    },
+    "heat1": {
+      "seconds": 36.129,
+      "target": "moss_bun",
+      "distance": 7.5203328132629395,
+      "heat": 10,
+      "hand": false,
+      "caught": 0,
+      "freed": 0,
+      "touring": false
+    },
+    "catch1": {
+      "seconds": 45.212,
+      "chip": "Nice! Your pet follows you. Catch another!",
+      "hand": false,
+      "caught": 1,
+      "freed": 1,
+      "touring": false
+    },
+    "trail2": {
+      "seconds": 50.844,
+      "target": "puddlehop",
+      "distance": 31.67226219177246,
+      "heat": 10,
+      "chip": "Follow the arrows to your 2nd pet",
+      "hand": false,
+      "caught": 1,
+      "freed": 1,
+      "touring": false
+    },
+    "tap2": {
+      "seconds": 56.362,
+      "target": "puddlehop",
+      "distance": 5.531105995178223,
+      "heat": 10,
+      "chip": "Tap the ice for your 2nd pet",
+      "aim": [
+        348,
+        106
+      ],
+      "hand": true,
+      "caught": 1,
+      "freed": 1,
+      "touring": false
+    },
+    "trace2": {
+      "seconds": 58.877,
+      "target": "puddlehop",
+      "distance": 6.0317864418029785,
+      "heat": 10,
+      "chip": "Touch the dot and drag slowly",
+      "aim": [
+        342,
+        201
+      ],
+      "hand": true,
+      "caught": 1,
+      "freed": 1,
+      "touring": false,
+      "seam": {
+        "layer": 1,
+        "focus": true,
+        "progress": 0,
+        "rows": [
+          {
+            "length": 1.720602773320101,
+            "held": false,
+            "melted": 0,
+            "closed": false
+          },
+          {
+            "length": 3.09610722823215,
+            "held": false,
+            "melted": 0,
+            "closed": false
+          }
+        ],
+        "need": 0.28052342772650984,
+        "confirmed": true
+      }
+    },
+    "heat2": {
+      "seconds": 69.829,
+      "target": "puddlehop",
+      "distance": 6.0317864418029785,
+      "heat": 10,
+      "hand": false,
+      "caught": 1,
+      "freed": 1,
+      "touring": false
+    },
+    "catch2": {
+      "seconds": 77.576,
+      "chip": "Your 2nd pet earns Coins at base over time",
+      "hand": false,
+      "caught": 2,
+      "freed": 2,
+      "touring": false
+    },
+    "tour": {
+      "seconds": 83.343,
+      "hand": false,
+      "caught": 2,
+      "freed": 2,
+      "touring": true
+    },
+    "tourB": {
+      "seconds": 89.944,
+      "hand": false,
+      "caught": 2,
+      "freed": 2,
+      "touring": true
+    },
+    "skipped": {
+      "seconds": 92.11,
+      "hand": false,
+      "caught": 2,
+      "freed": 2,
+      "touring": false
+    }
+  },
+  "followers": {
+    "start": {
+      "followers": [
+        [
+          "moss_bun",
+          6
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "swap": {
+      "followers": [
+        [
+          "moss_bun",
+          6
+        ],
+        [
+          "moss_bun",
+          9
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "cancel": {
+      "followers": [
+        [
+          "moss_bun",
+          6
+        ],
+        [
+          "moss_bun",
+          9
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "repl": {
+      "followers": [
+        [
+          "moss_bun",
+          2
+        ],
+        [
+          "moss_bun",
+          9
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "remove": {
+      "followers": [
+        [
+          "moss_bun",
+          2
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "follow": {
+      "followers": [
+        [
+          "moss_bun",
+          2
+        ],
+        [
+          "moss_bun",
+          3
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "lit": {
+      "followers": [
+        [
+          "moss_bun",
+          2
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "one": {
+      "followers": [
+        [
+          "moss_bun",
+          3
+        ]
+      ],
+      "slots": 1,
+      "total": 13
+    },
+    "deskDone": {
+      "followers": [],
+      "slots": 2,
+      "total": 13
+    },
+    "desktop1": {
+      "followers": [
+        [
+          "moss_bun",
+          4
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "desktop2": {
+      "followers": [
+        [
+          "moss_bun",
+          4
+        ],
+        [
+          "moss_bun",
+          4
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "desktop3": {
+      "followers": [
+        [
+          "moss_bun",
+          4
+        ],
+        [
+          "moss_bun",
+          4
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "desktop4": {
+      "followers": [
+        [
+          "moss_bun",
+          5
+        ],
+        [
+          "moss_bun",
+          4
+        ]
+      ],
+      "slots": 2,
+      "total": 13
+    },
+    "watch": [
+      [
+        1,
+        "1y2y 0=223f58,3=ffc93c #2"
+      ],
+      [
+        797,
+        "click Tile149"
+      ],
+      [
+        815,
+        "1y2y 0=223f58,3=223f58 #2"
+      ],
+      [
+        865,
+        "1y2y 0=223f58,3=223f58 #1"
+      ],
+      [
+        880,
+        "1y2y 0=223f58,3=223f58 #2"
+      ],
+      [
+        1033,
+        "1y2y 0=223f58,3=5dd16b #2"
+      ],
+      [
+        3381,
+        "click Tile2109"
+      ],
+      [
+        3447,
+        "1y2y 0=223f58,3=5dd16b #1"
+      ],
+      [
+        3599,
+        "1y2- 0=223f58,3=5dd16b #1"
+      ],
+      [
+        5931,
+        "click FollowToggle273"
+      ],
+      [
+        6014,
+        "1y2- 0=223f58,3=5dd16b #2"
+      ],
+      [
+        6166,
+        "1y2y 0=5dd16b,3=5dd16b #2"
+      ],
+      [
+        8213,
+        "click FollowToggle273"
+      ],
+      [
+        8281,
+        "1y2y 0=5dd16b,3=5dd16b #1"
+      ],
+      [
+        8431,
+        "1y2- 0=223f58,3=5dd16b #1"
+      ],
+      [
+        16081,
+        "1y 0=223f58,3=5dd16b #1"
+      ],
+      [
+        17096,
+        "click FollowToggle273"
+      ],
+      [
+        17164,
+        "1y 0=223f58,3=5dd16b #0"
+      ],
+      [
+        17179,
+        "1y 0=223f58,3=5dd16b #1"
+      ],
+      [
+        17332,
+        "1y 0=5dd16b,3=223f58 #1"
+      ]
+    ]
+  },
+  "desktopGrid": [
+    "626.25, 655",
+    "626.25, 910",
+    [
+      [
+        "C",
+        18,
+        "566.25, 428.75",
+        "15, 30"
+      ],
+      [
+        "B",
+        18,
+        "777.5, 613.75",
+        "13.75, 30"
+      ],
+      [
+        "A",
+        18,
+        "775, 798.75",
+        "16.25, 30"
+      ],
+      [
+        "S",
+        18,
+        "988.75, 613.75",
+        "12.5, 30"
+      ],
+      [
+        "C+",
+        18,
+        "976.25, 428.75",
+        "25, 30"
+      ],
+      [
+        "S+",
+        18,
+        "978.75, 243.75",
+        "22.5, 30"
+      ],
+      [
+        "D",
+        18,
+        "776.25, 243.75",
+        "15, 30"
+      ],
+      [
+        "C+",
+        18,
+        "556.25, 983.75",
+        "25, 30"
+      ],
+      [
+        "C-",
+        18,
+        "558.75, 243.75",
+        "22.5, 30"
+      ],
+      [
+        "B",
+        18,
+        "987.5, 798.75",
+        "13.75, 30"
+      ],
+      [
+        "C",
+        18,
+        "776.25, 428.75",
+        "15, 30"
+      ],
+      [
+        "F",
+        18,
+        "567.5, 798.75",
+        "13.75, 30"
+      ],
+      [
+        "C",
+        18,
+        "566.25, 613.75",
+        "15, 30"
+      ]
+    ]
+  ],
+  "logServer": {
+    "logs": {
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "logClient": {
+    "logs": {
+      "AssistantCommand:13: attempt to index nil with 'PrimaryPart'": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "post": {
+    "sources": 690,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 690
+  }
+}

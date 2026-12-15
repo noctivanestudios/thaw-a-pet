@@ -1,0 +1,282 @@
+{
+  "base": "5bb51282",
+  "worktree": "5bb51282",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "geode_tortoise"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "geode_tortoise",
+      "fungus_tortoise",
+      0.6293,
+      0.533
+    ],
+    [
+      "geode_tortoise",
+      "templeback",
+      0.7587,
+      0.7344
+    ],
+    [
+      "geode_tortoise",
+      "porcupine_grump",
+      0.774,
+      0.6274
+    ],
+    [
+      "geode_tortoise",
+      "prismquill",
+      0.6924,
+      0.6879
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "geode_tortoise": {
+      "Height": 3.3984,
+      "Length": 3.6888,
+      "PartCount": 23,
+      "Width": 3.4204
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (12 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "original": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 49,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.019,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      },
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 49,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 49,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.019,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": {
+        "left": "geode_tortoise",
+        "right": "templeback",
+        "iou": 0.82911,
+        "bright": 0.2467,
+        "dark": 0.23995,
+        "rms": 0.24333,
+        "panel": 0.22626
+      },
+      "above80": 15
+    },
+    {
+      "q34f64": {
+        "left": "geode_tortoise",
+        "right": "prismquill",
+        "iou": 0.767,
+        "bright": 0.30363,
+        "dark": 0.3333,
+        "rms": 0.31847,
+        "panel": 0.30621
+      },
+      "above80": 13
+    }
+  ],
+  "sheet": "blind.png: before then after. Each row is Geode, Fungus, Templeback, Barkquill. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "aftergeode_tortoise": 1.1118600368499756,
+    "fivegeode_tortoise": 2.0552310943603516
+  },
+  "panel": {
+    "before": [
+      {
+        "left": "geode_tortoise",
+        "right": "fungus_tortoise",
+        "iou": 0.77789,
+        "bright": 0.19842,
+        "dark": 0.18382,
+        "rms": 0.19112,
+        "panel": 0.15971
+      },
+      {
+        "left": "geode_tortoise",
+        "right": "templeback",
+        "iou": 0.82911,
+        "bright": 0.2467,
+        "dark": 0.23995,
+        "rms": 0.24333,
+        "panel": 0.22626
+      },
+      {
+        "left": "geode_tortoise",
+        "right": "porcupine_grump",
+        "iou": 0.8112,
+        "bright": 0.25813,
+        "dark": 0.26665,
+        "rms": 0.26239,
+        "panel": 0.24579
+      }
+    ],
+    "after": [
+      {
+        "left": "geode_tortoise",
+        "right": "fungus_tortoise",
+        "iou": 0.67487,
+        "bright": 0.23031,
+        "dark": 0.22675,
+        "rms": 0.22853,
+        "panel": 0.18957
+      },
+      {
+        "left": "geode_tortoise",
+        "right": "templeback",
+        "iou": 0.74247,
+        "bright": 0.21672,
+        "dark": 0.25728,
+        "rms": 0.237,
+        "panel": 0.2167
+      },
+      {
+        "left": "geode_tortoise",
+        "right": "porcupine_grump",
+        "iou": 0.72697,
+        "bright": 0.27602,
+        "dark": 0.27003,
+        "rms": 0.27303,
+        "panel": 0.2479
+      }
+    ]
+  },
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before top, revised middle, opaque mask below. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "crystalIntersections": {
+    "after": {
+      "tests": 36,
+      "buried": 0,
+      "visible": 0
+    },
+    "five": {
+      "tests": 36,
+      "buried": 36,
+      "visible": 0
+    }
+  },
+  "dimensionsByStar": {
+    "before": {
+      "Height": 2.922548294067383,
+      "Length": 3.688751220703125,
+      "PartCount": 23,
+      "Width": 2.308502197265625
+    },
+    "after": {
+      "Height": 3.3984384536743164,
+      "Length": 3.688751220703125,
+      "PartCount": 23,
+      "Width": 3.4203622341156006
+    },
+    "before5": {
+      "Height": 3.299682140350342,
+      "Length": 3.688751220703125,
+      "PartCount": 23,
+      "Width": 2.308502197265625
+    },
+    "five": {
+      "Height": 3.9989264011383057,
+      "Length": 3.9587483406066895,
+      "PartCount": 23,
+      "Width": 4.363733291625977
+    }
+  },
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.774,
+      "geode_tortoise",
+      "porcupine_grump"
+    ],
+    [
+      0.7344,
+      "geode_tortoise",
+      "templeback"
+    ]
+  ],
+  "commit": "ccf730895982d67f97660835a44c20b13c7c59d6",
+  "tests": "ice.log: 18 pass, 0 fail, 1 skipped trade viewport GetBoundingBox (requires Studio); 2 files compile, Selene and StyLua passed"
+}

@@ -1,0 +1,20 @@
+{
+  "lines": [
+    [
+      "Player1",
+      "f2f7ff",
+      true,
+      "692, 79.3800049"
+    ],
+    [
+      "First Thaw",
+      "b9c4cf",
+      true,
+      "692, 64.6800003"
+    ]
+  ],
+  "prefix": "<font color=\"#B9C4CF\">[First Thaw]</font> Player1:",
+  "id": "firstThaw",
+  "distance": 5.3108229637146,
+  "gui": true
+}

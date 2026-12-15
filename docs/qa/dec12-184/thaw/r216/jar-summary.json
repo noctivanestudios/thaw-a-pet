@@ -1,0 +1,248 @@
+{
+  "base": "7cc570b1",
+  "worktree": "7b7b910346423d42e18a3edf3c746a962b70b88f",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "puff_blowfish",
+    "magma_slime",
+    "jarling"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "magma_slime",
+      "crowned_slime",
+      0.7795,
+      0.7557
+    ],
+    [
+      "jarling",
+      "drift_pika",
+      0.7366,
+      0.6951
+    ],
+    [
+      "puff_blowfish",
+      "shardling",
+      0.6354,
+      0.6056
+    ],
+    [
+      "puff_blowfish",
+      "cheeky_gopher",
+      0.6287,
+      0.6249
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "puff_blowfish": {
+      "Height": 2.35,
+      "Length": 2.8169,
+      "PartCount": 22,
+      "Width": 3.0412
+    },
+    "magma_slime": {
+      "Height": 2.015,
+      "Length": 2.515,
+      "PartCount": 19,
+      "Width": 2.7
+    },
+    "jarling": {
+      "Height": 2.99,
+      "Length": 2.075,
+      "PartCount": 21,
+      "Width": 2.1
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (36 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [
+        {
+          "left": "magma_slime",
+          "right": "crowned_slime",
+          "iou": 0.8284,
+          "bright": 0.35506,
+          "dark": 0.32425,
+          "rms": 0.33965,
+          "panel": 0.32788
+        },
+        {
+          "left": "jarling",
+          "right": "drift_pika",
+          "iou": 0.81848,
+          "bright": 0.32211,
+          "dark": 0.33793,
+          "rms": 0.33002,
+          "panel": 0.3186
+        },
+        {
+          "left": "puff_blowfish",
+          "right": "shardling",
+          "iou": 0.81273,
+          "bright": 0.28373,
+          "dark": 0.29893,
+          "rms": 0.29133,
+          "panel": 0.27984
+        },
+        {
+          "left": "cheeky_gopher",
+          "right": "puff_blowfish",
+          "iou": 0.80176,
+          "bright": 0.2716,
+          "dark": 0.26274,
+          "rms": 0.26717,
+          "panel": 0.25018
+        }
+      ],
+      "above80": 13
+    },
+    {
+      "q34f64": [
+        {
+          "left": "cheeky_gopher",
+          "right": "puff_blowfish",
+          "iou": 0.80263,
+          "bright": 0.27478,
+          "dark": 0.26619,
+          "rms": 0.27048,
+          "panel": 0.25318
+        }
+      ],
+      "above80": 10
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterpuff_blowfish": 0.0,
+    "aftermagma_slime": 0.0,
+    "afterjarling": 0.0,
+    "fivepuff_blowfish": 0.0,
+    "fivemagma_slime": 0.0,
+    "fivejarling": 0.0
+  },
+  "panel": [
+    [
+      "magma_slime",
+      "crowned_slime",
+      0.8284,
+      0.79093,
+      0.32788,
+      0.33023
+    ],
+    [
+      "jarling",
+      "drift_pika",
+      0.81848,
+      0.75903,
+      0.3186,
+      0.32385
+    ],
+    [
+      "puff_blowfish",
+      "shardling",
+      0.81273,
+      0.79709,
+      0.27984,
+      0.27588
+    ],
+    [
+      "puff_blowfish",
+      "cheeky_gopher",
+      0.80176,
+      0.80263,
+      0.25018,
+      0.25318
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7795,
+      "magma_slime",
+      "crowned_slime"
+    ],
+    [
+      0.775,
+      "glowcap_slime",
+      "jarling"
+    ]
+  ],
+  "specs": "finalice.log 18 passed, 1 skipped (engine trade preview), no failures",
+  "discarded": "Snow Penguin candidate introduced a 0.8051 three-view collision with Capling, original model preserved"
+}

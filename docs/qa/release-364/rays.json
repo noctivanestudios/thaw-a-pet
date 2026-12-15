@@ -1,0 +1,524 @@
+{
+  "s362": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      18.944339752197266,
+      9.453768730163574,
+      -781.5057373046875
+    ],
+    "class": "Part",
+    "ray": 9.453768730163574,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "18.944339752197266, 0, -781.5057373046875"
+  },
+  "s546": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      28.05513572692871,
+      3,
+      -773.8115234375
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "28.05513572692871, 0, -773.8115234375"
+  },
+  "s548": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      23.944751739501953,
+      3,
+      -771.3487548828125
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "23.944751739501953, 0, -771.3487548828125"
+  },
+  "s366": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      24.521202087402344,
+      4.293436527252197,
+      -781.1598510742188
+    ],
+    "class": "Part",
+    "ray": 4.293436527252197,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "24.521202087402344, 0, -781.1598510742188"
+  },
+  "s556": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      9.022527694702148,
+      3.437150716781616,
+      -771.1563110351562
+    ],
+    "class": "Part",
+    "ray": 3.437150716781616,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "9.022527694702148, 0, -771.1563110351562"
+  },
+  "s549": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      21.951616287231445,
+      3.168787956237793,
+      -770.0953979492188
+    ],
+    "class": "Part",
+    "ray": 3.168787956237793,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "21.951616287231445, 0, -770.0953979492188"
+  },
+  "s547": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      26.172348022460938,
+      2.999999761581421,
+      -772.6434936523438
+    ],
+    "class": "Part",
+    "ray": 2.999999761581421,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "26.172348022460938, 0, -772.6434936523438"
+  },
+  "s364": {
+    "inReach": false,
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      21.062355041503906,
+      11.15650463104248,
+      -781.346435546875
+    ],
+    "class": "Part",
+    "query": true,
+    "size": "276, 8, 464",
+    "normal": "0, 1, 0",
+    "collide": true,
+    "pos": "21.062355041503906, 0, -781.346435546875"
+  },
+  "s543": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      33.724056243896484,
+      3,
+      -777.6216430664062
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "33.724056243896484, 0, -777.6216430664062"
+  },
+  "s365": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      23.383804321289062,
+      8.820785522460938,
+      -781.2138061523438
+    ],
+    "class": "Part",
+    "ray": 8.820785522460938,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "23.383804321289062, 0, -781.2138061523438"
+  },
+  "s360": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      16.890527725219727,
+      3.097393035888672,
+      -781.7044067382812
+    ],
+    "class": "Part",
+    "ray": 3.097393035888672,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "16.890527725219727, 0, -781.7044067382812"
+  },
+  "s86": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Dressing.Cluster32.Hero.Frost",
+    "root": [
+      14.711502075195312,
+      11.22208309173584,
+      -769.5514526367188
+    ],
+    "class": "Part",
+    "ray": 6.515850067138672,
+    "query": true,
+    "size": "4.77274751663208, 0.4076771140098572, 4.218306541442871",
+    "inReach": true,
+    "collide": true,
+    "pos": "14.711502075195312, 4.706233024597168, -769.5514526367188"
+  },
+  "s545": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      29.61314582824707,
+      3.000000238418579,
+      -774.8192138671875
+    ],
+    "class": "Part",
+    "ray": 3.000000238418579,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "29.61314582824707, 0, -774.8192138671875"
+  },
+  "s87": {
+    "inReach": false,
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      13.55874252319336,
+      13.331151962280273,
+      -771.8489990234375
+    ],
+    "class": "Part",
+    "query": true,
+    "size": "276, 8, 464",
+    "normal": "0, 1, 0",
+    "collide": true,
+    "pos": "13.55874252319336, 0, -771.8489990234375"
+  },
+  "s559": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      10.915087699890137,
+      3.000044345855713,
+      -777.1473388671875
+    ],
+    "class": "Part",
+    "ray": 3.000044345855713,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "10.915087699890137, 0, -777.1473388671875"
+  },
+  "s540": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      34.357421875,
+      3,
+      -778.072265625
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "34.357421875, 0, -778.072265625"
+  },
+  "s85": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      15.597497940063477,
+      6.31617546081543,
+      -767.4147338867188
+    ],
+    "class": "Part",
+    "ray": 6.31617546081543,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "15.597497940063477, 0, -767.4147338867188"
+  },
+  "r361": {
+    "normal": "-0.3062721788883209, 0.9510565400123596, 0.04109557718038559",
+    "path": "Workspace.World.Biomes.Biome_amber.Dressing.Cluster32.Hero.PickHead",
+    "root": [
+      14.477049827575684,
+      6.540483474731445,
+      -773.3583984375
+    ],
+    "class": "Part",
+    "ray": 2.3815741539001465,
+    "query": true,
+    "size": "0.40767714381217957, 0.40767714381217957, 2.9896323680877686",
+    "inReach": true,
+    "collide": true,
+    "pos": "14.477049827575684, 4.158909320831299, -773.3583984375"
+  },
+  "s553": {
+    "inReach": false,
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      14.31375789642334,
+      11.03962516784668,
+      -767.82275390625
+    ],
+    "class": "Part",
+    "query": true,
+    "size": "276, 8, 464",
+    "normal": "0, 1, 0",
+    "collide": true,
+    "pos": "14.31375789642334, 0, -767.82275390625"
+  },
+  "s541": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      34.357421875,
+      3,
+      -778.072265625
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "34.357421875, 0, -778.072265625"
+  },
+  "s361": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      18.651166915893555,
+      3.7057223320007324,
+      -781.5130004882812
+    ],
+    "class": "Part",
+    "ray": 3.7057223320007324,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "18.651166915893555, 0, -781.5130004882812"
+  },
+  "s557": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      9.020155906677246,
+      3.099912405014038,
+      -773.4342651367188
+    ],
+    "class": "Part",
+    "ray": 3.099912405014038,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "9.020155906677246, 0, -773.4342651367188"
+  },
+  "s550": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      21.391538619995117,
+      7.811186790466309,
+      -769.2442016601562
+    ],
+    "class": "Part",
+    "ray": 7.811186790466309,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "21.391538619995117, 0, -769.2442016601562"
+  },
+  "s363": {
+    "inReach": false,
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      19.459915161132812,
+      11.296202659606934,
+      -781.4699096679688
+    ],
+    "class": "Part",
+    "query": true,
+    "size": "276, 8, 464",
+    "normal": "0, 1, 0",
+    "collide": true,
+    "pos": "19.459915161132812, 0, -781.4699096679688"
+  },
+  "s544": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      31.604524612426758,
+      3,
+      -776.1494140625
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "31.604524612426758, 0, -776.1494140625"
+  },
+  "s551": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Dressing.Cluster32.Hero.Heap",
+    "root": [
+      19.346290588378906,
+      11.518067359924316,
+      -768.4326171875
+    ],
+    "class": "Part",
+    "ray": 9.000219345092773,
+    "query": true,
+    "size": "6.794619083404541, 2.7178475856781006, 5.435695171356201",
+    "inReach": true,
+    "collide": true,
+    "pos": "19.346290588378906, 2.5178475379943848, -768.4326171875"
+  },
+  "s88": {
+    "inReach": false,
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      11.827717781066895,
+      12.532776832580566,
+      -773.652587890625
+    ],
+    "class": "Part",
+    "query": true,
+    "size": "276, 8, 464",
+    "normal": "0, 1, 0",
+    "collide": true,
+    "pos": "11.827717781066895, 0, -773.652587890625"
+  },
+  "s89": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      9.498350143432617,
+      8.989176750183105,
+      -774.4175415039062
+    ],
+    "class": "Part",
+    "ray": 8.989176750183105,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "9.498350143432617, 0, -774.4175415039062"
+  },
+  "s558": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      9.748589515686035,
+      2.9988744258880615,
+      -775.419921875
+    ],
+    "class": "Part",
+    "ray": 2.9988744258880615,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "9.748589515686035, 0, -775.419921875"
+  },
+  "s542": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      34.1375732421875,
+      3,
+      -777.91552734375
+    ],
+    "class": "Part",
+    "ray": 3,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "34.1375732421875, 0, -777.91552734375"
+  },
+  "s552": {
+    "inReach": false,
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      16.831401824951172,
+      12.719091415405273,
+      -767.9152221679688
+    ],
+    "class": "Part",
+    "query": true,
+    "size": "276, 8, 464",
+    "normal": "0, 1, 0",
+    "collide": true,
+    "pos": "16.831401824951172, 0, -767.9152221679688"
+  },
+  "s554": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      12.178232192993164,
+      7.322690486907959,
+      -768.1965942382812
+    ],
+    "class": "Part",
+    "ray": 7.322690486907959,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "12.178232192993164, 0, -768.1965942382812"
+  },
+  "s555": {
+    "normal": "0, 1, 0",
+    "path": "Workspace.World.Biomes.Biome_amber.Ground.Base",
+    "root": [
+      10.307364463806152,
+      3.542229652404785,
+      -769.1705932617188
+    ],
+    "class": "Part",
+    "ray": 3.542229652404785,
+    "query": true,
+    "size": "276, 8, 464",
+    "inReach": true,
+    "collide": true,
+    "pos": "10.307364463806152, 0, -769.1705932617188"
+  }
+}

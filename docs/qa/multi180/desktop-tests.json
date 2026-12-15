@@ -1,0 +1,128 @@
+{
+  "AchievementsEngine.spec": {
+    "skipped": 0,
+    "passed": 4,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "AchievementsEngine.spec > ACH-01 engine: no remote reaches achievements or secrets",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "AchievementsEngine.spec > ZON-03-AC2 engine: a version 3 profile loads as version 4; partial counts continue, paid once",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "AchievementsEngine.spec > ACH-01-AC3 engine: Coins, title, decor and Income Rush tiers complete once (rev 151: no Ember)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "AchievementsEngine.spec > ACH-01-AC3 engine: a Wallet refusal leaves the row one short; a rejoin completes nothing again",
+        "ok": true
+      }
+    ]
+  },
+  "JoinCover.spec": {
+    "skipped": 0,
+    "passed": 6,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: lifts on the readiness signal only when every condition holds, else at 15 s",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: the snowflake turns, stands still with Reduced Motion, fits its box",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: frost palette and display font from the Theme; the title is its only text",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: phone 667 x 375 first, then portrait, tablet, desktop and TV",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131: the Coins pill shows no number before the first snapshot",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131: the top strip is laid out only on Roblox's real top bar (owner screenshot)",
+        "ok": true
+      }
+    ]
+  },
+  "Rar01.spec": {
+    "skipped": 0,
+    "passed": 11,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC1 unit: 10,000 server hours per zone obey the rests; rests uniform; fresh clocks",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC1 unit: resting tiers weigh 0; Large 52.6/36.8/10.5, Titan 62.5/37.5, Core Epic 100 %",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC3 unit: a first-fill roll never holds a Legendary-or-rarer prize",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC4 unit: Core Ice gives at most one rare per event, random order, Titan fallback",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC4 unit: a comet roll obeys the zone's rests and starts them",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC6 unit: the Bestiary rest line; Common to Epic unchanged; tables sum to 100.00 %",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC5 unit: the beacon reads at 150-188 studs on a phone, full and Low effects",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC2 engine: QA rare open/roll in Coral, then 50 refills; exempt blocks start no rest",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC3 engine: no zone's first fill held a Legendary-or-rarer block",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC4 engine: a comet obeys the zone's rests and starts them",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC6 engine: RareSpawn per rare shared spawn, RareRested per zone and tier",
+        "ok": true
+      }
+    ]
+  }
+}

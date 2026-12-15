@@ -1,0 +1,16 @@
+amber 182 181 19 1081 1077 Cluster21.rock2 []
+dy 0.0
+birch 200 199 15 1465 1451 Edge.birch27 []
+dy 0.0
+coral 193 191 17 1606 1598 Cluster30.rock1,Cluster34.rock1 []
+dy 0.0
+forge 190 188 19 1062 1052 Cluster37.drift1,EntryGrove.Grove1.drift3 []
+dy 0.0
+grotto 192 189 17 1430 1418 Cluster12.rock5,Cluster16.rock4,Cluster29.rock2 []
+dy 0.0
+pine 191 190 17 1084 1080 Cluster23.log3 []
+dy 0.0
+polar 195 191 20 990 966 Cluster43.rock5,Cluster46.drift4,Edge.snowPine23,IceCluster8.drift3 []
+dy 0.0
+sanctum 294 291 20 3305 3235 Edge.willow7,Pocket2.Tree11,Pocket3.Tree5 []
+dy 0.0

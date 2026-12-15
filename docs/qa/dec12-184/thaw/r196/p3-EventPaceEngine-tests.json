@@ -1,0 +1,1 @@
+{"skipped":0,"passed":1,"failed":0,"results":[{"skipped":false,"name":"EventPaceEngine.spec > Event clocks reject a late stroke before cleanup and end without cracking","ok":true}]}

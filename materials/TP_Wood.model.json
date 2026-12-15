@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Wood",
+    "ColorMap": "rbxassetid://13590415218",
+    "NormalMap": "rbxassetid://13590416219",
+    "RoughnessMap": "rbxassetid://13590423899",
+    "StudsPerTile": 3,
+    "MaterialPattern": "Regular"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Planks)"
+  }
+}

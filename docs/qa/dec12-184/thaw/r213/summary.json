@@ -1,0 +1,160 @@
+{
+  "base": "addbef64",
+  "changes": [
+    "10dc7495",
+    "a10db745"
+  ],
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "tide_seal",
+    "walrus_pup",
+    "aurora_princess"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [
+    [
+      "barkquill",
+      "geode_tortoise",
+      0.8034
+    ],
+    [
+      "forge_golem_pup",
+      "ember_ram",
+      0.8021
+    ],
+    [
+      "aurora_princess",
+      "sir_briar",
+      0.8014
+    ]
+  ],
+  "beforeAfterIoU": [
+    [
+      "tide_seal",
+      "walrus_pup",
+      0.8005,
+      0.6609
+    ],
+    [
+      "aurora_princess",
+      "sir_briar",
+      0.8114,
+      0.8014
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "tide_seal": {
+      "Height": 2.3413,
+      "Length": 4.5219,
+      "PartCount": 19,
+      "Width": 3.0096
+    },
+    "walrus_pup": {
+      "Height": 2.8263,
+      "Length": 4.4402,
+      "PartCount": 22,
+      "Width": 3.8696
+    },
+    "aurora_princess": {
+      "Height": 4.0886,
+      "Length": 1.9642,
+      "PartCount": 40,
+      "Width": 3.5724
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (36 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "original": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.004,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      },
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.004,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.002,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      }
+    }
+  },
+  "specs": {
+    "names": [
+      "PetFairyArt",
+      "Companion",
+      "FairyMotion",
+      "PetAnim",
+      "PetBuilder"
+    ],
+    "passed": 63,
+    "failed": 0,
+    "skipped": 0,
+    "log": "geometry.txt"
+  }
+}

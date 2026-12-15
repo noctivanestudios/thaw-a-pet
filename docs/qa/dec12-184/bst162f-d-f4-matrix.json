@@ -1,0 +1,6345 @@
+[
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 141,
+  "lore": true,
+  "id": "gilded_slime",
+  "lines": "Common / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Small / Collection / Catch one to start Mastery / Field notes / Soaked up the golden light near the crater and now leaves a faint shining trail wherever it hops. / Was an ordinary Birch Backwater slime until the Scar's light turned it. Gold flecks grew inside it like gems. / Gold flecks shimmer inside it / Habitat / Radiant Scar | Any time / Blocks 19.36% / Elemental | Abilities: none",
+  "found": "10 / 155 found",
+  "title": "#141 Gilded Slime",
+  "heart": false,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Common",
+    "size": [
+     80,
+     37.5
+    ],
+    "color": "b9c4cf",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     80,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Small",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     123,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     607.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     636.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     416.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Soaked up the golden light near the crater and now leaves a faint shining trail wherever it hops.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     546,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     445
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater slime until the Scar's light turned it. Gold flecks grew inside it like gems.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     575,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     496.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Gold flecks shimmer inside it",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     239,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     547.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     696.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     725
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 19.36%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     116,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     753.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Elemental | Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     215,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     782.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 142,
+  "lore": true,
+  "id": "giltbun",
+  "lines": "Common / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Small / Collection / Catch one to start Mastery / Field notes / Was a plain woodland bunny until the light reached its burrow, and now its ears ring like tiny bells. / Was an ordinary Birch Backwater bunny until the Scar's light turned it. Its ear tips grew bright as little gems. / Crystal tips grow on its ears / Habitat / Radiant Scar | Any time / Blocks 19.35% / Beast | Abilities: none",
+  "found": "10 / 155 found",
+  "title": "#142 Giltbun",
+  "heart": false,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Common",
+    "size": [
+     80,
+     37.5
+    ],
+    "color": "b9c4cf",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     80,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Small",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     123,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     607.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     636.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     416.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was a plain woodland bunny until the light reached its burrow, and now its ears ring like tiny bells.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     555,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     445
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater bunny until the Scar's light turned it. Its ear tips grew bright as little gems.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     584,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     496.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Crystal tips grow on its ears",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     547.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     696.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     725
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 19.35%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     116,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     753.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Beast | Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     179,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     782.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 143,
+  "lore": true,
+  "id": "shardling",
+  "lines": "Uncommon / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Tiny / Collection / Catch one to start Mastery / Field notes / Skitters around the crater rim, chiming whenever it bumps into a stone, then sits very still to listen. / Was an ordinary Birch Backwater critter until the Scar's light turned it. Gems grew until it sparkled all over. / Living crystal with a warm core / Habitat / Radiant Scar | Any time / Blocks 9.28% / Elemental | Abilities: none",
+  "found": "10 / 155 found",
+  "title": "#143 Shardling",
+  "heart": false,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Uncommon",
+    "size": [
+     102,
+     37.5
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     102,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Tiny",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     112,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     607.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     636.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     416.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Skitters around the crater rim, chiming whenever it bumps into a stone, then sits very still to listen.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     538,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     445
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater critter until the Scar's light turned it. Gems grew until it sparkled all over.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     584,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     496.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Living crystal with a warm core",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     259,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     547.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     696.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     725
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 9.28%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     110,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     753.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Elemental | Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     215,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     782.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 144,
+  "lore": true,
+  "id": "glintfox",
+  "lines": "Uncommon / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Small / Collection / Catch one to start Mastery / Field notes / Darts through the turning woods, and the crystal half of its tail flashes every time it changes course. / Was an ordinary Birch Backwater fox until the Scar's light turned it. Half its tail grew into one long gem. / Its tail is half crystal / Habitat / Radiant Scar | Any time / Blocks 9.28% / Beast | Abilities: none",
+  "found": "10 / 155 found",
+  "title": "#144 Glintfox",
+  "heart": false,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Uncommon",
+    "size": [
+     102,
+     37.5
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     102,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Small",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     123,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     607.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     636.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     416.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Darts through the turning woods, and the crystal half of its tail flashes every time it changes course.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     586,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     445
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater fox until the Scar's light turned it. Half its tail grew into one long gem.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     558,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     496.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Its tail is half crystal",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     166,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     547.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     696.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     725
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 9.28%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     110,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     753.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Beast | Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     179,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     782.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 146,
+  "lore": true,
+  "id": "prismquill",
+  "lines": "Rare / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Tiny / Collection / Catch one to start Mastery / Field notes / Hid in a crystal patch through the whole spread and came out wearing a coat of shining quills. / Was an ordinary Birch Backwater quill-back until the Scar's light turned it. Each quill grew like a gem. / Every quill is a little crystal / Habitat / Radiant Scar | Any time / Blocks 3.88%  Comets 17.32%  Starfall 10.00% / Beast | Abilities: none",
+  "found": "10 / 155 found",
+  "title": "#146 Prismquill",
+  "heart": false,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Rare",
+    "size": [
+     42,
+     37.5
+    ],
+    "color": "3fa2f6",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     42,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Tiny",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     112,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     607.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     636.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     416.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Hid in a crystal patch through the whole spread and came out wearing a coat of shining quills.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     517,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     445
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater quill-back until the Scar's light turned it. Each quill grew like a gem.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     530,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     496.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Every quill is a little crystal",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     221,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     547.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     696.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     725
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 3.88%  Comets 17.32%  Starfall 10.00%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     379,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     753.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Beast | Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     179,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     782.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 147,
+  "lore": false,
+  "id": "radiant_sentinel",
+  "lines": "Epic / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Large / Collection / Catch one to start Mastery / Field notes / Stood by the old path for a thousand years and woke up the day the light reached its heart. / A stone guardian with a glowing heart / Habitat / Radiant Scar | Heartwood only / Blocks 0.51% / Construct | Following: Steady",
+  "found": "10 / 155 found",
+  "title": "#147 Radiant Sentinel",
+  "heart": true,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Epic",
+    "size": [
+     38,
+     37.5
+    ],
+    "color": "a55cf0",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     38,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Large",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     126,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     582.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     611.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     442.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Stood by the old path for a thousand years and woke up the day the light reached its heart.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     569,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     471.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "A stone guardian with a glowing heart",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     317,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     522.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     671.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     700
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.51%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     107,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     728.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Construct | Following: Steady",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     243,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     757.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 148,
+  "lore": true,
+  "id": "gildhorn_stag",
+  "lines": "Epic / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Large / Collection / Catch one to start Mastery / Field notes / Walks under the great tree and rings its crystal antlers to call the other turned creatures home. / Was an ordinary Birch Backwater stag until the Scar's light turned it. Its antlers grew into gems, tine by tine. / Its antlers have turned to crystal / Habitat / Radiant Scar | Heartwood only / Blocks 0.51% / Beast | On show: Cooling",
+  "found": "10 / 155 found",
+  "title": "#148 Gildhorn Stag",
+  "heart": true,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Epic",
+    "size": [
+     38,
+     37.5
+    ],
+    "color": "a55cf0",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     38,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Large",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     126,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     607.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     636.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     416.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Walks under the great tree and rings its crystal antlers to call the other turned creatures home.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     541,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     445
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater stag until the Scar's light turned it. Its antlers grew into gems, tine by tine.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     568,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     496.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Its antlers have turned to crystal",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     271,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     547.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     696.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     725
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.51%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     107,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     753.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Beast | On show: Cooling",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     207,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     782.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 149,
+  "lore": true,
+  "id": "shieldhorn",
+  "lines": "Legendary / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Large / Collection / Catch one to start Mastery / Field notes / Grazes along the crater rim and lowers its great frill like a shield whenever something startles it. / Was an ordinary Birch Backwater grazer until the Scar's light turned it. A gem grew right in its frill. / A shield-like frill with a glowing gem / Habitat / Radiant Scar | Any time / Blocks 0.15%  Comets 5.20%  Starfall 10.00%  Great Ice 29.02% / Blocks & comets | at most 1 per zone every 30-60 min / Beast | On show: Emergency cooling",
+  "found": "10 / 155 found",
+  "title": "#149 Shieldhorn",
+  "heart": false,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Legendary",
+    "size": [
+     98,
+     37.5
+    ],
+    "color": "ffb320",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     98,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Large",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     126,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     593.8
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     622.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     402.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Grazes along the crater rim and lowers its great frill like a shield whenever something startles it.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     529,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     431.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater grazer until the Scar's light turned it. A gem grew right in its frill.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     585,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     482.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "A shield-like frill with a glowing gem",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     298,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     533.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     682.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     711.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.15%  Comets 5.20%  Starfall 10.00%  Great Ice 29.02%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     520,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     740
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks & comets | at most 1 per zone every 30-60 min",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     447,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     768.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Beast | On show: Emergency cooling",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line9",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     304,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     797.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": true,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 150,
+  "lore": true,
+  "id": "lumenbark_bear",
+  "lines": "Mythic / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Large / Collection / Catch one to start Mastery / Field notes / Sleeps between the roots of the great tree, and the little sapling on its back grows a new leaf each year. / Was an ordinary Birch Backwater bear until the Scar's light turned it. A gem seed on its back grew a sapling. / A crystal sapling grows on its back / Habitat / Radiant Scar | Heartwood only / Blocks 0.03%  Great Ice 8.80% / Blocks | at most 1 per zone every 1-2 h / Beast | On show: Thaw speed",
+  "found": "10 / 155 found",
+  "title": "#150 Lumenbark Bear",
+  "heart": true,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Mythic",
+    "size": [
+     63,
+     37.5
+    ],
+    "color": "ff4d7a",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     63,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Large",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     126,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     593.8
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     622.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     402.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Sleeps between the roots of the great tree, and the little sapling on its back grows a new leaf each year.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     585,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     431.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Was an ordinary Birch Backwater bear until the Scar's light turned it. A gem seed on its back grew a sapling.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     586,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     482.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "A crystal sapling grows on its back",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     287,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     533.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     682.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     711.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.03%  Great Ice 8.80%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     253,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     740
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks | at most 1 per zone every 1-2 h",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     316,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     768.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Beast | On show: Thaw speed",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line9",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     243,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     797.5
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "swatches": [
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    60,
+    60
+   ]
+  ],
+  "scale": 1,
+  "body": [
+   993.8,
+   575
+  ],
+  "dex": true,
+  "n": 151,
+  "lore": false,
+  "id": "wandering_bellshrine",
+  "lines": "Divine / Owned x1 / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Size / Species   Medium / Collection / Catch one to start Mastery / Field notes / Walks the roots of the great tree ringing its bell, and every creature nearby stops to listen. / A bell rings under its little roof / Habitat / Radiant Scar | Heartwood only / Blocks <0.01%  Great Ice 0.26% / Blocks | at most 1 per zone every 6-12 h / Spirit + Construct | On show: Heat",
+  "found": "10 / 155 found",
+  "title": "#151 Wandering Bellshrine",
+  "heart": true,
+  "warnings": [],
+  "labels": [
+   {
+    "group": "Rarity",
+    "text": "Divine",
+    "size": [
+     58,
+     37.5
+    ],
+    "color": "e8b33a",
+    "px": 18,
+    "fit": true,
+    "name": "Text",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     708.8,
+     553.8
+    ]
+   },
+   {
+    "group": "ChipRow",
+    "text": "Owned x1",
+    "size": [
+     183.8,
+     40
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Owned",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     83,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     877.5,
+     553.8
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Size",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     34,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     606.3
+    ]
+   },
+   {
+    "group": "Size",
+    "text": "Species   Medium",
+    "size": [
+     342.5,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     146,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     707.5,
+     635
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Collection",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     87,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     567.5
+    ]
+   },
+   {
+    "group": "Collection",
+    "text": "Catch one to start Mastery",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "ffc93c",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     232,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     596.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Field notes",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     94,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     427.5
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "Walks the roots of the great tree ringing its bell, and every creature nearby stops to listen.",
+    "size": [
+     586.3,
+     47.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     562,
+     44
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     456.3
+    ]
+   },
+   {
+    "group": "Notes",
+    "text": "A bell rings under its little roof",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     253,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     507.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     656.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line5",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     685
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks <0.01%  Great Ice 0.26%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line6",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     258,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     713.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks | at most 1 per zone every 6-12 h",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line7",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     327,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     742.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Spirit + Construct | On show: Heat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line8",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     282,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     771.3
+    ]
+   }
+  ],
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ]
+ }
+]

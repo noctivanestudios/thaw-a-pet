@@ -1,0 +1,181 @@
+{
+  "tx": {
+    "ChatWindowConfiguration": "true",
+    "ChatInputBarConfiguration": "true",
+    "CreateDefaultCommands": "true",
+    "CreateDefaultTextChannels": "true",
+    "BubbleChatConfiguration": "true",
+    "ChannelTabsConfiguration": "false",
+    "ChatVersion": "Enum.ChatVersion.LegacyChatService"
+  },
+  "scripts": [
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.BubbleChat",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "ServerScriptService.ChatServiceRunner",
+      "Script",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Chat.ChatScript",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Chat.BubbleChat",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Chat.ChatServiceRunner",
+      "Script",
+      "true",
+      "Enum.RunContext.Legacy"
+    ]
+  ],
+  "chatUI": [
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain.ChatBar",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain.ChatWindow",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "ReplicatedStorage.DefaultChatSystemChatEvents",
+      "Folder",
+      "unavailable"
+    ],
+    [
+      "ServerScriptService.ChatServiceRunner.ChatService",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "ServerScriptService.ChatServiceRunner.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain.ChatBar",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain.ChatWindow",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules",
+      "Folder",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.ChatSettings",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.ChatConstants",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.ChatLocalization",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.MessageCreatorModules.DefaultChatMessage",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.CommandModules.SwallowGuestChat",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatServiceRunner.ChatService",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatServiceRunner.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules",
+      "Folder",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.ChatCommandsTeller",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.ChatFloodDetector",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.ChatMessageValidator",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.TeamChat",
+      "ModuleScript",
+      "unavailable"
+    ]
+  ],
+  "legacy": [
+    "ChatScript LocalScript",
+    "BubbleChat LocalScript",
+    "ClientChatModules Folder",
+    "ChatLocalization LocalizationTable",
+    "ChatServiceRunner Script",
+    "ChatModules Folder"
+  ],
+  "LoadDefaultChat": "true",
+  "channels": []
+}

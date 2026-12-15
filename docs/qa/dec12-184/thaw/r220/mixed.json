@@ -1,0 +1,1058 @@
+{
+  "species": 156,
+  "renderSha256": "9f08db1241cda8cb43cc7f4363e5a224b0e8618e64999c1be9796e8c02dee487",
+  "background": "#4A7FA8",
+  "mixedOrder": "base left, max right",
+  "base": {
+    "count": 12090,
+    "identical": 0,
+    "highOverlap": 0,
+    "shape": [
+      {
+        "left": "forge_golem_pup",
+        "right": "seraph_owl",
+        "iou": 0.797961,
+        "rgb": 0.38261,
+        "gray16": 0.318874
+      },
+      {
+        "left": "musk_ox",
+        "right": "star_mammoth",
+        "iou": 0.794179,
+        "rgb": 0.252157,
+        "gray16": 0.179476
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "hootlet",
+        "iou": 0.793991,
+        "rgb": 0.238679,
+        "gray16": 0.168722
+      },
+      {
+        "left": "drift_pika",
+        "right": "hootlet",
+        "iou": 0.793949,
+        "rgb": 0.300483,
+        "gray16": 0.202386
+      },
+      {
+        "left": "musk_ox",
+        "right": "porcupine_grump",
+        "iou": 0.793634,
+        "rgb": 0.278367,
+        "gray16": 0.202318
+      },
+      {
+        "left": "hypno_chameleon",
+        "right": "spark_gecko",
+        "iou": 0.789668,
+        "rgb": 0.292947,
+        "gray16": 0.104301
+      },
+      {
+        "left": "cheeky_gopher",
+        "right": "puff_blowfish",
+        "iou": 0.788136,
+        "rgb": 0.253452,
+        "gray16": 0.188903
+      },
+      {
+        "left": "puffin_scout",
+        "right": "seraph_owl",
+        "iou": 0.787215,
+        "rgb": 0.391847,
+        "gray16": 0.310376
+      },
+      {
+        "left": "cloud_courier",
+        "right": "sir_briar",
+        "iou": 0.786726,
+        "rgb": 0.255892,
+        "gray16": 0.151764
+      },
+      {
+        "left": "dambuilder",
+        "right": "midnight_puma",
+        "iou": 0.785169,
+        "rgb": 0.234367,
+        "gray16": 0.149987
+      },
+      {
+        "left": "puff_blowfish",
+        "right": "shardling",
+        "iou": 0.783002,
+        "rgb": 0.276556,
+        "gray16": 0.144119
+      },
+      {
+        "left": "cap_toad",
+        "right": "puffcap_frog",
+        "iou": 0.781091,
+        "rgb": 0.253287,
+        "gray16": 0.150002
+      }
+    ],
+    "color": [
+      {
+        "left": "hammerhead_pup",
+        "right": "tusk_narwhal",
+        "iou": 0.384097,
+        "rgb": 0.137779,
+        "gray16": 0.059879
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "howl_wolf",
+        "iou": 0.45082,
+        "rgb": 0.146081,
+        "gray16": 0.084254
+      },
+      {
+        "left": "longsnout",
+        "right": "rollshell",
+        "iou": 0.77025,
+        "rgb": 0.148303,
+        "gray16": 0.078838
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "night_moth",
+        "iou": 0.374517,
+        "rgb": 0.151476,
+        "gray16": 0.078735
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "tide_seal",
+        "iou": 0.477299,
+        "rgb": 0.161959,
+        "gray16": 0.085237
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "ice_wyvern",
+        "iou": 0.356436,
+        "rgb": 0.16265,
+        "gray16": 0.082769
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "reef_turtle",
+        "iou": 0.42561,
+        "rgb": 0.162837,
+        "gray16": 0.11333
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "ironclad_golem",
+        "iou": 0.644912,
+        "rgb": 0.165587,
+        "gray16": 0.09307
+      },
+      {
+        "left": "drillhorn",
+        "right": "hammerhead_pup",
+        "iou": 0.53059,
+        "rgb": 0.165741,
+        "gray16": 0.07837
+      },
+      {
+        "left": "drillhorn",
+        "right": "longsnout",
+        "iou": 0.655696,
+        "rgb": 0.169292,
+        "gray16": 0.070412
+      },
+      {
+        "left": "pebbleback",
+        "right": "rollshell",
+        "iou": 0.627263,
+        "rgb": 0.171072,
+        "gray16": 0.091361
+      },
+      {
+        "left": "drillhorn",
+        "right": "rollshell",
+        "iou": 0.623011,
+        "rgb": 0.171197,
+        "gray16": 0.077898
+      }
+    ],
+    "coarseGray": [
+      {
+        "left": "inky_octopus",
+        "right": "manta_glider",
+        "iou": 0.273016,
+        "rgb": 0.209053,
+        "gray16": 0.054583
+      },
+      {
+        "left": "fungus_tortoise",
+        "right": "manta_glider",
+        "iou": 0.3487,
+        "rgb": 0.21107,
+        "gray16": 0.05868
+      },
+      {
+        "left": "grotto_hydra",
+        "right": "inky_octopus",
+        "iou": 0.611111,
+        "rgb": 0.253971,
+        "gray16": 0.058929
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "tusk_narwhal",
+        "iou": 0.384097,
+        "rgb": 0.137779,
+        "gray16": 0.059879
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "lilynewt",
+        "iou": 0.586867,
+        "rgb": 0.220752,
+        "gray16": 0.060847
+      },
+      {
+        "left": "elderbark_bear",
+        "right": "grotto_hydra",
+        "iou": 0.486768,
+        "rgb": 0.203414,
+        "gray16": 0.061832
+      },
+      {
+        "left": "inky_octopus",
+        "right": "ripple_otter",
+        "iou": 0.459436,
+        "rgb": 0.250204,
+        "gray16": 0.065206
+      },
+      {
+        "left": "glow_newt",
+        "right": "myco_basilisk",
+        "iou": 0.702247,
+        "rgb": 0.173568,
+        "gray16": 0.066314
+      },
+      {
+        "left": "dambuilder",
+        "right": "inky_octopus",
+        "iou": 0.578237,
+        "rgb": 0.271492,
+        "gray16": 0.067664
+      },
+      {
+        "left": "fungus_tortoise",
+        "right": "inky_octopus",
+        "iou": 0.604396,
+        "rgb": 0.226471,
+        "gray16": 0.068156
+      },
+      {
+        "left": "drillhorn",
+        "right": "tide_seal",
+        "iou": 0.575505,
+        "rgb": 0.171363,
+        "gray16": 0.069501
+      },
+      {
+        "left": "cap_toad",
+        "right": "inky_octopus",
+        "iou": 0.660061,
+        "rgb": 0.29413,
+        "gray16": 0.069517
+      }
+    ]
+  },
+  "max": {
+    "count": 12090,
+    "identical": 0,
+    "highOverlap": 0,
+    "shape": [
+      {
+        "left": "dream_tapir",
+        "right": "guardian_lion_pup",
+        "iou": 0.797967,
+        "rgb": 0.289316,
+        "gray16": 0.177082
+      },
+      {
+        "left": "polar_cub",
+        "right": "shardling",
+        "iou": 0.794872,
+        "rgb": 0.228298,
+        "gray16": 0.110862
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "polar_cub",
+        "iou": 0.792169,
+        "rgb": 0.376993,
+        "gray16": 0.288528
+      },
+      {
+        "left": "drift_pika",
+        "right": "templeback",
+        "iou": 0.789908,
+        "rgb": 0.271793,
+        "gray16": 0.153059
+      },
+      {
+        "left": "aurora_princess",
+        "right": "sir_briar",
+        "iou": 0.784703,
+        "rgb": 0.274613,
+        "gray16": 0.192023
+      },
+      {
+        "left": "crowned_slime",
+        "right": "magma_slime",
+        "iou": 0.783587,
+        "rgb": 0.327504,
+        "gray16": 0.132634
+      },
+      {
+        "left": "minecart_rat",
+        "right": "sugar_glider",
+        "iou": 0.783117,
+        "rgb": 0.186811,
+        "gray16": 0.114204
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "shardling",
+        "iou": 0.781,
+        "rgb": 0.387002,
+        "gray16": 0.319845
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "hootlet",
+        "iou": 0.779981,
+        "rgb": 0.22369,
+        "gray16": 0.154049
+      },
+      {
+        "left": "inky_octopus",
+        "right": "puffin_scout",
+        "iou": 0.778559,
+        "rgb": 0.344624,
+        "gray16": 0.177689
+      },
+      {
+        "left": "beluga",
+        "right": "lanternwhale",
+        "iou": 0.777632,
+        "rgb": 0.425085,
+        "gray16": 0.3671
+      },
+      {
+        "left": "inky_octopus",
+        "right": "templeback",
+        "iou": 0.776753,
+        "rgb": 0.299929,
+        "gray16": 0.217795
+      }
+    ],
+    "color": [
+      {
+        "left": "hammerhead_pup",
+        "right": "tusk_narwhal",
+        "iou": 0.305177,
+        "rgb": 0.145049,
+        "gray16": 0.075254
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "howl_wolf",
+        "iou": 0.419082,
+        "rgb": 0.150638,
+        "gray16": 0.073272
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "night_moth",
+        "iou": 0.338573,
+        "rgb": 0.152346,
+        "gray16": 0.08089
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "tide_seal",
+        "iou": 0.448068,
+        "rgb": 0.163228,
+        "gray16": 0.084765
+      },
+      {
+        "left": "longsnout",
+        "right": "rollshell",
+        "iou": 0.698198,
+        "rgb": 0.169055,
+        "gray16": 0.083897
+      },
+      {
+        "left": "pebbleback",
+        "right": "rollshell",
+        "iou": 0.602312,
+        "rgb": 0.169655,
+        "gray16": 0.088509
+      },
+      {
+        "left": "lanternwhale",
+        "right": "manta_glider",
+        "iou": 0.350949,
+        "rgb": 0.170419,
+        "gray16": 0.106124
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "manta_glider",
+        "iou": 0.291034,
+        "rgb": 0.170949,
+        "gray16": 0.104059
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "pebbleback",
+        "iou": 0.533613,
+        "rgb": 0.17127,
+        "gray16": 0.099651
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "grotto_hydra",
+        "iou": 0.69288,
+        "rgb": 0.171543,
+        "gray16": 0.074957
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "puffcap_frog",
+        "iou": 0.427592,
+        "rgb": 0.173289,
+        "gray16": 0.117045
+      },
+      {
+        "left": "lanternwhale",
+        "right": "pine_bat",
+        "iou": 0.495294,
+        "rgb": 0.173423,
+        "gray16": 0.105964
+      }
+    ],
+    "coarseGray": [
+      {
+        "left": "grotto_hydra",
+        "right": "inky_octopus",
+        "iou": 0.60207,
+        "rgb": 0.259397,
+        "gray16": 0.049587
+      },
+      {
+        "left": "inky_octopus",
+        "right": "manta_glider",
+        "iou": 0.253165,
+        "rgb": 0.215741,
+        "gray16": 0.052452
+      },
+      {
+        "left": "elderbark_bear",
+        "right": "inky_octopus",
+        "iou": 0.661741,
+        "rgb": 0.288279,
+        "gray16": 0.055155
+      },
+      {
+        "left": "elderbark_bear",
+        "right": "grotto_hydra",
+        "iou": 0.455372,
+        "rgb": 0.201555,
+        "gray16": 0.056259
+      },
+      {
+        "left": "inky_octopus",
+        "right": "scaleroll",
+        "iou": 0.443503,
+        "rgb": 0.248875,
+        "gray16": 0.058787
+      },
+      {
+        "left": "drillhorn",
+        "right": "tide_seal",
+        "iou": 0.537869,
+        "rgb": 0.178974,
+        "gray16": 0.063572
+      },
+      {
+        "left": "inky_octopus",
+        "right": "ripple_otter",
+        "iou": 0.428322,
+        "rgb": 0.258232,
+        "gray16": 0.063796
+      },
+      {
+        "left": "inky_octopus",
+        "right": "kiln_tortoise",
+        "iou": 0.612621,
+        "rgb": 0.274408,
+        "gray16": 0.06515
+      },
+      {
+        "left": "inky_octopus",
+        "right": "pinch_crab",
+        "iou": 0.470588,
+        "rgb": 0.307825,
+        "gray16": 0.06544
+      },
+      {
+        "left": "manta_glider",
+        "right": "pinch_crab",
+        "iou": 0.336114,
+        "rgb": 0.344491,
+        "gray16": 0.066304
+      },
+      {
+        "left": "fungus_tortoise",
+        "right": "manta_glider",
+        "iou": 0.318277,
+        "rgb": 0.236113,
+        "gray16": 0.066816
+      },
+      {
+        "left": "fungus_tortoise",
+        "right": "pinch_crab",
+        "iou": 0.623508,
+        "rgb": 0.260133,
+        "gray16": 0.067493
+      }
+    ]
+  },
+  "mixed": {
+    "count": 24180,
+    "identical": 0,
+    "highOverlap": 7,
+    "shape": [
+      {
+        "left": "capling",
+        "right": "glowcap_slime",
+        "iou": 0.831645,
+        "rgb": 0.367195,
+        "gray16": 0.306847
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "hootlet",
+        "iou": 0.831336,
+        "rgb": 0.233837,
+        "gray16": 0.170562
+      },
+      {
+        "left": "puff_blowfish",
+        "right": "cheeky_gopher",
+        "iou": 0.807924,
+        "rgb": 0.251699,
+        "gray16": 0.182555
+      },
+      {
+        "left": "ember_ram",
+        "right": "forge_golem_pup",
+        "iou": 0.805405,
+        "rgb": 0.327585,
+        "gray16": 0.233385
+      },
+      {
+        "left": "hootlet",
+        "right": "drift_pika",
+        "iou": 0.803738,
+        "rgb": 0.292415,
+        "gray16": 0.18779
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "polar_cub",
+        "iou": 0.802292,
+        "rgb": 0.382811,
+        "gray16": 0.300266
+      },
+      {
+        "left": "tunnel_ferret",
+        "right": "ripple_otter",
+        "iou": 0.802009,
+        "rgb": 0.36489,
+        "gray16": 0.286919
+      },
+      {
+        "left": "prismquill",
+        "right": "barkquill",
+        "iou": 0.799197,
+        "rgb": 0.350324,
+        "gray16": 0.274355
+      },
+      {
+        "left": "lanternwhale",
+        "right": "starback_boar",
+        "iou": 0.797695,
+        "rgb": 0.227731,
+        "gray16": 0.136216
+      },
+      {
+        "left": "shrine_sparrow",
+        "right": "polar_cub",
+        "iou": 0.797254,
+        "rgb": 0.316926,
+        "gray16": 0.210749
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "puffcap_frog",
+        "iou": 0.79215,
+        "rgb": 0.232518,
+        "gray16": 0.198642
+      },
+      {
+        "left": "glowcap_slime",
+        "right": "jarling",
+        "iou": 0.789585,
+        "rgb": 0.372891,
+        "gray16": 0.28832
+      }
+    ],
+    "color": [
+      {
+        "left": "hammerhead_pup",
+        "right": "tusk_narwhal",
+        "iou": 0.348837,
+        "rgb": 0.138189,
+        "gray16": 0.064401
+      },
+      {
+        "left": "tusk_narwhal",
+        "right": "hammerhead_pup",
+        "iou": 0.351827,
+        "rgb": 0.138398,
+        "gray16": 0.067234
+      },
+      {
+        "left": "howl_wolf",
+        "right": "hammerhead_pup",
+        "iou": 0.423032,
+        "rgb": 0.148357,
+        "gray16": 0.085042
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "howl_wolf",
+        "iou": 0.456416,
+        "rgb": 0.1487,
+        "gray16": 0.074553
+      },
+      {
+        "left": "night_moth",
+        "right": "hammerhead_pup",
+        "iou": 0.373844,
+        "rgb": 0.150039,
+        "gray16": 0.078506
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "night_moth",
+        "iou": 0.343195,
+        "rgb": 0.151947,
+        "gray16": 0.082121
+      },
+      {
+        "left": "longsnout",
+        "right": "rollshell",
+        "iou": 0.706231,
+        "rgb": 0.156812,
+        "gray16": 0.073019
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "tide_seal",
+        "iou": 0.4642,
+        "rgb": 0.158739,
+        "gray16": 0.080777
+      },
+      {
+        "left": "myco_basilisk",
+        "right": "glow_newt",
+        "iou": 0.727811,
+        "rgb": 0.158979,
+        "gray16": 0.064889
+      },
+      {
+        "left": "rollshell",
+        "right": "longsnout",
+        "iou": 0.75,
+        "rgb": 0.162142,
+        "gray16": 0.088062
+      },
+      {
+        "left": "tide_seal",
+        "right": "hammerhead_pup",
+        "iou": 0.449766,
+        "rgb": 0.16291,
+        "gray16": 0.086972
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "reef_turtle",
+        "iou": 0.402314,
+        "rgb": 0.165161,
+        "gray16": 0.111074
+      }
+    ],
+    "coarseGray": [
+      {
+        "left": "inky_octopus",
+        "right": "manta_glider",
+        "iou": 0.274737,
+        "rgb": 0.205282,
+        "gray16": 0.050085
+      },
+      {
+        "left": "inky_octopus",
+        "right": "elderbark_bear",
+        "iou": 0.612583,
+        "rgb": 0.274479,
+        "gray16": 0.051701
+      },
+      {
+        "left": "grotto_hydra",
+        "right": "inky_octopus",
+        "iou": 0.593252,
+        "rgb": 0.258628,
+        "gray16": 0.05241
+      },
+      {
+        "left": "inky_octopus",
+        "right": "grotto_hydra",
+        "iou": 0.609298,
+        "rgb": 0.253543,
+        "gray16": 0.05643
+      },
+      {
+        "left": "manta_glider",
+        "right": "inky_octopus",
+        "iou": 0.253922,
+        "rgb": 0.22034,
+        "gray16": 0.057903
+      },
+      {
+        "left": "grotto_hydra",
+        "right": "elderbark_bear",
+        "iou": 0.449299,
+        "rgb": 0.200775,
+        "gray16": 0.058424
+      },
+      {
+        "left": "elderbark_bear",
+        "right": "grotto_hydra",
+        "iou": 0.490369,
+        "rgb": 0.203884,
+        "gray16": 0.060168
+      },
+      {
+        "left": "inky_octopus",
+        "right": "ripple_otter",
+        "iou": 0.452004,
+        "rgb": 0.249493,
+        "gray16": 0.060647
+      },
+      {
+        "left": "fungus_tortoise",
+        "right": "manta_glider",
+        "iou": 0.359763,
+        "rgb": 0.212695,
+        "gray16": 0.062582
+      },
+      {
+        "left": "manta_glider",
+        "right": "fungus_tortoise",
+        "iou": 0.309874,
+        "rgb": 0.234173,
+        "gray16": 0.063081
+      },
+      {
+        "left": "scaleroll",
+        "right": "inky_octopus",
+        "iou": 0.417757,
+        "rgb": 0.245075,
+        "gray16": 0.063869
+      },
+      {
+        "left": "hammerhead_pup",
+        "right": "tusk_narwhal",
+        "iou": 0.348837,
+        "rgb": 0.138189,
+        "gray16": 0.064401
+      }
+    ]
+  },
+  "evolution": {
+    "count": 156,
+    "identical": 0,
+    "highOverlap": 113,
+    "shape": [
+      {
+        "left": "shieldhorn",
+        "right": "shieldhorn",
+        "iou": 0.959239,
+        "rgb": 0.088187,
+        "gray16": 0.051455
+      },
+      {
+        "left": "grotto_hydra",
+        "right": "grotto_hydra",
+        "iou": 0.941892,
+        "rgb": 0.047569,
+        "gray16": 0.013667
+      },
+      {
+        "left": "walrus_pup",
+        "right": "walrus_pup",
+        "iou": 0.934028,
+        "rgb": 0.085177,
+        "gray16": 0.045525
+      },
+      {
+        "left": "guardian_lion_pup",
+        "right": "guardian_lion_pup",
+        "iou": 0.931877,
+        "rgb": 0.0839,
+        "gray16": 0.033719
+      },
+      {
+        "left": "scaleroll",
+        "right": "scaleroll",
+        "iou": 0.921986,
+        "rgb": 0.065902,
+        "gray16": 0.029578
+      },
+      {
+        "left": "olm_drifter",
+        "right": "olm_drifter",
+        "iou": 0.920879,
+        "rgb": 0.053787,
+        "gray16": 0.023367
+      },
+      {
+        "left": "quarry_shrew",
+        "right": "quarry_shrew",
+        "iou": 0.920139,
+        "rgb": 0.072856,
+        "gray16": 0.020355
+      },
+      {
+        "left": "seraph_owl",
+        "right": "seraph_owl",
+        "iou": 0.918616,
+        "rgb": 0.094778,
+        "gray16": 0.040581
+      },
+      {
+        "left": "dawnmane_qilin",
+        "right": "dawnmane_qilin",
+        "iou": 0.912711,
+        "rgb": 0.099277,
+        "gray16": 0.027327
+      },
+      {
+        "left": "lookout_meerkat",
+        "right": "lookout_meerkat",
+        "iou": 0.91189,
+        "rgb": 0.111911,
+        "gray16": 0.041386
+      },
+      {
+        "left": "radiant_sentinel",
+        "right": "radiant_sentinel",
+        "iou": 0.911013,
+        "rgb": 0.101651,
+        "gray16": 0.045466
+      },
+      {
+        "left": "comet_seal",
+        "right": "comet_seal",
+        "iou": 0.910859,
+        "rgb": 0.078993,
+        "gray16": 0.033244
+      }
+    ],
+    "color": [
+      {
+        "left": "grotto_hydra",
+        "right": "grotto_hydra",
+        "iou": 0.941892,
+        "rgb": 0.047569,
+        "gray16": 0.013667
+      },
+      {
+        "left": "olm_drifter",
+        "right": "olm_drifter",
+        "iou": 0.920879,
+        "rgb": 0.053787,
+        "gray16": 0.023367
+      },
+      {
+        "left": "lanternwhale",
+        "right": "lanternwhale",
+        "iou": 0.906207,
+        "rgb": 0.064736,
+        "gray16": 0.023305
+      },
+      {
+        "left": "scaleroll",
+        "right": "scaleroll",
+        "iou": 0.921986,
+        "rgb": 0.065902,
+        "gray16": 0.029578
+      },
+      {
+        "left": "quarry_shrew",
+        "right": "quarry_shrew",
+        "iou": 0.920139,
+        "rgb": 0.072856,
+        "gray16": 0.020355
+      },
+      {
+        "left": "bellows_beetle",
+        "right": "bellows_beetle",
+        "iou": 0.835443,
+        "rgb": 0.077132,
+        "gray16": 0.030787
+      },
+      {
+        "left": "comet_seal",
+        "right": "comet_seal",
+        "iou": 0.910859,
+        "rgb": 0.078993,
+        "gray16": 0.033244
+      },
+      {
+        "left": "guardian_lion_pup",
+        "right": "guardian_lion_pup",
+        "iou": 0.931877,
+        "rgb": 0.0839,
+        "gray16": 0.033719
+      },
+      {
+        "left": "ironclad_golem",
+        "right": "ironclad_golem",
+        "iou": 0.872727,
+        "rgb": 0.084696,
+        "gray16": 0.049045
+      },
+      {
+        "left": "walrus_pup",
+        "right": "walrus_pup",
+        "iou": 0.934028,
+        "rgb": 0.085177,
+        "gray16": 0.045525
+      },
+      {
+        "left": "spark_gecko",
+        "right": "spark_gecko",
+        "iou": 0.891386,
+        "rgb": 0.087883,
+        "gray16": 0.037575
+      },
+      {
+        "left": "shieldhorn",
+        "right": "shieldhorn",
+        "iou": 0.959239,
+        "rgb": 0.088187,
+        "gray16": 0.051455
+      }
+    ],
+    "coarseGray": [
+      {
+        "left": "grotto_hydra",
+        "right": "grotto_hydra",
+        "iou": 0.941892,
+        "rgb": 0.047569,
+        "gray16": 0.013667
+      },
+      {
+        "left": "quarry_shrew",
+        "right": "quarry_shrew",
+        "iou": 0.920139,
+        "rgb": 0.072856,
+        "gray16": 0.020355
+      },
+      {
+        "left": "snapbloom",
+        "right": "snapbloom",
+        "iou": 0.844253,
+        "rgb": 0.09312,
+        "gray16": 0.020509
+      },
+      {
+        "left": "lanternwhale",
+        "right": "lanternwhale",
+        "iou": 0.906207,
+        "rgb": 0.064736,
+        "gray16": 0.023305
+      },
+      {
+        "left": "olm_drifter",
+        "right": "olm_drifter",
+        "iou": 0.920879,
+        "rgb": 0.053787,
+        "gray16": 0.023367
+      },
+      {
+        "left": "fernfox",
+        "right": "fernfox",
+        "iou": 0.884615,
+        "rgb": 0.11046,
+        "gray16": 0.02457
+      },
+      {
+        "left": "dawnmane_qilin",
+        "right": "dawnmane_qilin",
+        "iou": 0.912711,
+        "rgb": 0.099277,
+        "gray16": 0.027327
+      },
+      {
+        "left": "shell_hermit",
+        "right": "shell_hermit",
+        "iou": 0.872706,
+        "rgb": 0.113555,
+        "gray16": 0.027611
+      },
+      {
+        "left": "fungus_tortoise",
+        "right": "fungus_tortoise",
+        "iou": 0.86114,
+        "rgb": 0.114302,
+        "gray16": 0.028392
+      },
+      {
+        "left": "scaleroll",
+        "right": "scaleroll",
+        "iou": 0.921986,
+        "rgb": 0.065902,
+        "gray16": 0.029578
+      },
+      {
+        "left": "bellows_beetle",
+        "right": "bellows_beetle",
+        "iou": 0.835443,
+        "rgb": 0.077132,
+        "gray16": 0.030787
+      },
+      {
+        "left": "pine_marten",
+        "right": "pine_marten",
+        "iou": 0.891117,
+        "rgb": 0.104729,
+        "gray16": 0.031698
+      }
+    ]
+  }
+}

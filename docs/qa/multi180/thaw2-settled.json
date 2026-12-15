@@ -1,0 +1,4 @@
+{
+  "events": "[[\"achievement\",{\"items\":[{\"name\":\"Pet Rescuer\",\"tier\":1,\"id\":\"gen.freed\",\"scope\":\"general\",\"reward\":{\"id\":\"firstThaw\",\"kind\":\"title\",\"name\":\"First Thaw\"}}]}]]",
+  "txt": "[[\"Text\",\"Pet Rescuer: title First Thaw\",\"Players.Player2.PlayerGui.Hud.Root.Toasts.Toast.Text\"]]"
+}

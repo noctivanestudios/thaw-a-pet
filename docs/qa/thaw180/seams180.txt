@@ -1,0 +1,108 @@
+rev 161f circle: 1500 outlines, 0.0 % redrawn at the floor (0 of them kept with no room), redraws out of the box 0, fast check agreed on 3000 (6 broken)
+  rev 161f oval: 1500 outlines, 1.5 % redrawn at the floor (1 of them kept with no room), redraws out of the box 1411, fast check agreed on 3000 (1383 broken)
+  rev 161f square: 1500 outlines, 0.0 % redrawn at the floor (0 of them kept with no room), redraws out of the box 0, fast check agreed on 3000 (0 broken)
+  rev 161f star: 1500 outlines, 0.0 % redrawn at the floor (0 of them kept with no room), redraws out of the box 1500, fast check agreed on 3000 (1500 broken)
+  rev 161f small star: 1500 outlines, 0.0 % redrawn at the floor (0 of them kept with no room), redraws out of the box 1500, fast check agreed on 3000 (0 broken)
+  rev 161d: 469 small stars in forced clusters, 400 still beams, 400 melted one spot
+[Seams] rev 115 sample: 10 of 1152 layouts grew a short seam
+  ZON-02 rings: 0 of 8887 seams
+  rev 161e: open lines 368 left, 344 right, 19 in a third-in-a-row; shapes (not stars) 71 of 459 cracks inside
+  rev 161h: 313776 crack looks compared with the cleared seam
+  rev 161h: 625 cracks on instant layers, 625 on dwell layers, each shown on its melt's paint
+  rev 161h: 87 of 226 seams cleared by a flick (86 on one paint), 580 cracks, the last at full length 0.083 s after its seam cleared
+  rev 161h: rollback hid 159 cracks, kept 235, 159 shown again on their new melt
+[rev 121 hit test] 1788 aims on Small blocks, 0 missed
+ok  Overheat.spec > OVH-01-AC1: EconomyData.overheat holds R42's numbers
+ok  Overheat.spec > OVH-01-AC1: single misses of 0.10 / 0.25 / 0.5 / 0.75 / 1 s cost 0 / 0.3 / 1 / 2 / 3 (+/- 0.02)
+ok  Overheat.spec > OVH-01-AC1: a still or slow miss costs like a sweep; a pause goes on with the same excursion
+ok  Overheat.spec > OVH-01-AC1: the corridor of an open, dim or another player's line costs nothing
+ok  Overheat.spec > OVH-01-AC1: rev 105's slip grace counts as on the line; the excursion's own 0.10 s follows it
+ok  Overheat.spec > OVH-01-AC1: tracing lowers the meter 0.35 a unit, never below 0; still on a line, lift and release change nothing
+ok  Overheat.spec > rev 149: holding still on a cleared line costs exactly what a still miss off every line costs
+ok  Overheat.spec > rev 149: a closed stretch of an open line is cleared ice; its open part and a still-melting spot are not
+ok  Overheat.spec > rev 149: a spot held until it closes, then held on: the slip grace first, then the miss curve
+ok  Overheat.spec > rev 149: cleared ice gives no progress: no melt, no Twin Beam spill onto the next line
+ok  Overheat.spec > rev 149: the server replay gives the client's meter on cleared ice and overheats on the same report
+ok  Overheat.spec > rev 149: zone 1 and Core Ice still cannot fail on cleared ice (no meter)
+ok  Overheat.spec > OVH-01-AC1: the cost is x the mode's factor x (1 - Cooling)
+ok  Overheat.spec > OVH-01-AC1: no meter in zone 1 or on Core Ice; capacity x (1 + Overheat Limit)
+ok  Overheat.spec > OVH-01-AC1: the §3 worked example (Polar, Normal) overheats 0.925 s into its 1 s miss
+ok  Overheat.spec > OVH-01-AC1: Emergency Cooling vents once per attempt to 100 % less its share
+ok  Overheat.spec > OVH-01-AC1: at capacity the attempt ends: nothing more melts or costs
+ok  Overheat.spec > OVH-01-AC2: the server replay gives the client's meter and overheats on the same report
+ok  Overheat.spec > OVH-01-AC2: samples beyond the bank add no heat
+ok  Overheat.spec > OVH-01-AC5: the client's heat on the wire: a number 0..1.5 or nothing; drift is 2 % of capacity
+ok  Overheat.spec > rev 124: an overheat the client's bar did not show holds the meter at 95 % once
+ok  Overheat.spec > rev 124: the hold's numbers (shown 75 %, held at 95 %, 0.75 s)
+ok  Overheat.spec > OVH-02-AC1: the mode's seconds per spot; Overdrive bursts a pure layer at 75 % closed
+ok  Overheat.spec > OVH-02-AC1: a mixed or shared layer needs every line; Low and Normal never burst
+ok  Overheat.spec > rev 157: no-fail ice melts in Normal whatever mode is chosen; ice with a meter in the chosen
+ok  Overheat.spec > OVH-02-AC7 (TraceLogic part): a last layer burst in Overdrive marks the crack
+ok  Overheat.spec > OVH-04-AC1: the R45 bands from the fixture heaters and blocks
+ok  Overheat.spec > R45 rev 136: instant layers only on weak ice (P >= instantFrom); Magma in Pine never
+ok  Overheat.spec > OVH-04-AC1: brittle lines close whole after 0.1 s of contact; one stroke closes every line it touches
+ok  Overheat.spec > OVH-04-AC1: a shatter tool cracks the block on the first face sample
+ok  Overheat.spec > OVH-01: a re-sync carries the tool, mode and meter (client takes the server's)
+ok  SeamLayout.spec > TRC-04-AC2 layouts: no line crosses or runs onto another or itself, clean bends, every zone
+ok  SeamLayout.spec > TRC-04-AC2 straightened layouts keep the rules (PathComplexity floor and half, the power ease)
+ok  SeamLayout.spec > TRC-04-AC3 fewer, longer lines: the rev 69 count undoubled, the same total line
+ok  SeamLayout.spec > TRC-04-AC4 drawn line: pieces end to end in their samples, round joints at ends and bends
+ok  SeamLayout.spec > TRC-04-AC2 the gap reads at the drawn width: two lines' clear space is at least a line
+ok  SeamShapes.spec > TRC-05 shape outlines: closed, clean corners, the self gap from each kind's floor
+ok  SeamShapes.spec > TRC-05 rev 161f irregular outlines: seeded, never two alike, the rules over many draws
+ok  SeamShapes.spec > TRC-05 a shape drawn for a face: round on screen, never smaller, inside its reserved box
+ok  SeamShapes.spec > TRC-05 the crack-set roll: one draw, the zone's weights, rarer prizes more shapes
+ok  SeamShapes.spec > clusters draw independent shapes in a single layer
+ok  SeamShapes.spec > TRC-05 count override layouts keep their line count with shapes; all-line layouts as rev 115
+ok  SeamShapes.spec > TRC-05 rev 161d star clusters: small stars fit every zone, keep the gaps, melt one spot at a time
+ok  Seams.spec > THAW rev 115 layout: seeded layers inside the face, twice the line in fewer, longer seams
+ok  Seams.spec > TRC-05 rev 161 crack shapes: seeded per layer, lines stay the most common, shapes closed
+ok  Seams.spec > THAW rev 69 rarer ice has more lines and layers; later zones more and bendier seams
+ok  Seams.spec > ZON-02-AC1 seam styles: only the zone's; a ring is an open loop of 240-300 degrees, else an arc
+ok  Seams.spec > THAW rev 19 layout: different blocks get different cracks (not one zigzag)
+ok  Seams.spec > THAW rev 69 an honest hand melts out every class and rarity; the server's replay agrees
+SKIP  Seams.spec > THAW rev 69 engine: the client builds the server's layout; two lines at once melt no faster  -- needs Play with a player
+ok  SideCracks.spec > TRC-05 side cracks: seeded, off the line with a kink, clear of every line, both sides
+ok  SideCracks.spec > TRC-05 rev 161h side crack look: hidden until SHOW, START at once, full within GROW
+ok  SideCracks.spec > TRC-05 rev 161h side crack colour: the cleared seam's at every stage, every zone
+ok  SideCracks.spec > TRC-05 rev 161h side crack timing: shown on the paint its sample melts (instant and dwell, every zone)
+ok  SideCracks.spec > TRC-05 rev 161h side crack timing: a seam cleared at once shows every crack at once
+ok  SideCracks.spec > TRC-05 rev 161h side cracks: a traceSync that rolls the melt back hides them; a new melt shows them
+ok  SideCracks.spec > TRC-05 rev 161e side crack width: the cleared seam's, always thinner and shorter than a line
+ok  TracePath.spec > TRACE-69 a still beam on the line closes only its own spot, after max(WARMUP, need)
+ok  TracePath.spec > TRACE-69 owner 2026-12-04: a stroke melts from where it started, every sample it held
+ok  TracePath.spec > TRACE-69 a beam held beside the line (outside the contact) melts nothing
+ok  TracePath.spec > TRACE-69 an honest trace completes at 60 and 12 fps; the time follows the width
+ok  TracePath.spec > TRACE-69 a fast single pass leaves the line open; the gaps stay open off the line
+ok  TracePath.spec > QA 2026-12-05 P1 one steady pass on slow-dwell ice opens the whole line, both ends, either way
+ok  TracePath.spec > QA 2026-12-05 P1 a steady pass gives the end samples the middle's contact; the middle is not faster
+ok  TracePath.spec > QA 2026-12-05 round 2: a pass at the closing pace itself finishes the line (SNAP)
+ok  TracePath.spec > TRC-02 gate 2026-12-05: a real pass at the closing pace finishes its line; 1.35 x keeps its gaps
+ok  TracePath.spec > TRC-02 AC8 gate D7: the hit glow shows on open lines only (onClosed)
+ok  TracePath.spec > TRC-02 finish: a line of slivers closes under the warm beam; gaps, beside and warm-up do not
+ok  TracePath.spec > round 4 HIGH: a drag carried across a layer burst melts nothing on the next layer; a lift starts it
+ok  TracePath.spec > round 4 HIGH D6: a pass that ends at the line's end and lets go finishes; tips count in the share only
+ok  TracePath.spec > round 4: lifts are reported (Trace.LIFT): checked, replayed unscaled, carried by a re-sync
+ok  TracePath.spec > TRACE-69 strokes that only cross a line melt nothing (WARMUP)
+ok  TracePath.spec > rev 105 a slip off the line keeps the warm-up; the grace is the warm-up gathered
+ok  TracePath.spec > rev 105 an instant layer: no warm-up, no dwell bar, opens only under the beam
+ok  TracePath.spec > rev 121 instant ice: a click, crossings and a carried drag open nothing; a trace still opens
+ok  TracePath.spec > rev 121 hit test: on every zone's Small blocks a beam held on a drawn line registers
+ok  TracePath.spec > TRACE-69 a lift breaks the stroke: a jump along the line melts nothing between
+ok  TracePath.spec > TRACE-69 where lines meet, the beam melts the one still open; layers wait their turn
+ok  TracePath.spec > TRC-05 rev 161 a closed shape melts like a line, round its join: spot, finish, replay, twin, overheat
+ok  TracePath.spec > TRACE-69 Twin Beam melts the same share of the next open line too
+ok  TracePath.spec > TRACE-69 server replay of the client's samples gives the same melt; the bank caps time
+ok  TracePath.spec > TRACE-69 the server's sample check refuses forged and malformed reports
+ok  TracePath.spec > TRACE-69 a re-sync restores the server's melt; later samples melt the same
+ok  TracePath.spec > TRACE-69 contact: the drawn half-width plus TOL_PX, at least HIT_PX; the server bound covers every view
+ok  TracePath.spec > audit #1 fast honest passes over the shortest seam melt it; lifts and slips keep the warm-up
+ok  TracePath.spec > audit #1 a swipe over an open branch's root keeps its own line's warm-up
+ok  TracePath.spec > audit #2 the client sends only points on the face: off it the beam lifts
+ok  TracePath.spec > audit #3 the melted share is exactly 1 once every line is closed, below 1 before
+ok  TracePath.spec > owner P0 2026-12-04: every line of every layer traced, the report passes and the block is done
+ok  TracePath.spec > owner 2026-12-04: lines start whole on every layer, at every heater; the dwell cue fills
+ok  TracePath.spec > audit #4 a re-sync during the warm-up keeps the warm-up contact on both sides
+ok  TracePath.spec > audit N5 a warm-up break clears only the active layer's held contact; the melt is unchanged
+ok  TracePath.spec > TRACE-69 ThawAssist: identity by default; stats act through Modifiers; P ease; no line removed
+passed 92, failed 0, skipped 1

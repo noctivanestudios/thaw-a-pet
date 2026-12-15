@@ -1,0 +1,423 @@
+{
+  "base": "6cfa4a47",
+  "worktree": "e3e47b6e1bd0477ddc46ba763bd905658d6a921d",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "eclipse_owlbear"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "forge_golem_pup",
+      "eclipse_owlbear",
+      0.7704,
+      0.752
+    ],
+    [
+      "eclipse_owlbear",
+      "puffcap_frog",
+      0.782,
+      0.7616
+    ],
+    [
+      "eclipse_owlbear",
+      "polar_cub",
+      0.7661,
+      0.7575
+    ],
+    [
+      "eclipse_owlbear",
+      "elderbark_bear",
+      0.6056,
+      0.6019
+    ],
+    [
+      "eclipse_owlbear",
+      "moon_owl",
+      0.5867,
+      0.5907
+    ],
+    [
+      "eclipse_owlbear",
+      "midnight_puma",
+      0.5211,
+      0.5245
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "eclipse_owlbear": {
+      "Height": 5.4005,
+      "Length": 6.0645,
+      "PartCount": 27,
+      "Width": 4.017
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.016,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.013,
+          "sink": 0.003
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.016,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.013,
+          "sink": 0.003
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "aftereclipse_owlbear": 3.5762786865234375e-07,
+    "fiveeclipse_owlbear": 1.0728836059570312e-06
+  },
+  "panel": [
+    [
+      "forge_golem_pup",
+      "eclipse_owlbear",
+      0.79178,
+      0.77632,
+      0.1937,
+      0.19462
+    ],
+    [
+      "eclipse_owlbear",
+      "puffcap_frog",
+      0.77026,
+      0.75216,
+      0.27302,
+      0.2706
+    ],
+    [
+      "eclipse_owlbear",
+      "polar_cub",
+      0.76212,
+      0.7509,
+      0.44328,
+      0.43251
+    ],
+    [
+      "eclipse_owlbear",
+      "elderbark_bear",
+      0.63388,
+      0.62649,
+      0.21025,
+      0.21263
+    ],
+    [
+      "eclipse_owlbear",
+      "moon_owl",
+      0.63274,
+      0.6201,
+      0.27405,
+      0.26931
+    ],
+    [
+      "eclipse_owlbear",
+      "midnight_puma",
+      0.48999,
+      0.49796,
+      0.22008,
+      0.2236
+    ]
+  ],
+  "panelSheet": "panel.png and panel5.png: panelLight #4A7FA8. Before left and after right, no effects.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.782,
+      "puffcap_frog",
+      "eclipse_owlbear"
+    ],
+    [
+      0.7616,
+      "puffcap_frog",
+      "eclipse_owlbear"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "eclipse_owlbear",
+      "puffcap_frog",
+      0.78268,
+      0.74978,
+      0.27382,
+      0.26581
+    ],
+    [
+      "eclipse_owlbear",
+      "polar_cub",
+      0.77904,
+      0.74976,
+      0.45825,
+      0.44541
+    ],
+    [
+      "forge_golem_pup",
+      "eclipse_owlbear",
+      0.77243,
+      0.74535,
+      0.19219,
+      0.1952
+    ],
+    [
+      "eclipse_owlbear",
+      "moon_owl",
+      0.59757,
+      0.59646,
+      0.28038,
+      0.27746
+    ],
+    [
+      "eclipse_owlbear",
+      "elderbark_bear",
+      0.57754,
+      0.56404,
+      0.2047,
+      0.20856
+    ],
+    [
+      "eclipse_owlbear",
+      "midnight_puma",
+      0.43888,
+      0.44444,
+      0.22974,
+      0.23414
+    ]
+  ],
+  "fivePairs": [
+    2,
+    2
+  ],
+  "newPairsFive": [],
+  "reusedCards": "155 unchanged models, qa225, geometry verified at both star tiers. 12090 pairs per tier. No Studio.",
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "polar": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1193.3999999999999
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "intersectionAudit": "Static separating-axis test for all pairs involving Ear, EarInner, FaceDisc or Beak at rest for 12 builds. No new intersections. Removed pairs by tier in sat.json.",
+  "pairSheet": "pair.png. Left before, right after. First row base, third row five stars. Opaque masks below the color views.",
+  "selectedPass": 3,
+  "overlap": {
+    "scores": [
+      {
+        "average": 0.5398329032258065,
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "eclipse_owlbear",
+          "iou": 0.79178,
+          "bright": 0.25331,
+          "dark": 0.18683,
+          "rms": 0.22007,
+          "panel": 0.1937
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      },
+      {
+        "average": 0.5414278064516129,
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "eclipse_owlbear",
+          "iou": 0.77632,
+          "bright": 0.25472,
+          "dark": 0.19122,
+          "rms": 0.22297,
+          "panel": 0.19462
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      }
+    ],
+    "scores5": [
+      {
+        "average": 0.5372049032258065,
+        "highest": {
+          "left": "puffcap_frog",
+          "right": "eclipse_owlbear",
+          "iou": 0.78268,
+          "bright": 0.31742,
+          "dark": 0.27471,
+          "rms": 0.29607,
+          "panel": 0.27382
+        },
+        "highPairs": [
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.825,
+            "bright": 0.44707,
+            "dark": 0.4319,
+            "rms": 0.43948,
+            "panel": 0.42899
+          },
+          {
+            "left": "polar_cub",
+            "right": "shardling",
+            "iou": 0.82117,
+            "bright": 0.21062,
+            "dark": 0.26634,
+            "rms": 0.23848,
+            "panel": 0.22929
+          }
+        ]
+      },
+      {
+        "average": 0.5357976774193549,
+        "highest": {
+          "left": "eclipse_owlbear",
+          "right": "shardling",
+          "iou": 0.76558,
+          "bright": 0.47009,
+          "dark": 0.42803,
+          "rms": 0.44906,
+          "panel": 0.43366
+        },
+        "highPairs": [
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.825,
+            "bright": 0.44707,
+            "dark": 0.4319,
+            "rms": 0.43948,
+            "panel": 0.42899
+          },
+          {
+            "left": "polar_cub",
+            "right": "shardling",
+            "iou": 0.82117,
+            "bright": 0.21062,
+            "dark": 0.26634,
+            "rms": 0.23848,
+            "panel": 0.22929
+          }
+        ]
+      }
+    ]
+  },
+  "specs": "31 passed, 0 failed, 1 trade preview skipped (Model:GetBoundingBox unavailable in Lune). See finalcheck.log."
+}

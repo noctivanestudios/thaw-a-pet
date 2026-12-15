@@ -1,0 +1,542 @@
+{
+  "Thaw": {
+    "skipped": 0,
+    "passed": 18,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC2 only Titan and Core zone blocks in Grotto, Polar and the Sanctuary take helpers",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC2 Helpers off or two helpers refuse with `helpers`; other blocks stay `reserved`",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC2 the Helpers setting defaults on; Warm Hands at 25 helped, Helping Hand at 1",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC1 offline: a line another player advanced in the last 2 s melts nothing for a helper",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC1 offline: each participant melts at its own seconds per spot",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC1 offline: helpers close their own lines; a closed layer moves everyone on",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > F-g offline: in lockstep the holder's line always advances; the second beam melts nothing on it",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > F-g offline (rev 161b): told the holds, the second tracer takes a free line and both progress",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > F-g offline (rev 161b): the holds a traceSync carries, read and applied on the client",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > F-g offline (rev 161b): a report that only warmed a line never pulls the shared melt back",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > COR-01-AC1 offline: two players on different lines are contributors; a watcher is not",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > COR-01-AC2 offline: a solo player traces every line and completes the Core Ice",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > COR-01 clock, fade, Coins floor, one rare reward per event, random order",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CoThaw.spec > ZON-07-AC3 logic: the Grotto glow by rarity; Low effects only Epic+ and at most 12",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Thaw.spec > R14 thaw: the client thaw from attributes equals the server thaw for every block",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Thaw.spec > R14 melt per heater tier (rev 124: no faster above the full-speed heat); width narrows, speed only melts faster",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Thaw.spec > ICE-03-AC1 budget: a Birch Small Common block at the Pocket Heater traces in 4-8 s (rev 136)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Thaw.spec > R14 thaw engine: snapshot and server agree; honest samples melt, samples beside do not",
+        "ok": true
+      }
+    ]
+  },
+  "ThawRegions": {
+    "skipped": 0,
+    "passed": 4,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "ThawRegions.spec > THAW | each strip covers the face once and stays connected to a permanent pet core",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawRegions.spec > THAW | an entire crossing and a grazing rim both hold their backing",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawRegions.spec > THAW | the Dambuilder star never cuts out the pet or the next layer in either order",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawRegions.spec > THAW | three dense layers keep every open path on ice through the last sample",
+        "ok": true
+      }
+    ]
+  },
+  "ThawFeel": {
+    "skipped": 0,
+    "passed": 10,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 within reach: the player already stands in front of the face (rev 161g: stays if clear)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 out of reach: behind the block, too far, far beside it or pressed to the face",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 walk legs: arrival ends a leg at once; a stall ends it after STALL_TIME, not LEG_MAX",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 a blocked walk holds the beam back for a moment, then one framing at most",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 miss glow: visible at once on a miss, no flicker, grows with the meter",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 hiss: follows the melt rate, eased, never switched per frame",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 strain: louder with the meter, one warning per crossing, re-armed below",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 125 corrections ease when small and snap when large; layers fade out",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 161g the character steps aside out of the focus view; the stance stays in reach",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawFeel.spec > rev 161g while tracing: a drift over the face steps aside again; the thaw spot never does",
+        "ok": true
+      }
+    ]
+  },
+  "ThawStroke": {
+    "skipped": 0,
+    "passed": 5,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "ThawStroke.spec > the shard starts on the closest cut and follows either drag direction",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawStroke.spec > a line completing on lift remembers its last drag through a pause",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawStroke.spec > idle, re-entry and retracing a closed seam produce no contact",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawStroke.spec > restored cuts stay quiet, a local cut survives reveal and resize until rollback",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawStroke.spec > the raised lip stays inside the groove, settles once and never flashes back",
+        "ok": true
+      }
+    ]
+  },
+  "ThawRejects": {
+    "skipped": 0,
+    "passed": 2,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "ThawRejects.spec > ANA-01 RejectTally: per remote and reason, once per flush, bounded",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ThawRejects.spec > ANA-01 engine: refused thaw reports reach ThawRejected through Guard, once per pair",
+        "ok": true
+      }
+    ]
+  },
+  "Breakout": {
+    "skipped": 1,
+    "passed": 4,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Breakout.spec > rev 162b every ice class has a shard flight; an unknown class gets the longest",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Breakout.spec > rev 162b the runner starts at or after the break's end + the beat, for every class",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Breakout.spec > a delayed tick credits only the glance to the ring and only the tail to movement",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Breakout.spec > rev 162b the beat's glance turns the drawn pet towards its owner's side, not round",
+        "ok": true
+      },
+      {
+        "skipped": true,
+        "err": "needs the source (offline runner or Studio command bar)",
+        "name": "Breakout.spec > rev 162b the client animation and the server hold read the same Config/Breakout",
+        "ok": true
+      }
+    ]
+  },
+  "SideCracks": {
+    "skipped": 0,
+    "passed": 8,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 side cracks: seeded, off the line with a kink, clear of every line, both sides",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 rev 161h side crack look: hidden until SHOW, START at once, full within GROW",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > Open tips stay legible up to the final cut without widening the target",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 rev 161h side crack colour: the cleared seam's at every stage, every zone",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 rev 161h side crack timing: shown on the paint its sample melts (instant and dwell, every zone)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 rev 161h side crack timing: a seam cleared at once shows every crack at once",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 rev 161h side cracks: a traceSync that rolls the melt back hides them; a new melt shows them",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "SideCracks.spec > TRC-05 rev 161e side crack width: the cleared seam's, always thinner and shorter than a line",
+        "ok": true
+      }
+    ]
+  },
+  "Shake": {
+    "skipped": 0,
+    "passed": 4,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Shake.spec > THAW | seam kick settles and release eases out within the breakout hold",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Shake.spec > THAW shake: ramps in ~0.15 s, eases out with inertia over ~0.5 s, never leaves 0..1",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Shake.spec > THAW shake: zero at rest, small, smooth, centred, a little stronger per heater tier",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Shake.spec > THAW rev 161e shake: only while the beam heats, off by the setting or Reduced Motion, eases out",
+        "ok": true
+      }
+    ]
+  },
+  "support-start": {
+    "core": 20,
+    "connected": 100,
+    "center": true,
+    "lines": [
+      {
+        "missed": 0,
+        "covered": 1010,
+        "n": 1010,
+        "closed": false
+      }
+    ],
+    "underFeet": true,
+    "layer": 1,
+    "total": 100,
+    "visible": 100
+  },
+  "support-star-stop": {
+    "core": 20,
+    "connected": 100,
+    "center": true,
+    "lines": [
+      {
+        "missed": 0,
+        "covered": 1010,
+        "n": 1010,
+        "closed": false
+      }
+    ],
+    "underFeet": true,
+    "layer": 1,
+    "total": 100,
+    "visible": 100
+  },
+  "support-star-closed": {
+    "core": 20,
+    "connected": 70,
+    "center": true,
+    "lines": [
+      {
+        "missed": 0,
+        "covered": 808,
+        "n": 808,
+        "closed": false
+      },
+      {
+        "missed": 0,
+        "covered": 505,
+        "n": 505,
+        "closed": false
+      }
+    ],
+    "underFeet": true,
+    "layer": 2,
+    "total": 100,
+    "visible": 70
+  },
+  "support-arc-done": {
+    "core": 20,
+    "connected": 48,
+    "center": true,
+    "lines": [
+      {
+        "missed": 287,
+        "covered": 521,
+        "n": 808,
+        "closed": true
+      },
+      {
+        "missed": 0,
+        "covered": 505,
+        "n": 505,
+        "closed": false
+      }
+    ],
+    "underFeet": true,
+    "layer": 2,
+    "total": 100,
+    "visible": 48
+  },
+  "support-arc-low": {
+    "core": 20,
+    "connected": 40,
+    "center": true,
+    "lines": [
+      {
+        "missed": 251,
+        "covered": 557,
+        "n": 808,
+        "closed": true
+      },
+      {
+        "missed": 0,
+        "covered": 505,
+        "n": 505,
+        "closed": false
+      }
+    ],
+    "underFeet": true,
+    "layer": 2,
+    "total": 60,
+    "visible": 40
+  },
+  "support-arc-restored": {
+    "core": 20,
+    "connected": 48,
+    "center": true,
+    "lines": [
+      {
+        "missed": 287,
+        "covered": 521,
+        "n": 808,
+        "closed": true
+      },
+      {
+        "missed": 0,
+        "covered": 505,
+        "n": 505,
+        "closed": false
+      }
+    ],
+    "underFeet": true,
+    "layer": 2,
+    "total": 100,
+    "visible": 48
+  },
+  "star-part-frames": {
+    "shakeFrames": 57,
+    "peakDist": 0.03955951705574989,
+    "frames": 73,
+    "span": 4.81738179999229,
+    "peakTurn": 0.30001439728971957,
+    "count": 36,
+    "coreMin": 20,
+    "peakApplied": 1,
+    "coreFrames": 73
+  },
+  "star-resume-frames": {
+    "shakeFrames": 127,
+    "peakDist": 0.059993769973516464,
+    "frames": 141,
+    "span": 9.365992499995627,
+    "peakTurn": 0.423823481996739,
+    "count": 80,
+    "coreMin": 20,
+    "ending": 8.034162899988587,
+    "peakApplied": 1,
+    "coreFrames": 141
+  },
+  "arc-frames": {
+    "shakeFrames": 71,
+    "peakDist": 0.05849217623472214,
+    "frames": 88,
+    "span": 5.832319199995254,
+    "peakTurn": 0.42243616107294096,
+    "count": 43,
+    "coreMin": 20,
+    "peakApplied": 1,
+    "coreFrames": 88
+  },
+  "final-frames": {
+    "shakeFrames": 59,
+    "peakDist": 0.03505541384220123,
+    "frames": 82,
+    "span": 5.401330799999414,
+    "peakTurn": 0.4102162287076641,
+    "count": 51,
+    "coreMin": 20,
+    "ending": 4.070480499998666,
+    "peakApplied": 1,
+    "coreFrames": 61
+  },
+  "final-cleanup": {
+    "lines": [],
+    "synced": false,
+    "cf": [
+      -11.25259780883789,
+      10,
+      -232.49026489257812,
+      0.9799015522003174,
+      0.05075228586792946,
+      -0.19291730225086212,
+      0,
+      0.9670935869216919,
+      0.2544209957122803,
+      0.1994815170764923,
+      -0.2493075281381607,
+      0.9476565718650818
+    ],
+    "focus": false,
+    "confirmed": false,
+    "visual": false,
+    "names": [],
+    "id": "43968625-0096",
+    "shell": false,
+    "ice": [],
+    "colors": [],
+    "fov": 70,
+    "hidden": 0,
+    "live": 0,
+    "heating": false,
+    "settled": false
+  }
+}

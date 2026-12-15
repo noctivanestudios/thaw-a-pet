@@ -1,0 +1,154 @@
+[
+  {
+    "view": "1a",
+    "p6": {
+      "medianRGB": [
+        156.0,
+        130.0,
+        48.0
+      ],
+      "warmPercent": 0.34
+    },
+    "p7steady": {
+      "medianRGB": [
+        82.0,
+        67.0,
+        25.0
+      ],
+      "warmPercent": 2.52
+    }
+  },
+  {
+    "view": "2a",
+    "p6": {
+      "medianRGB": [
+        76.0,
+        47.0,
+        14.0
+      ],
+      "warmPercent": 0.38
+    },
+    "p7steady": {
+      "medianRGB": [
+        253.0,
+        200.0,
+        33.0
+      ],
+      "warmPercent": 94.71
+    }
+  },
+  {
+    "view": "3a",
+    "p6": {
+      "medianRGB": [
+        244.0,
+        186.0,
+        33.0
+      ],
+      "warmPercent": 60.93
+    },
+    "p7steady": {
+      "medianRGB": [
+        92.0,
+        74.0,
+        24.0
+      ],
+      "warmPercent": 28.25
+    }
+  },
+  {
+    "view": "4a",
+    "p6": {
+      "medianRGB": [
+        81.0,
+        70.0,
+        44.0
+      ],
+      "warmPercent": 0.59
+    },
+    "p7steady": {
+      "medianRGB": [
+        159.0,
+        114.0,
+        59.0
+      ],
+      "warmPercent": 23.64
+    }
+  },
+  {
+    "view": "1b",
+    "p6": {
+      "medianRGB": [
+        79.0,
+        56.0,
+        12.0
+      ],
+      "warmPercent": 2.02
+    },
+    "p7steady": {
+      "medianRGB": [
+        255.0,
+        217.0,
+        36.0
+      ],
+      "warmPercent": 69.64
+    }
+  },
+  {
+    "view": "2b",
+    "p6": {
+      "medianRGB": [
+        76.0,
+        47.0,
+        13.0
+      ],
+      "warmPercent": 0.0
+    },
+    "p7steady": {
+      "medianRGB": [
+        254.0,
+        200.0,
+        32.0
+      ],
+      "warmPercent": 83.31
+    }
+  },
+  {
+    "view": "3b",
+    "p6": {
+      "medianRGB": [
+        76.0,
+        47.0,
+        14.0
+      ],
+      "warmPercent": 1.28
+    },
+    "p7steady": {
+      "medianRGB": [
+        91.0,
+        61.0,
+        16.0
+      ],
+      "warmPercent": 28.75
+    }
+  },
+  {
+    "view": "4b",
+    "p6": {
+      "medianRGB": [
+        81.0,
+        66.0,
+        35.0
+      ],
+      "warmPercent": 0.95
+    },
+    "p7steady": {
+      "medianRGB": [
+        252.0,
+        200.0,
+        59.0
+      ],
+      "warmPercent": 54.51
+    }
+  }
+]

@@ -1,0 +1,454 @@
+{
+  "base": "bc72b749",
+  "worktree": "0b27c7845ddc8f8e69803156a709665a2795d700",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "quarry_shrew",
+    "longsnout"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "longsnout",
+      "rollshell",
+      0.5817,
+      0.5785
+    ],
+    [
+      "quarry_shrew",
+      "rollshell",
+      0.6668,
+      0.614
+    ],
+    [
+      "quarry_shrew",
+      "longsnout",
+      0.6795,
+      0.6296
+    ],
+    [
+      "quarry_shrew",
+      "scaleroll",
+      0.6086,
+      0.6006
+    ],
+    [
+      "quarry_shrew",
+      "ripple_otter",
+      0.6961,
+      0.6641
+    ],
+    [
+      "longsnout",
+      "drillhorn",
+      0.5676,
+      0.5407
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "quarry_shrew": {
+      "Height": 1.6561,
+      "Length": 4.2323,
+      "PartCount": 27,
+      "Width": 1.3002
+    },
+    "longsnout": {
+      "Height": 3.5317,
+      "Length": 6.837,
+      "PartCount": 24,
+      "Width": 2.0855
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.034,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.002
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.035,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.002
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterquarry_shrew": 0.21140184402465834,
+    "afterlongsnout": 0.16762256622314453,
+    "fivequarry_shrew": 0.05169677734375,
+    "fivelongsnout": 0.21843218803405762
+  },
+  "panel": [
+    [
+      "longsnout",
+      "rollshell",
+      0.79456,
+      0.77025,
+      0.13615,
+      0.14831
+    ],
+    [
+      "quarry_shrew",
+      "rollshell",
+      0.73919,
+      0.72,
+      0.18656,
+      0.19428
+    ],
+    [
+      "quarry_shrew",
+      "longsnout",
+      0.7254,
+      0.66134,
+      0.20345,
+      0.20699
+    ],
+    [
+      "quarry_shrew",
+      "scaleroll",
+      0.66079,
+      0.70597,
+      0.1702,
+      0.1722
+    ],
+    [
+      "quarry_shrew",
+      "ripple_otter",
+      0.65845,
+      0.61166,
+      0.17376,
+      0.19241
+    ],
+    [
+      "longsnout",
+      "drillhorn",
+      0.64631,
+      0.6557,
+      0.16965,
+      0.1693
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.6961,
+      "ripple_otter",
+      "quarry_shrew"
+    ],
+    [
+      0.687,
+      "quarry_shrew",
+      "gorge_possum"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "quarry_shrew",
+      "rollshell",
+      0.73231,
+      0.73095,
+      0.183,
+      0.18508
+    ],
+    [
+      "longsnout",
+      "rollshell",
+      0.72419,
+      0.6982,
+      0.15267,
+      0.16908
+    ],
+    [
+      "quarry_shrew",
+      "longsnout",
+      0.68507,
+      0.62069,
+      0.21134,
+      0.21473
+    ],
+    [
+      "quarry_shrew",
+      "scaleroll",
+      0.6812,
+      0.71053,
+      0.17181,
+      0.17436
+    ],
+    [
+      "quarry_shrew",
+      "ripple_otter",
+      0.65176,
+      0.64082,
+      0.18149,
+      0.19646
+    ],
+    [
+      "longsnout",
+      "drillhorn",
+      0.62619,
+      0.64033,
+      0.18345,
+      0.18444
+    ]
+  ],
+  "fivePairs": [
+    3,
+    3
+  ],
+  "newPairsFive": [],
+  "reusedCards": "154 unchanged models, qa223, geometry verified at both star tiers. 12090 pairs per tier. No Studio.",
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "amber": {
+      "species": 17,
+      "checked": 102,
+      "max": 36,
+      "changedCounts": 12,
+      "meanAt36": 1124.4705882352941
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "selectedPass": {
+    "quarry_shrew": 2,
+    "longsnout": 2
+  },
+  "unchangedHighPairs": [
+    [
+      {
+        "left": "elderbark_bear",
+        "right": "snow_penguin",
+        "iou": 0.81427,
+        "bright": 0.29556,
+        "dark": 0.2674,
+        "rms": 0.28148,
+        "panel": 0.26371
+      }
+    ],
+    [
+      {
+        "left": "magma_slime",
+        "right": "crowned_slime",
+        "iou": 0.83557,
+        "bright": 0.35627,
+        "dark": 0.34485,
+        "rms": 0.35056,
+        "panel": 0.34153
+      },
+      {
+        "left": "forge_golem_pup",
+        "right": "polar_cub",
+        "iou": 0.825,
+        "bright": 0.44707,
+        "dark": 0.4319,
+        "rms": 0.43948,
+        "panel": 0.42899
+      },
+      {
+        "left": "polar_cub",
+        "right": "shardling",
+        "iou": 0.82117,
+        "bright": 0.21062,
+        "dark": 0.26634,
+        "rms": 0.23848,
+        "panel": 0.22929
+      }
+    ]
+  ],
+  "pairsTouchingEitherOfTwoModels": [
+    [
+      {
+        "max": {
+          "left": "rollshell",
+          "right": "longsnout",
+          "iou": 0.79456,
+          "bright": 0.15192,
+          "dark": 0.1712,
+          "rms": 0.16156,
+          "panel": 0.13615
+        },
+        "meanIoU": 0.5297058899676376,
+        "meanRMS": 0.2528654045307443,
+        "closestRGB": {
+          "left": "rollshell",
+          "right": "longsnout",
+          "iou": 0.79456,
+          "bright": 0.15192,
+          "dark": 0.1712,
+          "rms": 0.16156,
+          "panel": 0.13615
+        }
+      },
+      {
+        "max": {
+          "left": "rollshell",
+          "right": "longsnout",
+          "iou": 0.77025,
+          "bright": 0.16961,
+          "dark": 0.184,
+          "rms": 0.1768,
+          "panel": 0.14831
+        },
+        "meanIoU": 0.5195824919093851,
+        "meanRMS": 0.25406766990291263,
+        "closestRGB": {
+          "left": "rollshell",
+          "right": "longsnout",
+          "iou": 0.77025,
+          "bright": 0.16961,
+          "dark": 0.184,
+          "rms": 0.1768,
+          "panel": 0.14831
+        }
+      }
+    ],
+    [
+      {
+        "max": {
+          "left": "rollshell",
+          "right": "quarry_shrew",
+          "iou": 0.73231,
+          "bright": 0.20299,
+          "dark": 0.21925,
+          "rms": 0.21112,
+          "panel": 0.183
+        },
+        "meanIoU": 0.5122480582524271,
+        "meanRMS": 0.25822258899676376,
+        "closestRGB": {
+          "left": "rollshell",
+          "right": "longsnout",
+          "iou": 0.72419,
+          "bright": 0.16751,
+          "dark": 0.19745,
+          "rms": 0.18248,
+          "panel": 0.15267
+        }
+      },
+      {
+        "max": {
+          "left": "rollshell",
+          "right": "quarry_shrew",
+          "iou": 0.73095,
+          "bright": 0.19224,
+          "dark": 0.22745,
+          "rms": 0.20984,
+          "panel": 0.18508
+        },
+        "meanIoU": 0.5093922330097087,
+        "meanRMS": 0.26007139158576054,
+        "closestRGB": {
+          "left": "rollshell",
+          "right": "longsnout",
+          "iou": 0.6982,
+          "bright": 0.18423,
+          "dark": 0.21815,
+          "rms": 0.20119,
+          "panel": 0.16908
+        }
+      }
+    ]
+  ],
+  "highestPanel": "above.png. Base left and 5 stars right. High-overlap profiles already read as different species by anatomy and color.",
+  "specs": "39 passed, 0 failed, 1 trade preview skipped (Model:GetBoundingBox unavailable in Lune). See finalcheck.log."
+}

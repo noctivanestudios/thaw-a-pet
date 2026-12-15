@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+# Branch model and commit policy on push (owner rule 2026-12-15, AGENTS.md "Git workflow").
+# - main, stage and dev are never deleted.
+# - main only moves to a commit already on origin/stage; stage only to one already on origin/dev.
+# - Every new commit passes tools/git/check-commits.sh.
+set -euo pipefail
+
+ZERO=0000000000000000000000000000000000000000
+remote="$1"
+root=$(git rev-parse --show-toplevel)
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+	branch=${remote_ref#refs/heads/}
+	if [ "$local_sha" = "$ZERO" ]; then
+		case "$branch" in
+		main | stage | dev)
+			echo "pre-push: deleting $branch is not allowed." >&2
+			exit 1
+			;;
+		esac
+		continue
+	fi
+
+	case "$branch" in
+	main) source_branch=stage ;;
+	stage) source_branch=dev ;;
+	*) source_branch="" ;;
+	esac
+	if [ -n "$source_branch" ] && git rev-parse -q --verify "refs/remotes/$remote/$source_branch" >/dev/null; then
+		if ! git merge-base --is-ancestor "$local_sha" "refs/remotes/$remote/$source_branch"; then
+			echo "pre-push: $branch only takes commits already on $remote/$source_branch (promote: git push $remote $remote/$source_branch:$branch)." >&2
+			exit 1
+		fi
+	fi
+
+	if [ "$remote_sha" = "$ZERO" ]; then
+		range=("$local_sha" --not "--remotes=$remote")
+	else
+		range=("$remote_sha..$local_sha")
+	fi
+	bash "$root/tools/git/check-commits.sh" "${range[@]}"
+done

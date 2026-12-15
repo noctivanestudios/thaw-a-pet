@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Rock",
+    "ColorMap": "rbxassetid://13571522261",
+    "NormalMap": "rbxassetid://13571523485",
+    "RoughnessMap": "rbxassetid://13573295243",
+    "StudsPerTile": 6,
+    "MaterialPattern": "Organic"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Stone)"
+  }
+}

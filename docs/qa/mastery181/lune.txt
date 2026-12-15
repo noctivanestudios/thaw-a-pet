@@ -1,0 +1,9 @@
+﻿ok  SpeciesMastery.spec > ALB-02 only reachable colors count for Heartwood and ordinary comet species
+ok  SpeciesMastery.spec > ALB-02 independently recover valid size history across load and next catch
+ok  SpeciesMastery.spec > ALB-02 max mastery never opens Heartwood or Great Ice and losing it never relocks
+ok  SpeciesMastery.spec > ALB-02 every rank boundary on every listed species, including all nine rarities
+ok  SpeciesMastery.spec > ALB-02 legacy discovery and incoming Starfall trade grant no capture credit
+ok  SpeciesMastery.spec > ALB-02 strict records, ties, simultaneous improvements and independent evolution
+ok  SpeciesMastery.spec > ALB-02 hidden species do not leak and malformed progress never grants a rank
+SKIP  SpeciesMastery.spec > ALB-02 engine grants, duplicate and discarded prizes, fusion and removal  -- needs Studio QA player
+passed 188, failed 0, skipped 10

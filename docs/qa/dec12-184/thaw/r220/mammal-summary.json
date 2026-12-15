@@ -1,0 +1,391 @@
+{
+  "base": "983b3a2e",
+  "worktree": "bc72b7494fdfb8d9a0a908e227ead38cefbb40c7",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "dambuilder",
+    "dusty_mole"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "dusty_mole",
+      "coal_piglet",
+      0.6972,
+      0.6388
+    ],
+    [
+      "dambuilder",
+      "ripple_otter",
+      0.6032,
+      0.6367
+    ],
+    [
+      "dambuilder",
+      "cheeky_gopher",
+      0.6555,
+      0.675
+    ],
+    [
+      "dusty_mole",
+      "quarry_shrew",
+      0.6224,
+      0.6086
+    ],
+    [
+      "dambuilder",
+      "dusty_mole",
+      0.6224,
+      0.6375
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "dambuilder": {
+      "Height": 3.0347,
+      "Length": 5.4238,
+      "PartCount": 27,
+      "Width": 2.2719
+    },
+    "dusty_mole": {
+      "Height": 1.9121,
+      "Length": 4.2173,
+      "PartCount": 31,
+      "Width": 2.5981
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.027,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.002
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.019,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.048,
+          "sink": 0.002
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterdambuilder": 0.06905829906463623,
+    "afterdusty_mole": 0.16179418563842773,
+    "fivedambuilder": 0.16333723068237305,
+    "fivedusty_mole": 0.20034682750701904
+  },
+  "panel": [
+    [
+      "dusty_mole",
+      "coal_piglet",
+      0.7908,
+      0.73922,
+      0.20246,
+      0.22091
+    ],
+    [
+      "dambuilder",
+      "ripple_otter",
+      0.71381,
+      0.6871,
+      0.18762,
+      0.19488
+    ],
+    [
+      "dambuilder",
+      "cheeky_gopher",
+      0.70091,
+      0.72451,
+      0.20709,
+      0.2034
+    ],
+    [
+      "dusty_mole",
+      "quarry_shrew",
+      0.67317,
+      0.68949,
+      0.18507,
+      0.19326
+    ],
+    [
+      "dambuilder",
+      "dusty_mole",
+      0.65714,
+      0.75574,
+      0.19277,
+      0.20508
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7494,
+      "dusty_mole",
+      "cheeky_gopher"
+    ],
+    [
+      0.723,
+      "pebbleback",
+      "dusty_mole"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "dusty_mole",
+      "coal_piglet",
+      0.73401,
+      0.66357,
+      0.23469,
+      0.27125
+    ],
+    [
+      "dambuilder",
+      "ripple_otter",
+      0.70136,
+      0.64342,
+      0.1877,
+      0.20211
+    ],
+    [
+      "dusty_mole",
+      "quarry_shrew",
+      0.65547,
+      0.64085,
+      0.1971,
+      0.22437
+    ],
+    [
+      "dambuilder",
+      "cheeky_gopher",
+      0.63263,
+      0.64248,
+      0.22245,
+      0.22688
+    ],
+    [
+      "dambuilder",
+      "dusty_mole",
+      0.57476,
+      0.6286,
+      0.21839,
+      0.24234
+    ]
+  ],
+  "fivePairs": [
+    3,
+    3
+  ],
+  "newPairsFive": [],
+  "motionBaseline": "5-star Dambuilder root pierce 0.0293 in 17 states, none after update.",
+  "reusedCards": "154 unaffected species. 0-star geometry from qa222 (arctic_kit flavor text ignored), 5-star exports from 983b3a2e. 12,090 pairs per tier. No Studio.",
+  "selectedPass": {
+    "dambuilder": 3,
+    "dusty_mole": 2
+  },
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "amber": {
+      "species": 17,
+      "checked": 102,
+      "max": 36,
+      "changedCounts": 0,
+      "meanAt36": 1107.5294117647059
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 6,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "pairsTouchingEitherOfTwoModels": [
+    [
+      {
+        "max": {
+          "left": "dusty_mole",
+          "right": "coal_piglet",
+          "iou": 0.7908,
+          "bright": 0.26565,
+          "dark": 0.18993,
+          "rms": 0.22779,
+          "panel": 0.20246
+        },
+        "meanIoU": 0.5485954045307444,
+        "meanRMS": 0.2703649514563107,
+        "closestRGB": {
+          "left": "dusty_mole",
+          "right": "quarry_shrew",
+          "iou": 0.67317,
+          "bright": 0.2497,
+          "dark": 0.20817,
+          "rms": 0.22893,
+          "panel": 0.18507
+        }
+      },
+      {
+        "max": {
+          "left": "dambuilder",
+          "right": "midnight_puma",
+          "iou": 0.78517,
+          "bright": 0.29083,
+          "dark": 0.22275,
+          "rms": 0.25679,
+          "panel": 0.23439
+        },
+        "meanIoU": 0.5529917475728156,
+        "meanRMS": 0.27277860841423945,
+        "closestRGB": {
+          "left": "dambuilder",
+          "right": "pine_marten",
+          "iou": 0.70787,
+          "bright": 0.25515,
+          "dark": 0.17791,
+          "rms": 0.21653,
+          "panel": 0.17929
+        }
+      }
+    ],
+    [
+      {
+        "max": {
+          "left": "mosscoat_badger",
+          "right": "dusty_mole",
+          "iou": 0.76691,
+          "bright": 0.2329,
+          "dark": 0.24678,
+          "rms": 0.23984,
+          "panel": 0.21712
+        },
+        "meanIoU": 0.5191759870550161,
+        "meanRMS": 0.2757395792880259,
+        "closestRGB": {
+          "left": "dusty_mole",
+          "right": "scaleroll",
+          "iou": 0.66836,
+          "bright": 0.23667,
+          "dark": 0.21018,
+          "rms": 0.22343,
+          "panel": 0.1801
+        }
+      },
+      {
+        "max": {
+          "left": "dambuilder",
+          "right": "midnight_puma",
+          "iou": 0.76,
+          "bright": 0.29832,
+          "dark": 0.19967,
+          "rms": 0.24899,
+          "panel": 0.22524
+        },
+        "meanIoU": 0.5091058252427185,
+        "meanRMS": 0.2849438834951456,
+        "closestRGB": {
+          "left": "dambuilder",
+          "right": "pine_marten",
+          "iou": 0.74194,
+          "bright": 0.25392,
+          "dark": 0.16365,
+          "rms": 0.20879,
+          "panel": 0.17675
+        }
+      }
+    ]
+  ],
+  "specs": "39 passed, 0 failed, 1 skipped (trade preview needs Roblox Model:GetBoundingBox). See accepted.log.",
+  "nearest": "nearest.png 0 and 5 stars. Midnight Puma, Dambuilder Beaver, Pine Marten, Quarry Shrew, Dusty Mole, Coal Piglet."
+}

@@ -1,0 +1,1 @@
+{"skipped":0,"passed":3,"failed":0,"results":[{"skipped":false,"name":"Theme.spec > rarity colours equal the spec hex values","ok":true},{"skipped":false,"name":"Theme.spec > no palette colour is brighter than the ice white","ok":true},{"skipped":false,"name":"Theme.spec > gap rule","ok":true}]}

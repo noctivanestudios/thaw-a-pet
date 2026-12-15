@@ -1,0 +1,27 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 0,
+  "passed": 3,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "EventPace.spec > Event ice | one fixed window from first melt, never from a join or phase change",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "EventPace.spec > Event ice | no increase for watchers, taps or disconnected workers",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "EventPace.spec > Event ice | ordinary hands count once, with bounded waiting only on blocked lines",
+    "ok": true
+   }
+  ]
+ },
+ "name": "EventPace.spec",
+ "after": 1
+}

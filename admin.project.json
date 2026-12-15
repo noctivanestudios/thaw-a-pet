@@ -1,0 +1,45 @@
+{
+  "name": "thaw-a-pet-admin",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "AdminShared": {
+        "$path": "admin/shared"
+      }
+    },
+    "ServerScriptService": {
+      "Admin": {
+        "$path": "admin/server"
+      },
+      "GameData": {
+        "$path": "src/server/Data"
+      },
+      "PetMeta": {
+        "$path": "src/server/PetMeta"
+      },
+      "Secrets": {
+        "$path": "src/server/Secrets"
+      },
+      "ServerPackages": {
+        "$path": {
+          "optional": "ServerPackages"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "AdminClient": {
+          "$path": "admin/client"
+        }
+      }
+    },
+    "Players": {
+      "$properties": {
+        "CharacterAutoLoads": false
+      }
+    }
+  }
+}

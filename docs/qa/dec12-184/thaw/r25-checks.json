@@ -1,0 +1,61 @@
+{
+  "Breakout": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 1
+  },
+  "Shake": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "SideCracks": {
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  "Thaw": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0
+  },
+  "ThawFeel": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0
+  },
+  "ThawRegions": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "ThawRejects": {
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "ThawStroke": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "audio": {
+    "muted": true,
+    "bad": 0,
+    "playing": 0
+  },
+  "final-audio": {
+    "muted": true,
+    "bad": 0,
+    "playing": 0
+  },
+  "0-log": [
+    "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type",
+    "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config",
+    "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config",
+    "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads"
+  ],
+  "1-log": [
+    "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type"
+  ]
+}

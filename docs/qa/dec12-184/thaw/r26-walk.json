@@ -1,0 +1,44 @@
+{
+  "span": 8.200765299997869,
+  "count": 54,
+  "speed": 16,
+  "pets": [
+    {
+      "neg": 0,
+      "straightNeg": 0,
+      "straightN": 363,
+      "name": "Slot 1",
+      "sum": 440.6163713335991,
+      "min": 0,
+      "straightMin": 0.9951231479644775,
+      "straightSum": 362.9448504447937,
+      "aligned": 442,
+      "n": 444
+    },
+    {
+      "neg": 5,
+      "straightNeg": 0,
+      "straightN": 363,
+      "name": "Slot 2",
+      "sum": 428.94099263846874,
+      "min": -0.6023109555244446,
+      "straightMin": 0.9884027242660522,
+      "straightSum": 362.8701685667038,
+      "aligned": 420,
+      "n": 444
+    },
+    {
+      "neg": 0,
+      "straightNeg": 0,
+      "straightN": 363,
+      "name": "Slot 3",
+      "sum": 441.620782494545,
+      "min": 0,
+      "straightMin": 0.9887295365333557,
+      "straightSum": 362.8057407736778,
+      "aligned": 443,
+      "n": 444
+    }
+  ],
+  "turn": 3.9375
+}

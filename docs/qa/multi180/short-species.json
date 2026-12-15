@@ -1,0 +1,37 @@
+{
+  "txt": "[[\"TitleName\",\"First Thaw\",\"TitleName\"],[\"Text\",\"Find 2 more Birch Backwater species first. Need 1,000 more.\",\"Players.Player1.PlayerGui.Hud.Root.Toasts.Toast.Text\"],[\"Text\",\"Find 2 more Birch Backwater species first.\",\"Players.Player1.PlayerGui.Hud.Root.Toasts.Toast.Text\"]]",
+  "t": [
+    [
+      "!",
+      true
+    ],
+    [
+      "Find 2 more Birch Backwater species first. Need 1,000 more.",
+      true
+    ],
+    [
+      "!",
+      true
+    ],
+    [
+      "Find 2 more Birch Backwater species first.",
+      true
+    ]
+  ],
+  "ok": true,
+  "barrier": {
+    "countBacked": true,
+    "count": "2 / 4 species",
+    "prompt": {
+      "enabled": true,
+      "action": "Unlock",
+      "distance": 16,
+      "hold": 0.5,
+      "object": "Amber Quarry: 1,000 Coins"
+    },
+    "sign": "Unlock: 1,000 Coins",
+    "sheetTransparency": 0,
+    "collide": true,
+    "countHost": "Sheet"
+  }
+}

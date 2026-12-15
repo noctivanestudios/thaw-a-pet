@@ -1,0 +1,1 @@
+[{"cooldowns":[],"stats":{"mastery":0,"cooling":0,"limit":0,"emergency":0},"qa":false},{"helperDrops":[],"block":{"lines":[],"layout":[2],"id":"daf42602-d680","face":0,"cracked":false,"bank":0},"releases":{"overheat":1},"rejects":[]}]

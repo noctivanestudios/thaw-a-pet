@@ -1,0 +1,431 @@
+{
+  "base": "4e9f2740",
+  "worktree": "2583a07c6839a3459d256277736f5469fac04789",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "crowned_slime"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "magma_slime",
+      "crowned_slime",
+      0.7557,
+      0.7077
+    ],
+    [
+      "crowned_slime",
+      "frost_slime",
+      0.7598,
+      0.7602
+    ],
+    [
+      "crowned_slime",
+      "tidepool_slime",
+      0.7194,
+      0.7494
+    ],
+    [
+      "crowned_slime",
+      "gilded_slime",
+      0.7,
+      0.7579
+    ],
+    [
+      "crowned_slime",
+      "glowcap_slime",
+      0.6217,
+      0.6613
+    ],
+    [
+      "crowned_slime",
+      "sap_slime",
+      0.628,
+      0.6742
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "crowned_slime": {
+      "Height": 2.8925,
+      "Length": 2.31,
+      "PartCount": 38,
+      "Width": 3.7172
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "aftercrowned_slime": 0.2621631622314453,
+    "fivecrowned_slime": 0.3722574710845947
+  },
+  "panel": [
+    [
+      "magma_slime",
+      "crowned_slime",
+      0.79093,
+      0.75325,
+      0.33023,
+      0.32627
+    ],
+    [
+      "crowned_slime",
+      "frost_slime",
+      0.74032,
+      0.77276,
+      0.30536,
+      0.31036
+    ],
+    [
+      "crowned_slime",
+      "tidepool_slime",
+      0.73459,
+      0.77048,
+      0.25722,
+      0.25967
+    ],
+    [
+      "crowned_slime",
+      "gilded_slime",
+      0.66356,
+      0.69766,
+      0.30488,
+      0.29886
+    ],
+    [
+      "crowned_slime",
+      "glowcap_slime",
+      0.65886,
+      0.67436,
+      0.28222,
+      0.28475
+    ],
+    [
+      "crowned_slime",
+      "sap_slime",
+      0.62973,
+      0.66833,
+      0.26915,
+      0.26828
+    ]
+  ],
+  "panelSheet": "panel.png and panel5.png: panelLight #4A7FA8, reference before left and after right. Magma vs Crowned first row. Other rows start with Crowned. No effects.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7598,
+      "crowned_slime",
+      "frost_slime"
+    ],
+    [
+      0.7602,
+      "crowned_slime",
+      "frost_slime"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "magma_slime",
+      "crowned_slime",
+      0.83557,
+      0.78419,
+      0.34153,
+      0.32751
+    ],
+    [
+      "crowned_slime",
+      "frost_slime",
+      0.69993,
+      0.72493,
+      0.31711,
+      0.32215
+    ],
+    [
+      "crowned_slime",
+      "glowcap_slime",
+      0.67569,
+      0.68648,
+      0.30394,
+      0.30749
+    ],
+    [
+      "crowned_slime",
+      "tidepool_slime",
+      0.63458,
+      0.68315,
+      0.26663,
+      0.27012
+    ],
+    [
+      "crowned_slime",
+      "gilded_slime",
+      0.59545,
+      0.62146,
+      0.31264,
+      0.30757
+    ],
+    [
+      "crowned_slime",
+      "sap_slime",
+      0.58372,
+      0.62014,
+      0.28154,
+      0.28125
+    ]
+  ],
+  "fivePairs": [
+    3,
+    2
+  ],
+  "newPairsFive": [],
+  "reusedCards": "155 prior unchanged species, exports from qa224 matched at 0 and 5 stars. Magma and Crowned rendered freshly for display. 12090 pairs per tier. No Studio.",
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "amber": {
+      "species": 17,
+      "checked": 102,
+      "max": 36,
+      "changedCounts": 0,
+      "meanAt36": 1124.4705882352941
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "pairSheet": "pair.png base above max. Before left vs after right. Opaque masks below the color views.",
+  "selectedPass": "First crown-point geometry pass. No changes to slime bodies or Magma.",
+  "overlap": {
+    "scores": [
+      {
+        "average": 0.4902962580645161,
+        "highest": {
+          "left": "magma_slime",
+          "right": "crowned_slime",
+          "iou": 0.79093,
+          "bright": 0.3624,
+          "dark": 0.32793,
+          "rms": 0.34516,
+          "panel": 0.33023
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      },
+      {
+        "average": 0.5036957419354838,
+        "highest": {
+          "left": "crowned_slime",
+          "right": "frost_slime",
+          "iou": 0.77276,
+          "bright": 0.32922,
+          "dark": 0.32483,
+          "rms": 0.32702,
+          "panel": 0.31036
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      }
+    ],
+    "scores5": [
+      {
+        "average": 0.46985348387096776,
+        "highest": {
+          "left": "magma_slime",
+          "right": "crowned_slime",
+          "iou": 0.83557,
+          "bright": 0.35627,
+          "dark": 0.34485,
+          "rms": 0.35056,
+          "panel": 0.34153
+        },
+        "highPairs": [
+          {
+            "left": "magma_slime",
+            "right": "crowned_slime",
+            "iou": 0.83557,
+            "bright": 0.35627,
+            "dark": 0.34485,
+            "rms": 0.35056,
+            "panel": 0.34153
+          },
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.825,
+            "bright": 0.44707,
+            "dark": 0.4319,
+            "rms": 0.43948,
+            "panel": 0.42899
+          },
+          {
+            "left": "polar_cub",
+            "right": "shardling",
+            "iou": 0.82117,
+            "bright": 0.21062,
+            "dark": 0.26634,
+            "rms": 0.23848,
+            "panel": 0.22929
+          }
+        ]
+      },
+      {
+        "average": 0.47969096774193554,
+        "highest": {
+          "left": "magma_slime",
+          "right": "crowned_slime",
+          "iou": 0.78419,
+          "bright": 0.34864,
+          "dark": 0.33269,
+          "rms": 0.34066,
+          "panel": 0.32751
+        },
+        "highPairs": [
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.825,
+            "bright": 0.44707,
+            "dark": 0.4319,
+            "rms": 0.43948,
+            "panel": 0.42899
+          },
+          {
+            "left": "polar_cub",
+            "right": "shardling",
+            "iou": 0.82117,
+            "bright": 0.21062,
+            "dark": 0.26634,
+            "rms": 0.23848,
+            "panel": 0.22929
+          }
+        ]
+      }
+    ]
+  },
+  "specs": "42 passed, 0 failed, 1 trade preview skipped (Model:GetBoundingBox unavailable in Lune). See finalcheck.log."
+}

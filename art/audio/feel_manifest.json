@@ -1,0 +1,690 @@
+{
+ "name": "feel",
+ "sounds": [
+  {
+   "role": "ui_tap",
+   "id": 15675059323,
+   "name": "Roblox_UI_Bright_Click",
+   "creator": "Roblox",
+   "length": 0.371,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.371s"
+  },
+  {
+   "role": "ui_open",
+   "id": 86461552679031,
+   "name": "sfx_ui_pop_open",
+   "creator": "18520214141",
+   "length": 0.22,
+   "volume": 0.35,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.220s"
+  },
+  {
+   "role": "ui_close",
+   "id": 131923350029101,
+   "name": "Ui close sfx",
+   "creator": "Ayanami_Aik0",
+   "length": 0.235,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.235s"
+  },
+  {
+   "role": "ui_reject",
+   "id": 133524165818565,
+   "name": "UI error",
+   "creator": "WillShockwave",
+   "length": 0.57,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.570s"
+  },
+  {
+   "role": "ui_toast",
+   "id": 106553517979212,
+   "name": "UI Notification",
+   "creator": "CoreCraft Studio",
+   "length": 0.97,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "coin_collect",
+   "id": 135483737426662,
+   "name": "Coin Collect",
+   "creator": "G00byBBQSauce",
+   "length": 0.874,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "purchase_ok",
+   "id": 9113728049,
+   "name": "Cash Register 2 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 1.717,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "upgrade_buy",
+   "id": 130205410039745,
+   "name": "upgrade",
+   "creator": "mincarf1412",
+   "length": 1.067,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "daily_claim",
+   "id": 85293451280295,
+   "name": "Treasure chest opening 2",
+   "creator": "EpixTrollofEpicness",
+   "length": 1.2,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "title_unlock",
+   "id": 113307491257691,
+   "name": "achievement-unlocked",
+   "creator": "DevMakerN30",
+   "length": 2.938,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "milestone",
+   "id": 95995953662374,
+   "name": "Book Page Turn 12",
+   "creator": "baba_kakat",
+   "length": 0.679,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.679s"
+  },
+  {
+   "role": "zone_unlock",
+   "id": 138190748214493,
+   "name": "gold magic",
+   "creator": "Duckzrulz55",
+   "length": 2.136,
+   "volume": 0.55,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "barrier_melt",
+   "id": 122276495774142,
+   "name": "cinematic-whoosh-wind-sound-effects_8N4S9ADA",
+   "creator": "WatameEnjoyer",
+   "length": 2.3,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "zone_bounce",
+   "id": 131916027000817,
+   "name": "Boing",
+   "creator": "PS_11122",
+   "length": 0.533,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.533s"
+  },
+  {
+   "role": "pet_follow",
+   "id": 127044427614984,
+   "name": "cute-pop-jue-ding-botanwoya-su-45 (1)",
+   "creator": "zwezyx",
+   "length": 1.008,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "pet_store",
+   "id": 9117019114,
+   "name": "Mouth Poof Blowing A Burst Of Air 7 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 0.707,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.707s"
+  },
+  {
+   "role": "pet_show",
+   "id": 9114175929,
+   "name": "Drip Plop Series Of Dribbles 5 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 0.536,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.536s"
+  },
+  {
+   "role": "pet_evolve",
+   "id": 114909571211051,
+   "name": "Simple Magic Transform Crystal Appear (SFX)",
+   "creator": "GleonoffG",
+   "length": 3.065,
+   "volume": 0.55,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "pet_release",
+   "id": 136068369137558,
+   "name": "Interloper Wind Chime 2",
+   "creator": "okhandokhand",
+   "length": 1.045,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "pet_rename",
+   "id": 5349268369,
+   "name": "writing sound",
+   "creator": "MlgArcOfOz",
+   "length": 0.655,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.655s"
+  },
+  {
+   "role": "pet_lock",
+   "id": 9116175991,
+   "name": "Keys In Padlock 1 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 0.679,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.679s"
+  },
+  {
+   "role": "net_swing",
+   "id": 12222200,
+   "name": "swoosh.wav",
+   "creator": "Roblox",
+   "length": 0.202,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.202s"
+  },
+  {
+   "role": "catch_pop",
+   "id": 137273815815490,
+   "name": "bubble-pop-100784",
+   "creator": "ConfigService",
+   "length": 0.672,
+   "volume": 0.55,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.672s"
+  },
+  {
+   "role": "reward_jingle",
+   "id": 85785590079852,
+   "name": "Part Answer Correct",
+   "creator": "Gavboy1411",
+   "length": 0.633,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.633s"
+  },
+  {
+   "role": "runner_escape",
+   "id": 9120972321,
+   "name": "Wood Whoosh Slicing Air Quick Swings 4 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 0.561,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 0.561s"
+  },
+  {
+   "role": "runner_vanish",
+   "id": 130845581077634,
+   "name": "teleport ",
+   "creator": "SLASH43415",
+   "length": 0.901,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "refreeze",
+   "id": 9125611419,
+   "name": "Ice Freeze Large Piece Crackles Liquid Nitro (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 2.474,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "chase_start",
+   "id": 9043714277,
+   "name": "Stepping Into Action - Sting 1",
+   "creator": "APMOfficial",
+   "length": 2.586,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "reveal_build",
+   "id": 16480577565,
+   "name": "Audio/Roblox_Pinball_8Bit_Riser_04",
+   "creator": "Roblox",
+   "length": 2.924,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "reveal_t1",
+   "id": 9126073001,
+   "name": "Synth Sparkle Tone High Pitch Bell Tone Ding (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 1.163,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "reveal_t2",
+   "id": 9126076030,
+   "name": "Synth Sparkle Tone High Pitch Tone Burst Pin (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 0.878,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "reveal_t3",
+   "id": 119016565572502,
+   "name": "Monty-2026-10-24-22-16-[aggressive-triumph]-HAH!-B",
+   "creator": "Hyperl10",
+   "length": 3.918,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "reveal_t4",
+   "id": 124680240893725,
+   "name": "heavenly choir lomando",
+   "creator": "docBeaks",
+   "length": 5.95,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "reveal_new",
+   "id": 135582904594829,
+   "name": "ITEM_discover",
+   "creator": "AL_phaOmega",
+   "length": 1.714,
+   "volume": 0.4,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "rare_banner",
+   "id": 138718776377217,
+   "name": "Announcement Chime",
+   "creator": "Flare Studio (Flare Works)",
+   "length": 2.206,
+   "volume": 0.45,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "festival",
+   "id": 9117240797,
+   "name": "Party Horn 6 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 1.341,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 1.0s, Studio measured 1.341s"
+  },
+  {
+   "role": "glint",
+   "id": 89158847916952,
+   "name": "Twinkle",
+   "creator": "Asterty2",
+   "length": 0.816,
+   "volume": 0.35,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "weather_gust",
+   "id": 74818885604525,
+   "name": "Woosh - Fast - Gust - Wind - Swing - Dash",
+   "creator": "lorenzosaudiostash",
+   "length": 1.159,
+   "volume": 0.35,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "step_snow",
+   "id": 108480745011651,
+   "name": "Snow footstep sound",
+   "creator": "Jpkard",
+   "length": 0.47,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.470s"
+  },
+  {
+   "role": "step_ice",
+   "id": 107494638156040,
+   "name": "Ice Footstep",
+   "creator": "Alexander366352wewq",
+   "length": 0.496,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.496s"
+  },
+  {
+   "role": "step_wood",
+   "id": 92705710431057,
+   "name": "footstep wood 3",
+   "creator": "Robloxmastermanyay",
+   "length": 0.394,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.394s"
+  },
+  {
+   "role": "step_stone",
+   "id": 140594308250996,
+   "name": "Stone Footstep 5 (SFX)",
+   "creator": "YuvoNet",
+   "length": 0.495,
+   "volume": 0.3,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.495s"
+  },
+  {
+   "role": "music_hub",
+   "id": 110213752893002,
+   "name": "Quiet Winter Hours",
+   "creator": "DistrokidOfficial",
+   "length": 139.16,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_birch",
+   "id": 132498302943240,
+   "name": "Forest Calm",
+   "creator": "DistrokidOfficial",
+   "length": 204.64,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_amber",
+   "id": 130407695803040,
+   "name": "Zero Gravity Warm Synth Ambient Music",
+   "creator": "DistrokidOfficial",
+   "length": 163.086,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_coral",
+   "id": 129764398369997,
+   "name": "Dreamy Underwater Reading Ambient Texture",
+   "creator": "DistrokidOfficial",
+   "length": 153.966,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_pine",
+   "id": 103489076857340,
+   "name": "Snowy Pine Forest",
+   "creator": "DistrokidOfficial",
+   "length": 383.418,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_forge",
+   "id": 122506201887255,
+   "name": "Ambient Pads & Deep Sub Bass Calm",
+   "creator": "DistrokidOfficial",
+   "length": 116.574,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_grotto",
+   "id": 100204426017026,
+   "name": "Cave Resonance (Ambient Sleep)",
+   "creator": "DistrokidOfficial",
+   "length": 204.8,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_polar",
+   "id": 89189476598875,
+   "name": "The Road Narrows (Arctic Ambient)",
+   "creator": "DistrokidOfficial",
+   "length": 274.84,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_sanctum",
+   "id": 120171168442323,
+   "name": "Ethereal Ambient Arpeggios & Soft Piano",
+   "creator": "DistrokidOfficial",
+   "length": 118.815,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  }
+ ],
+ "unfilled": [],
+ "rejected": [
+  {
+   "role": "ui_close",
+   "id": 74657965144290,
+   "name": "ui-simple-inventory-close",
+   "reason": "length 0.041s outside the 0.05-0.9s band for this role"
+  },
+  {
+   "role": "ui_reject",
+   "id": 80099403859001,
+   "name": "UI - Error ",
+   "reason": "length 1.252s outside the 0.05-1.0s band for this role"
+  },
+  {
+   "role": "ui_reject",
+   "id": 124387798635805,
+   "name": "ui error",
+   "reason": "length 1.228s outside the 0.05-1.0s band for this role"
+  },
+  {
+   "role": "ui_reject",
+   "id": 71028126634386,
+   "name": "ui error - Dosya",
+   "reason": "length 1.237s outside the 0.05-1.0s band for this role"
+  },
+  {
+   "role": "ui_toast",
+   "id": 107978604605265,
+   "name": "UI_Notification_Double_Ding_Reverb_01_stereo",
+   "reason": "length 1.437s outside the 0.05-1.2s band for this role"
+  },
+  {
+   "role": "barrier_melt",
+   "id": 1842510338,
+   "name": "Melting Ice (sting a)",
+   "reason": "length 7.817s outside the 0.5-5.0s band for this role"
+  },
+  {
+   "role": "barrier_melt",
+   "id": 1842510336,
+   "name": "Melting Ice (sting b)",
+   "reason": "length 6.694s outside the 0.5-5.0s band for this role"
+  },
+  {
+   "role": "barrier_melt",
+   "id": 1842510373,
+   "name": "Melting Ice (sting c)",
+   "reason": "length 6.775s outside the 0.5-5.0s band for this role"
+  },
+  {
+   "role": "pet_follow",
+   "id": 15675055424,
+   "name": "Roblox_UI_Cute_Pop",
+   "reason": "length 2.704s outside the 0.1-1.2s band for this role"
+  },
+  {
+   "role": "pet_lock",
+   "id": 9117185722,
+   "name": "Padlock Open Lock Pick Up Throw Down 1 (SFX)",
+   "reason": "length 1.645s outside the 0.05-0.8s band for this role"
+  },
+  {
+   "role": "pet_lock",
+   "id": 9116176337,
+   "name": "Keys In Padlock 5 (SFX)",
+   "reason": "length 2.443s outside the 0.05-0.8s band for this role"
+  },
+  {
+   "role": "pet_lock",
+   "id": 9116176070,
+   "name": "Keys In Padlock 3 (SFX)",
+   "reason": "length 2.229s outside the 0.05-0.8s band for this role"
+  },
+  {
+   "role": "catch_pop",
+   "id": 109359226723492,
+   "name": "cartoon bubble pop",
+   "reason": "length 1.493s outside the 0.1-1.0s band for this role"
+  },
+  {
+   "role": "catch_pop",
+   "id": 121434237134952,
+   "name": "bubble-pop-06-351337",
+   "reason": "length 1.056s outside the 0.1-1.0s band for this role"
+  },
+  {
+   "role": "catch_pop",
+   "id": 79720213494288,
+   "name": "bubble-pop",
+   "reason": "length 1.056s outside the 0.1-1.0s band for this role"
+  },
+  {
+   "role": "catch_pop",
+   "id": 132673746791429,
+   "name": "Pop bubble",
+   "reason": "length 1.022s outside the 0.1-1.0s band for this role"
+  },
+  {
+   "role": "reveal_t3",
+   "id": 121712192973675,
+   "name": "HMS Triumph Whistle",
+   "reason": "length 4.156s outside the 1.0-4.0s band for this role"
+  }
+ ]
+}

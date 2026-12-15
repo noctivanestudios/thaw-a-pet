@@ -1,0 +1,1 @@
+[{"ember":{"visible":false,"heat":false,"pos":[0.6120749115943909,6.201111793518066,-377.11688232421877]},"lines":[{"side":6,"closed":true,"cores":0,"samples":33,"shape":true,"sideShown":6},{"side":6,"closed":false,"cores":36,"samples":36,"shape":true,"sideShown":0}],"thick":0.3666636704868875,"layer":1,"parts":246},0.24909064842182586,true,0]

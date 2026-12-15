@@ -1,0 +1,1 @@
+{"running":false,"now":true,"place":91425961797923,"was":false,"viewport":"1967, 1124"}

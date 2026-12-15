@@ -1,0 +1,27 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 0,
+  "passed": 3,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "CoreIceEngine.spec > Shared ice | rejoining before a sample needs new work, reward credit survives",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIceEngine.spec > COR-02-AC4 engine: announcement, rise, monotonic progress at <= 4 Hz, one CoreIceEnd",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIceEngine.spec > COR-03 engine: a zone 8 cursor at the reference pace; the cooldown refuses, a clear stamp pays",
+    "ok": true
+   }
+  ]
+ },
+ "name": "CoreIceEngine.spec",
+ "after": 1
+}

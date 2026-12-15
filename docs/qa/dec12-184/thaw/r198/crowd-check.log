@@ -1,0 +1,62 @@
+# Zone contention (Birch, 40 seeds, all players in one zone)
+Shipped: 30 slots + 1 per player above 10 in the zone (at most +6), respawn 6 s. Reference (rev 106): 30 slots, 6 s.
+
+## Steady play (20 min after 2 min warm-up)
+
+| Crowd | Players | Rule | Slots | Blocks / player-min | Lowest player | Walk share | Starved share | Lost races / block |
+|---|---|---|---|---|---|---|---|---|
+| geared | 1 | rev 106 | 30 | 2.69 | 2.69 | 16.4 % | 0.0 % | 0.00 |
+| geared | 8 | rev 106 | 30 | 2.57 | 2.48 | 20.2 % | 0.0 % | 0.14 |
+| geared | 10 | rev 106 | 30 | 2.54 | 2.41 | 21.2 % | 0.0 % | 0.19 |
+| geared | 16 | rev 106 | 30 | 2.40 | 2.24 | 25.3 % | 0.0 % | 0.41 |
+| geared | 20 | rev 106 | 30 | 2.29 | 2.09 | 29.0 % | 0.0 % | 0.63 |
+| geared | 1 | rev 112 | 30 | 2.69 | 2.69 | 16.4 % | 0.0 % | 0.00 |
+| geared | 8 | rev 112 | 30 | 2.57 | 2.48 | 20.2 % | 0.0 % | 0.14 |
+| geared | 10 | rev 112 | 30 | 2.54 | 2.41 | 21.2 % | 0.0 % | 0.19 |
+| geared | 16 | rev 112 | 36 | 2.50 | 2.36 | 22.2 % | 0.0 % | 0.29 |
+| geared | 20 | rev 112 | 36 | 2.43 | 2.25 | 24.4 % | 0.0 % | 0.42 |
+| mixed | 1 | rev 106 | 30 | 2.70 | 2.70 | 23.2 % | 1.8 % | 0.00 |
+| mixed | 8 | rev 106 | 30 | 2.54 | 2.34 | 20.2 % | 0.0 % | 0.10 |
+| mixed | 10 | rev 106 | 30 | 2.49 | 2.29 | 21.5 % | 0.0 % | 0.14 |
+| mixed | 16 | rev 106 | 30 | 2.37 | 2.19 | 24.7 % | 0.0 % | 0.32 |
+| mixed | 20 | rev 106 | 30 | 2.29 | 2.09 | 27.4 % | 0.0 % | 0.49 |
+| mixed | 1 | rev 112 | 30 | 2.70 | 2.70 | 23.2 % | 1.8 % | 0.00 |
+| mixed | 8 | rev 112 | 30 | 2.54 | 2.34 | 20.2 % | 0.0 % | 0.10 |
+| mixed | 10 | rev 112 | 30 | 2.49 | 2.29 | 21.5 % | 0.0 % | 0.14 |
+| mixed | 16 | rev 112 | 36 | 2.47 | 2.27 | 22.2 % | 0.0 % | 0.24 |
+| mixed | 20 | rev 112 | 36 | 2.41 | 2.20 | 23.8 % | 0.0 % | 0.35 |
+
+## Newcomer (one fresh player joins a zone the others farm with the Heat Gun; 160 seeds)
+
+| Players | Rule | Slots | First tap median s | P90 s | Slowest s |
+|---|---|---|---|---|---|
+| 1 | rev 106 | 30 | 5.3 | 7.3 | 8.4 |
+| 8 | rev 106 | 30 | 7.8 | 20.2 | 40.2 |
+| 10 | rev 106 | 30 | 7.6 | 17.6 | 53.2 |
+| 16 | rev 106 | 30 | 6.8 | 19.0 | 40.7 |
+| 20 | rev 106 | 30 | 5.9 | 13.3 | 29.6 |
+| 1 | rev 112 | 30 | 5.3 | 7.3 | 8.4 |
+| 8 | rev 112 | 30 | 7.8 | 20.2 | 40.2 |
+| 10 | rev 112 | 30 | 7.6 | 17.6 | 53.2 |
+| 16 | rev 112 | 36 | 6.4 | 17.1 | 31.8 |
+| 20 | rev 112 | 36 | 6.0 | 14.9 | 34.9 |
+
+## FTUE rush (every player fresh, Small only, joining at once into a freshly filled zone; reported, not gated)
+
+| Players | Rule | Slots | First tap median s | P90 s | Slowest s |
+|---|---|---|---|---|---|
+| 1 | rev 106 | 30 | 5.1 | 7.0 | 7.5 |
+| 8 | rev 106 | 30 | 12.6 | 26.2 | 50.1 |
+| 10 | rev 106 | 30 | 14.6 | 31.7 | 60.1 |
+| 16 | rev 106 | 30 | 21.7 | 48.1 | never |
+| 20 | rev 106 | 30 | 26.4 | 65.1 | never |
+| 1 | rev 112 | 30 | 5.1 | 7.0 | 7.5 |
+| 8 | rev 112 | 30 | 12.6 | 26.2 | 50.1 |
+| 10 | rev 112 | 30 | 14.6 | 31.7 | 60.1 |
+| 16 | rev 112 | 36 | 19.3 | 44.0 | 77.0 |
+| 20 | rev 112 | 36 | 23.9 | 57.6 | never |
+
+- geared block rate: 16 players 2.50 vs 10 players on rev 106 2.54 blocks/player-min PASS
+- mixed block rate: 16 players 2.47 vs 10 players on rev 106 2.49 blocks/player-min PASS
+- newcomer first tap median: 16 players 6.39 vs 10 players on rev 106 7.55 s PASS
+check PASSED

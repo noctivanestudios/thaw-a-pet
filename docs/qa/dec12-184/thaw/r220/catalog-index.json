@@ -1,0 +1,1788 @@
+[
+  {
+    "group": "Upright mammals",
+    "cards": [
+      {
+        "id": "moss_bun",
+        "name": "Mossbun",
+        "number": 2,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "snow_hare",
+        "name": "Snow Hare",
+        "number": 95,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "moon_rabbit",
+        "name": "Moon Rabbit",
+        "number": 114,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "giltbun",
+        "name": "Giltbun",
+        "number": 142,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "drift_pika",
+        "name": "Drift Pika",
+        "number": 138,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "acorn_squeak",
+        "name": "Acorn Squeak",
+        "number": 5,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "temple_mouse",
+        "name": "Temple Mouse",
+        "number": 107,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "lookout_meerkat",
+        "name": "Lookout Meerkat",
+        "number": 18,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "golden_monkey",
+        "name": "Golden Monkey",
+        "number": 112,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "masked_raccoon",
+        "name": "Masked Raccoon",
+        "number": 49,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "elderbark_bear",
+        "name": "Elderbark Bear",
+        "number": 15,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "lumenbark_bear",
+        "name": "Lumenbark Bear",
+        "number": 150,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      }
+    ]
+  },
+  {
+    "group": "Burrowers & small mammals",
+    "cards": [
+      {
+        "id": "dusty_mole",
+        "name": "Dusty Mole",
+        "number": 16,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "cheeky_gopher",
+        "name": "Cheeky Gopher",
+        "number": 19,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "quarry_shrew",
+        "name": "Quarry Shrew",
+        "number": 21,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "minecart_rat",
+        "name": "Minecart Rat",
+        "number": 25,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "sugar_glider",
+        "name": "Sugar Glider",
+        "number": 50,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "gorge_possum",
+        "name": "Gorge Possum",
+        "number": 53,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "longsnout",
+        "name": "Longsnout Aardvark",
+        "number": 27,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "rollshell",
+        "name": "Rollshell Armadillo",
+        "number": 20,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "scaleroll",
+        "name": "Scaleroll Pangolin",
+        "number": 24,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "porcupine_grump",
+        "name": "Porcupine Grump",
+        "number": 56,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "barkquill",
+        "name": "Barkquill",
+        "number": 6,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "prismquill",
+        "name": "Prismquill",
+        "number": 146,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      }
+    ]
+  },
+  {
+    "group": "Long-bodied mammals & foxes",
+    "cards": [
+      {
+        "id": "ripple_otter",
+        "name": "Ripple Otter",
+        "number": 10,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "pine_marten",
+        "name": "Pine Marten",
+        "number": 54,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "dambuilder",
+        "name": "Dambuilder Beaver",
+        "number": 12,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "tunnel_ferret",
+        "name": "Tunnel Ferret",
+        "number": 23,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "mosscoat_badger",
+        "name": "Mosscoat Badger",
+        "number": 14,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "striped_skunk",
+        "name": "Striped Skunk",
+        "number": 48,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "fernfox",
+        "name": "Fernfox",
+        "number": 8,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "flare_fennec",
+        "name": "Flare Fennec",
+        "number": 69,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "arctic_kit",
+        "name": "Arctic Fox Kit",
+        "number": 92,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "glintfox",
+        "name": "Glintfox",
+        "number": 144,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "nightveil_kitsune",
+        "name": "Nightveil Kitsune",
+        "number": 60,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "howl_wolf",
+        "name": "Howl Wolf",
+        "number": 55,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      }
+    ]
+  },
+  {
+    "group": "Cats, cubs & heavy quadrupeds",
+    "cards": [
+      {
+        "id": "sunpatch_lynx",
+        "name": "Sunpatch Lynx",
+        "number": 28,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "midnight_puma",
+        "name": "Midnight Puma",
+        "number": 57,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "sphinx_cat",
+        "name": "Sphinx Cat",
+        "number": 116,
+        "rarity": "transcendent",
+        "rarityColor": "#FF7B2E",
+        "rarityName": "Transcendent",
+        "rarityTier": 8,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "lantern_watchcat",
+        "name": "Lantern Watchcat",
+        "number": 145,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "guardian_lion_pup",
+        "name": "Guardian Lion Pup",
+        "number": 109,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "eclipse_owlbear",
+        "name": "Eclipse Owlbear",
+        "number": 105,
+        "rarity": "transcendent",
+        "rarityColor": "#FF7B2E",
+        "rarityName": "Transcendent",
+        "rarityTier": 8,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "polar_cub",
+        "name": "Polar Bear Cub",
+        "number": 96,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "forge_golem_pup",
+        "name": "Forge Golem Pup",
+        "number": 68,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "shardling",
+        "name": "Shardling",
+        "number": 143,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "coal_piglet",
+        "name": "Coal Piglet",
+        "number": 64,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "starback_boar",
+        "name": "Starback Boar",
+        "number": 59,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "dream_tapir",
+        "name": "Dream Tapir",
+        "number": 111,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      }
+    ]
+  },
+  {
+    "group": "Hooves, horns & tusks",
+    "cards": [
+      {
+        "id": "birch_fawn",
+        "name": "Birchling Fawn",
+        "number": 1,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "silverbirch_stag",
+        "name": "Silverbirch Stag",
+        "number": 13,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "gildhorn_stag",
+        "name": "Gildhorn Stag",
+        "number": 148,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "aurora_reindeer",
+        "name": "Aurora Reindeer",
+        "number": 99,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "antler_moose",
+        "name": "Antler Moose",
+        "number": 58,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "halo_unicorn",
+        "name": "Halo Unicorn",
+        "number": 113,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "mist_steed",
+        "name": "Mist Steed",
+        "number": 140,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "dawnmane_qilin",
+        "name": "Dawnmane Qilin",
+        "number": 119,
+        "rarity": "divine",
+        "rarityColor": "#FFF1B8",
+        "rarityName": "Divine",
+        "rarityTier": 9,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "ember_ram",
+        "name": "Ember Ram",
+        "number": 71,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "musk_ox",
+        "name": "Musk Ox",
+        "number": 98,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "anvil_bull",
+        "name": "Anvil Bull",
+        "number": 74,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "star_mammoth",
+        "name": "Star Mammoth",
+        "number": 102,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      }
+    ]
+  },
+  {
+    "group": "Birds & winged beasts",
+    "cards": [
+      {
+        "id": "reedling",
+        "name": "Reedling",
+        "number": 3,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "shrine_sparrow",
+        "name": "Shrine Sparrow",
+        "number": 106,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "cinder_chick",
+        "name": "Cinder Chick",
+        "number": 62,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "hootlet",
+        "name": "Hootlet",
+        "number": 11,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "moon_owl",
+        "name": "Moon Owl",
+        "number": 52,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "seraph_owl",
+        "name": "Seraph Owl",
+        "number": 117,
+        "rarity": "transcendent",
+        "rarityColor": "#FF7B2E",
+        "rarityName": "Transcendent",
+        "rarityTier": 8,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "snow_penguin",
+        "name": "Snow Penguin",
+        "number": 91,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "puffin_scout",
+        "name": "Puffin Scout",
+        "number": 93,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "cloud_crane",
+        "name": "Cloud Crane",
+        "number": 110,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "solar_phoenix",
+        "name": "Solar Phoenix",
+        "number": 75,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "cinder_griffin",
+        "name": "Cinder Griffin",
+        "number": 72,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "ice_wyvern",
+        "name": "Ice Wyvern",
+        "number": 100,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      }
+    ]
+  },
+  {
+    "group": "Shells & armor",
+    "cards": [
+      {
+        "id": "pebbleback",
+        "name": "Pebbleback",
+        "number": 9,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "geode_tortoise",
+        "name": "Geode Tortoise",
+        "number": 26,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "kiln_tortoise",
+        "name": "Kiln Tortoise",
+        "number": 70,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "fungus_tortoise",
+        "name": "Fungus Tortoise",
+        "number": 84,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "reef_turtle",
+        "name": "Reef Turtle",
+        "number": 39,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "templeback",
+        "name": "Templeback Tortoise",
+        "number": 118,
+        "rarity": "divine",
+        "rarityColor": "#FFF1B8",
+        "rarityName": "Divine",
+        "rarityTier": 9,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "spore_snail",
+        "name": "Spore Snail",
+        "number": 76,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "shieldhorn",
+        "name": "Shieldhorn",
+        "number": 149,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "drillhorn",
+        "name": "Drillhorn Rhino",
+        "number": 29,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      }
+    ]
+  },
+  {
+    "group": "Amphibians & lizards",
+    "cards": [
+      {
+        "id": "lilynewt",
+        "name": "Lilynewt",
+        "number": 7,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "glow_newt",
+        "name": "Glow Newt",
+        "number": 78,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "lantern_salamander",
+        "name": "Lantern Salamander",
+        "number": 83,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "gilled_hellbender",
+        "name": "Gilled Hellbender",
+        "number": 86,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "frillgill_axolotl",
+        "name": "Frillgill Axolotl",
+        "number": 80,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "axolotl_king",
+        "name": "Starlight Axolotl King",
+        "number": 89,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "ember_salamander",
+        "name": "Ember Salamander",
+        "number": 61,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "spark_gecko",
+        "name": "Spark Gecko",
+        "number": 65,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "hypno_chameleon",
+        "name": "Hypno Chameleon",
+        "number": 85,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "myco_basilisk",
+        "name": "Myco Basilisk",
+        "number": 87,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "puddlehop",
+        "name": "Puddlehop",
+        "number": 4,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "cap_toad",
+        "name": "Cap Toad",
+        "number": 77,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "puffcap_frog",
+        "name": "Puffcap Frog",
+        "number": 81,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      }
+    ]
+  },
+  {
+    "group": "Dragons, worms & long bodies",
+    "cards": [
+      {
+        "id": "obsidian_drake",
+        "name": "Obsidian Drake",
+        "number": 73,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "spore_dragon",
+        "name": "Spore Dragon",
+        "number": 88,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "grotto_hydra",
+        "name": "Grotto Hydra",
+        "number": 90,
+        "rarity": "transcendent",
+        "rarityColor": "#FF7B2E",
+        "rarityName": "Transcendent",
+        "rarityTier": 8,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "wiggle_grub",
+        "name": "Wiggle Grub",
+        "number": 17,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "clockwork_centipede",
+        "name": "Clockwork Centipede",
+        "number": 132,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "olm_drifter",
+        "name": "Olm Drifter",
+        "number": 82,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "amberheart_wyrm",
+        "name": "Amberheart Wyrm",
+        "number": 30,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "kilncoil",
+        "name": "Kilncoil",
+        "number": 156,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "pearl_leviathan",
+        "name": "Pearl Leviathan",
+        "number": 45,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "aurora_leviathan",
+        "name": "Aurora Leviathan",
+        "number": 104,
+        "rarity": "transcendent",
+        "rarityColor": "#FF7B2E",
+        "rarityName": "Transcendent",
+        "rarityTier": 8,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "star_koi_dragon",
+        "name": "Star Koi Dragon",
+        "number": 115,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      }
+    ]
+  },
+  {
+    "group": "Fish, rays & whales",
+    "cards": [
+      {
+        "id": "stripefin",
+        "name": "Stripefin",
+        "number": 31,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "pale_cavefish",
+        "name": "Pale Cavefish",
+        "number": 79,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "jade_carp",
+        "name": "Jade Carp",
+        "number": 108,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "glowlure_angler",
+        "name": "Glowlure Angler",
+        "number": 127,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "puff_blowfish",
+        "name": "Puff Blowfish",
+        "number": 34,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "hammerhead_pup",
+        "name": "Hammerhead Pup",
+        "number": 41,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "manta_glider",
+        "name": "Manta Glider",
+        "number": 42,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "tusk_narwhal",
+        "name": "Tusk Narwhal",
+        "number": 43,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "highfin_orca",
+        "name": "Highfin Orca",
+        "number": 44,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "beluga",
+        "name": "Beluga",
+        "number": 97,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "lanternwhale",
+        "name": "Lanternwhale",
+        "number": 120,
+        "rarity": "divine",
+        "rarityColor": "#FFF1B8",
+        "rarityName": "Divine",
+        "rarityTier": 9,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      }
+    ]
+  },
+  {
+    "group": "Seals & reef animals",
+    "cards": [
+      {
+        "id": "tide_seal",
+        "name": "Tide Seal",
+        "number": 36,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "walrus_pup",
+        "name": "Walrus Pup",
+        "number": 94,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "comet_seal",
+        "name": "Comet Seal",
+        "number": 101,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "pinch_crab",
+        "name": "Pinch Crab",
+        "number": 32,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "lava_crab",
+        "name": "Lava Crab",
+        "number": 66,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "shell_hermit",
+        "name": "Shell Hermit",
+        "number": 35,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "tidestar",
+        "name": "Tidestar",
+        "number": 33,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "bubble_jelly",
+        "name": "Bubble Jelly",
+        "number": 37,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "coral_seahorse",
+        "name": "Coral Seahorse",
+        "number": 38,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "inky_octopus",
+        "name": "Inky Octopus",
+        "number": 40,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      }
+    ]
+  },
+  {
+    "group": "Insects & bats",
+    "cards": [
+      {
+        "id": "amber_beetle",
+        "name": "Amber Beetle",
+        "number": 22,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "firefly_beetle",
+        "name": "Firefly Beetle",
+        "number": 51,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "bellows_beetle",
+        "name": "Bellows Beetle",
+        "number": 67,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "glowball_scarab",
+        "name": "Glowball Scarab",
+        "number": 125,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "orrery_beetle",
+        "name": "Orrery Beetle",
+        "number": 139,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "honey_queen",
+        "name": "Honey Queen",
+        "number": 123,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "night_moth",
+        "name": "Night Moth",
+        "number": 47,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "starlight_moth",
+        "name": "Starlight Moth",
+        "number": 103,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "pine_bat",
+        "name": "Pine Bat",
+        "number": 46,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "glimmeye",
+        "name": "Glimmeye",
+        "number": 121,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      }
+    ]
+  },
+  {
+    "group": "Slimes, sprouts & mushrooms",
+    "cards": [
+      {
+        "id": "magma_slime",
+        "name": "Magma Slime",
+        "number": 63,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "tidepool_slime",
+        "name": "Tidepool Slime",
+        "number": 126,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Coral Tide",
+        "zoneOrder": 3
+      },
+      {
+        "id": "sap_slime",
+        "name": "Sap Slime",
+        "number": 128,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "glowcap_slime",
+        "name": "Glowcap Slime",
+        "number": 133,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "crowned_slime",
+        "name": "Crowned Slime",
+        "number": 136,
+        "rarity": "mythic",
+        "rarityColor": "#FF4D7A",
+        "rarityName": "Mythic",
+        "rarityTier": 6,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "frost_slime",
+        "name": "Frost Slime",
+        "number": 137,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "gilded_slime",
+        "name": "Gilded Slime",
+        "number": 141,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "sproutling",
+        "name": "Sproutling",
+        "number": 122,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Birch Backwater",
+        "zoneOrder": 1
+      },
+      {
+        "id": "capling",
+        "name": "Capling",
+        "number": 134,
+        "rarity": "uncommon",
+        "rarityColor": "#5DD16B",
+        "rarityName": "Uncommon",
+        "rarityTier": 2,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "snapbloom",
+        "name": "Snapbloom",
+        "number": 135,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      }
+    ]
+  },
+  {
+    "group": "Constructs, spirits & fairies",
+    "cards": [
+      {
+        "id": "cobble_golem",
+        "name": "Cobble Golem",
+        "number": 130,
+        "rarity": "common",
+        "rarityColor": "#B9C4CF",
+        "rarityName": "Common",
+        "rarityTier": 1,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "ironclad_golem",
+        "name": "Ironclad Golem",
+        "number": 131,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      },
+      {
+        "id": "radiant_sentinel",
+        "name": "Radiant Sentinel",
+        "number": 147,
+        "rarity": "epic",
+        "rarityColor": "#A55CF0",
+        "rarityName": "Epic",
+        "rarityTier": 4,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "jarling",
+        "name": "Jarling",
+        "number": 124,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Amber Quarry",
+        "zoneOrder": 2
+      },
+      {
+        "id": "wandering_bellshrine",
+        "name": "Wandering Bellshrine",
+        "number": 151,
+        "rarity": "divine",
+        "rarityColor": "#FFF1B8",
+        "rarityName": "Divine",
+        "rarityTier": 9,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "will_o_wisp",
+        "name": "Will-o'-Wisp",
+        "number": 129,
+        "rarity": "rare",
+        "rarityColor": "#3FA2F6",
+        "rarityName": "Rare",
+        "rarityTier": 3,
+        "zone": "Pine Gorge",
+        "zoneOrder": 4
+      },
+      {
+        "id": "moon_maid",
+        "name": "Moon Maid",
+        "number": 152,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Mushroom Grotto",
+        "zoneOrder": 6
+      },
+      {
+        "id": "cloud_courier",
+        "name": "Cloud Courier",
+        "number": 153,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Polar Observatory",
+        "zoneOrder": 7
+      },
+      {
+        "id": "aurora_princess",
+        "name": "Aurora Princess",
+        "number": 154,
+        "rarity": "celestial",
+        "rarityColor": "#33DDE0",
+        "rarityName": "Celestial",
+        "rarityTier": 7,
+        "zone": "Radiant Scar",
+        "zoneOrder": 8
+      },
+      {
+        "id": "sir_briar",
+        "name": "Princess Boris",
+        "number": 155,
+        "rarity": "legendary",
+        "rarityColor": "#FFB320",
+        "rarityName": "Legendary",
+        "rarityTier": 5,
+        "zone": "Obsidian Forge",
+        "zoneOrder": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-transcendent-guardians-v1",
+  "category": "model",
+  "title": "Aurora Leviathan, Grotto Hydra, Seraph Owl, Eclipse Owlbear and Sphinx Cat",
+  "file_path": "src/shared/PetParts/PlansAscendant.luau",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "procedural",
+  "created_at": "2026-12-13T21:53:14Z",
+  "created_by": "roblox-technical-artist",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Original Noctivane guardian designs using the studio's pet kit and native Roblox blocks and wedges. No external assets, textures, uploads or new animation dependencies."
+  },
+  "optimization": {
+    "status": "optimized",
+    "steps": [
+      "Each guardian uses 40 parts across six variants. The base silhouettes use 404 to 456 triangles per model in the offline primitive renderer.",
+      "Existing rig groups drive tails, heads, legs and wings. Five-star evolution transforms existing parts."
+    ]
+  },
+  "roblox": {
+    "moderation": "not_uploaded"
+  }
+}

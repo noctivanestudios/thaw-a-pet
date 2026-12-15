@@ -1,0 +1,1 @@
+{"controls":true,"held":0,"focus":true,"e":true,"paint":{"ember":{"visible":false,"heat":false,"pos":[0,0,0]},"lines":[{"side":6,"closed":false,"cores":33,"samples":33,"shape":true,"sideShown":0},{"side":6,"closed":false,"cores":36,"samples":36,"shape":true,"sideShown":0}],"thick":0.3666636704868875,"layer":1,"parts":246},"settled":true}

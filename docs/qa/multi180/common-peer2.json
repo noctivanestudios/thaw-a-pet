@@ -1,0 +1,13 @@
+{
+  "report": {
+    "thaws": [],
+    "toasts": [],
+    "banners": [],
+    "events": []
+  },
+  "last": [],
+  "state": {
+    "beacons": 0,
+    "queued": 0
+  }
+}

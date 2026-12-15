@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-divine-bestiary-v1",
+  "category": "model",
+  "title": "Templeback Tortoise, Dawnmane Qilin, Lanternwhale and Wandering Bellshrine",
+  "file_path": "src/shared/PetParts/PlansDivine.luau",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "procedural",
+  "created_at": "2026-12-13T21:51:49Z",
+  "created_by": "roblox-technical-artist",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Original Noctivane designs built from native Roblox blocks. No external artwork, meshes, textures or sounds."
+  },
+  "optimization": {
+    "status": "optimized",
+    "steps": [
+      "40 blocks each for Templeback, Dawnmane and Bellshrine. Lanternwhale uses 39.",
+      "The existing animation rig, species colours and evolution transforms are reused. Five-star forms add no parts."
+    ],
+    "texture_resolution": "No texture maps"
+  },
+  "roblox": {
+    "moderation": "not_uploaded"
+  }
+}

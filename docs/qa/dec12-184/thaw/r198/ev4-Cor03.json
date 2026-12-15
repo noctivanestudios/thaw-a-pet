@@ -1,0 +1,82 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 0,
+  "passed": 14,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC1 clock: first rise 300 s after the start, then every 900 s, announced 20 s before",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC2 reference pace: every kit melts at the canon's seconds per spot; event ice only",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC2 a starter and a zone 8 kit spend the same beam time (75 x n^-0.15 s each)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC2 the rate is the thaw's own: its parts, R14's cap and floor, the P ease",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC2 never an instant layer, a meter, brittle or shatter, in any mode or kit",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC2 Twin Beam still applies at the reference pace (rev 156 owner answer 2)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC3 table: U 52 / R 37 / E 10.5 / L 0.5 %, nothing else, in every zone",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC3 R35: a resting Legendary falls to the open tiers; one Legendary per event",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC3 the species conditions' replacement never leaves the table",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC4 cooldown: one reward per 900 s of event clock; ready, rest left",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC4 no order of rises across servers pays more than one per COOLDOWN - GRACE",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > COR-03-AC4 the profile stamp: version 5, migration from 4, sanitize, never a fresh profile",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > F1: presence alone never earns; a closed line needs own melt; reports count the melt",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Cor03.spec > F4: a full share pays the whole amount; float noise never costs a Coin",
+    "ok": true
+   }
+  ]
+ },
+ "name": "Cor03.spec",
+ "after": 1
+}

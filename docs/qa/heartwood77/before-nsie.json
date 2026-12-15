@@ -1,0 +1,4418 @@
+{
+ "summary": {
+  "revision": null,
+  "entities": 10,
+  "parts": 812,
+  "categories": {
+   "prop": 9,
+   "wall": 1
+  },
+  "zones": {},
+  "bounds": [
+   [
+    -222.4,
+    -8.0,
+    -4282.2
+   ],
+   [
+    294.2,
+    631.2,
+    -3821.3
+   ]
+  ],
+  "unstable_ids": null,
+  "duplicate_ids": null,
+  "roots": [
+   "GreatTree:GreatTree",
+   "WallRoot1:WallRoot1",
+   "WallRoot2:WallRoot2",
+   "WallRoot3:WallRoot3",
+   "WallRoot4:WallRoot4",
+   "WallRoot5:WallRoot5",
+   "WallRoot6:WallRoot6",
+   "WallRoot7:WallRoot7",
+   "WallRoot8:WallRoot8",
+   "Walls:Walls"
+  ]
+ },
+ "checks": {
+  "revision": null,
+  "summary": {
+   "error:intersect": 6,
+   "error:scale": 9
+  },
+  "findings": [
+   {
+    "check": "intersect",
+    "severity": "error",
+    "ids": [
+     "WallRoot1",
+     "Walls"
+    ],
+    "value": 4.22,
+    "evidence": "WallRoot1 (WallRoot1) and Walls (Walls) interpenetrate: max depth 4.22 st between parts WallRoot1/OverBase and Walls/WCrest9; 66 part pairs",
+    "kind": "measured",
+    "precision": "convex",
+    "parts": [
+     "WallRoot1",
+     "Walls"
+    ],
+    "allowed": false
+   },
+   {
+    "check": "intersect",
+    "severity": "error",
+    "ids": [
+     "Walls",
+     "WallRoot2"
+    ],
+    "value": 3.899,
+    "evidence": "Walls (Walls) and WallRoot2 (WallRoot2) interpenetrate: max depth 3.90 st between parts Walls/W and WallRoot2/Branch2; 21 part pairs",
+    "kind": "measured",
+    "precision": "convex",
+    "parts": [
+     "Walls",
+     "WallRoot2"
+    ],
+    "allowed": false
+   },
+   {
+    "check": "intersect",
+    "severity": "error",
+    "ids": [
+     "Walls",
+     "WallRoot8"
+    ],
+    "value": 3.875,
+    "evidence": "Walls (Walls) and WallRoot8 (WallRoot8) interpenetrate: max depth 3.88 st between parts Walls/Far and WallRoot8/Climb5; 21 part pairs",
+    "kind": "measured",
+    "precision": "convex",
+    "parts": [
+     "Walls",
+     "WallRoot8"
+    ],
+    "allowed": false
+   },
+   {
+    "check": "intersect",
+    "severity": "error",
+    "ids": [
+     "Walls",
+     "WallRoot4"
+    ],
+    "value": 5.454,
+    "evidence": "Walls (Walls) and WallRoot4 (WallRoot4) interpenetrate: max depth 5.45 st between parts Walls/FarLedge3 and WallRoot4/Climb1BevelL; 62 part pairs",
+    "kind": "measured",
+    "precision": "convex",
+    "parts": [
+     "Walls",
+     "WallRoot4"
+    ],
+    "allowed": false
+   },
+   {
+    "check": "intersect",
+    "severity": "error",
+    "ids": [
+     "Walls",
+     "WallRoot7"
+    ],
+    "value": 6.467,
+    "evidence": "Walls (Walls) and WallRoot7 (WallRoot7) interpenetrate: max depth 6.47 st between parts Walls/ELedge3 and WallRoot7/Climb1BevelL; 31 part pairs",
+    "kind": "measured",
+    "precision": "convex",
+    "parts": [
+     "Walls",
+     "WallRoot7"
+    ],
+    "allowed": false
+   },
+   {
+    "check": "intersect",
+    "severity": "error",
+    "ids": [
+     "Walls",
+     "WallRoot3"
+    ],
+    "value": 3.962,
+    "evidence": "Walls (Walls) and WallRoot3 (WallRoot3) interpenetrate: max depth 3.96 st between parts Walls/E and WallRoot3/Climb5; 20 part pairs",
+    "kind": "measured",
+    "precision": "convex",
+    "parts": [
+     "Walls",
+     "WallRoot3"
+    ],
+    "allowed": false
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "GreatTree"
+    ],
+    "value": 633.44,
+    "evidence": "GreatTree (GreatTree, prop) height 633.4 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot1"
+    ],
+    "value": 47.73,
+    "evidence": "WallRoot1 (WallRoot1, prop) height 47.7 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot2"
+    ],
+    "value": 32.8,
+    "evidence": "WallRoot2 (WallRoot2, prop) height 32.8 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot3"
+    ],
+    "value": 13.32,
+    "evidence": "WallRoot3 (WallRoot3, prop) height 13.3 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot4"
+    ],
+    "value": 48.8,
+    "evidence": "WallRoot4 (WallRoot4, prop) height 48.8 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot5"
+    ],
+    "value": 43.91,
+    "evidence": "WallRoot5 (WallRoot5, prop) height 43.9 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot6"
+    ],
+    "value": 47.95,
+    "evidence": "WallRoot6 (WallRoot6, prop) height 48.0 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot7"
+    ],
+    "value": 13.69,
+    "evidence": "WallRoot7 (WallRoot7, prop) height 13.7 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   },
+   {
+    "check": "scale",
+    "severity": "error",
+    "ids": [
+     "WallRoot8"
+    ],
+    "value": 13.85,
+    "evidence": "WallRoot8 (WallRoot8, prop) height 13.8 st outside plausible 0.5-8.0 st for a 5-st avatar",
+    "kind": "inferred"
+   }
+  ]
+ },
+ "components": {
+  "GreatTree": {
+   "231": [
+    "Trunk1",
+    "Trunk1Facet",
+    "Trunk2",
+    "Trunk2Facet",
+    "Trunk3",
+    "Trunk3Facet",
+    "Trunk4",
+    "Trunk4Facet",
+    "Trunk5",
+    "Trunk5Facet",
+    "Trunk6",
+    "Trunk6Facet",
+    "Trunk7",
+    "Trunk7Facet",
+    "Trunk8",
+    "Trunk8Facet",
+    "Bark1",
+    "Bark2",
+    "Bark3",
+    "Bark4",
+    "Bark5",
+    "Bark6",
+    "Bark7",
+    "Bark8",
+    "Bark9",
+    "Bark10",
+    "Bark11",
+    "Bark12",
+    "Bark13",
+    "Bark14",
+    "Bark15",
+    "Bark16",
+    "Bark17",
+    "Bark18",
+    "Bark19",
+    "Bark20",
+    "Bark21",
+    "Bark22",
+    "Bark23",
+    "Bark24",
+    "Bark25",
+    "Bark26",
+    "Bark27",
+    "Bark28",
+    "Bark29",
+    "Bark30",
+    "Bark31",
+    "Bark32",
+    "Bark33",
+    "Bark34",
+    "Bark35",
+    "Bark36",
+    "Bark37",
+    "Bark38",
+    "Bark39",
+    "Bark40",
+    "Bark41",
+    "Bark42",
+    "Bark43",
+    "Bark44",
+    "Bark45",
+    "Bark46",
+    "Bark47",
+    "Bark48",
+    "Bark49",
+    "Bark50",
+    "Bark51",
+    "Bark52",
+    "Bark53",
+    "Bark54",
+    "Bark55",
+    "Bark56",
+    "Seam1",
+    "Seam2",
+    "Seam3",
+    "Seam4",
+    "Seam5",
+    "Seam6",
+    "Seam7",
+    "Seam8",
+    "Seam9",
+    "Seam10",
+    "Seam11",
+    "Seam12",
+    "Seam13",
+    "Seam14",
+    "Seam15",
+    "Seam16",
+    "Seam17",
+    "Seam18",
+    "Seam19",
+    "Seam20",
+    "Seam21",
+    "Seam22",
+    "Seam23",
+    "Seam24",
+    "Seam25",
+    "Seam26",
+    "Seam27",
+    "Seam28",
+    "Leader1",
+    "Leader2",
+    "Leader3",
+    "Leader4",
+    "Leader5",
+    "Leader6",
+    "Leader7",
+    "Limb11",
+    "Limb12",
+    "Limb13",
+    "Pad1A",
+    "Pad1B",
+    "Pad1E",
+    "Pad1F",
+    "Pad1G",
+    "Pad1H",
+    "Pad1C",
+    "Pad1D",
+    "Pad1U",
+    "Pad1L",
+    "Pad2A",
+    "Pad2B",
+    "Pad2E",
+    "Pad2F",
+    "Pad2G",
+    "Pad2H",
+    "Pad2C",
+    "Pad2D",
+    "Pad2U",
+    "Pad2L",
+    "Limb21",
+    "Limb22",
+    "Limb23",
+    "Pad3A",
+    "Pad3B",
+    "Pad3E",
+    "Pad3F",
+    "Pad3G",
+    "Pad3H",
+    "Pad3C",
+    "Pad3D",
+    "Pad3U",
+    "Pad3L",
+    "Pad4A",
+    "Pad4B",
+    "Pad4E",
+    "Pad4F",
+    "Pad4G",
+    "Pad4H",
+    "Pad4C",
+    "Pad4D",
+    "Pad4U",
+    "Pad4L",
+    "Limb31",
+    "Limb32",
+    "Limb33",
+    "Pad5A",
+    "Pad5B",
+    "Pad5E",
+    "Pad5F",
+    "Pad5G",
+    "Pad5H",
+    "Pad5C",
+    "Pad5D",
+    "Pad5U",
+    "Pad5L",
+    "Pad6A",
+    "Pad6B",
+    "Pad6E",
+    "Pad6F",
+    "Pad6G",
+    "Pad6H",
+    "Pad6C",
+    "Pad6D",
+    "Pad6U",
+    "Pad6L",
+    "Limb41",
+    "Limb42",
+    "Limb43",
+    "Pad7A",
+    "Pad7B",
+    "Pad7E",
+    "Pad7F",
+    "Pad7G",
+    "Pad7H",
+    "Pad7C",
+    "Pad7D",
+    "Pad7U",
+    "Pad7L",
+    "Pad8A",
+    "Pad8B",
+    "Pad8E",
+    "Pad8F",
+    "Pad8G",
+    "Pad8H",
+    "Pad8C",
+    "Pad8D",
+    "Pad8U",
+    "Pad8L",
+    "Limb51",
+    "Limb52",
+    "Limb53",
+    "Pad9A",
+    "Pad9B",
+    "Pad9E",
+    "Pad9F",
+    "Pad9G",
+    "Pad9H",
+    "Pad9C",
+    "Pad9D",
+    "Pad9U",
+    "Pad9L",
+    "Limb61",
+    "Limb62",
+    "Limb63",
+    "Pad10A",
+    "Pad10B",
+    "Pad10E",
+    "Pad10F",
+    "Pad10G",
+    "Pad10H",
+    "Pad10C",
+    "Pad10D",
+    "Pad10U",
+    "Pad10L",
+    "Limb71",
+    "Limb72",
+    "Limb73",
+    "Pad11A",
+    "Pad11B",
+    "Pad11E",
+    "Pad11F",
+    "Pad11G",
+    "Pad11H",
+    "Pad11C",
+    "Pad11D",
+    "Pad11U",
+    "Pad11L",
+    "Seam29",
+    "Seam30",
+    "Seam31",
+    "Seam32",
+    "Seam33",
+    "Seam34",
+    "Seam35",
+    "Seam36",
+    "Seam37",
+    "Seam38",
+    "Seam39",
+    "Seam40",
+    "Seam41",
+    "Pad12A",
+    "Pad12B",
+    "Pad12E",
+    "Pad12F",
+    "Pad12G",
+    "Pad12H",
+    "Pad12C",
+    "Pad12D",
+    "Pad12U",
+    "Pad12L",
+    "Pad13A",
+    "Pad13B",
+    "Pad13E",
+    "Pad13F",
+    "Pad13G",
+    "Pad13H",
+    "Pad13C",
+    "Pad13D",
+    "Pad13U",
+    "Pad13L",
+    "Pad14A",
+    "Pad14B",
+    "Pad14E",
+    "Pad14F",
+    "Pad14G",
+    "Pad14H",
+    "Pad14C",
+    "Pad14D",
+    "Pad14U",
+    "Pad14L",
+    "Pad15A",
+    "Pad15B",
+    "Pad15E",
+    "Pad15F",
+    "Pad15C",
+    "Pad15D",
+    "Pad15U",
+    "Crystal1",
+    "Crystal2",
+    "Crystal3",
+    "Crystal4",
+    "Crystal5",
+    "Crystal6",
+    "Crystal7",
+    "Crystal8",
+    "Crystal9",
+    "Crystal10",
+    "Crystal11",
+    "Crystal12",
+    "Crystal13",
+    "Crystal14",
+    "Crystal15",
+    "Crystal16",
+    "Crystal17",
+    "Crystal18",
+    "Crystal19",
+    "Crystal20",
+    "Crystal21",
+    "Crystal22",
+    "Crystal23",
+    "Crystal24",
+    "Crystal25",
+    "Crystal26",
+    "Crystal27",
+    "Crystal28",
+    "Crystal29",
+    "Crystal30",
+    "Crystal31",
+    "Crystal32",
+    "Crystal33",
+    "Crystal34",
+    "Crystal35",
+    "Crystal36",
+    "Crystal37",
+    "Crystal38",
+    "Crystal39",
+    "Crystal40",
+    "Crystal41",
+    "Crystal42",
+    "Crystal43",
+    "Bud1",
+    "Bud2",
+    "Bud3",
+    "Bud4",
+    "Bud5",
+    "Bud6",
+    "Bud7",
+    "Bud8",
+    "Bud9",
+    "Bud10",
+    "Bud11",
+    "Bud12",
+    "Bud13",
+    "Bud14",
+    "Bud15",
+    "Bud16",
+    "Bud17",
+    "Bud18",
+    "Bud19",
+    "Bud20",
+    "Bud21",
+    "Bud22",
+    "Bud23",
+    "Bud24",
+    "Bud25",
+    "Bud26",
+    "Bud27",
+    "Bud28",
+    "Bud29"
+   ]
+  },
+  "WallRoot1": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR",
+    "Over",
+    "OverBevelR",
+    "OverBevelL",
+    "OverBase",
+    "Down1",
+    "Down1BevelR",
+    "Down1BevelL",
+    "Down2",
+    "Down2BevelR",
+    "Down2BevelL"
+   ]
+  },
+  "WallRoot2": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR"
+   ]
+  },
+  "WallRoot3": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR"
+   ]
+  },
+  "WallRoot4": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR",
+    "Over",
+    "OverBevelR",
+    "OverBevelL",
+    "OverBase",
+    "Down1",
+    "Down1BevelR",
+    "Down1BevelL",
+    "Down2",
+    "Down2BevelR",
+    "Down2BevelL"
+   ]
+  },
+  "WallRoot5": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR",
+    "Over",
+    "OverBevelR",
+    "OverBevelL",
+    "OverBase",
+    "Down1",
+    "Down1BevelR",
+    "Down1BevelL",
+    "Down2",
+    "Down2BevelR",
+    "Down2BevelL"
+   ],
+   "35": [
+    "Tip1",
+    "Tip1BevelR",
+    "Tip1BevelL",
+    "Tip2",
+    "Tip2BevelR",
+    "Tip2BevelL"
+   ]
+  },
+  "WallRoot6": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR",
+    "Over",
+    "OverBevelR",
+    "OverBevelL",
+    "OverBase",
+    "Down1",
+    "Down1BevelR",
+    "Down1BevelL",
+    "Down2",
+    "Down2BevelR",
+    "Down2BevelL"
+   ],
+   "35": [
+    "Tip1",
+    "Tip1BevelR",
+    "Tip1BevelL",
+    "Tip2",
+    "Tip2BevelR",
+    "Tip2BevelL"
+   ]
+  },
+  "WallRoot7": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR"
+   ]
+  },
+  "WallRoot8": {
+   "0": [
+    "Run",
+    "RunBevelR",
+    "RunBevelL",
+    "Spur",
+    "SpurBevelR",
+    "SpurBevelL",
+    "Climb1",
+    "Climb1BevelL",
+    "Climb1BevelR",
+    "Climb2",
+    "Climb2BevelL",
+    "Climb2BevelR",
+    "Climb3",
+    "Climb3BevelL",
+    "Climb3BevelR",
+    "Climb4",
+    "Climb4BevelL",
+    "Climb4BevelR",
+    "Climb5",
+    "Climb5BevelL",
+    "Climb5BevelR",
+    "Branch1",
+    "Branch1BevelR",
+    "Branch2",
+    "Branch2BevelR"
+   ]
+  }
+ },
+ "seams": {
+  "Seam1": {
+   "y": 28.92,
+   "bond": [
+    [
+     "Bark1",
+     0.1468
+    ]
+   ]
+  },
+  "Seam2": {
+   "y": 27.66,
+   "bond": [
+    [
+     "Bark3",
+     0.1469
+    ]
+   ]
+  },
+  "Seam3": {
+   "y": 34.13,
+   "bond": [
+    [
+     "Bark5",
+     0.1471
+    ]
+   ]
+  },
+  "Seam4": {
+   "y": 31.66,
+   "bond": [
+    [
+     "Bark7",
+     0.147
+    ]
+   ]
+  },
+  "Seam5": {
+   "y": 65.97,
+   "bond": [
+    [
+     "Bark1",
+     0.9649
+    ],
+    [
+     "Bark9",
+     0.1472
+    ]
+   ]
+  },
+  "Seam6": {
+   "y": 65.74,
+   "bond": [
+    [
+     "Bark3",
+     1.4162
+    ],
+    [
+     "Bark11",
+     0.147
+    ]
+   ]
+  },
+  "Seam7": {
+   "y": 62.98,
+   "bond": [
+    [
+     "Bark5",
+     1.8859
+    ],
+    [
+     "Bark13",
+     0.1473
+    ]
+   ]
+  },
+  "Seam8": {
+   "y": 63.09,
+   "bond": [
+    [
+     "Bark7",
+     2.4476
+    ],
+    [
+     "Bark15",
+     0.1471
+    ]
+   ]
+  },
+  "Seam9": {
+   "y": 99.17,
+   "bond": [
+    [
+     "Bark9",
+     0.1508
+    ],
+    [
+     "Bark17",
+     0.1468
+    ]
+   ]
+  },
+  "Seam10": {
+   "y": 99.46,
+   "bond": [
+    [
+     "Bark11",
+     0.0517
+    ],
+    [
+     "Bark19",
+     0.147
+    ]
+   ]
+  },
+  "Seam11": {
+   "y": 93.85,
+   "bond": [
+    [
+     "Bark21",
+     0.1471
+    ]
+   ]
+  },
+  "Seam12": {
+   "y": 96.45,
+   "bond": [
+    [
+     "Bark15",
+     1.6454
+    ],
+    [
+     "Bark23",
+     0.147
+    ]
+   ]
+  },
+  "Seam13": {
+   "y": 134.68,
+   "bond": [
+    [
+     "Bark25",
+     0.1472
+    ]
+   ]
+  },
+  "Seam14": {
+   "y": 136.25,
+   "bond": [
+    [
+     "Bark19",
+     2.2034
+    ],
+    [
+     "Bark27",
+     0.147
+    ]
+   ]
+  },
+  "Seam15": {
+   "y": 128.46,
+   "bond": [
+    [
+     "Bark21",
+     1.6961
+    ],
+    [
+     "Bark29",
+     0.1468
+    ]
+   ]
+  },
+  "Seam16": {
+   "y": 136.62,
+   "bond": [
+    [
+     "Bark31",
+     0.147
+    ]
+   ]
+  },
+  "Seam17": {
+   "y": 169.7,
+   "bond": [
+    [
+     "Bark25",
+     1.2114
+    ],
+    [
+     "Bark33",
+     0.1472
+    ]
+   ]
+  },
+  "Seam18": {
+   "y": 167.88,
+   "bond": [
+    [
+     "Bark27",
+     3.1427
+    ],
+    [
+     "Bark35",
+     0.1469
+    ]
+   ]
+  },
+  "Seam19": {
+   "y": 166.94,
+   "bond": [
+    [
+     "Bark37",
+     0.147
+    ]
+   ]
+  },
+  "Seam20": {
+   "y": 166.18,
+   "bond": [
+    [
+     "Bark31",
+     1.6465
+    ],
+    [
+     "Bark39",
+     0.1469
+    ]
+   ]
+  },
+  "Seam21": {
+   "y": 201.97,
+   "bond": [
+    [
+     "Bark41",
+     0.1467
+    ]
+   ]
+  },
+  "Seam22": {
+   "y": 200.88,
+   "bond": [
+    [
+     "Bark43",
+     0.1471
+    ]
+   ]
+  },
+  "Seam23": {
+   "y": 205.88,
+   "bond": [
+    [
+     "Bark45",
+     0.147
+    ]
+   ]
+  },
+  "Seam24": {
+   "y": 202.4,
+   "bond": [
+    [
+     "Bark47",
+     0.1469
+    ]
+   ]
+  },
+  "Seam25": {
+   "y": 234.86,
+   "bond": [
+    [
+     "Bark49",
+     0.1469
+    ]
+   ]
+  },
+  "Seam26": {
+   "y": 234.25,
+   "bond": [
+    [
+     "Bark51",
+     0.147
+    ]
+   ]
+  },
+  "Seam27": {
+   "y": 234.74,
+   "bond": [
+    [
+     "Bark53",
+     0.1468
+    ],
+    [
+     "Limb11",
+     0.8385
+    ]
+   ]
+  },
+  "Seam28": {
+   "y": 240.31,
+   "bond": [
+    [
+     "Bark55",
+     0.147
+    ]
+   ]
+  },
+  "Seam29": {
+   "y": 299.2,
+   "bond": [
+    [
+     "Leader1",
+     15.9849
+    ],
+    [
+     "Limb21",
+     0.147
+    ],
+    [
+     "Limb22",
+     3.2294
+    ],
+    [
+     "Limb31",
+     8.6635
+    ]
+   ]
+  },
+  "Seam30": {
+   "y": 334.38,
+   "bond": [
+    [
+     "Limb22",
+     0.1471
+    ],
+    [
+     "Limb23",
+     0.9935
+    ],
+    [
+     "Pad3H",
+     16.5639
+    ],
+    [
+     "Pad3U",
+     6.7247
+    ],
+    [
+     "Pad4A",
+     2.1615
+    ],
+    [
+     "Pad4B",
+     1.5531
+    ],
+    [
+     "Pad4G",
+     0.6383
+    ],
+    [
+     "Pad4H",
+     8.7279
+    ],
+    [
+     "Pad4U",
+     7.5288
+    ],
+    [
+     "Pad4L",
+     2.7168
+    ]
+   ]
+  },
+  "Seam31": {
+   "y": 351.37,
+   "bond": [
+    [
+     "Limb22",
+     4.0395
+    ],
+    [
+     "Limb23",
+     0.147
+    ],
+    [
+     "Pad3A",
+     6.0447
+    ],
+    [
+     "Pad3B",
+     5.8585
+    ],
+    [
+     "Pad3H",
+     7.3519
+    ],
+    [
+     "Pad3U",
+     4.8491
+    ],
+    [
+     "Pad4A",
+     8.6026
+    ],
+    [
+     "Pad4B",
+     7.9943
+    ],
+    [
+     "Pad4E",
+     3.0239
+    ],
+    [
+     "Pad4U",
+     2.7112
+    ]
+   ]
+  },
+  "Seam32": {
+   "y": 316.59,
+   "bond": [
+    [
+     "Leader1",
+     24.9062
+    ],
+    [
+     "Leader2",
+     18.8015
+    ],
+    [
+     "Limb31",
+     0.1471
+    ],
+    [
+     "Limb41",
+     6.9628
+    ]
+   ]
+  },
+  "Seam33": {
+   "y": 348.89,
+   "bond": [
+    [
+     "Limb31",
+     3.0992
+    ],
+    [
+     "Limb32",
+     0.147
+    ],
+    [
+     "Pad5H",
+     13.9529
+    ],
+    [
+     "Pad5U",
+     4.9878
+    ],
+    [
+     "Pad6H",
+     6.0199
+    ],
+    [
+     "Pad6L",
+     1.5071
+    ]
+   ]
+  },
+  "Seam34": {
+   "y": 371.63,
+   "bond": [
+    [
+     "Limb32",
+     3.9022
+    ],
+    [
+     "Limb33",
+     0.147
+    ],
+    [
+     "Pad5A",
+     9.9626
+    ],
+    [
+     "Pad5B",
+     9.5788
+    ],
+    [
+     "Pad5H",
+     4.6579
+    ],
+    [
+     "Pad5U",
+     1.3333
+    ],
+    [
+     "Pad6A",
+     10.2752
+    ],
+    [
+     "Pad6B",
+     9.2777
+    ],
+    [
+     "Pad6E",
+     1.6312
+    ],
+    [
+     "Pad6U",
+     1.8606
+    ]
+   ]
+  },
+  "Seam35": {
+   "y": 348.18,
+   "bond": [
+    [
+     "Leader1",
+     3.8489
+    ],
+    [
+     "Leader2",
+     20.8829
+    ],
+    [
+     "Leader3",
+     0.8474
+    ],
+    [
+     "Limb41",
+     0.147
+    ],
+    [
+     "Limb42",
+     0.5892
+    ],
+    [
+     "Limb51",
+     8.3122
+    ]
+   ]
+  },
+  "Seam36": {
+   "y": 384.21,
+   "bond": [
+    [
+     "Limb41",
+     5.9833
+    ],
+    [
+     "Limb42",
+     0.1468
+    ],
+    [
+     "Limb43",
+     0.4461
+    ],
+    [
+     "Pad7H",
+     12.8387
+    ],
+    [
+     "Pad7U",
+     5.7097
+    ],
+    [
+     "Pad8A",
+     0.9081
+    ],
+    [
+     "Pad8B",
+     0.1604
+    ],
+    [
+     "Pad8H",
+     8.4844
+    ],
+    [
+     "Pad8U",
+     5.4404
+    ],
+    [
+     "Pad8L",
+     3.2722
+    ]
+   ]
+  },
+  "Seam37": {
+   "y": 443.57,
+   "bond": [
+    [
+     "Leader4",
+     10.916
+    ],
+    [
+     "Limb71",
+     0.147
+    ],
+    [
+     "Limb72",
+     2.5084
+    ],
+    [
+     "Pad12A",
+     9.1529
+    ],
+    [
+     "Pad12B",
+     8.5923
+    ],
+    [
+     "Pad12E",
+     3.3367
+    ],
+    [
+     "Pad12G",
+     4.3047
+    ],
+    [
+     "Pad12U",
+     13.0656
+    ]
+   ]
+  },
+  "Seam38": {
+   "y": 464.18,
+   "bond": [
+    [
+     "Limb71",
+     4.32
+    ],
+    [
+     "Limb72",
+     0.1465
+    ],
+    [
+     "Pad11H",
+     5.6975
+    ],
+    [
+     "Pad12A",
+     28.0859
+    ],
+    [
+     "Pad12B",
+     27.5253
+    ]
+   ]
+  },
+  "Seam39": {
+   "y": 290.89,
+   "bond": [
+    [
+     "Trunk8",
+     1.2299
+    ],
+    [
+     "Leader1",
+     0.1469
+    ],
+    [
+     "Limb21",
+     8.9877
+    ]
+   ]
+  },
+  "Seam40": {
+   "y": 337.95,
+   "bond": [
+    [
+     "Leader1",
+     4.6405
+    ],
+    [
+     "Leader2",
+     0.147
+    ],
+    [
+     "Limb31",
+     2.0501
+    ]
+   ]
+  },
+  "Seam41": {
+   "y": 394.48,
+   "bond": [
+    [
+     "Leader2",
+     2.9433
+    ],
+    [
+     "Leader3",
+     0.147
+    ],
+    [
+     "Limb51",
+     0.8324
+    ]
+   ]
+  }
+ },
+ "hooks": {
+  "WallRoot1": [
+   [
+    "Climb4",
+    26.94,
+    [
+     [
+      "W",
+      2.098
+     ],
+     [
+      "WSnowLip",
+      1.016
+     ],
+     [
+      "WIcicle3",
+      0.495
+     ],
+     [
+      "WIcicleTip3",
+      0.547
+     ]
+    ]
+   ],
+   [
+    "Climb4BevelL",
+    26.56,
+    [
+     [
+      "W",
+      1.978
+     ],
+     [
+      "WSnowLip",
+      0.85
+     ],
+     [
+      "WIcicle3",
+      0.185
+     ],
+     [
+      "WIcicleTip3",
+      0.388
+     ],
+     [
+      "WIcicle4",
+      0.836
+     ]
+    ]
+   ],
+   [
+    "Climb4BevelR",
+    27.44,
+    [
+     [
+      "W",
+      1.793
+     ],
+     [
+      "WSnowLip",
+      1.701
+     ],
+     [
+      "WIcicle3",
+      1.245
+     ],
+     [
+      "WIcicleTip3",
+      0.237
+     ]
+    ]
+   ],
+   [
+    "Climb5",
+    33.79,
+    [
+     [
+      "W",
+      0.16
+     ],
+     [
+      "WSnowLip",
+      0.56
+     ]
+    ]
+   ],
+   [
+    "Climb5BevelL",
+    33.12,
+    [
+     [
+      "W",
+      1.325
+     ],
+     [
+      "WSnowLip",
+      1.664
+     ],
+     [
+      "WIcicle4",
+      0.8
+     ]
+    ]
+   ],
+   [
+    "Climb5BevelR",
+    34.65,
+    [
+     [
+      "W",
+      0.01
+     ],
+     [
+      "WSnowLip",
+      0.41
+     ],
+     [
+      "WIcicle3",
+      0.157
+     ]
+    ]
+   ],
+   [
+    "Over",
+    34.17,
+    [
+     [
+      "W",
+      1.292
+     ],
+     [
+      "WSnowLip",
+      1.692
+     ],
+     [
+      "WCrest8",
+      1.798
+     ],
+     [
+      "WCrest8Snow",
+      1.724
+     ],
+     [
+      "WCrest9",
+      3.007
+     ],
+     [
+      "WCrest9Snow",
+      2.933
+     ],
+     [
+      "WIcicle4",
+      0.251
+     ],
+     [
+      "WIcicle5",
+      0.551
+     ]
+    ]
+   ],
+   [
+    "OverBevelR",
+    38.46,
+    [
+     [
+      "WCrest8Snow",
+      0.075
+     ]
+    ]
+   ],
+   [
+    "OverBevelL",
+    38.46,
+    []
+   ],
+   [
+    "OverBase",
+    33.57,
+    [
+     [
+      "W",
+      0.987
+     ],
+     [
+      "WSnowLip",
+      1.387
+     ],
+     [
+      "WCrest8",
+      3.058
+     ],
+     [
+      "WCrest8Snow",
+      1.078
+     ],
+     [
+      "WCrest9",
+      4.22
+     ],
+     [
+      "WCrest9Snow",
+      4.193
+     ],
+     [
+      "WIcicle4",
+      0.598
+     ],
+     [
+      "WIcicle5",
+      0.394
+     ]
+    ]
+   ],
+   [
+    "Down1",
+    35.96,
+    [
+     [
+      "WCrest9Snow",
+      0.583
+     ]
+    ]
+   ],
+   [
+    "Down1BevelR",
+    35.4,
+    [
+     [
+      "WCrest9",
+      0.072
+     ],
+     [
+      "WCrest9Snow",
+      0.372
+     ]
+    ]
+   ],
+   [
+    "Down1BevelL",
+    36.46,
+    []
+   ],
+   [
+    "Down2",
+    32.18,
+    [
+     [
+      "W",
+      1.176
+     ],
+     [
+      "WSnowLip",
+      1.576
+     ],
+     [
+      "WCrest9",
+      1.201
+     ],
+     [
+      "WCrest9Snow",
+      0.19
+     ]
+    ]
+   ],
+   [
+    "Down2BevelR",
+    32.36,
+    [
+     [
+      "W",
+      0.775
+     ],
+     [
+      "WSnowLip",
+      1.175
+     ],
+     [
+      "WCrest9",
+      0.938
+     ]
+    ]
+   ],
+   [
+    "Down2BevelL",
+    31.88,
+    [
+     [
+      "W",
+      1.062
+     ],
+     [
+      "WSnowLip",
+      1.462
+     ],
+     [
+      "WCrest9",
+      0.764
+     ]
+    ]
+   ]
+  ],
+  "WallRoot4": [
+   [
+    "Climb4",
+    27.42,
+    [
+     [
+      "Far",
+      2.172
+     ],
+     [
+      "FarSnowLip",
+      0.481
+     ]
+    ]
+   ],
+   [
+    "Climb4BevelL",
+    27.73,
+    [
+     [
+      "Far",
+      1.987
+     ],
+     [
+      "FarSnowLip",
+      0.739
+     ]
+    ]
+   ],
+   [
+    "Climb4BevelR",
+    27.06,
+    [
+     [
+      "Far",
+      1.895
+     ],
+     [
+      "FarSnowLip",
+      0.375
+     ]
+    ]
+   ],
+   [
+    "Climb5",
+    34.27,
+    [
+     [
+      "Far",
+      0.731
+     ],
+     [
+      "FarSnowLip",
+      1.131
+     ]
+    ]
+   ],
+   [
+    "Climb5BevelL",
+    34.86,
+    [
+     [
+      "Far",
+      0.556
+     ],
+     [
+      "FarSnowLip",
+      0.956
+     ]
+    ]
+   ],
+   [
+    "Climb5BevelR",
+    33.54,
+    [
+     [
+      "Far",
+      1.378
+     ],
+     [
+      "FarSnowLip",
+      1.612
+     ]
+    ]
+   ],
+   [
+    "Branch2BevelR",
+    26.31,
+    [
+     [
+      "Far",
+      3.774
+     ]
+    ]
+   ],
+   [
+    "Over",
+    34.93,
+    [
+     [
+      "Far",
+      1.293
+     ],
+     [
+      "FarSnowLip",
+      1.693
+     ],
+     [
+      "FarCrest8",
+      2.926
+     ],
+     [
+      "FarCrest8Snow",
+      2.56
+     ],
+     [
+      "FarCrest9",
+      1.873
+     ],
+     [
+      "FarCrest9Snow",
+      0.814
+     ]
+    ]
+   ],
+   [
+    "OverBevelR",
+    38.98,
+    [
+     [
+      "FarCrest9",
+      0.979
+     ],
+     [
+      "FarCrest9Snow",
+      0.79
+     ]
+    ]
+   ],
+   [
+    "OverBevelL",
+    38.98,
+    [
+     [
+      "FarCrest8Snow",
+      0.091
+     ],
+     [
+      "FarCrest9",
+      0.043
+     ]
+    ]
+   ],
+   [
+    "OverBase",
+    34.33,
+    [
+     [
+      "Far",
+      0.987
+     ],
+     [
+      "FarSnowLip",
+      1.387
+     ],
+     [
+      "FarCrest8",
+      4.185
+     ],
+     [
+      "FarCrest8Snow",
+      1.072
+     ],
+     [
+      "FarCrest9",
+      3.133
+     ]
+    ]
+   ],
+   [
+    "Down1",
+    36.48,
+    [
+     [
+      "FarCrest9",
+      0.475
+     ]
+    ]
+   ],
+   [
+    "Down1BevelR",
+    36.98,
+    [
+     [
+      "FarCrest9",
+      0.161
+     ]
+    ]
+   ],
+   [
+    "Down1BevelL",
+    35.92,
+    [
+     [
+      "FarCrest9",
+      0.161
+     ]
+    ]
+   ],
+   [
+    "Down2",
+    33.31,
+    [
+     [
+      "Far",
+      0.723
+     ],
+     [
+      "FarSnowLip",
+      1.123
+     ],
+     [
+      "FarCrest9",
+      1.213
+     ]
+    ]
+   ],
+   [
+    "Down2BevelR",
+    32.94,
+    [
+     [
+      "Far",
+      0.607
+     ],
+     [
+      "FarSnowLip",
+      1.007
+     ],
+     [
+      "FarCrest9",
+      0.904
+     ]
+    ]
+   ],
+   [
+    "Down2BevelL",
+    33.54,
+    [
+     [
+      "Far",
+      0.249
+     ],
+     [
+      "FarSnowLip",
+      0.649
+     ],
+     [
+      "FarCrest9",
+      0.904
+     ]
+    ]
+   ]
+  ],
+  "WallRoot5": [
+   [
+    "Climb5",
+    30.42,
+    []
+   ],
+   [
+    "Climb5BevelL",
+    29.81,
+    []
+   ],
+   [
+    "Climb5BevelR",
+    31.21,
+    []
+   ],
+   [
+    "Over",
+    31.19,
+    []
+   ],
+   [
+    "OverBevelR",
+    34.99,
+    []
+   ],
+   [
+    "OverBevelL",
+    34.99,
+    []
+   ],
+   [
+    "OverBase",
+    30.59,
+    []
+   ],
+   [
+    "Down1BevelL",
+    26.05,
+    []
+   ]
+  ],
+  "WallRoot6": [
+   [
+    "Climb4",
+    28.13,
+    []
+   ],
+   [
+    "Climb4BevelL",
+    27.8,
+    []
+   ],
+   [
+    "Climb4BevelR",
+    28.57,
+    []
+   ],
+   [
+    "Climb5",
+    34.94,
+    []
+   ],
+   [
+    "Climb5BevelL",
+    34.27,
+    []
+   ],
+   [
+    "Climb5BevelR",
+    35.81,
+    []
+   ],
+   [
+    "OverBevelR",
+    39.34,
+    []
+   ],
+   [
+    "OverBevelL",
+    39.34,
+    []
+   ],
+   [
+    "Down1",
+    29.08,
+    []
+   ],
+   [
+    "Down1BevelR",
+    28.87,
+    []
+   ],
+   [
+    "Down1BevelL",
+    29.27,
+    []
+   ]
+  ]
+ },
+ "rays": [
+  {
+   "on": true,
+   "to": [
+    194.73471069335938,
+    34.3441162109375,
+    -4013.58740234375
+   ],
+   "from": [
+    -55.81116485595703,
+    360.8617248535156,
+    -3929.84375
+   ],
+   "id": "Shaft1",
+   "widths": [
+    34.23616409301758,
+    61.21720886230469
+   ],
+   "bearing": -18.481936597166257,
+   "incline": 51.025222386558326
+  },
+  {
+   "on": true,
+   "to": [
+    150.74197387695312,
+    86.01068115234375,
+    -4252.81103515625
+   ],
+   "from": [
+    -99.80391693115234,
+    412.5282897949219,
+    -4169.0673828125
+   ],
+   "id": "Shaft2",
+   "widths": [
+    29.528724670410156,
+    65.1839599609375
+   ],
+   "bearing": -18.48193449892799,
+   "incline": 51.02521915002001
+  },
+  {
+   "on": true,
+   "to": [
+    354.00390625,
+    2,
+    -4132.24755859375
+   ],
+   "from": [
+    118.88749694824219,
+    308.4095153808594,
+    -4053.6611328125
+   ],
+   "id": "Shaft3",
+   "widths": [
+    37.43661880493164,
+    52.68061447143555
+   ],
+   "bearing": -18.48193433399054,
+   "incline": 51.02521815439168
+  },
+  {
+   "on": true,
+   "to": [
+    162.29542541503906,
+    70.177734375,
+    -4135.97607421875
+   ],
+   "from": [
+    -88.25045776367188,
+    396.6953430175781,
+    -4052.232177734375
+   ],
+   "id": "Shaft4",
+   "widths": [
+    27.449081420898438,
+    60.80978012084961
+   ],
+   "bearing": -18.48198576843181,
+   "incline": 51.025212676944264
+  }
+ ],
+ "shapes": {
+  "Block": 636,
+  "Wedge": 176
+ },
+ "visibility": {
+  "below": {
+   "visible_seams": 8,
+   "visible_samples": 54,
+   "in_frame": 277,
+   "samples": {
+    "Seam6": [
+     2,
+     2
+    ],
+    "Seam10": [
+     5,
+     9
+    ],
+    "Seam11": [
+     7,
+     7
+    ],
+    "Seam13": [
+     0,
+     8
+    ],
+    "Seam14": [
+     5,
+     9
+    ],
+    "Seam15": [
+     8,
+     9
+    ],
+    "Seam16": [
+     0,
+     8
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     9,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     9,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     9,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "approach": {
+   "visible_seams": 10,
+   "visible_samples": 80,
+   "in_frame": 268,
+   "samples": {
+    "Seam1": [
+     0,
+     9
+    ],
+    "Seam2": [
+     9,
+     9
+    ],
+    "Seam3": [
+     9,
+     9
+    ],
+    "Seam4": [
+     0,
+     9
+    ],
+    "Seam5": [
+     0,
+     9
+    ],
+    "Seam6": [
+     7,
+     9
+    ],
+    "Seam7": [
+     8,
+     9
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     0,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     8,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     7,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     9,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     9,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     9,
+     9
+    ],
+    "Seam28": [
+     5,
+     9
+    ],
+    "Seam29": [
+     0,
+     3
+    ],
+    "Seam32": [
+     0,
+     4
+    ],
+    "Seam35": [
+     0,
+     2
+    ],
+    "Seam39": [
+     0,
+     7
+    ]
+   }
+  },
+  "elevated": {
+   "visible_seams": 13,
+   "visible_samples": 111,
+   "in_frame": 369,
+   "samples": {
+    "Seam1": [
+     0,
+     9
+    ],
+    "Seam2": [
+     9,
+     9
+    ],
+    "Seam3": [
+     9,
+     9
+    ],
+    "Seam4": [
+     0,
+     9
+    ],
+    "Seam5": [
+     0,
+     9
+    ],
+    "Seam6": [
+     8,
+     9
+    ],
+    "Seam7": [
+     8,
+     9
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     0,
+     9
+    ],
+    "Seam10": [
+     8,
+     9
+    ],
+    "Seam11": [
+     9,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     8,
+     9
+    ],
+    "Seam15": [
+     8,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     8,
+     9
+    ],
+    "Seam19": [
+     9,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     9,
+     9
+    ],
+    "Seam23": [
+     9,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     9,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "front": {
+   "visible_seams": 8,
+   "visible_samples": 64,
+   "in_frame": 227,
+   "samples": {
+    "Seam1": [
+     0,
+     9
+    ],
+    "Seam4": [
+     0,
+     9
+    ],
+    "Seam5": [
+     0,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     4,
+     4
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     0,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     9,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     8,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     9,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     9,
+     9
+    ],
+    "Seam24": [
+     9,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     9,
+     9
+    ],
+    "Seam28": [
+     7,
+     7
+    ]
+   }
+  },
+  "west": {
+   "visible_seams": 10,
+   "visible_samples": 64,
+   "in_frame": 228,
+   "samples": {
+    "Seam1": [
+     0,
+     9
+    ],
+    "Seam2": [
+     0,
+     9
+    ],
+    "Seam3": [
+     3,
+     3
+    ],
+    "Seam5": [
+     0,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     7,
+     7
+    ],
+    "Seam9": [
+     0,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     8,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     9,
+     9
+    ],
+    "Seam17": [
+     6,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     8,
+     9
+    ],
+    "Seam21": [
+     5,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     0,
+     9
+    ],
+    "Seam24": [
+     9,
+     9
+    ],
+    "Seam25": [
+     6,
+     6
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     3,
+     4
+    ],
+    "Seam39": [
+     0,
+     1
+    ]
+   }
+  },
+  "reverse": {
+   "visible_seams": 10,
+   "visible_samples": 87,
+   "in_frame": 274,
+   "samples": {
+    "Seam2": [
+     0,
+     9
+    ],
+    "Seam3": [
+     0,
+     9
+    ],
+    "Seam4": [
+     0,
+     8
+    ],
+    "Seam5": [
+     9,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     9,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     9,
+     9
+    ],
+    "Seam14": [
+     8,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     8,
+     9
+    ],
+    "Seam18": [
+     8,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     9,
+     9
+    ],
+    "Seam22": [
+     9,
+     9
+    ],
+    "Seam23": [
+     0,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     9,
+     9
+    ],
+    "Seam26": [
+     9,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     7
+    ],
+    "Seam30": [
+     0,
+     1
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     6
+    ]
+   }
+  },
+  "junction": {
+   "visible_seams": 4,
+   "visible_samples": 20,
+   "in_frame": 156,
+   "samples": {
+    "Seam17": [
+     0,
+     1
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     5,
+     5
+    ],
+    "Seam23": [
+     5,
+     5
+    ],
+    "Seam24": [
+     0,
+     8
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     9,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     8
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     3
+    ],
+    "Seam39": [
+     1,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "top": {
+   "visible_seams": 0,
+   "visible_samples": 0,
+   "in_frame": 369,
+   "samples": {
+    "Seam1": [
+     0,
+     9
+    ],
+    "Seam2": [
+     0,
+     9
+    ],
+    "Seam3": [
+     0,
+     9
+    ],
+    "Seam4": [
+     0,
+     9
+    ],
+    "Seam5": [
+     0,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     0,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     0,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "far": {
+   "visible_seams": 13,
+   "visible_samples": 107,
+   "in_frame": 369,
+   "samples": {
+    "Seam1": [
+     0,
+     9
+    ],
+    "Seam2": [
+     9,
+     9
+    ],
+    "Seam3": [
+     9,
+     9
+    ],
+    "Seam4": [
+     0,
+     9
+    ],
+    "Seam5": [
+     0,
+     9
+    ],
+    "Seam6": [
+     8,
+     9
+    ],
+    "Seam7": [
+     8,
+     9
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     0,
+     9
+    ],
+    "Seam10": [
+     7,
+     9
+    ],
+    "Seam11": [
+     9,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     7,
+     9
+    ],
+    "Seam15": [
+     8,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     9,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     9,
+     9
+    ],
+    "Seam24": [
+     6,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     9,
+     9
+    ],
+    "Seam28": [
+     9,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "forkWest": {
+   "visible_seams": 3,
+   "visible_samples": 18,
+   "in_frame": 150,
+   "samples": {
+    "Seam23": [
+     0,
+     1
+    ],
+    "Seam25": [
+     8,
+     8
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     8,
+     8
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     2,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     7
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "forkBack": {
+   "visible_seams": 2,
+   "visible_samples": 17,
+   "in_frame": 151,
+   "samples": {
+    "Seam23": [
+     0,
+     2
+    ],
+    "Seam25": [
+     8,
+     8
+    ],
+    "Seam26": [
+     9,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     6
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "high": {
+   "visible_seams": 14,
+   "visible_samples": 117,
+   "in_frame": 369,
+   "samples": {
+    "Seam1": [
+     9,
+     9
+    ],
+    "Seam2": [
+     0,
+     9
+    ],
+    "Seam3": [
+     0,
+     9
+    ],
+    "Seam4": [
+     9,
+     9
+    ],
+    "Seam5": [
+     9,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     8,
+     9
+    ],
+    "Seam9": [
+     9,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     8,
+     9
+    ],
+    "Seam13": [
+     9,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     9,
+     9
+    ],
+    "Seam17": [
+     8,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     8,
+     9
+    ],
+    "Seam21": [
+     9,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     0,
+     9
+    ],
+    "Seam24": [
+     9,
+     9
+    ],
+    "Seam25": [
+     9,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     4,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "rays": {
+   "visible_seams": 14,
+   "visible_samples": 117,
+   "in_frame": 369,
+   "samples": {
+    "Seam1": [
+     9,
+     9
+    ],
+    "Seam2": [
+     0,
+     9
+    ],
+    "Seam3": [
+     0,
+     9
+    ],
+    "Seam4": [
+     9,
+     9
+    ],
+    "Seam5": [
+     9,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     8,
+     9
+    ],
+    "Seam9": [
+     9,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     8,
+     9
+    ],
+    "Seam13": [
+     9,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     9,
+     9
+    ],
+    "Seam17": [
+     8,
+     9
+    ],
+    "Seam18": [
+     0,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     8,
+     9
+    ],
+    "Seam21": [
+     9,
+     9
+    ],
+    "Seam22": [
+     0,
+     9
+    ],
+    "Seam23": [
+     0,
+     9
+    ],
+    "Seam24": [
+     9,
+     9
+    ],
+    "Seam25": [
+     9,
+     9
+    ],
+    "Seam26": [
+     0,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     4,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "raysEast": {
+   "visible_seams": 12,
+   "visible_samples": 100,
+   "in_frame": 369,
+   "samples": {
+    "Seam1": [
+     9,
+     9
+    ],
+    "Seam2": [
+     9,
+     9
+    ],
+    "Seam3": [
+     0,
+     9
+    ],
+    "Seam4": [
+     0,
+     9
+    ],
+    "Seam5": [
+     9,
+     9
+    ],
+    "Seam6": [
+     8,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     0,
+     9
+    ],
+    "Seam9": [
+     8,
+     9
+    ],
+    "Seam10": [
+     9,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     0,
+     9
+    ],
+    "Seam13": [
+     0,
+     9
+    ],
+    "Seam14": [
+     8,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     0,
+     9
+    ],
+    "Seam18": [
+     8,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     0,
+     9
+    ],
+    "Seam22": [
+     9,
+     9
+    ],
+    "Seam23": [
+     8,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     0,
+     9
+    ],
+    "Seam26": [
+     9,
+     9
+    ],
+    "Seam27": [
+     6,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     0,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  },
+  "raysNorth": {
+   "visible_seams": 13,
+   "visible_samples": 102,
+   "in_frame": 354,
+   "samples": {
+    "Seam2": [
+     0,
+     9
+    ],
+    "Seam3": [
+     0,
+     9
+    ],
+    "Seam4": [
+     3,
+     3
+    ],
+    "Seam5": [
+     9,
+     9
+    ],
+    "Seam6": [
+     0,
+     9
+    ],
+    "Seam7": [
+     0,
+     9
+    ],
+    "Seam8": [
+     8,
+     9
+    ],
+    "Seam9": [
+     9,
+     9
+    ],
+    "Seam10": [
+     0,
+     9
+    ],
+    "Seam11": [
+     0,
+     9
+    ],
+    "Seam12": [
+     8,
+     9
+    ],
+    "Seam13": [
+     9,
+     9
+    ],
+    "Seam14": [
+     0,
+     9
+    ],
+    "Seam15": [
+     0,
+     9
+    ],
+    "Seam16": [
+     0,
+     9
+    ],
+    "Seam17": [
+     8,
+     9
+    ],
+    "Seam18": [
+     8,
+     9
+    ],
+    "Seam19": [
+     0,
+     9
+    ],
+    "Seam20": [
+     0,
+     9
+    ],
+    "Seam21": [
+     9,
+     9
+    ],
+    "Seam22": [
+     9,
+     9
+    ],
+    "Seam23": [
+     0,
+     9
+    ],
+    "Seam24": [
+     0,
+     9
+    ],
+    "Seam25": [
+     9,
+     9
+    ],
+    "Seam26": [
+     9,
+     9
+    ],
+    "Seam27": [
+     0,
+     9
+    ],
+    "Seam28": [
+     0,
+     9
+    ],
+    "Seam29": [
+     0,
+     9
+    ],
+    "Seam30": [
+     0,
+     9
+    ],
+    "Seam31": [
+     0,
+     9
+    ],
+    "Seam32": [
+     0,
+     9
+    ],
+    "Seam33": [
+     0,
+     9
+    ],
+    "Seam34": [
+     0,
+     9
+    ],
+    "Seam35": [
+     0,
+     9
+    ],
+    "Seam36": [
+     4,
+     9
+    ],
+    "Seam37": [
+     0,
+     9
+    ],
+    "Seam38": [
+     0,
+     9
+    ],
+    "Seam39": [
+     0,
+     9
+    ],
+    "Seam40": [
+     0,
+     9
+    ],
+    "Seam41": [
+     0,
+     9
+    ]
+   }
+  }
+ }
+}

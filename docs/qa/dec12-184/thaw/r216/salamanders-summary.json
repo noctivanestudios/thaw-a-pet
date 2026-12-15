@@ -1,0 +1,297 @@
+{
+  "base": "ccf73089",
+  "worktree": "7cc570b1b548fa1c5da9c6c980280024a2218ee2",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "glow_newt",
+    "lantern_salamander",
+    "gilled_hellbender"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "glow_newt",
+      "lantern_salamander",
+      0.6422,
+      0.6129
+    ],
+    [
+      "glow_newt",
+      "gilled_hellbender",
+      0.7064,
+      0.68
+    ],
+    [
+      "lantern_salamander",
+      "gilled_hellbender",
+      0.6236,
+      0.6257
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "glow_newt": {
+      "Height": 1.31,
+      "Length": 5.3362,
+      "PartCount": 33,
+      "Width": 2.4968
+    },
+    "lantern_salamander": {
+      "Height": 1.5216,
+      "Length": 6.3478,
+      "PartCount": 20,
+      "Width": 2.3667
+    },
+    "gilled_hellbender": {
+      "Height": 1.7713,
+      "Length": 8.3832,
+      "PartCount": 25,
+      "Width": 3.5124
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (36 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "original": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.021,
+          "detach": 0,
+          "tear": 0.002,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      },
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.021,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.024,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [
+        {
+          "left": "glow_newt",
+          "right": "gilled_hellbender",
+          "iou": 0.7907,
+          "bright": 0.20714,
+          "dark": 0.19405,
+          "rms": 0.2006,
+          "panel": 0.1776
+        },
+        {
+          "left": "glow_newt",
+          "right": "lantern_salamander",
+          "iou": 0.76953,
+          "bright": 0.22078,
+          "dark": 0.19202,
+          "rms": 0.2064,
+          "panel": 0.18033
+        },
+        {
+          "left": "lantern_salamander",
+          "right": "gilled_hellbender",
+          "iou": 0.74427,
+          "bright": 0.23697,
+          "dark": 0.1872,
+          "rms": 0.21208,
+          "panel": 0.18309
+        }
+      ],
+      "above80": 13
+    },
+    {
+      "q34f64": [
+        {
+          "left": "glow_newt",
+          "right": "gilled_hellbender",
+          "iou": 0.75665,
+          "bright": 0.24651,
+          "dark": 0.22812,
+          "rms": 0.23731,
+          "panel": 0.21178
+        },
+        {
+          "left": "glow_newt",
+          "right": "lantern_salamander",
+          "iou": 0.73823,
+          "bright": 0.25074,
+          "dark": 0.23538,
+          "rms": 0.24306,
+          "panel": 0.2186
+        },
+        {
+          "left": "lantern_salamander",
+          "right": "gilled_hellbender",
+          "iou": 0.70985,
+          "bright": 0.25778,
+          "dark": 0.21499,
+          "rms": 0.23639,
+          "panel": 0.20663
+        }
+      ],
+      "above80": 13
+    }
+  ],
+  "sheet": "blind.png: before then after. Each trio is Glow Newt, Lantern Salamander, Gilled Hellbender. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterglow_newt": 0.0,
+    "afterlantern_salamander": 0.0,
+    "aftergilled_hellbender": 0.0,
+    "fiveglow_newt": 0.0,
+    "fivelantern_salamander": 0.0,
+    "fivegilled_hellbender": 9.164214134216309e-06
+  },
+  "panel": {
+    "before": [
+      {
+        "left": "glow_newt",
+        "right": "lantern_salamander",
+        "iou": 0.76953,
+        "bright": 0.22078,
+        "dark": 0.19202,
+        "rms": 0.2064,
+        "panel": 0.18033
+      },
+      {
+        "left": "glow_newt",
+        "right": "gilled_hellbender",
+        "iou": 0.7907,
+        "bright": 0.20714,
+        "dark": 0.19405,
+        "rms": 0.2006,
+        "panel": 0.1776
+      },
+      {
+        "left": "lantern_salamander",
+        "right": "gilled_hellbender",
+        "iou": 0.74427,
+        "bright": 0.23697,
+        "dark": 0.1872,
+        "rms": 0.21208,
+        "panel": 0.18309
+      }
+    ],
+    "after": [
+      {
+        "left": "glow_newt",
+        "right": "lantern_salamander",
+        "iou": 0.73823,
+        "bright": 0.25074,
+        "dark": 0.23538,
+        "rms": 0.24306,
+        "panel": 0.2186
+      },
+      {
+        "left": "glow_newt",
+        "right": "gilled_hellbender",
+        "iou": 0.75665,
+        "bright": 0.24651,
+        "dark": 0.22812,
+        "rms": 0.23731,
+        "panel": 0.21178
+      },
+      {
+        "left": "lantern_salamander",
+        "right": "gilled_hellbender",
+        "iou": 0.70985,
+        "bright": 0.25778,
+        "dark": 0.21499,
+        "rms": 0.23639,
+        "panel": 0.20663
+      }
+    ]
+  },
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before top, revised middle, opaque mask below. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7064,
+      "glow_newt",
+      "gilled_hellbender"
+    ],
+    [
+      0.7032,
+      "frillgill_axolotl",
+      "gilled_hellbender"
+    ]
+  ],
+  "cardNewPairsAt80": [],
+  "baselineFive": "table-base5.md: slide pop and 14 tear cells, fixed in table-five.md",
+  "specs": "ice.log: 19 passed, 1 skipped (engine trade preview), no failures"
+}

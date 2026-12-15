@@ -1,0 +1,259 @@
+{
+  "totals": {
+    "client": 3889,
+    "server": 588,
+    "decisions": 547,
+    "matched": 3641,
+    "near": 2562,
+    "miss": 38,
+    "dig": 470,
+    "hidden": 440,
+    "falseDig": 0,
+    "digTick": 70,
+    "pause": 70,
+    "freed": 8
+  },
+  "trials": [
+    {
+      "k": "PRepeat",
+      "fps": 59.97333434842686,
+      "client": 388,
+      "server": 59,
+      "decisions": 54,
+      "matched": 356,
+      "near": 344,
+      "miss": 0,
+      "falseDec": [],
+      "missVisible": 0,
+      "dig": 89,
+      "hidden": 83,
+      "falseDig": 0,
+      "digTick": 13,
+      "pause": 13,
+      "elapsed": 6.472221899981378,
+      "freed": 1
+    },
+    {
+      "k": "PMeerkat",
+      "fps": 59.98628102820212,
+      "client": 323,
+      "server": 49,
+      "decisions": 43,
+      "matched": 290,
+      "near": 278,
+      "miss": 21,
+      "falseDec": [
+        86,
+        87,
+        88
+      ],
+      "missVisible": 21,
+      "dig": 0,
+      "hidden": 0,
+      "falseDig": 0,
+      "digTick": 0,
+      "pause": 0,
+      "elapsed": 5.39950920001138,
+      "freed": 1
+    },
+    {
+      "k": "PGround",
+      "fps": 59.964352809796,
+      "client": 389,
+      "server": 59,
+      "decisions": 54,
+      "matched": 358,
+      "near": 346,
+      "miss": 0,
+      "falseDec": [],
+      "missVisible": 0,
+      "dig": 93,
+      "hidden": 87,
+      "falseDig": 0,
+      "digTick": 14,
+      "pause": 14,
+      "elapsed": 6.4996776999905705,
+      "freed": 1
+    },
+    {
+      "k": "PRepeat2",
+      "fps": 59.979308545675615,
+      "client": 345,
+      "server": 52,
+      "decisions": 47,
+      "matched": 314,
+      "near": 286,
+      "miss": 0,
+      "falseDec": [],
+      "missVisible": 0,
+      "dig": 47,
+      "hidden": 44,
+      "falseDig": 0,
+      "digTick": 7,
+      "pause": 7,
+      "elapsed": 5.766950999997789,
+      "freed": 1
+    },
+    {
+      "k": "PRepeat3",
+      "fps": 59.9829578499327,
+      "client": 349,
+      "server": 53,
+      "decisions": 48,
+      "matched": 320,
+      "near": 288,
+      "miss": 0,
+      "falseDec": [],
+      "missVisible": 0,
+      "dig": 54,
+      "hidden": 51,
+      "falseDig": 0,
+      "digTick": 8,
+      "pause": 8,
+      "elapsed": 5.83286809999845,
+      "freed": 1
+    },
+    {
+      "k": "PRepeat4",
+      "fps": 59.996683921026275,
+      "client": 388,
+      "server": 59,
+      "decisions": 54,
+      "matched": 356,
+      "near": 345,
+      "miss": 0,
+      "falseDec": [],
+      "missVisible": 0,
+      "dig": 93,
+      "hidden": 87,
+      "falseDig": 0,
+      "digTick": 14,
+      "pause": 14,
+      "elapsed": 6.483741700008977,
+      "freed": 1
+    },
+    {
+      "k": "PRepeat5",
+      "fps": 59.98786405607477,
+      "client": 406,
+      "server": 62,
+      "decisions": 57,
+      "matched": 376,
+      "near": 364,
+      "miss": 13,
+      "falseDec": [
+        363,
+        364
+      ],
+      "missVisible": 13,
+      "dig": 94,
+      "hidden": 88,
+      "falseDig": 0,
+      "digTick": 14,
+      "pause": 14,
+      "elapsed": 6.781899599998724,
+      "freed": 1
+    },
+    {
+      "k": "KGrub",
+      "fps": 59.99937424683658,
+      "client": 1301,
+      "server": 195,
+      "decisions": 190,
+      "matched": 1271,
+      "near": 311,
+      "miss": 4,
+      "falseDec": [
+        553
+      ],
+      "missVisible": 4,
+      "dig": 0,
+      "hidden": 0,
+      "falseDig": 0,
+      "digTick": 0,
+      "pause": 0,
+      "elapsed": 21.6990599000128,
+      "freed": 1
+    }
+  ],
+  "start": {
+    "sources": 691,
+    "checked": 691,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 691
+  },
+  "afterVsInitial": {
+    "sources": 685,
+    "checked": 691,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [
+      "ReplicatedStorage.Shared.Logic.FollowFormation",
+      "ReplicatedStorage.Shared.Logic.PetLogic",
+      "ReplicatedStorage.Shared.Logic.TraceLogic",
+      "ServerStorage.Tests.Cnt02.spec",
+      "ServerStorage.Tests.ExhibitSize.spec",
+      "ServerStorage.Tests.Overheat.spec"
+    ],
+    "buffers": 685
+  },
+  "afterVsRefresh": {
+    "sources": 691,
+    "checked": 691,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 691
+  },
+  "source": {
+    "ReplicatedStorage.Shared.Logic.CatchLogic": 1229510225,
+    "ReplicatedStorage.Shared.Logic.SnapshotLogic": 3698268860,
+    "ServerScriptService.Server.Systems.Catch": 432296447,
+    "ServerScriptService.Server.Systems.Movement": 1703680054,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.CatchController": 1183668105,
+    "StarterPlayer.StarterPlayerScripts.Client.Effects.SilentSession": 1053756795
+  },
+  "restore": {
+    "total": 588,
+    "active": false,
+    "conflicts": 0,
+    "cleared": true
+  },
+  "server": {
+    "logs": {
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "client": {
+    "logs": {
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  }
+}

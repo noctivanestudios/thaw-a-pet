@@ -1,0 +1,11 @@
+{
+ "name": "thaw",
+ "roles": [
+  { "name": "thaw_sizzle", "query": "sizzle loop", "kind": "SoundEffect",
+    "min_len": 0.8, "max_len": 8.0, "volume": 0.22, "looped": true },
+  { "name": "ice_crackle", "query": "ice crack", "kind": "SoundEffect",
+    "min_len": 0.1, "max_len": 1.2, "volume": 0.3 },
+  { "name": "ice_shatter", "query": "ice shatter", "kind": "SoundEffect",
+    "min_len": 0.3, "max_len": 2.5, "volume": 0.55 }
+ ]
+}

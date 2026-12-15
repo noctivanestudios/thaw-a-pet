@@ -1,0 +1,212 @@
+{
+  "Rar01.spec": {
+    "skipped": 0,
+    "passed": 11,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC1 unit: 10,000 server hours per zone obey the rests; rests uniform; fresh clocks",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC1 unit: resting tiers weigh 0; Large 52.6/36.8/10.5, Titan 62.5/37.5, Core Epic 100 %",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC3 unit: a first-fill roll never holds a Legendary-or-rarer prize",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC4 unit: Core Ice gives at most one rare per event, random order, Titan fallback",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC4 unit: a comet roll obeys the zone's rests and starts them",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC6 unit: the Bestiary rest line; Common to Epic unchanged; tables sum to 100.00 %",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC5 unit: the beacon reads at 150-188 studs on a phone, full and Low effects",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC2 engine: QA rare open/roll in Coral, then 50 refills; exempt blocks start no rest",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC3 engine: no zone's first fill held a Legendary-or-rarer block",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC4 engine: a comet obeys the zone's rests and starts them",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Rar01.spec > RAR-01-AC6 engine: RareSpawn per rare shared spawn, RareRested per zone and tier",
+        "ok": true
+      }
+    ]
+  },
+  "Reveal.spec": {
+    "skipped": 0,
+    "passed": 4,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Reveal.spec > rev 45 reveal card: fits every frame, bigger, 18 px floor, rows apart, badges clear",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Reveal.spec > audit B7 reveal card: one gap under the Coins pill and the boost row on every frame",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Reveal.spec > rev 45 reveal card: no Spark explainer text",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Reveal.spec > rev 51 reveal card: no specimen size word",
+        "ok": true
+      }
+    ]
+  },
+  "Jui01.spec": {
+    "skipped": 2,
+    "passed": 13,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01-AC1 timing: one table, Common <= 1.6 s, Divine <= 3.5 s, rarer never shorter",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01-AC1 effects escalate with the tier; Low effects drops flash, rays, dim, jitter",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > rev 123: a card's pet turns only after the card has fully appeared, easing in",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01-AC1 skip: per species, to the show then the out, never longer",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 rare find: payload without a grade, find and chase rules",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 rare find: parse checks what arrives and keeps no grade",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 rare find: the queue shows one at a time, once, at most 3 waiting",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 rare find: lines name who, rarity and species, never the grade",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 rare find: every rarity colour and the line read on the banner (>= 4.5:1)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 banner layout: every HUD frame, inside, 12 px clear, text >= 18 px on phones",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 beacons: the nearest 3 within range, 1 with Low effects",
+        "ok": true
+      },
+      {
+        "skipped": true,
+        "err": "needs the controllers' source (offline runner or Studio command bar)",
+        "name": "Jui01.spec > fairy reactions wait for the colour tween, or the instant burst on skip",
+        "ok": true
+      },
+      {
+        "skipped": true,
+        "err": "needs the controllers' source (offline runner or Studio command bar)",
+        "name": "Jui01.spec > JUI-01 order: the banner and toasts wait for the reveal card (Studio round 4)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 engine: a Mythic grant sends one rareFind; S+ Common, Common and Legendary S none",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Jui01.spec > JUI-01 engine: a Mythic runner gets RareChase and one rareChase; a Legendary neither",
+        "ok": true
+      }
+    ]
+  },
+  "JoinCover.spec": {
+    "skipped": 0,
+    "passed": 6,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: lifts on the readiness signal only when every condition holds, else at 15 s",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: the snowflake turns, stands still with Reduced Motion, fits its box",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: frost palette and display font from the Theme; the title is its only text",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131 join cover: phone 667 x 375 first, then portrait, tablet, desktop and TV",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131: the Coins pill shows no number before the first snapshot",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "JoinCover.spec > rev 131: the top strip is laid out only on Roblox's real top bar (owner screenshot)",
+        "ok": true
+      }
+    ]
+  }
+}

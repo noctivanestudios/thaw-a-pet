@@ -1,0 +1,1 @@
+{"skipped":0,"passed":2,"failed":0,"results":[{"skipped":false,"name":"Wishlist.spec > Bestiary and trade no longer expose wishes or a wishlist remote","ok":true},{"skipped":false,"name":"Wishlist.spec > trade picker on the 13 HUD frames: no header, 48 px tiles 12 px apart","ok":true}]}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-event-ice-contents-v1",
+  "category": "model",
+  "title": "Heat Reactor and Radiant Blossom",
+  "file_path": "src/client/Effects/EventIceContents.luau",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "procedural",
+  "created_at": "2026-12-13T00:45:09Z",
+  "created_by": "roblox-technical-artist",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Original Roblox primitives using the game's own Heat Tower, Heartwood and Radiant palettes."
+  },
+  "optimization": {
+    "status": "optimized",
+    "steps": [
+      "Shared ice visual lifetime, 13 or 16 anchored parts, no shadows or interaction.",
+      "No textures, lights, particles or updates per frame."
+    ]
+  },
+  "roblox": { "moderation": "not_uploaded" }
+}

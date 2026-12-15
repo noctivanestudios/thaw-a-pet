@@ -1,0 +1,75 @@
+{
+  "integration": "50a3d54fe1d2cde157903557b0109c088eabd4e6",
+  "sourceTree": "84221cc15a2e893f702400083cb7a3664e1f6a9b",
+  "species": 156,
+  "exports": 936,
+  "failures": {},
+  "maxParts": 40,
+  "comparisons": 12090,
+  "method": "Normal variant mean IoU front / three-quarter / side, independently fitted 64 px masks, rounded to four decimals",
+  "threshold": 0.8,
+  "atOrAbove": [
+    [
+      0.8114,
+      "aurora_princess",
+      "sir_briar"
+    ],
+    [
+      0.8034,
+      "barkquill",
+      "geode_tortoise"
+    ],
+    [
+      0.8021,
+      "forge_golem_pup",
+      "ember_ram"
+    ],
+    [
+      0.8005,
+      "tide_seal",
+      "walrus_pup"
+    ]
+  ],
+  "revised": {
+    "forge_golem_pup": {
+      "maxParts": 31,
+      "nearest": [
+        0.8021,
+        "forge_golem_pup",
+        "ember_ram"
+      ],
+      "geometryChecksNormalStars": [
+        0,
+        5
+      ],
+      "issues": []
+    },
+    "puffin_scout": {
+      "maxParts": 19,
+      "nearest": [
+        0.7611,
+        "puffin_scout",
+        "seraph_owl"
+      ],
+      "geometryChecksNormalStars": [
+        0,
+        5
+      ],
+      "issues": []
+    },
+    "prismquill": {
+      "maxParts": 34,
+      "nearest": [
+        0.7717,
+        "barkquill",
+        "prismquill"
+      ],
+      "geometryChecksNormalStars": [
+        0,
+        5
+      ],
+      "issues": []
+    }
+  },
+  "checks": "PetBuilder.spec floating, detached, broken, z-fighting, edge-only, eye problems, base dimensions"
+}

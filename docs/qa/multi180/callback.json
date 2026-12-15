@@ -1,0 +1,7 @@
+{
+  "attr": "firstThaw",
+  "fromSource": "<font color=\"#B9C4CF\">[First Thaw]</font> Player1:",
+  "direct": "OnIncomingMessage is a callback member of TextChatService; you can only set the callback value, get is not available",
+  "callback": false,
+  "noSource": true
+}

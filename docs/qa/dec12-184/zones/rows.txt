@@ -1,0 +1,20 @@
+birch
+birch 380 127 146 Edge/birch2(Birch),Edge/birch6(Birch),Edge/birch8(Birch),Edge/birch11(Birch)
+amber
+coral
+shell 367 122 14 Cluster20/shell4(Shell),Cluster24/shell3(Shell),Cluster26/shell3(Shell),Cluster28/shell3(Shell)
+pine
+rock 216 72 125 Cluster11/rock2(Rock),Cluster17/rock4(Rock),Cluster20/rock3(Rock),Cluster36/rock1(Rock)
+Hero 337 112 50 IceCluster3/Hero(IceShard),IceCluster4/Hero(IceShard),IceCluster8/Hero(IceShard),Cluster34/Hero(Pine)
+forge
+Hero 221 74 141 IceCluster2/Hero(IceShard),IceCluster4/Hero(IceShard),Cluster21/Hero(BasaltColumns),Cluster22/Hero(Spire)
+grotto
+rock 204 68 101 Cluster20/rock1(Rock),Cluster30/rock2(Rock),Cluster33/rock2(Rock),Edge/rock3(Rock)
+mushroomSmall 224 75 108 Cluster18/mushroomSmall1(MushroomSmall),Cluster20/mushroomSmall2(MushroomSmall),Cluster23/mushroomSmall3(MushroomSmall),Cluster33/mushroomSmall3(MushroomSmall)
+Hero 131 44 71 IceCluster4/Hero(IceShard),Cluster20/Hero(Mushroom),Cluster26/Hero(Mushroom),Cluster29/Hero(Crystal)
+polar
+drift 207 69 79 IceCluster16/drift1(Drift),Cluster25/drift2(Drift),Edge/drift11(Drift),Spot1/drift3(Drift)
+iceShardSmall 262 87 83 IceCluster9/iceShardSmall2(IceShardSmall),IceCluster11/iceShardSmall2(IceShardSmall),Cluster31/iceShardSmall1(IceShardSmall),Cluster45/iceShardSmall1(IceShardSmall)
+sanctum
+Hero 242 81 66 IceCluster2/Hero(CrystalBloom),IceCluster5/Hero(CrystalBloom),Cluster20/Hero(Boulder),Cluster31/Hero(WillowHallowed)
+Under 40 13 149 Pocket1/Under1(Log),Pocket1/Under3(Log),Pocket1/Under15(Snowdrop),Pocket1/Under16(Juniper)

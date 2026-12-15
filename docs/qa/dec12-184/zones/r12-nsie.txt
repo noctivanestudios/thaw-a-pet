@@ -1,0 +1,3 @@
+face OBBs 143 positive penetrations 0 []
+NW infected 4-connected component sizes [23]
+NE infected 4-connected component sizes [31]

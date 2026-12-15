@@ -1,0 +1,1184 @@
+{
+  "r250": {
+    "build": "a5856ae0",
+    "suite": [
+      {
+        "cases": [
+          [
+            "AchievementsEngine.spec > ACH-01 engine: no remote reaches achievements or secrets",
+            true,
+            false
+          ],
+          [
+            "AchievementsEngine.spec > ZON-03-AC2 engine: a version 3 profile loads as version 4; partial counts continue, paid once",
+            true,
+            false
+          ],
+          [
+            "AchievementsEngine.spec > ACH-01-AC3 engine: Coins, title, decor and Income Rush tiers complete once (rev 151: no Ember)",
+            true,
+            false
+          ],
+          [
+            "AchievementsEngine.spec > ACH-01-AC3 engine: earned Rush items once per tier, never auto-activated on v6",
+            true,
+            false
+          ],
+          [
+            "AchievementsEngine.spec > ACH-01-AC3 engine: a Wallet refusal leaves the row one short; a rejoin completes nothing again",
+            true,
+            false
+          ]
+        ],
+        "name": "AchievementsEngine.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 5,
+        "failed": 0
+      },
+      {
+        "cases": [
+          [
+            "ShopEngine.spec > SHP-03-AC1 festival redemption: x2 Coins for all players 15 min, banner names the buyer, +15 min",
+            true,
+            false
+          ],
+          [
+            "ShopEngine.spec > VOU-04 a second player extends the Festival only after a successful save",
+            true,
+            true
+          ],
+          [
+            "ShopEngine.spec > SHP-03 VIP daily: VIP only, 20 min of steady income (min 500) once per UTC day, args ignored",
+            true,
+            false
+          ],
+          [
+            "ShopEngine.spec > SHP-03 VIP daily: a free trial or a failed lookup never pays (real ownership)",
+            true,
+            false
+          ],
+          [
+            "ShopEngine.spec > SHP-02-AC2 engine: ShopAction buy prompts each offer's own id (pass or product)",
+            true,
+            false
+          ]
+        ],
+        "name": "ShopEngine.spec",
+        "errors": [
+          [
+            "ShopEngine.spec > VOU-04 a second player extends the Festival only after a successful save",
+            "requires two loaded Studio players"
+          ]
+        ],
+        "skipped": 1,
+        "passed": 4,
+        "failed": 0
+      },
+      {
+        "cases": [
+          [
+            "VouchersEngine.spec > VOU-01 the QA command validates amount, type, target and origin before granting",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > VOU-02 restricted prompts, cap and late receipts have distinct rules",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > INV-01 earned first, review, manual boost and duplicate unlock through server",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > VOU-04 Coin Pouch checks exact room before Wallet writes",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > VOU-02 failed festival save restores held unit, only confirmed debit starts festival",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > VOU-02 provisional debit reserves room until rollback",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > VOU-02 releasing while festival is provisional saves the refund once, even on late confirmation",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > paid receipt, discount, earned use, paid use and swap produce distinct events",
+            true,
+            false
+          ],
+          [
+            "VouchersEngine.spec > VOU-03 a pending trade defers a new receipt before recording it",
+            true,
+            false
+          ]
+        ],
+        "name": "VouchersEngine.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 9,
+        "failed": 0
+      }
+    ],
+    "ach": [
+      {
+        "name": "Achievements.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 20,
+        "failed": 0
+      }
+    ],
+    "zone": {
+      "ok": true,
+      "baseline": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "album": 0,
+        "balance": 0,
+        "exhibit": 1,
+        "mastery": 0,
+        "huddles": [],
+        "pets": 0,
+        "follow": 0
+      },
+      "check": {
+        "show": 4,
+        "stump": true,
+        "capacity": 4,
+        "done": {
+          "amber.dig": 1,
+          "amber.star2": 1,
+          "birch.medium": 1,
+          "coral.shell": 1,
+          "amber.titan": 1,
+          "birch.show4": 1
+        },
+        "geode": true
+      },
+      "restored": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "mastery": 0,
+        "album": 0,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1,
+        "pets": 0,
+        "huddles": []
+      },
+      "steps": [
+        {
+          "raw": {
+            "ok": true,
+            "species": "dusty_mole",
+            "cls": "titan"
+          },
+          "events": [
+            [
+              "gen.zones",
+              1
+            ],
+            [
+              "gen.zones",
+              2
+            ],
+            [
+              "gen.zones",
+              3
+            ],
+            [
+              "gen.freed",
+              1
+            ],
+            [
+              "amber.dig",
+              1
+            ],
+            [
+              "amber.titan",
+              1
+            ]
+          ],
+          "label": "amber1",
+          "rewards": [
+            [
+              "amber.dig",
+              560
+            ]
+          ],
+          "show": 0,
+          "toasts": [
+            6
+          ]
+        },
+        {
+          "raw": {
+            "ok": true,
+            "species": "dusty_mole",
+            "cls": "titan"
+          },
+          "events": [],
+          "label": "amber2",
+          "rewards": [],
+          "show": 1,
+          "toasts": []
+        },
+        {
+          "raw": {
+            "ok": true,
+            "species": "stripefin",
+            "cls": "medium",
+            "shell": true
+          },
+          "events": [
+            [
+              "birch.medium",
+              1
+            ],
+            [
+              "coral.shell",
+              1
+            ]
+          ],
+          "label": "coral1",
+          "rewards": [
+            [
+              "birch.medium",
+              20
+            ],
+            [
+              "coral.shell",
+              13000
+            ]
+          ],
+          "show": 2,
+          "toasts": [
+            2
+          ]
+        },
+        {
+          "raw": {
+            "ok": true,
+            "species": "stripefin",
+            "cls": "medium",
+            "shell": true
+          },
+          "events": [],
+          "label": "coral2",
+          "rewards": [],
+          "show": 3,
+          "toasts": []
+        },
+        {
+          "raw": {
+            "ok": true,
+            "stars": 2
+          },
+          "events": [
+            [
+              "gen.evolve",
+              1
+            ],
+            [
+              "amber.star2",
+              1
+            ]
+          ],
+          "label": "evolve1",
+          "rewards": [
+            [
+              "amber.star2",
+              560
+            ]
+          ],
+          "show": 3,
+          "toasts": [
+            2
+          ]
+        },
+        {
+          "raw": {
+            "ok": true,
+            "stars": 2
+          },
+          "events": [],
+          "label": "evolve2",
+          "rewards": [],
+          "show": 3,
+          "toasts": []
+        },
+        {
+          "raw": true,
+          "events": [
+            [
+              "birch.show4",
+              1
+            ]
+          ],
+          "label": "fill1",
+          "rewards": [],
+          "show": 4,
+          "toasts": [
+            1
+          ]
+        },
+        {
+          "raw": true,
+          "events": [],
+          "label": "fill2",
+          "rewards": [],
+          "show": 4,
+          "toasts": []
+        }
+      ]
+    },
+    "festivals": [
+      {
+        "server": {
+          "ok": true,
+          "stock": {
+            "count": 2,
+            "reflected": false,
+            "time": 1797175101,
+            "active": false,
+            "exhibit": 1.03,
+            "coin": 1,
+            "own": false,
+            "untilAt": 0
+          },
+          "after": {
+            "count": 1,
+            "reflected": true,
+            "time": 1797175103,
+            "active": true,
+            "exhibit": 2.06,
+            "coin": 2,
+            "own": true,
+            "untilAt": 1797176001
+          },
+          "before": {
+            "count": 0,
+            "reflected": false,
+            "time": 1797175101,
+            "active": false,
+            "exhibit": 1.03,
+            "coin": 1,
+            "own": false,
+            "untilAt": 0
+          }
+        },
+        "hud": [
+          {
+            "fit": true,
+            "name": "Text",
+            "size": "302, 25",
+            "parent": "Lines",
+            "pos": "846.25, 101.25",
+            "time": "14:58",
+            "match": true
+          }
+        ]
+      },
+      {
+        "server": {
+          "ok": true,
+          "stock": {
+            "count": 1,
+            "reflected": true,
+            "time": 1797175103,
+            "active": true,
+            "exhibit": 2.06,
+            "coin": 2,
+            "own": true,
+            "untilAt": 1797176001
+          },
+          "after": {
+            "count": 0,
+            "reflected": true,
+            "time": 1797175104,
+            "active": true,
+            "exhibit": 2.06,
+            "coin": 2,
+            "own": true,
+            "untilAt": 1797176901
+          },
+          "before": {
+            "count": 1,
+            "reflected": true,
+            "time": 1797175103,
+            "active": true,
+            "exhibit": 2.06,
+            "coin": 2,
+            "own": true,
+            "untilAt": 1797176001
+          }
+        },
+        "hud": [
+          {
+            "fit": true,
+            "name": "Text",
+            "size": "305, 25",
+            "parent": "Lines",
+            "pos": "843.75, 101.25",
+            "time": "29:56",
+            "match": true
+          }
+        ]
+      }
+    ],
+    "leak": {
+      "after": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "mastery": 0,
+        "album": 0,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1.03,
+        "pets": 0,
+        "huddles": {
+          "tidePool": {
+            "s": 1797175135,
+            "f": 1797175135
+          },
+          "reefWatch": {
+            "s": 1797175135,
+            "f": 1797175136
+          },
+          "warmCurrents": {
+            "s": 1797175135,
+            "f": 1797175135
+          }
+        }
+      },
+      "fresh": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "mastery": 0,
+        "album": 0,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1,
+        "pets": 0,
+        "huddles": []
+      },
+      "failed": 0,
+      "passed": 5,
+      "old": {
+        "earn": 0,
+        "done": {
+          "gen.huddle": 1
+        },
+        "freed": 0,
+        "mastery": 0,
+        "album": 0,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1.03,
+        "pets": 0,
+        "huddles": {
+          "tidePool": {
+            "s": 1797175025,
+            "f": 1797175025
+          },
+          "reefWatch": {
+            "s": 1797175025,
+            "f": 1797175026
+          },
+          "warmCurrents": {
+            "s": 1797175025,
+            "f": 1797175025
+          }
+        },
+        "bed": true
+      }
+    },
+    "late": {
+      "earn": 0,
+      "done": {
+        "gen.huddle": 1
+      },
+      "freed": 0,
+      "mastery": 0,
+      "album": 0,
+      "balance": 0,
+      "follow": 0,
+      "exhibit": 1.03,
+      "pets": 0,
+      "huddles": {
+        "tidePool": {
+          "s": 1797175135,
+          "f": 1797175135
+        },
+        "reefWatch": {
+          "s": 1797175135,
+          "f": 1797175136
+        },
+        "warmCurrents": {
+          "s": 1797175135,
+          "f": 1797175135
+        }
+      },
+      "bed": true
+    }
+  },
+  "r251": {
+    "build": "8091cd41",
+    "ach": {
+      "after": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "album": 0,
+        "balance": 0,
+        "exhibit": 1.03,
+        "mastery": 0,
+        "huddles": [],
+        "pets": 0,
+        "follow": 0
+      },
+      "errors": [],
+      "elapsed": 6.3173984000168275,
+      "passed": 5,
+      "before": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "album": 0,
+        "balance": 0,
+        "exhibit": 1,
+        "mastery": 0,
+        "huddles": [],
+        "pets": 0,
+        "follow": 0
+      },
+      "skipped": 0,
+      "delayed": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "album": 0,
+        "balance": 0,
+        "exhibit": 1.03,
+        "mastery": 0,
+        "huddles": [],
+        "pets": 0,
+        "follow": 0
+      },
+      "failed": 0,
+      "immediate": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "album": 0,
+        "balance": 0,
+        "exhibit": 1.03,
+        "mastery": 0,
+        "huddles": [],
+        "pets": 0,
+        "follow": 0
+      }
+    },
+    "album": {
+      "state": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "mastery": 0,
+        "album": 0,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1.03,
+        "pets": 0,
+        "huddles": []
+      },
+      "albumBonus": 0.03,
+      "milestones": {
+        "zone10:coral": true,
+        "zone5:coral": true
+      },
+      "huddleIncome": 0,
+      "wallet": 0
+    },
+    "changedFields": {
+      "failed": 0,
+      "passed": 5,
+      "out": [
+        ".collector.lastAt",
+        ".ftue.firstPetAt",
+        ".ftue.step",
+        ".lastSeen",
+        ".milestones.zone10:coral",
+        ".milestones.zone5:coral",
+        ".stats.playSeconds"
+      ]
+    },
+    "checks": [
+      {
+        "cases": [
+          [
+            "Guard.spec > invalid integers are rejected with a reason",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > numbers, strings, enums, booleans and user ids",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > argument lists: missing, extra and optional arguments",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > token bucket: call 21 within 1 s is refused, refills after 1 s",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > audit A9 rate drops: the first of a window reported at once, the rest once, none lost",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > audit A9 engine: 500 over-limit calls run the rejection hooks twice, with every drop counted",
+            true,
+            false
+          ]
+        ],
+        "name": "Guard.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 6,
+        "failed": 0
+      },
+      {
+        "cases": [
+          [
+            "SecurityContract.spec > SAFE-01-AC1 Shared/Net lists each remote once with one contract of its direction and budget",
+            true,
+            false
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 argument specs are well formed: known kinds, finite ordered limits, enum contents",
+            true,
+            false
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 named validators answer their literal cases and agree with the handlers' parsers",
+            true,
+            false
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 refusal classes match each remote's semantics (literal reason / class pairs)",
+            true,
+            false
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 source read: every refusal a remote's sources return has that remote's literal class",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 source read: only Net/Guard connects remotes; one literal registration each, on a start path",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 source read: every client call site names a contract and has an honest shape",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01 queued GetProfile can run synchronously while the transport binds",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 Guard: a remote whose transport cannot bind stays missing; a later bind records it",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: the client's own call shapes arrive unchanged in count and contents",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: corpus, boundaries, nested lists, omitted and extra arguments follow the oracle",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: a trace report's samples and meter share follow the protocol (literal cases)",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > Synergy refusals identify the tapped row without echoing invalid IDs",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: a TraceBegin refused for its arguments echoes the block and the focus entry",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: sinks bind reliable or unreliable and refuse a client's call as direction (forge)",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: handler refusals carry their class; an accepted call emits no refusal",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: a RemoteFunction in flight makes only that player's next call busy; every end clears it",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC3 Guard: 500 calls in one second: burst..burst + rate pass, all reach the handler; others served",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC3 Guard: a drop window reports its first drop at once, the rest when its timer ends",
+            true,
+            true
+          ],
+          [
+            "SecurityContract.spec > SAFE-05 kill-switch refusals: each gated remote asks its switch in its sources; every answer is paused",
+            true,
+            false
+          ],
+          [
+            "SecurityContract.spec > SAFE-01 Validate returns a consistent (ok, reason) pair for every kind",
+            true,
+            false
+          ],
+          [
+            "SecurityContract.spec > SAFE-01 identifier policy: invisible code points refused in ids and list members; pet names refuse them",
+            true,
+            false
+          ]
+        ],
+        "name": "SecurityContract.spec",
+        "errors": [
+          [
+            "SecurityContract.spec > SAFE-01-AC1 source read: every refusal a remote's sources return has that remote's literal class",
+            "reads the sources (offline runner)"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 source read: only Net/Guard connects remotes; one literal registration each, on a start path",
+            "reads the sources (offline runner)"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 source read: every client call site names a contract and has an honest shape",
+            "reads the sources (offline runner)"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01 queued GetProfile can run synchronously while the transport binds",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC1 Guard: a remote whose transport cannot bind stays missing; a later bind records it",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: the client's own call shapes arrive unchanged in count and contents",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: corpus, boundaries, nested lists, omitted and extra arguments follow the oracle",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: a trace report's samples and meter share follow the protocol (literal cases)",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > Synergy refusals identify the tapped row without echoing invalid IDs",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: a TraceBegin refused for its arguments echoes the block and the focus entry",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: sinks bind reliable or unreliable and refuse a client's call as direction (forge)",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: handler refusals carry their class; an accepted call emits no refusal",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC2 Guard: a RemoteFunction in flight makes only that player's next call busy; every end clears it",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC3 Guard: 500 calls in one second: burst..burst + rate pass, all reach the handler; others served",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ],
+          [
+            "SecurityContract.spec > SAFE-01-AC3 Guard: a drop window reports its first drop at once, the rest when its timer ends",
+            "offline Guard harness (needs a Guard with no registrations); the engine half is SecurityFuzz.spec"
+          ]
+        ],
+        "skipped": 15,
+        "passed": 7,
+        "failed": 0
+      }
+    ],
+    "solo": [
+      {
+        "cases": [
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: the boot bound every declared remote with its class (BootBindsEveryDeclaredRemote)",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: every remote's corpus through its real handler; refused calls change no state",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: SettingSet refuses invalid values for known keys (SettingSetRejectsInvalidValuesForKnownKeys)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: PetAction validates list members per action (PetActionsValidateListMembersByAction)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: a claimable VIP daily refuses extra arguments (ClaimableVipDailyRejectsExtraArgs)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: refused trace reports keep the melt and the reservation (RefusedTracePreservesMeltAndReservation)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the RemoteFunctions answer each player their own data",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the corpus carries the other player's real Player and character",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): an active trade refuses a foreign offer; its remotes' corpus moves nothing",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine: 500 calls of every remote in one second; literal budgets; the other remote served",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine (2 players): another player's valid calls in the flooded second all pass",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine: a drop window's timer reports the drops left (real clock)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-05 engine: kill-switch refusals are class paused, told once, change nothing (KillSwitchRefusalsArePausedClass)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01 SecurityFuzz requires executed cases",
+            false,
+            false
+          ]
+        ],
+        "name": "SecurityFuzz.spec",
+        "errors": [
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: the boot bound every declared remote with its class (BootBindsEveryDeclaredRemote)",
+            "expected 35, got 36"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: every remote's corpus through its real handler; refused calls change no state",
+            "expected , got HuddleBase arg1 nil: 1 client notices\nHuddleBase arg1 true: 1 client notices\nHuddleBase arg1 false: 1 client notices\nHuddleBase arg1 0: 1 client notices\nHuddleBase arg1 -0: 1 client notices\nHuddleBase arg1 1: 1 client notices\nHuddleBase arg1 -1: 1 client notices\nHuddleBase arg1 0.5: 1 client notices\nHuddleBase arg1 -2.5: 1 client notices\nHuddleBase arg1 2^53: 1 client notices\nHuddleBase arg1 -2^53: 1 client notices\nHuddleBase arg1 1e308: 1 client notices\nHuddleBase arg1 -1e308: 1 client notices\nHuddleBase arg1 NaN: 1 client notices\nHuddleBase arg1 +inf: 1 client notices\nHuddleBase arg1 -inf: 1 client notices\nHuddleBase arg1 empty string: 1 client notices\nHuddleBase arg1 100,000 bytes: 1 client notices\nHuddleBase arg1 control bytes: 1 client notices\nHuddleBase arg1 invalid UTF-8: 1 client notices\nHuddleBase arg1 U+0085 NEL: 1 client notices\nHuddleBase arg1 U+200B zero-width space: 1 client notices\nHuddleBase arg1 U+200D zero-width joiner: 1 client notices\nHuddleBase arg1 U+202E right-to-left override: 1 client notices\nHuddleBase arg1 U+2066 bidi isolate: 1 client notices\nHuddleBase arg1 U+FEFF byte-order mark: 1 client notices\nHuddleBase arg1 U+2028 line separator: 1 client notices\nHuddleBase arg1 U+00AD soft hyphen: 1 client notices\nHuddleBase arg1 U+E0041 tag: 1 client notices\nHuddleBase arg1 empty table: 1 client notices\nHuddleBase arg1 1,000-entry table: 1 client notices\nHuddleBase arg1 mixed-key table: 1 client notices\nHuddleBase arg1 junk array: 1 client notices\nHuddleBase arg1 deep table: 1 client notices\nHuddleBase arg1 cyclic table: 1 client notices\nHuddleBase arg1 Vector3: 1 client notices\nHuddleBase arg1 Part: 1 client notices\nHuddleBase arg1 destroyed Part: 1 client notices\nHuddleBase arg1 stand-in character: 1 client notices\nHuddleBase arg1 stand-in Player: 1 client notices\nHuddleBase arg1 41 bytes: 1 client notices\nHuddleBase arg1 a U+0085 b: 1 client notices\nHuddleBase arg1 a U+009F b: 1 client notices\nHuddleBase arg1 a U+200B b: 1 client notices\nHuddleBase arg1 a U+202E b: 1 client notices\nHuddleBase arg1 a U+2066 b: 1 client notices\nHuddleBase arg1 a U+FEFF b: 1 client notices\nHuddleBase arg1 a U+2028 b: 1 client notices\nHuddleBase arg1 a U+E0041 b: 1 client notices\nHuddleBase only 0 arguments: 1 client notices\nHuddleBase extra nil: 1 client notices\nHuddleBase extra 1: 1 client notices\nHuddleBase extra table: 1 client notices\nHuddleFollow arg1 nil: 1 client notices\nHuddleFollow arg1 true: 1 client notices\nHuddleFollow arg1 false: 1 client notices\nHuddleFollow arg1 0: 1 client notices\nHuddleFollow arg1 -0: 1 client notices\nHuddleFollow arg1 1: 1 client notices\nHuddleFollow arg1 -1: 1 client notices"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the RemoteFunctions answer each player their own data",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:724: needs Clients and Servers with 2 players: a second loaded QA player with a character"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the corpus carries the other player's real Player and character",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:724: needs Clients and Servers with 2 players: a second loaded QA player with a character"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): an active trade refuses a foreign offer; its remotes' corpus moves nothing",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:724: needs Clients and Servers with 2 players: a second loaded QA player with a character"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine (2 players): another player's valid calls in the flooded second all pass",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:724: needs Clients and Servers with 2 players: a second loaded QA player with a character"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01 SecurityFuzz requires executed cases",
+            "expected , got boot, fuzz, functions, fixtures, trade, floodOther"
+          ]
+        ],
+        "skipped": 0,
+        "passed": 7,
+        "failed": 7
+      }
+    ]
+  },
+  "r252": {
+    "build": "f76ecaaf",
+    "ach": [
+      {
+        "before": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "album": 0,
+          "balance": 0,
+          "exhibit": 1,
+          "mastery": 0,
+          "huddles": [],
+          "pets": 0,
+          "follow": 0
+        },
+        "failed": 0,
+        "after": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "mastery": 0,
+          "album": 0,
+          "balance": 0,
+          "follow": 0,
+          "exhibit": 1,
+          "pets": 0,
+          "huddles": []
+        },
+        "out": [
+          ".collector.lastAt",
+          ".collector.stored",
+          ".lastSeen",
+          ".stats.playSeconds"
+        ],
+        "passed": 5,
+        "albumBonus": 0,
+        "delay": 5.566155999986222,
+        "milestones": []
+      },
+      {
+        "newStored": 0,
+        "after": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "mastery": 0,
+          "album": 0,
+          "balance": 0,
+          "follow": 0,
+          "exhibit": 1,
+          "pets": 0,
+          "huddles": []
+        },
+        "oldStored": 0,
+        "before": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "album": 0,
+          "balance": 0,
+          "exhibit": 1,
+          "mastery": 0,
+          "huddles": [],
+          "pets": 0,
+          "follow": 0
+        },
+        "failed": 0,
+        "out": [
+          ".collector.lastAt",
+          ".lastSeen",
+          ".stats.playSeconds"
+        ],
+        "passed": 5,
+        "albumBonus": 0,
+        "delay": 5.5502223999938,
+        "milestones": []
+      },
+      {
+        "newStored": 1.0010779000003822,
+        "after": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "mastery": 0,
+          "album": 0,
+          "balance": 0,
+          "follow": 0,
+          "exhibit": 1,
+          "pets": 0,
+          "huddles": []
+        },
+        "oldStored": 0,
+        "before": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "album": 0,
+          "balance": 0,
+          "exhibit": 1,
+          "mastery": 0,
+          "huddles": [],
+          "pets": 0,
+          "follow": 0
+        },
+        "failed": 0,
+        "out": [
+          ".collector.lastAt",
+          ".collector.stored",
+          ".lastSeen",
+          ".stats.playSeconds"
+        ],
+        "passed": 5,
+        "albumBonus": 0,
+        "delay": 5.550291599996854,
+        "milestones": []
+      }
+    ],
+    "solo": [
+      {
+        "cases": [
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: the boot bound every declared remote with its class (BootBindsEveryDeclaredRemote)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: every remote's corpus through its real handler; refused calls change no state",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: SettingSet refuses invalid values for known keys (SettingSetRejectsInvalidValuesForKnownKeys)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: PetAction validates list members per action (PetActionsValidateListMembersByAction)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: a claimable VIP daily refuses extra arguments (ClaimableVipDailyRejectsExtraArgs)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: refused trace reports keep the melt and the reservation (RefusedTracePreservesMeltAndReservation)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the RemoteFunctions answer each player their own data",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the corpus carries the other player's real Player and character",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): an active trade refuses a foreign offer; its remotes' corpus moves nothing",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine: 500 calls of every remote in one second; literal budgets; the other remote served",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine (2 players): another player's valid calls in the flooded second all pass",
+            false,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine: a drop window's timer reports the drops left (real clock)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-05 engine: kill-switch refusals are class paused, told once, change nothing (KillSwitchRefusalsArePausedClass)",
+            true,
+            false
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01 SecurityFuzz requires executed cases",
+            false,
+            false
+          ]
+        ],
+        "name": "SecurityFuzz.spec",
+        "errors": [
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the RemoteFunctions answer each player their own data",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:732: name both QA participants in an isolated two-player run"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the corpus carries the other player's real Player and character",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:732: name both QA participants in an isolated two-player run"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): an active trade refuses a foreign offer; its remotes' corpus moves nothing",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:732: name both QA participants in an isolated two-player run"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01-AC3 engine (2 players): another player's valid calls in the flooded second all pass",
+            "ServerStorage.TestsSubset.SecurityFuzz.spec:732: name both QA participants in an isolated two-player run"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01 SecurityFuzz requires executed cases",
+            "expected , got functions, fixtures, trade, floodOther"
+          ]
+        ],
+        "skipped": 0,
+        "passed": 9,
+        "failed": 5
+      }
+    ]
+  }
+}

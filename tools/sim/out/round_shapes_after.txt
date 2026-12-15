@@ -1,0 +1,15 @@
+round world parts (not allowlisted): 0; allowlisted: 0; wedge/cornerwedge shapes: 0
+  amber: 0 round; 2164 parts (115 in ground patches)
+  birch: 0 round; 2534 parts (107 in ground patches)
+  coral: 0 round; 2455 parts (113 in ground patches)
+  forge: 0 round; 2199 parts (121 in ground patches)
+  grotto: 0 round; 2268 parts (105 in ground patches)
+  heartwood: 0 round; 1479 parts (46 in ground patches)
+  hub: 0 round; 4802 parts (0 in ground patches)
+  pine: 0 round; 1888 parts (117 in ground patches)
+  polar: 0 round; 2456 parts (91 in ground patches)
+  sanctum: 0 round; 4807 parts (219 in ground patches)
+  secretanchors: 0 round; 0 parts (0 in ground patches)
+by area | kind | builder (first frames outside Kit) : count  e.g. path
+
+full list: area | kind | builder | path | size

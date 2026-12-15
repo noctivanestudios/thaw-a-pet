@@ -1,0 +1,34 @@
+z184cross0amber {}
+z184cross0birch {}
+z184cross0coral {}
+z184cross0forge {}
+z184cross0grotto {}
+z184cross0pine {}
+z184cross0polar {}
+z184cross0sanctum {}
+z184cross1amber {}
+z184cross1birch {}
+z184cross1coral {}
+z184cross1forge {}
+z184cross1grotto {}
+z184cross1pine {}
+z184cross1polar {}
+z184cross1sanctum {}
+z184cross7amber {}
+z184cross7birch {}
+z184cross7coral {}
+z184cross7forge {}
+z184cross7grotto {}
+z184cross7pine {}
+z184cross7polar {}
+z184cross7sanctum {}
+z184crosspreamber {('Edge.bigRock13', 'BigRock'): (3.173, 'Walls/ELedge4', 'Stone')}
+z184crossprebirch {}
+z184crossprecoral {}
+z184crosspreforge {}
+z184crosspregrotto {('Edge.mushroom11', 'Mushroom'): (1.209, 'Walls/ELedge1', 'Cap')}
+z184crossprepine {('Edge.pine13', 'Pine'): (4.06, 'Walls/ELedge6', 'Tier1'), ('Edge.pine14', 'Pine'): (3.82, 'Walls/ELedge7', 'Tier1')}
+z184crossprepolar {('Edge.snowPine12', 'SnowPine'): (4.771, 'Walls/ELedge1', 'Tier1')}
+z184crosspresanctum {}
+z184crossreplaypine {}
+z184crossreplaypolar {}

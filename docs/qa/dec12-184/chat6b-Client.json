@@ -1,0 +1,22 @@
+{
+  "tx": {
+    "ChatInputBarConfiguration": "true",
+    "CreateDefaultTextChannels": "true",
+    "BubbleChatConfiguration": "true",
+    "TextChatCommands": "unavailable",
+    "ChatVersion": "Enum.ChatVersion.TextChatService",
+    "ChatWindowConfiguration": "true",
+    "CreateDefaultCommands": "true",
+    "ChannelTabsConfiguration": "false",
+    "TextChannels": "unavailable"
+  },
+  "coreChat": "true",
+  "scripts": [],
+  "chatUI": [],
+  "legacy": [],
+  "LoadDefaultChat": "true",
+  "channels": [
+    "RBXSystem",
+    "RBXGeneral"
+  ]
+}

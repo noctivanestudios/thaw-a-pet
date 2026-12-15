@@ -1,0 +1,276 @@
+== fair fights, plain (speed 1.00, width 1.000), 300 blocks
+  PASS mouse   melts out 100.0% (median 8.7 s, p90 14.6 s)
+  PASS touch   melts out 100.0% (median 8.3 s, p90 14.2 s)
+  PASS lowfps  melts out 100.0% (median 9.0 s, p90 15.4 s)
+  PASS lift    melts out 100.0% (median 14.2 s, p90 24.4 s)
+  PASS wobble  melts out 100.0% (median 10.2 s, p90 17.6 s)
+  PASS slip    melts out 100.0% (median 12.8 s, p90 21.9 s)
+  PASS slip    median 12.8 s is 1.48 x the mouse's 8.7 s (<= 1.5 x)
+  PASS swipe   melts out 100.0% in 300 s (median 8.6 s, p90 15.8 s), mean melted 100.0%
+  PASS flick   melts out 100.0% in 300 s (median 14.9 s, p90 31.2 s), mean melted 100.0%
+  PASS chaos   bound   median 72.0 s to melt out (>= 5 x the mouse's 8.7 s); 30 s melts out 0.3%, 120 s 88.7%, mean melted 98.5%
+  PASS chaos   desktop 105 median 120.0 s to melt out (>= 5 x the mouse's 8.7 s); 30 s melts out 0.0%, 120 s 0.0%, mean melted 40.1%
+  PASS chaos   phone 34 median 100.1 s to melt out (>= 5 x the touch's 8.3 s); 30 s melts out 0.0%, 120 s 67.3%, mean melted 96.6%
+  PASS beside   5 px outside the corridor, 30 s: melted 0.0% (0) on 300 blocks
+  PASS beside  10 px outside the corridor, 30 s: melted 0.0% (0) on 300 blocks
+  PASS ahead   held 30 s: melted out 0, melt beyond the spot 0.0000 units (0) on 300 blocks
+  PASS offset   5 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.9%
+  PASS offset  10 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.1%
+  PASS offset  20 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.0%
+  PASS offset  40 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.2%
+== fair fights, boosts (speed 4.00, width 0.397), 300 blocks
+  PASS mouse   melts out 100.0% (median 2.4 s, p90 4.0 s)
+  PASS touch   melts out 100.0% (median 1.7 s, p90 3.2 s)
+  PASS lowfps  melts out 100.0% (median 3.6 s, p90 6.0 s)
+  PASS lift    melts out 100.0% (median 3.9 s, p90 6.2 s)
+  PASS wobble  melts out 100.0% (median 2.7 s, p90 4.7 s)
+  PASS slip    melts out 100.0% (median 3.3 s, p90 5.7 s)
+  PASS slip    median 3.3 s is 1.36 x the mouse's 2.4 s (<= 1.5 x)
+  PASS swipe   melts out 100.0% in 300 s (median 1.9 s, p90 3.5 s), mean melted 100.0%
+  PASS flick   melts out 100.0% in 300 s (median 2.3 s, p90 4.3 s), mean melted 100.0%
+  PASS chaos   bound   median 32.4 s to melt out (>= 5 x the mouse's 2.4 s); 30 s melts out 43.0%, 120 s 99.3%, mean melted 99.9%
+  PASS chaos   desktop 105 median 120.0 s to melt out (>= 5 x the mouse's 2.4 s); 30 s melts out 0.0%, 120 s 3.3%, mean melted 76.5%
+  PASS chaos   phone 34 median 45.0 s to melt out (>= 5 x the touch's 1.7 s); 30 s melts out 16.7%, 120 s 97.3%, mean melted 99.6%
+  PASS beside   5 px outside the corridor, 30 s: melted 0.0% (0) on 300 blocks
+  PASS beside  10 px outside the corridor, 30 s: melted 0.0% (0) on 300 blocks
+  PASS ahead   held 30 s: melted out 0, melt beyond the spot 0.0000 units (0) on 300 blocks
+  PASS offset   5 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.8%; instant ice (info): 0.0% of 260 blocks
+  PASS offset  10 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.1%
+  PASS offset  20 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.0%
+  PASS offset  40 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.4%
+== fair fights, cap (speed 40.00, width 0.278), 300 blocks
+  PASS mouse   melts out 100.0% (median 2.1 s, p90 3.0 s)
+  PASS touch   melts out 100.0% (median 1.5 s, p90 2.2 s)
+  PASS lowfps  melts out 100.0% (median 3.1 s, p90 4.5 s)
+  PASS lift    melts out 100.0% (median 3.6 s, p90 4.7 s)
+  PASS wobble  melts out 100.0% (median 2.4 s, p90 3.4 s)
+  PASS slip    melts out 100.0% (median 2.9 s, p90 4.2 s)
+  PASS slip    median 2.9 s is 1.38 x the mouse's 2.1 s (<= 1.5 x)
+  PASS swipe   melts out 100.0% in 300 s (median 1.6 s, p90 2.4 s), mean melted 100.0%
+  PASS flick   melts out 100.0% in 300 s (median 1.8 s, p90 2.6 s), mean melted 100.0%
+  PASS chaos   bound   median 29.0 s to melt out (>= 5 x the mouse's 2.1 s); 30 s melts out 55.3%, 120 s 100.0%, mean melted 100.0%
+  PASS chaos   desktop 105 median 120.0 s to melt out (>= 5 x the mouse's 2.1 s); 30 s melts out 0.0%, 120 s 5.3%, mean melted 82.9%
+  PASS chaos   phone 34 median 37.8 s to melt out (>= 5 x the touch's 1.5 s); 30 s melts out 28.3%, 120 s 99.0%, mean melted 99.9%
+  PASS beside   5 px outside the corridor, 30 s: melted 0.0% (0) on 300 blocks
+  PASS beside  10 px outside the corridor, 30 s: melted 0.0% (0) on 300 blocks
+  PASS ahead   held 30 s: melted out 0, melt beyond the spot 0.0000 units (0) on 300 blocks
+  PASS offset   5 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.0%; instant ice (info): 0.0% of 300 blocks
+  PASS offset  10 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.1%
+  PASS offset  20 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.0%
+  PASS offset  40 px outside the corridor: melts out 0.0% (< 1%), mean melted 0.2%
+== steady single pass at 0.90 x the closing pace (at most 160 px/s), plain level, P = 1 and 3, 20 blocks per rarity x class
+  common       lines opened by one pass 92/92 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 40/40; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  uncommon     lines opened by one pass 160/160 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 60/60; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  rare         lines opened by one pass 288/288 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 80/80; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  epic         lines opened by one pass 360/360 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 80/80; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  legendary    lines opened by one pass 306/306 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 60/60; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  mythic       lines opened by one pass 374/374 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 60/60; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  celestial    lines opened by one pass 302/302 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 40/40; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  transcendent lines opened by one pass 328/328 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 40/40; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  divine       lines opened by one pass 206/206 (passes shorter than the warm-up 0, 0 of them opened), blocks cracked 20/20; after a pass that lasted the warm-up the least-melted end sample 1.000, middle sample 1.000; lowest block share 1.000
+  PASS steady  Legendary to Divine: one pass opens every line, both ends: 1516/1516
+  PASS steady  Legendary to Divine: one pass per line cracks every block: 220/220
+  PASS steady  every rarity: a pass that lasts the warm-up opens its line: 2416/2416
+== player pass: one real pass per line (all samples required), 240 blocks: every rarity x class, P = 1 and 3, plain level
+  calibration: divine core in sanctum at 0.61 s per spot, mouse (Studio: 1.0 x opened 2 of 6, the rest 0.909-0.939; 1.2 x 0.87, 0.89)
+    1.00 x: lines opened 5.8% of 120; open lines' share p10 0.921 p50 0.973 p90 0.996; least melt left 0.481
+    1.20 x: lines opened 0.0% of 120; open lines' share p10 0.768 p50 0.823 p90 0.894; least melt left 0.372
+  0.90 x mouse lines opened 24.9% of 1172 (left open only under the last spot 673); open with only slivers (>= 0.9) 226; open lines' share p50 0.989; least melt left 0.385
+  0.90 x touch lines opened 12.7% of 1172 (left open only under the last spot 498); open with only slivers (>= 0.9) 178; open lines' share p50 0.984; least melt left 0.219
+  1.00 x mouse lines opened 6.1% of 1172 (left open only under the last spot 619); open with only slivers (>= 0.9) 172; open lines' share p50 0.970; least melt left 0.403
+  1.00 x touch lines opened 1.6% of 1172 (left open only under the last spot 318); open with only slivers (>= 0.9) 100; open lines' share p50 0.957; least melt left 0.116
+  1.10 x mouse lines opened 0.1% of 1172 (left open only under the last spot 265); open with only slivers (>= 0.9) 52; open lines' share p50 0.897; least melt left 0.376
+  1.10 x touch lines opened 0.0% of 1172 (left open only under the last spot 82); open with only slivers (>= 0.9) 19; open lines' share p50 0.891; least melt left 0.005
+  1.20 x mouse lines opened 0.0% of 1172 (left open only under the last spot 10); open with only slivers (>= 0.9) 0; open lines' share p50 0.822; least melt left 0.322
+  1.20 x touch lines opened 0.0% of 1172 (left open only under the last spot 0); open with only slivers (>= 0.9) 0; open lines' share p50 0.818; least melt left 0.002
+  1.35 x mouse lines opened 0.0% of 1172 (left open only under the last spot 0); open with only slivers (>= 0.9) 0; open lines' share p50 0.731; least melt left 0.248
+  1.35 x touch lines opened 0.0% of 1172 (left open only under the last spot 0); open with only slivers (>= 0.9) 0; open lines' share p50 0.730; least melt left 0.110
+  1.50 x mouse lines opened 0.0% of 1172 (left open only under the last spot 0); open with only slivers (>= 0.9) 0; open lines' share p50 0.657; least melt left 0.223
+  1.50 x touch lines opened 0.0% of 1172 (left open only under the last spot 0); open with only slivers (>= 0.9) 0; open lines' share p50 0.656; least melt left 0.072
+  FAIL pass    mouse at 1.0 x opens 6.1% of its lines, 52.8% more need only a hold under the last spot (>= 98 % in all)
+  FAIL pass    at 1.0 x no line is left with only slivers: mouse 172, touch 100
+  PASS pass    at 1.35 x (too fast) the gaps stay: lines opened mouse 0.0%, touch 0.0% (<= 3 %)
+== end-to-end flow: rarity x class, 12 blocks per cell and heater (P = 1 and 200), players mouse/touch/swipe/carry
+  common       small L1 24/24 3s  medium L1 24/24 5s
+  uncommon     small L1 24/24 4s  medium L1 24/24 5s  large L1 24/24 6s
+  rare         small L2 24/24 4s  medium L2 24/24 6s  large L2 24/24 9s  titan L2 24/24 10s
+  epic         medium L2 24/24 8s  large L2 24/24 10s  titan L2 24/24 13s  core L2 24/24 17s
+  legendary    large L3 24/24 15s  titan L4 24/24 19s  core L3 24/24 23s
+  mythic       large L4 24/24 23s  titan L3 24/24 26s  core L3 24/24 33s
+  celestial    titan L4 24/24 37s  core L4 24/24 47s
+  transcendent titan L5 24/24 51s  core L4 24/24 67s
+  divine       core L5 24/24 94s
+  (class L<most layers> cracked/run [kick: reservation timed out; args: reports refused; half: lines
+   that appeared part-melted; burst-: cracked without every layer bursting on the server] median s)
+  PASS flow    every block cracks: 576/576
+  PASS flow    no reservation timeout while tracing: 0
+  PASS flow    no report refused for its arguments: 0
+  PASS flow    every line starts whole: 0 layers appeared part-melted
+  PASS flow    a new layer melts nothing in its first 0.32 s (instant layers 0.30 s) under a carried-over drag: most melted 0.000 over 824 new layers
+  drift re-syncs (client and server melts differed by more than SYNC_GAP): 0
+  PASS flow    every layer bursts on the server: 0 blocks not
+== ICE-07 class times: full-speed heat, speed 1, width 1, 12 blocks per zone and class
+  PASS ice07   small  active median 6.17 s (+3 %), p10 6.02, p90 6.52 over 96 blocks (target 6 s +- 15 %)
+  info ice07   small  mouse  median 7.32 s (+22 %), p10 7.05, p90 7.65 over 96 blocks (target 6 s +- 15 %)
+  PASS ice07   medium active median 10.08 s (+1 %), p10 9.94, p90 10.60 over 96 blocks (target 10 s +- 15 %)
+  info ice07   medium mouse  median 12.03 s (+20 %), p10 11.82, p90 12.36 over 96 blocks (target 10 s +- 15 %)
+  PASS ice07   large  active median 14.06 s (+0 %), p10 13.85, p90 14.44 over 96 blocks (target 14 s +- 15 %)
+  info ice07   large  mouse  median 16.78 s (+20 %), p10 16.46, p90 17.11 over 96 blocks (target 14 s +- 15 %)
+  PASS ice07   titan  active median 18.10 s (+1 %), p10 17.86, p90 18.52 over 96 blocks (target 18 s +- 15 %)
+  info ice07   titan  mouse  median 21.62 s (+20 %), p10 21.39, p90 21.92 over 96 blocks (target 18 s +- 15 %)
+  PASS ice07   core   active median 24.05 s (+0 %), p10 23.77, p90 24.54 over 96 blocks (target 24 s +- 15 %)
+  info ice07   core   mouse  median 28.58 s (+19 %), p10 28.32, p90 28.88 over 96 blocks (target 24 s +- 15 %)
+== rev 161 shapes: ICE-07 class times per crack set, 3 blocks per zone and class
+  PASS shapes  lines           small  active median 6.10 s (+2 %), mouse 7.33 s (+22 %), slip 1.49 x mouse, fit 100 %, shape path 0.0 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  lines           medium active median 10.00 s (+0 %), mouse 12.05 s (+20 %), slip 1.48 x mouse, fit 100 %, shape path 0.0 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  lines           large  active median 13.93 s (-0 %), mouse 16.64 s (+19 %), slip 1.51 x mouse, fit 100 %, shape path 0.0 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  lines           titan  active median 17.89 s (-1 %), mouse 21.54 s (+20 %), slip 1.53 x mouse, fit 100 %, shape path 0.0 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  lines           core   active median 23.70 s (-1 %), mouse 28.43 s (+18 %), slip 1.55 x mouse, fit 100 %, shape path 0.0 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  big:circle      small  active median 6.25 s (+4 %), mouse 7.13 s (+19 %), slip 1.59 x mouse, fit 100 %, shape path 7.3 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  big:circle      medium active median 10.21 s (+2 %), mouse 11.92 s (+19 %), slip 1.54 x mouse, fit  89 %, shape path 7.0 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  big:circle      large  active median 14.21 s (+1 %), mouse 16.54 s (+18 %), slip 1.56 x mouse, fit  97 %, shape path 9.0 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  big:circle      titan  active median 18.23 s (+1 %), mouse 21.47 s (+19 %), slip 1.57 x mouse, fit 100 %, shape path 13.8 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  big:circle      core   active median 24.15 s (+1 %), mouse 28.36 s (+18 %), slip 1.59 x mouse, fit 100 %, shape path 14.6 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  big:oval        small  active median 6.24 s (+4 %), mouse 7.15 s (+19 %), slip 1.58 x mouse, fit 100 %, shape path 7.6 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  big:oval        medium active median 10.11 s (+1 %), mouse 11.86 s (+19 %), slip 1.54 x mouse, fit  89 %, shape path 6.8 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  big:oval        large  active median 14.20 s (+1 %), mouse 16.60 s (+19 %), slip 1.55 x mouse, fit  97 %, shape path 8.9 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  big:oval        titan  active median 18.30 s (+2 %), mouse 21.51 s (+19 %), slip 1.58 x mouse, fit 100 %, shape path 14.1 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  big:oval        core   active median 24.10 s (+0 %), mouse 28.46 s (+19 %), slip 1.59 x mouse, fit 100 %, shape path 15.6 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  big:square      small  active median 6.25 s (+4 %), mouse 7.18 s (+20 %), slip 1.57 x mouse, fit 100 %, shape path 8.5 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  big:square      medium active median 10.18 s (+2 %), mouse 11.93 s (+19 %), slip 1.54 x mouse, fit  89 %, shape path 7.9 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  big:square      large  active median 14.21 s (+1 %), mouse 16.72 s (+19 %), slip 1.56 x mouse, fit  97 %, shape path 10.2 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  big:square      titan  active median 18.28 s (+2 %), mouse 21.54 s (+20 %), slip 1.58 x mouse, fit 100 %, shape path 15.7 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  big:square      core   active median 24.32 s (+1 %), mouse 28.58 s (+19 %), slip 1.59 x mouse, fit 100 %, shape path 17.1 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  big:star        small  active median 6.18 s (+3 %), mouse 7.20 s (+20 %), slip 1.48 x mouse, fit 100 %, shape path 8.0 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  big:star        medium active median 10.13 s (+1 %), mouse 11.94 s (+19 %), slip 1.45 x mouse, fit  89 %, shape path 7.4 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  big:star        large  active median 14.18 s (+1 %), mouse 16.75 s (+20 %), slip 1.46 x mouse, fit  97 %, shape path 9.5 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  big:star        titan  active median 18.24 s (+1 %), mouse 21.50 s (+19 %), slip 1.47 x mouse, fit 100 %, shape path 14.9 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  big:star        core   active median 24.17 s (+1 %), mouse 28.46 s (+19 %), slip 1.50 x mouse, fit 100 %, shape path 16.0 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  cluster:circle  small  active median 6.33 s (+6 %), mouse 7.43 s (+24 %), slip 1.53 x mouse, fit 100 %, shape path 8.6 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  cluster:circle  medium active median 10.44 s (+4 %), mouse 12.14 s (+21 %), slip 1.52 x mouse, fit  96 %, shape path 8.8 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  cluster:circle  large  active median 14.36 s (+3 %), mouse 16.85 s (+20 %), slip 1.54 x mouse, fit 100 %, shape path 10.2 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  cluster:circle  titan  active median 18.60 s (+3 %), mouse 21.77 s (+21 %), slip 1.56 x mouse, fit  98 %, shape path 16.2 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  cluster:circle  core   active median 24.58 s (+2 %), mouse 28.74 s (+20 %), slip 1.57 x mouse, fit 100 %, shape path 18.2 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  cluster:oval    small  active median 6.32 s (+5 %), mouse 7.37 s (+23 %), slip 1.54 x mouse, fit  85 %, shape path 8.7 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  cluster:oval    medium active median 10.32 s (+3 %), mouse 12.02 s (+20 %), slip 1.53 x mouse, fit  78 %, shape path 8.5 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  cluster:oval    large  active median 14.31 s (+2 %), mouse 16.83 s (+20 %), slip 1.54 x mouse, fit  84 %, shape path 10.3 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  cluster:oval    titan  active median 18.56 s (+3 %), mouse 21.68 s (+20 %), slip 1.57 x mouse, fit  80 %, shape path 16.2 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  cluster:oval    core   active median 24.46 s (+2 %), mouse 28.69 s (+20 %), slip 1.58 x mouse, fit  83 %, shape path 17.5 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  cluster:square  small  active median 6.33 s (+6 %), mouse 7.40 s (+23 %), slip 1.54 x mouse, fit  92 %, shape path 9.4 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  cluster:square  medium active median 10.37 s (+4 %), mouse 12.17 s (+22 %), slip 1.50 x mouse, fit  96 %, shape path 9.8 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  cluster:square  large  active median 14.49 s (+3 %), mouse 16.85 s (+20 %), slip 1.52 x mouse, fit  97 %, shape path 11.6 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  cluster:square  titan  active median 18.49 s (+3 %), mouse 21.87 s (+21 %), slip 1.54 x mouse, fit  92 %, shape path 17.8 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  cluster:square  core   active median 24.35 s (+1 %), mouse 28.86 s (+20 %), slip 1.56 x mouse, fit  90 %, shape path 18.9 u/block, 24 blocks (target 24 s +- 15 %)
+  PASS shapes  cluster:star    small  active median 6.35 s (+6 %), mouse 7.35 s (+22 %), slip 1.43 x mouse, fit 100 %, shape path 9.1 u/block, 24 blocks (target 6 s +- 15 %)
+  PASS shapes  cluster:star    medium active median 10.46 s (+5 %), mouse 12.30 s (+23 %), slip 1.39 x mouse, fit  93 %, shape path 9.4 u/block, 24 blocks (target 10 s +- 15 %)
+  PASS shapes  cluster:star    large  active median 14.51 s (+4 %), mouse 17.01 s (+22 %), slip 1.40 x mouse, fit 100 %, shape path 11.1 u/block, 24 blocks (target 14 s +- 15 %)
+  PASS shapes  cluster:star    titan  active median 18.59 s (+3 %), mouse 21.97 s (+22 %), slip 1.41 x mouse, fit  98 %, shape path 16.8 u/block, 24 blocks (target 18 s +- 15 %)
+  PASS shapes  cluster:star    core   active median 24.49 s (+2 %), mouse 28.86 s (+20 %), slip 1.44 x mouse, fit  98 %, shape path 18.5 u/block, 24 blocks (target 24 s +- 15 %)
+  thaw effort written to tools/sim/out/thaw_effort.json
+== times: sanctum, top heater (3000000), Beam 20, width 0.390, mouse, 30 blocks per cell
+  common       small 1.6/2.1  medium 3.7/4.0
+  uncommon     small 1.8/2.2  medium 4.4/4.6  large 7.2/7.5
+  rare         small 2.9/4.0  medium 5.5/6.5  large 9.4/10.1  titan 14.2/14.7
+  epic         medium 7.1/7.5  large 11.9/12.6  titan 17.9/18.4  core 23.3/23.7
+  legendary    large 17.0/17.6  titan 25.5/25.9  core 33.4/33.8
+  mythic       large 23.9/25.2  titan 37.9/38.8  core 49.1/50.2
+  celestial    titan 53.2/54.1  core 70.2/70.6
+  transcendent titan 74.5/75.3  core 97.4/98.1
+  divine       core 136.9/138.3
+== times: sanctum, top heater (3000000), Beam 20, width 0.556, mouse, 30 blocks per cell
+  common       small 2.5/2.9  medium 4.8/5.0
+  uncommon     small 2.9/3.2  medium 5.5/5.7  large 9.7/10.0
+  rare         small 3.2/4.2  medium 6.9/7.7  large 12.3/12.7  titan 18.9/19.3
+  epic         medium 8.9/9.8  large 15.7/16.4  titan 24.2/24.7  core 31.8/32.1
+  legendary    large 22.6/23.5  titan 34.9/35.5  core 45.9/46.4
+  mythic       large 32.8/33.9  titan 52.1/52.8  core 68.3/69.8
+  celestial    titan 73.6/74.8  core 97.5/98.2
+  transcendent titan 103.6/104.6  core 136.4/137.6
+  divine       core 192.5/193.8
+  (median/p90 seconds from the first sample to the crack; rev 136 table: Common Small 3-4 s, Epic Large ~14 s, Divine core ~135 s with the kit)
+  PASS times   divine core, top heater with the synergy kit: median 136.9 s (target 135 s +- 15 %)
+== segments: shortest layer dwell (s) by zone, class lowest rarity, 6 seeds; instant only on weak ice (P >= 30) under 1.0 s
+  zone 1 birch    heater 3 +100 %        heat 200       shortest none/full/extreme 3.61/1.41/0.60
+      small P 20.0: 3.61/1.41/0.60  medium P 6.7: 8.46/3.21/0.60  large P 2.0: 15.93/6.21/0.60
+  zone 1 birch    one zone back: heater 4 heat 300       shortest none/full/extreme 3.16/1.24/0.60
+      small P 30.0: 3.16/1.24/0.60  medium P 10.0: 7.58/2.87/0.60  large P 3.0: 15.93/6.21/0.60
+  zone 2 amber    heater 4 +100 %        heat 600       shortest none/full/extreme 3.46/1.35/0.13
+      small P 20.0: 3.46/1.35/0.60  medium P 6.7: 8.22/3.30/0.60  large P 2.0: 16.18/6.21/0.60  titan P 0.8: 6.82/2.82/0.13
+  zone 2 amber    one zone back: heater 5 heat 1000      shortest none/full/extreme 2.93/1.14/0.13
+      small P 33.3: 2.93/1.14/0.60  medium P 11.1: 7.15/2.86/0.60  large P 3.3: 16.18/6.21/0.60  titan P 1.3: 5.96/2.47/0.13
+  zone 3 coral    heater 5 +100 %        heat 2000      shortest none/full/extreme 3.61/1.38/0.15
+      small P 20.0: 3.61/1.38/0.60  medium P 6.7: 8.24/3.29/0.60  large P 2.0: 15.93/6.21/0.60  titan P 0.8: 5.87/2.50/0.15
+  zone 3 coral    one zone back: heater 6 heat 3000      shortest none/full/extreme 3.13/1.21/0.15
+      small P 30.0: 3.13/1.21/0.60  medium P 10.0: 7.38/2.95/0.60  large P 3.0: 15.93/6.21/0.60  titan P 1.2: 5.14/2.19/0.15
+  zone 4 pine     heater 6 +100 %        heat 6000      shortest none/full/extreme 3.46/1.34/0.18
+      small P 20.0: 3.46/1.34/0.60  medium P 6.7: 7.99/3.21/0.60  large P 2.0: 15.68/6.11/0.60  titan P 0.8: 5.69/4.03/0.18
+  zone 4 pine     Magma Cannon +0 %      heat 1000      shortest none/full/extreme 5.38/2.10/0.60
+      small P 3.3: 5.38/2.10/0.60  medium P 1.1: 9.13/3.65/0.60
+  zone 4 pine     Magma Cannon +100 %    heat 2000      shortest none/full/extreme 4.73/1.84/0.60
+      small P 6.7: 4.73/1.84/0.60  medium P 2.2: 9.13/3.65/0.60  large P 0.7: 20.00/7.79/0.60
+  zone 4 pine     one zone back: heater 7 heat 10000     shortest none/full/extreme 2.93/1.14/0.18
+      small P 33.3: 2.93/1.14/0.60  medium P 11.1: 6.95/2.79/0.60  large P 3.3: 15.68/6.11/0.60  titan P 1.3: 4.98/3.52/0.18
+  zone 5 forge    heater 7 +100 %        heat 20000     shortest none/full/extreme 3.42/1.35/0.12
+      small P 20.0: 3.42/1.35/0.60  medium P 6.7: 8.02/3.12/0.60  large P 2.0: 15.68/6.11/0.60  titan P 0.8: 8.49/2.97/0.12
+  zone 5 forge    one zone back: heater 8 heat 30000     shortest none/full/extreme 2.99/1.18/0.12
+      small P 30.0: 2.99/1.18/0.60  medium P 10.0: 7.17/2.80/0.60  large P 3.0: 15.68/6.11/0.60  titan P 1.2: 7.43/2.60/0.12
+  zone 6 grotto   heater 8 +100 %        heat 60000     shortest none/full/extreme 3.46/1.35/0.19
+      small P 20.0: 3.46/1.35/0.60  medium P 6.7: 8.02/3.13/0.60  large P 2.0: 15.68/6.11/0.60  titan P 0.8: 11.46/3.30/0.19
+  zone 6 grotto   one zone back: heater 9 heat 100000    shortest none/full/extreme 2.93/1.14/0.19
+      small P 33.3: 2.93/1.14/0.60  medium P 11.1: 6.98/2.72/0.60  large P 3.3: 15.68/6.11/0.60  titan P 1.3: 10.03/2.88/0.19
+  zone 7 polar    heater 9 +100 %        heat 200000    shortest none/full/extreme 3.44/1.34/0.20
+      small P 20.0: 3.44/1.34/0.60  medium P 6.7: 7.78/3.04/0.60  large P 2.0: 15.68/6.01/0.60  titan P 0.8: 9.91/4.08/0.20
+  zone 7 polar    one zone back: heater 10 heat 300000    shortest none/full/extreme 3.02/1.17/0.20
+      small P 30.0: 3.02/1.17/0.60  medium P 10.0: 6.97/2.72/0.60  large P 3.0: 15.68/6.01/0.60  titan P 1.2: 8.67/3.57/0.20
+  zone 8 sanctum  heater 10 +100 %       heat 600000    shortest none/full/extreme 3.41/1.28/0.21
+      small P 20.0: 3.41/1.28/0.60  medium P 6.7: 7.80/3.04/0.60  large P 2.0: 15.68/6.11/0.60  titan P 0.8: 10.58/2.85/0.21
+  zone 8 sanctum  one zone back: heater 11 heat 1000000   shortest none/full/extreme 2.89/1.09/0.21
+      small P 33.3: 2.89/1.09/0.60  medium P 11.1: 6.77/2.64/0.60  large P 3.3: 15.68/6.11/0.60  titan P 1.3: 9.25/2.49/0.21
+  PASS segments no instant layer with the pacing-path tool (heater k + 2 at +100 % Heat, Magma in Pine) at any kit: 0 of 648 blocks
+== overheat: zones 2-8 x classes x modes, 4 blocks per cell, players steady/touch/hz240/shaky/novice/chaos
+  steady  low       overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  steady  normal    overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  steady  overdrive overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  touch   low       overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  touch   normal    overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  touch   overdrive overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  hz240   low       overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  hz240   normal    overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  hz240   overdrive overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  shaky   low       overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  shaky   normal    overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  shaky   overdrive overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  novice  low       overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  novice  normal    overheat 20.0% (28/140), melted out 80.0%  [amber 0%, coral 0%, pine 5%, forge 5%, grotto 25%, polar 50%, sanctum 55%]
+  novice  overdrive overheat 65.7% (92/140), melted out 34.3%  [amber 35%, coral 60%, pine 55%, forge 55%, grotto 65%, polar 95%, sanctum 95%]
+  still   low       overheat 0.0% (0/140), melted out 100.0%  [amber 0%, coral 0%, pine 0%, forge 0%, grotto 0%, polar 0%, sanctum 0%]
+  still   normal    overheat 40.7% (57/140), melted out 59.3%  [amber 0%, coral 25%, pine 25%, forge 40%, grotto 45%, polar 60%, sanctum 90%]
+  still   overdrive overheat 91.4% (128/140), melted out 8.6%  [amber 60%, coral 95%, pine 85%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaos   low       overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaos   normal    overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaos   overdrive overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaosPh low       overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaosPh normal    overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaosPh overdrive overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaosMax low       overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaosMax normal    overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  chaosMax overdrive overheat 100.0% (140/140), melted out 0.0%  [amber 100%, coral 100%, pine 100%, forge 100%, grotto 100%, polar 100%, sanctum 100%]
+  rates written to tools/sim/out/overheat_rates.json
+  novice (2 one-second sweeps per layer), Amber Medium, Normal: 0/40 overheat (0.0%; playtest target < 10 %, reported)
+  PASS overheat parity: meters within 2 % of capacity at every report, the same overheat report (4620 attempts, worst 0.00 %, 0 off)
+  PASS overheat steady mouse, Normal, zones 2-8: 0/140 overheat (must be 0)
+  PASS overheat careful hands (steady, touch, hz240, shaky), every mode, zones 2-8: 0/1680 overheat (must be 0)
+  PASS overheat still miss, Normal, zones 2-8: 57/140 overheat, novice (the same time swept) 28/140 (at least 3/4 of it, and some)
+  PASS overheat cleared ice (rev 149), every mode, zones 2-8: a still hold there overheats in 420/420 pairs, never later than the same hold off every line (0 later, worst 0.000 s; mean 2.53 s vs 2.53 s; 0 skipped)
+  PASS overheat chaos (desktop view), low, zones 2-8: 140/140 overheat, 0 melted out (lowest zone - 100 %; at least 95 % / at most 5 %)
+  PASS overheat chaos (desktop view), normal, zones 2-8: 140/140 overheat, 0 melted out (lowest zone - 100 %; at least 95 % / at most 5 %)
+  PASS overheat chaos (desktop view), overdrive, zones 2-8: 140/140 overheat, 0 melted out (lowest zone - 100 %; at least 95 % / at most 5 %)
+  PASS overheat chaos (phone view), normal, zones 2-8: 140/140 overheat (lowest zone - 100 %; at least 70 %)
+  PASS overheat chaos (phone view), overdrive, zones 2-8: 140/140 overheat (lowest zone - 100 %; at least 70 %)
+
+Pipeline (rev 124): client bar vs server meter
+  PASS pipe honest: 31/120 overheat, 0 without the bar at 90 % first (none allowed)
+  PASS pipe honest: 0 server holds (none), bar at most 1.7 % under the server's meter (at most 15 %)
+  PASS pipe divergent client (prediction misses excursions, reports no meter): with the hold 15/60 overheat, 0 without the bar at 90 % first (none); without the hold 2 (the repro: more than 0)
+  PASS pipe untaken reports (rev 160b): 545 dropped, 504 re-syncs, client melt above the server's by at most 0.0000 on 52 settled runs (0 allowed); without the re-sync 0.5378 (the repro: more than 0)
+FAIL: 2 gate(s)

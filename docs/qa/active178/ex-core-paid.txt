@@ -1,0 +1,1 @@
+{"heartwood":{"progress":{"found":4,"need":105,"meets":false,"open":true,"size":150},"need":105,"toasts":0,"opened":0},"paid":{"share":1,"rarity":"uncommon","coins":396000000370,"rested":false,"pet":true,"n":1},"active":{"factor":1,"lastCatch":1797043297,"seconds":121,"eligible":true,"left":0,"untilAt":0}}

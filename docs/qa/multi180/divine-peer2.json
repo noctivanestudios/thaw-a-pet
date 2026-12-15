@@ -1,0 +1,24 @@
+{
+  "report": {
+    "thaws": [],
+    "banners": [
+      [
+        "rareFind:09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "Player1 found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        127.54388639999888
+      ]
+    ],
+    "events": [
+      [
+        "09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "divine",
+        127.42832989999806
+      ]
+    ]
+  },
+  "last": [],
+  "state": {
+    "beacons": 0,
+    "queued": 0
+  }
+}

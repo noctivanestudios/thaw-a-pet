@@ -1,0 +1,16 @@
+{
+  "state": {
+    "owned": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "rejections": [],
+    "announced": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "equipped": ""
+  },
+  "coins": 15,
+  "n": 1
+}

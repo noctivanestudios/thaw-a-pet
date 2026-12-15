@@ -1,0 +1,231 @@
+{
+  "base": "7b63fbc2",
+  "worktree": "6b8e76adbed032639d34199ac09a9a7d7c90d4a1",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "aurora_leviathan",
+    "halo_unicorn",
+    "templeback"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "aurora_leviathan",
+      "amberheart_wyrm",
+      0.7222,
+      0.6645
+    ],
+    [
+      "templeback",
+      "kiln_tortoise",
+      0.7812,
+      0.7426
+    ],
+    [
+      "halo_unicorn",
+      "dawnmane_qilin",
+      0.7246,
+      0.6485
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "aurora_leviathan": {
+      "Height": 5.8599,
+      "Length": 11.4305,
+      "PartCount": 32,
+      "Width": 4.325
+    },
+    "halo_unicorn": {
+      "Height": 7.7279,
+      "Length": 8.2372,
+      "PartCount": 35,
+      "Width": 2.5581
+    },
+    "templeback": {
+      "Height": 6.417,
+      "Length": 6.7275,
+      "PartCount": 25,
+      "Width": 5.4675
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (36 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0.002,
+          "tangle": 0,
+          "sink": 0.004
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.019,
+          "detach": 0,
+          "tear": 0.002,
+          "tangle": 0,
+          "sink": 0.004
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [
+        {
+          "left": "amberheart_wyrm",
+          "right": "aurora_leviathan",
+          "iou": 0.81875,
+          "bright": 0.30766,
+          "dark": 0.32005,
+          "rms": 0.31386,
+          "panel": 0.30782
+        },
+        {
+          "left": "kiln_tortoise",
+          "right": "templeback",
+          "iou": 0.8139,
+          "bright": 0.2538,
+          "dark": 0.28978,
+          "rms": 0.27179,
+          "panel": 0.26116
+        },
+        {
+          "left": "halo_unicorn",
+          "right": "dawnmane_qilin",
+          "iou": 0.8003,
+          "bright": 0.29022,
+          "dark": 0.31754,
+          "rms": 0.30388,
+          "panel": 0.29668
+        }
+      ],
+      "above80": 8
+    },
+    {
+      "q34f64": [],
+      "above80": 5
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afteraurora_leviathan": 0.0,
+    "afterhalo_unicorn": 0.0,
+    "aftertempleback": 0.0,
+    "fiveaurora_leviathan": 0.0,
+    "fivehalo_unicorn": 0.0,
+    "fivetempleback": 0.0
+  },
+  "panel": [
+    [
+      "aurora_leviathan",
+      "amberheart_wyrm",
+      0.81875,
+      0.74633,
+      0.30782,
+      0.31563
+    ],
+    [
+      "templeback",
+      "kiln_tortoise",
+      0.8139,
+      0.75934,
+      0.26116,
+      0.2668
+    ],
+    [
+      "halo_unicorn",
+      "dawnmane_qilin",
+      0.8003,
+      0.72474,
+      0.29668,
+      0.30226
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7812,
+      "kiln_tortoise",
+      "templeback"
+    ],
+    [
+      0.7426,
+      "kiln_tortoise",
+      "templeback"
+    ]
+  ],
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    }
+  },
+  "specs": "finalice.log 30 passed, 1 engine trade preview skipped, 0 failures. Includes IceSilhouette and IceLod.",
+  "mask": "Opaque alpha geometry for translucent fins and original alpha for color composition."
+}

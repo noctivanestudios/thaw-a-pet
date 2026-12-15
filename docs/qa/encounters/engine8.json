@@ -1,0 +1,260 @@
+{
+  "EncounterEngine.spec": {
+    "skipped": 0,
+    "passed": 1,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "EncounterEngine.spec > CAT-07 server respects stun lockout, announces each size and gives recovery after a dodge",
+        "ok": true
+      }
+    ]
+  },
+  "Encounter.spec": {
+    "skipped": 0,
+    "passed": 4,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Encounter.spec > CAT-07-AC1 every species uses the physical size tiers, never the value of a roll",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Encounter.spec > CAT-07-AC1 one mammoth roll crosses tiers, the species style tunes commitment",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Encounter.spec > CAT-07-AC2 locked sweep catches a crowd, excludes sidesteps, jumps and the unmarked ends",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Encounter.spec > CAT-07 a committed charge stops at a wall or edge without sliding, a rest holds position",
+        "ok": true
+      }
+    ]
+  },
+  "Companion.spec": {
+    "skipped": 0,
+    "passed": 3,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Companion.spec > FOL-07-AC1 idle windows use total owner time and movement interrupts once",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Companion.spec > FOL-07-AC1 one step wakes a half-seated pet and starts a fresh idle clock",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Companion.spec > FOL-07-AC2 all seven families can sleep, wake into a run and use reduced motion",
+        "ok": true
+      }
+    ]
+  },
+  "Stun.spec": {
+    "skipped": 0,
+    "passed": 6,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Stun.spec > CAT-06 unlocks the eight stun species and gates the zone and catch count",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Stun.spec > CAT-06 requires a closing owner close enough for a tell",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Stun.spec > CAT-06 shrinks the lane at every edge and a jump inside it still counts",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Stun.spec > CAT-06 adds rewind to a 0.7 second tell and scales stun by Speed behind",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Stun.spec > CAT-06 drawn lane and adjudication agree across 50-350 ms RTT with jitter",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Stun.spec > CAT-06 PanelState is a strictly boolean 4/s burst 4 intent",
+        "ok": true
+      }
+    ]
+  },
+  "Flight.spec": {
+    "skipped": 1,
+    "passed": 21,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the flight species: Flyers, Rare and up, zones 3-8; plain Flyers never fly",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 flightAllowed: zones 3-8 (the Heartwood is zone 8's), blocks in their zone, 25+ catches",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 spans: taller than 7.5 and at most 12; never over the 6-stud or the 16-stud ridge",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 spans start within 12 studs on the flee line or 25 degrees either side",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a HazardPool box and a 6-stud no-floor gap are spans; a 3-stud gap is not",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a separate floor gap or an off-grid secret rules out a ridge route",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 side route: 8+ longer than straight, at most 2.0 s at walkOf; no way round, none",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 landing: walkable, never a drift, prop, roof or ledge over 2; room, edges, open above",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 never within 10 studs of a secret along the whole arc, 6 of the hazard box",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 arcs: clear everything by 2, peak at most 14, air max(0.9 + 0.02 L, L / (walkOf + 8))",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC2 a flight's poses: no two ticks apart more than SnapshotLogic.CUT (no false teleport)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a decision counts every query, at most 64; at the cap it gives up",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 at most FLY_PER_TICK decisions a tick (World.decide); none while it says no",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 tell 0.4 s at 0.3 x, state() sends landing, TrickDur, TrickTop; air; landing 0.4 s at 0.5 x",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 every 7 s / trick rate (within 5 %), at most 3 a chase, none after 25 s",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 never landing within 10 studs of the last take-off within 12 s",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 no passing landing: no flight, it runs on and looks again 0.5 s later",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the pull: while ready at most 2 head-height rays a tick, none when not ready",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the `flight` switch: no take-off starts, a tell ends, a flight in the air lands as planned",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 outside a flight every CAT-03-AC1 bound holds; never inside a box",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05 the square shadow: footprint-sized on the ground, smaller and fainter higher",
+        "ok": true
+      },
+      {
+        "skipped": true,
+        "err": "source scan runs offline (Lune)",
+        "name": "Flight.spec > CAT-05 Systems/Catch and CatchController: eligibility, the silent switch, no early landing",
+        "ok": true
+      }
+    ]
+  },
+  "CatchLag.spec": {
+    "skipped": 0,
+    "passed": 7,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-03-AC8 a high-speed owner prediction eases out before a possible cut",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-03-AC8 drawLagMax: the drawn lag the look-back covers, with the measured pose trip",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-03-AC8 the pose trip: the client clock at a new pose less its stamp, followed slowly",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-03-AC8 a snapshot floor draws no further back than it; the vanish look keeps up",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-03-AC8 jitter model: the pet drawn in the net counts, also on a jittery connection",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-03-AC8 QA 2026-12-05 eve: the chase start and owner hops count too",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "CatchLag.spec > CAT-05-AC2 a flight chase on a 50-350 ms jittery link: no false teleport, AC8 through tell and landing",
+        "ok": true
+      }
+    ]
+  }
+}

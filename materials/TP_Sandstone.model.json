@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Sandstone",
+    "ColorMap": "rbxassetid://13584435753",
+    "NormalMap": "rbxassetid://13584398994",
+    "RoughnessMap": "rbxassetid://13590893883",
+    "StudsPerTile": 6,
+    "MaterialPattern": "Organic"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Concrete)"
+  }
+}

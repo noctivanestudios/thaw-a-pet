@@ -1,0 +1,74 @@
+ok  PlacementLint.spec > a prop on a walkway fails; the same prop beside it passes (path)
+ok  PlacementLint.spec > only the ground footprint counts: a canopy may hang over a path, architecture may cross it
+ok  PlacementLint.spec > path furniture: far from a walkway, facing away, tilted or touching a prop fails
+ok  PlacementLint.spec > instance probe: walkways and footprints come from the parts (Walkway attribute)
+ok  PlacementLint.spec > instance probe: a thin sheet with a rotated pivot is grounded; sunk or floating it fails
+ok  PlacementLint.spec > a prop on or beside a keep-out floor fails (keepout); furniture does not count it as a walk
+ok  PlacementLint.spec > instance probe: keep-out floors come from the KeepOut attribute; tidy clears them
+ok  PlacementLint.spec > evenly spaced collinear row fails
+ok  PlacementLint.spec > mirrored layout fails
+ok  PlacementLint.spec > evenly spaced arc fails
+ok  PlacementLint.spec > grid fails
+ok  PlacementLint.spec > bare block and missing PropKind fail
+ok  PlacementLint.spec > floating and sunk decor fail unless elevated
+ok  PlacementLint.spec > architectural regularity passes
+ok  PlacementLint.spec > organic clumped placement passes
+ok  World.spec > the lobby and all eight zones are built
+ok  World.spec > zone scatter clears adjacent models, including logs in different clusters
+ok  World.spec > pine crowns clear wall ledges and fallen logs clear landmark steps
+ok  World.spec > lobby and zones pass placement lint
+ok  World.spec > logic lint runs over the whole world and reports well-formed findings (advisory)
+ok  World.spec > every secret is hidden for real: no LogicLint hidden error (owner 2026-12-09)
+ok  World.spec > every prop and landmark is one connected piece: nothing floats (ConnectLint)
+ok  World.spec > B69: pulling coplanar decor faces apart never lifts a frost cap off its stone (ConnectLint)
+ok  World.spec > no coplanar overlaps in the world's structure (CoplanarLint: nothing flickers)
+ok  World.spec > no coplanar overlaps left in decor after the build (CoplanarLint.resolveDecor)
+ok  World.spec > a scattered lantern never stands near another lantern (owner review: three lamps by a pen)
+ok  World.spec > no lantern stands inside a wall, ledge, rock or snow cap (owner: lanterns sunk into the rock)
+ok  World.spec > lamps and benches in the decor are path furniture beside the walks
+ok  World.spec > B68-2: flower clusters' stems and blooms are walked through, their leaf pad is solid
+ok  World.spec > a snow drift is a low stepped mound of snow layers
+ok  World.spec > the Grotto: three mushroom ice forms, square stems, patches and pond, water under the bank
+ok  World.spec > 2026-12-09: no small decor ponds in the zones, freed spots dressed, landmark water kept
+ok  World.spec > decor keeps off the pens: every base kerb is a keep-out floor, nothing within the clearance
+ok  World.spec > rev 146: the Amber Quarry is a rock hill cut into benches with timber stairs and a quarry yard
+ok  World.spec > the railway runs through the Forge yard past the smelter and smithy to a collapsed mine
+ok  World.spec > rev 137: the Sanctuary is a woodland in a bloom spreading from its landmark, with wild pockets
+ok  World.spec > rev 147: the Radiant Scar's part 1 is the star-core's crater under 8 hanging star shards
+ok  World.spec > G4 D1: the Radiant Scar's pit is no runner floor; a player walks down its berm
+ok  World.spec > 2026-12-09: the Polar face round the Scar's gate is infected in the wall itself
+ok  World.spec > 2026-12-09: the Scar's crater has no tail; its ponds and icicles read as what they are
+ok  World.spec > 2026-12-09: the Scar crater's ejecta is butterfly wings of gold cells in low steps
+ok  World.spec > 2026-12-09: the Scar's gold ground spreads from the crater and thins out towards the walls
+ok  World.spec > 2026-12-09: the Scar's gold reaches every wall and corner, and climbs the side walls as stains
+ok  World.spec > rev 135: the Polar Observatory is a walk-in hall: door, headroom, slit, furnished, a clear walk in
+ok  World.spec > houses at player scale: the Pine Gorge house is walk-in, igloos have avatar-size doors
+ok  World.spec > zones are connected directly: no portals, a frost barrier on every exit but the last
+ok  World.spec > SRV-01-AC2 the 16-pen hub: south pens complete, own colours, the promenade joins the walks
+ok  World.spec > rev 142: every built pen lies inside its HubLayout plate, all pens one footprint
+ok  World.spec > the lobby has its bases, crater and an open gate to zone 1 (no trade building, rev 11)
+ok  World.spec > Warm Front has icicles to drip from: under every pen awning and in every zone
+ok  World.spec > EXH rev 130: every pet's room on the pen is clear of the built pen (awning, icicles, steps, walls)
+ok  World.spec > ice field: one per zone, no fixed places, bands rise with depth, room for a full zone
+ok  World.spec > Hub crater and Birch lake share the polished finish with decorative white rims and glint pairs
+ok  World.spec > ZON-08-AC1 two large Polar lakes keep off decor and block spawns
+ok  World.spec > decor is grounded: SpatialAudit floating = 0, sunk = 0 in every area
+ok  World.spec > boundary walls are invisible blockers round the lobby and every zone
+ok  World.spec > every area is closed: a wall rises 40+ studs over the highest top near each wall face
+ok  World.spec > nothing a player can climb to from the ground is within a jump of a wall top
+ok  World.spec > the backdrop stays outside every wall: no ghost slab inside a walled area
+ok  World.spec > SEC-02-AC1 a secret prop per hosted catalogue step (17), in their areas, multi-part, at most 30 parts
+ok  World.spec > SEC-02-AC1 each secret prop stands in a clump: other decor or a landmark within 18 studs
+ok  World.spec > SEC-02-AC1 prompts: one per prompt prop, its one verb, no object text, 8 studs, line of sight
+ok  World.spec > SEC-02 hideouts are walk-in: 6.9+ studs of headroom over each hideout's spot (rev 119)
+ok  World.spec > SEC-01/02-AC no secret marker in the world: anchors leave it on install, props carry none
+ok  World.spec > R13 rev 141 the boundary walls stand on the shared world limits and leave each passage open
+ok  World.spec > Studio QA V38/V41 (2026-12-09): the crater's side is fixed; Polar's far camera stands in clear air
+ok  World.spec > SCAR-04 the Heartwood's boundary stands on its world limits; the seal closes the passage
+ok  World.spec > R13 rev 141 every walkway, gate floor, spawn pad, secret and landmark is inside the world
+ok  World.spec > R13 rev 141 the world's height band holds everything a player can stand on
+ok  World.spec > build is deterministic
+ok  World.spec > the installed world passed placement lint (World.ensure keeps LintFails = 0)
+ok  World.spec > the signature sees pitch and roll, not only yaw
+ok  World.spec > a world that fails lint is a build error (strict) and reported at runtime
+passed 73, failed 0, skipped 0

@@ -1,0 +1,944 @@
+{
+  "build": "90ba9a29",
+  "scope": "One continuous dev mock profile in local 0/0, desktop 1967x1124",
+  "endEdit": {
+    "sources": 667,
+    "checked": 667,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 667
+  },
+  "logsBySecondsFromHandoff": [
+    [
+      -0.695,
+      "[analytics] custom WeatherChanged value=1 fields=clear"
+    ],
+    [
+      -0.001,
+      "[analytics] funnel Spawned (1)"
+    ],
+    [
+      -0.001,
+      "[ftue] P Spawned at +0.7 s from join, +0.0 s from handoff"
+    ],
+    [
+      47.744,
+      "[analytics] funnel IceTargeted (2)"
+    ],
+    [
+      47.744,
+      "[ftue] P IceTargeted at +48.4 s from join, +47.7 s from handoff"
+    ],
+    [
+      53.593,
+      "[analytics] funnel TraceStarted (3)"
+    ],
+    [
+      53.593,
+      "[ftue] P TraceStarted at +54.3 s from join, +53.6 s from handoff"
+    ],
+    [
+      64.986,
+      "[analytics] funnel TraceCompleted (4)"
+    ],
+    [
+      64.986,
+      "[ftue] P TraceCompleted at +65.7 s from join, +65.0 s from handoff"
+    ],
+    [
+      68.461,
+      "[analytics] custom NewSpecies value=1 fields=moss_bun"
+    ],
+    [
+      68.462,
+      "[analytics] economy source Coins 15 -> 15 (Catch/common)"
+    ],
+    [
+      68.462,
+      "[analytics] custom PetCaught value=3.4752660999947693 fields=common,C,small|clear"
+    ],
+    [
+      68.462,
+      "[analytics] custom TitleUnlocked value=1 fields=firstThaw"
+    ],
+    [
+      68.462,
+      "[analytics] custom AchievementDone value=1 fields=gen.freed,general,0"
+    ],
+    [
+      68.463,
+      "[analytics] funnel FirstPet (5)"
+    ],
+    [
+      68.463,
+      "[ftue] P FirstPet at +69.2 s from join, +68.5 s from handoff"
+    ],
+    [
+      99.425,
+      "[analytics] custom NewSpecies value=1 fields=reedling"
+    ],
+    [
+      99.425,
+      "[analytics] economy source Coins 16 -> 31 (Catch/common)"
+    ],
+    [
+      99.426,
+      "[analytics] custom PetCaught value=3.3832936999970116 fields=common,A,small|clear"
+    ],
+    [
+      99.426,
+      "[analytics] economy source Coins 20 -> 51 (Milestone/birch.sparkB)"
+    ],
+    [
+      99.426,
+      "[analytics] custom AchievementDone value=1 fields=birch.sparkB,zone,1"
+    ],
+    [
+      99.426,
+      "[analytics] funnel SecondPet (6)"
+    ],
+    [
+      99.426,
+      "[ftue] P SecondPet at +100.1 s from join, +99.4 s from handoff"
+    ],
+    [
+      178.205,
+      "[analytics] custom NewSpecies value=1 fields=lilynewt"
+    ],
+    [
+      178.205,
+      "[analytics] economy source Coins 22 -> 73 (Catch/uncommon)"
+    ],
+    [
+      178.206,
+      "[analytics] custom PetCaught value=6.533586699981242 fields=uncommon,C,small|clear"
+    ],
+    [
+      195.189,
+      "[analytics] custom NewSpecies value=1 fields=sproutling"
+    ],
+    [
+      195.189,
+      "[analytics] economy source Coins 15 -> 88 (Catch/common)"
+    ],
+    [
+      195.189,
+      "[analytics] custom PetCaught value=3.7336649000062607 fields=common,C,small|clear"
+    ],
+    [
+      220.07,
+      "[analytics] custom CatchRefrozen value=1 fields=far,common"
+    ],
+    [
+      259.768,
+      "[analytics] economy source Coins 367 -> 455 (Income/Exhibit)"
+    ],
+    [
+      260.884,
+      "[analytics] economy source Coins 4 -> 459 (Income/Exhibit)"
+    ],
+    [
+      264.686,
+      "[analytics] economy source Coins 15 -> 474 (Income/Exhibit)"
+    ],
+    [
+      267.351,
+      "[analytics] economy sink Coins 100 -> 374 (Heater/heatgun)"
+    ],
+    [
+      267.352,
+      "[analytics] funnel FirstUpgrade (7)"
+    ],
+    [
+      267.352,
+      "[ftue] P FirstUpgrade at +268.0 s from join, +267.4 s from handoff"
+    ],
+    [
+      267.352,
+      "[analytics] custom HeaterBought value=2 fields=heatgun"
+    ],
+    [
+      268.434,
+      "[analytics] economy source Coins 14 -> 388 (Income/Exhibit)"
+    ],
+    [
+      272.234,
+      "[analytics] economy source Coins 11 -> 399 (Income/Exhibit)"
+    ],
+    [
+      276.017,
+      "[analytics] economy source Coins 15 -> 414 (Income/Exhibit)"
+    ],
+    [
+      279.718,
+      "[analytics] economy source Coins 15 -> 429 (Income/Exhibit)"
+    ],
+    [
+      283.484,
+      "[analytics] economy source Coins 15 -> 444 (Income/Exhibit)"
+    ],
+    [
+      287.317,
+      "[analytics] economy source Coins 11 -> 455 (Income/Exhibit)"
+    ],
+    [
+      291.067,
+      "[analytics] economy source Coins 14 -> 469 (Income/Exhibit)"
+    ],
+    [
+      294.8,
+      "[analytics] economy source Coins 15 -> 484 (Income/Exhibit)"
+    ],
+    [
+      298.566,
+      "[analytics] economy source Coins 11 -> 495 (Income/Exhibit)"
+    ],
+    [
+      300.305,
+      "[coreIce] spawned 61ba2ca7-afb5: n 1, 7 lines x 3, factor 0.536"
+    ],
+    [
+      302.416,
+      "[analytics] economy source Coins 15 -> 510 (Income/Exhibit)"
+    ],
+    [
+      306.133,
+      "[analytics] economy source Coins 15 -> 525 (Income/Exhibit)"
+    ],
+    [
+      309.882,
+      "[analytics] economy source Coins 14 -> 539 (Income/Exhibit)"
+    ],
+    [
+      313.666,
+      "[analytics] economy source Coins 11 -> 550 (Income/Exhibit)"
+    ],
+    [
+      316.866,
+      "[analytics] economy source Coins 11 -> 561 (Income/Exhibit)"
+    ],
+    [
+      321.666,
+      "[analytics] economy source Coins 19 -> 580 (Income/Exhibit)"
+    ],
+    [
+      325.516,
+      "[analytics] economy source Coins 15 -> 595 (Income/Exhibit)"
+    ],
+    [
+      328.666,
+      "[analytics] economy source Coins 11 -> 606 (Income/Exhibit)"
+    ],
+    [
+      333.465,
+      "[analytics] economy source Coins 18 -> 624 (Income/Exhibit)"
+    ],
+    [
+      337.232,
+      "[analytics] economy source Coins 15 -> 639 (Income/Exhibit)"
+    ],
+    [
+      341.082,
+      "[analytics] economy source Coins 11 -> 650 (Income/Exhibit)"
+    ],
+    [
+      344.798,
+      "[analytics] economy source Coins 14 -> 664 (Income/Exhibit)"
+    ],
+    [
+      348.097,
+      "[analytics] economy source Coins 12 -> 676 (Income/Exhibit)"
+    ],
+    [
+      352.832,
+      "[analytics] economy source Coins 18 -> 694 (Income/Exhibit)"
+    ],
+    [
+      356.681,
+      "[analytics] economy source Coins 15 -> 709 (Income/Exhibit)"
+    ],
+    [
+      360.465,
+      "[analytics] economy source Coins 11 -> 720 (Income/Exhibit)"
+    ],
+    [
+      363.614,
+      "[analytics] economy source Coins 14 -> 734 (Income/Exhibit)"
+    ],
+    [
+      368.414,
+      "[analytics] economy source Coins 15 -> 749 (Income/Exhibit)"
+    ],
+    [
+      372.213,
+      "[analytics] economy source Coins 15 -> 764 (Income/Exhibit)"
+    ],
+    [
+      376.013,
+      "[analytics] economy source Coins 15 -> 779 (Income/Exhibit)"
+    ],
+    [
+      379.713,
+      "[analytics] economy source Coins 11 -> 790 (Income/Exhibit)"
+    ],
+    [
+      383.563,
+      "[analytics] economy source Coins 14 -> 804 (Income/Exhibit)"
+    ],
+    [
+      387.329,
+      "[analytics] economy source Coins 15 -> 819 (Income/Exhibit)"
+    ],
+    [
+      391.096,
+      "[analytics] economy source Coins 15 -> 834 (Income/Exhibit)"
+    ],
+    [
+      394.846,
+      "[analytics] economy source Coins 11 -> 845 (Income/Exhibit)"
+    ],
+    [
+      398.562,
+      "[analytics] economy source Coins 15 -> 860 (Income/Exhibit)"
+    ],
+    [
+      402.378,
+      "[analytics] economy source Coins 14 -> 874 (Income/Exhibit)"
+    ],
+    [
+      406.129,
+      "[analytics] economy source Coins 12 -> 886 (Income/Exhibit)"
+    ],
+    [
+      409.863,
+      "[analytics] economy source Coins 14 -> 900 (Income/Exhibit)"
+    ],
+    [
+      413.696,
+      "[analytics] economy source Coins 15 -> 915 (Income/Exhibit)"
+    ],
+    [
+      416.863,
+      "[analytics] economy source Coins 11 -> 926 (Income/Exhibit)"
+    ],
+    [
+      421.679,
+      "[analytics] economy source Coins 18 -> 944 (Income/Exhibit)"
+    ],
+    [
+      425.511,
+      "[analytics] economy source Coins 15 -> 959 (Income/Exhibit)"
+    ],
+    [
+      429.212,
+      "[analytics] economy source Coins 11 -> 970 (Income/Exhibit)"
+    ],
+    [
+      433.012,
+      "[analytics] economy source Coins 15 -> 985 (Income/Exhibit)"
+    ],
+    [
+      436.778,
+      "[analytics] economy source Coins 15 -> 1000 (Income/Exhibit)"
+    ],
+    [
+      439.012,
+      "[analytics] economy source Coins 7 -> 1007 (Income/Exhibit)"
+    ],
+    [
+      480.476,
+      "[coreIce] 61ba2ca7-afb5 timed out"
+    ],
+    [
+      480.476,
+      "[analytics] custom CoreIceEnd value=180 fields=0,faded"
+    ],
+    [
+      483.159,
+      "[analytics] economy sink Coins 1000 -> 7 (Zone/amber)"
+    ],
+    [
+      483.16,
+      "[analytics] custom ZoneUnlocked value=2 fields=amber"
+    ],
+    [
+      483.16,
+      "[analytics] funnel SecondZone (8)"
+    ],
+    [
+      483.16,
+      "[analytics] custom TitleUnlocked value=1 fields=explorer"
+    ],
+    [
+      483.16,
+      "[analytics] custom AchievementDone value=1 fields=gen.zones,general,0"
+    ],
+    [
+      526.376,
+      "[coreIce] spawned 65941c08-ebef: n 1, 7 lines x 3, factor 0.536"
+    ],
+    [
+      533.458,
+      "[analytics] custom CoreIceJoined value=1 fields="
+    ],
+    [
+      565.989,
+      "[coreIce] 65941c08-ebef layer 1 burst: n 1, factor 0.536"
+    ],
+    [
+      598.505,
+      "[coreIce] 65941c08-ebef layer 2 burst: n 1, factor 0.536"
+    ],
+    [
+      599.387,
+      "[analytics] custom WeatherChanged value=1 fields=warmFront"
+    ],
+    [
+      631.087,
+      "[coreIce] 65941c08-ebef work P: began true, reports 836, lines 21, length 22.225, share 1.0000, contributor true, present true, rate 1.00"
+    ],
+    [
+      631.087,
+      "[analytics] economy source Coins 2000 -> 2007 (CoreIce/reward)"
+    ],
+    [
+      631.087,
+      "[analytics] custom NewSpecies value=1 fields=glowball_scarab"
+    ],
+    [
+      631.087,
+      "[analytics] economy source Coins 463 -> 2470 (Catch/rare)"
+    ],
+    [
+      631.087,
+      "[analytics] custom PetCaught value=0 fields=rare,C+,core|warmFront"
+    ],
+    [
+      631.088,
+      "[analytics] custom TitleUnlocked value=2 fields=luckyFind"
+    ],
+    [
+      631.088,
+      "[analytics] custom AchievementDone value=1 fields=gen.rarity,general,0"
+    ],
+    [
+      631.088,
+      "[analytics] custom AchievementDone value=1 fields=amber.titan,zone,2"
+    ],
+    [
+      631.088,
+      "[analytics] custom CoreIceRewarded value=3 fields=rare,amber"
+    ],
+    [
+      631.088,
+      "[analytics] custom TitleUnlocked value=2 fields=coreBreaker"
+    ],
+    [
+      631.089,
+      "[analytics] custom AchievementDone value=1 fields=gen.cores,general,0"
+    ],
+    [
+      631.089,
+      "[analytics] custom CoreIceEnd value=105 fields=1,cracked"
+    ],
+    [
+      631.089,
+      "[analytics] custom AchievementDone value=1 fields=birch.show4,zone,1"
+    ],
+    [
+      642.153,
+      "[analytics] custom PurchaseConfirmed value=29 fields=coinsS"
+    ]
+  ],
+  "logNotes": "Server [analytics], [coreIce] and [ftue] entries, in order. P substitutes for player name. Cutoff is before the separate coinsM backend-recorder probe.",
+  "inputRoute": [
+    {
+      "t": 40.32657289505005,
+      "name": "walk",
+      "data": {
+        "speed": 16
+      }
+    },
+    {
+      "t": 42.327171087265015,
+      "name": "approach1",
+      "data": {
+        "at": "7.79926061630249, 1.5835500955581665, -242.54351806640625",
+        "heat": 10,
+        "distance": 8.438204765319824,
+        "id": "201ff67f-3c90",
+        "sp": "moss_bun",
+        "hand": true,
+        "aim": [
+          929,
+          502
+        ]
+      }
+    },
+    {
+      "t": 48.526665925979614,
+      "name": "thaw1",
+      "data": {
+        "id": "201ff67f-3c90",
+        "face": 1,
+        "view": "1967, 1124"
+      }
+    },
+    {
+      "t": 65.06055688858032,
+      "name": "chase1",
+      "data": {
+        "species": "moss_bun",
+        "radius": 7
+      }
+    },
+    {
+      "t": 68.67641806602478,
+      "name": "result1",
+      "data": {
+        "at": "40.88926696777344, 2.999999761581421, -255.70616149902344",
+        "first": 68.5,
+        "n": 1
+      }
+    },
+    {
+      "t": 70.0928258895874,
+      "name": "praise1",
+      "data": {
+        "chip": "Nice! Your pet follows you. Catch another!",
+        "shown": 0.0832994999946095,
+        "followers": ""
+      }
+    },
+    {
+      "t": 73.35923290252686,
+      "name": "trail"
+    },
+    {
+      "t": 79.80855202674866,
+      "name": "approach2",
+      "data": {
+        "at": "94.96709442138672, 1.642199993133545, -224.90719604492188",
+        "heat": 10,
+        "distance": 10.233586311340332,
+        "id": "bd4a31b9-2e2c",
+        "sp": "reedling",
+        "hand": true,
+        "aim": [
+          924,
+          458
+        ]
+      }
+    },
+    {
+      "t": 81.85908007621765,
+      "name": "thaw2",
+      "data": {
+        "id": "bd4a31b9-2e2c",
+        "face": 1,
+        "view": "1967, 1124"
+      }
+    },
+    {
+      "t": 96.12464499473572,
+      "name": "chase2",
+      "data": {
+        "species": "reedling",
+        "radius": 7
+      }
+    },
+    {
+      "t": 99.65854406356812,
+      "name": "result2",
+      "data": {
+        "at": "93.08800506591797, 2.999999761581421, -207.5983123779297",
+        "first": 68.5,
+        "second": 99.4,
+        "n": 2
+      }
+    },
+    {
+      "t": 100.99061703681946,
+      "name": "praise2",
+      "data": {
+        "chip": "Your 2nd pet earns Coins at base over time",
+        "shown": 0.0155908000015188,
+        "followers": ""
+      }
+    },
+    {
+      "t": 104.24130988121033,
+      "name": "tour"
+    },
+    {
+      "t": 113.25845909118652,
+      "name": "done"
+    }
+  ],
+  "pathNotes": "Second pathfinding assist starts 40.2 seconds after handoff following a direct walking stall. No character reset.",
+  "amber": {
+    "before": {
+      "heater": 2,
+      "coins": 1000,
+      "pad": [
+        -147,
+        0,
+        -91
+      ],
+      "profile": 7,
+      "gate": {
+        "met": true,
+        "found": 4,
+        "need": 4,
+        "zone": "birch"
+      },
+      "stats": 4,
+      "trace": 7,
+      "bank": 3.7360763789688085,
+      "barrier": [
+        0,
+        3,
+        -636
+      ]
+    },
+    "barrier": {
+      "countBacked": true,
+      "count": "4 / 4 species",
+      "collide": true,
+      "sign": "Unlock: 1,000 Coins",
+      "sheetTransparency": 0,
+      "prompt": {
+        "enabled": true,
+        "action": "Unlock",
+        "distance": 16,
+        "hold": 0.5,
+        "object": "Amber Quarry: 1,000 Coins"
+      },
+      "countHost": "Sheet"
+    },
+    "route": [
+      [
+        1.411637544631958,
+        "-0.5398026704788208, 3.43999981880188, -203.69564819335938",
+        450.99374198913574
+      ],
+      [
+        1.7054475545883179,
+        "-0.5286006927490234, 3.484682083129883, -634.3785400390625",
+        480.2760090827942
+      ]
+    ],
+    "after": {
+      "heater": 2,
+      "zone": true,
+      "coins": 7,
+      "pad": [
+        -147,
+        0,
+        -91
+      ],
+      "profile": 7,
+      "gate": {
+        "met": true,
+        "found": 4,
+        "need": 4,
+        "zone": "birch"
+      },
+      "stats": 4,
+      "trace": 8,
+      "bank": 162.3134712410038,
+      "barrier": [
+        0,
+        3,
+        -636
+      ]
+    },
+    "returnToCrater": [
+      [
+        1.83108389377594,
+        "-0.03498818725347519, 3.435884952545166, -659.1692504882812",
+        487.0262939929962
+      ],
+      [
+        1.4542114734649658,
+        "-0.4359947144985199, 3.43999981880188, -206.38731384277344",
+        518.007709980011
+      ],
+      [
+        2.321781873703003,
+        "0.0590909980237484, 4.506253242492676, -88.32102966308594",
+        525.4751369953156
+      ]
+    ]
+  },
+  "soloEvent": {
+    "attempt1": 16.305376052856445,
+    "attempt2": 10.295,
+    "secondsFromServerRiseAndFraction": [
+      [
+        20.388,
+        1,
+        0.118
+      ],
+      [
+        25.071,
+        1,
+        0.165
+      ],
+      [
+        29.638,
+        1,
+        0.214
+      ],
+      [
+        34.187,
+        1,
+        0.259
+      ],
+      [
+        38.703,
+        1,
+        0.307
+      ],
+      [
+        43.22,
+        2,
+        0.352
+      ],
+      [
+        47.754,
+        2,
+        0.401
+      ],
+      [
+        52.253,
+        2,
+        0.447
+      ],
+      [
+        56.786,
+        2,
+        0.492
+      ],
+      [
+        63.353,
+        2,
+        0.563
+      ],
+      [
+        67.853,
+        2,
+        0.608
+      ],
+      [
+        72.352,
+        2,
+        0.654
+      ],
+      [
+        76.869,
+        3,
+        0.702
+      ],
+      [
+        81.369,
+        3,
+        0.747
+      ],
+      [
+        85.902,
+        3,
+        0.794
+      ],
+      [
+        90.435,
+        3,
+        0.84
+      ],
+      [
+        94.952,
+        3,
+        0.887
+      ],
+      [
+        100.468,
+        3,
+        0.943
+      ],
+      [
+        102.585,
+        3,
+        0.966
+      ],
+      [
+        104.051,
+        3,
+        0.98
+      ],
+      [
+        105.485,
+        3,
+        0.998
+      ],
+      [
+        106.936,
+        null,
+        1
+      ]
+    ],
+    "end": {
+      "participants": 1,
+      "seconds": 104.71234703063965,
+      "outcome": "cracked"
+    }
+  },
+  "receipt": {
+    "coinsS": [
+      {
+        "pending": 0,
+        "coins": 2470,
+        "paid": 0,
+        "owned": 0,
+        "decision": "NotProcessedYet",
+        "step": 8,
+        "reason": "save failed"
+      },
+      {
+        "pending": 0,
+        "coins": 2470,
+        "paid": 1,
+        "owned": 1,
+        "decision": "PurchaseGranted",
+        "step": 8,
+        "reason": "granted"
+      },
+      {
+        "pending": 0,
+        "coins": 2470,
+        "paid": 1,
+        "owned": 1,
+        "decision": "PurchaseGranted",
+        "step": 8,
+        "reason": "duplicate"
+      }
+    ],
+    "client": {
+      "coinsS": {
+        "paid": 1,
+        "card": {
+          "total": 1,
+          "key": "coinsS",
+          "paid": 1,
+          "group": "Coins",
+          "tradable": "Tradable in 24 h",
+          "earned": 0,
+          "frozen": 0
+        }
+      }
+    },
+    "eventsAfterFailedSave": 0,
+    "separateRecorderRunCoinsM": {
+      "ok": true,
+      "events": [
+        [
+          "source",
+          "Vouchers",
+          1,
+          2,
+          "IAP",
+          "coinsM"
+        ],
+        [
+          "PurchaseConfirmed",
+          99,
+          {
+            "CustomField01": "coinsM"
+          }
+        ]
+      ],
+      "rows": [
+        {
+          "events": 0,
+          "count": 0,
+          "decision": "NotProcessedYet",
+          "coins": 2470,
+          "reason": "save failed"
+        },
+        {
+          "events": 2,
+          "count": 1,
+          "decision": "PurchaseGranted",
+          "coins": 2470,
+          "reason": "granted"
+        },
+        {
+          "events": 2,
+          "count": 1,
+          "decision": "PurchaseGranted",
+          "coins": 2470,
+          "reason": "duplicate"
+        }
+      ]
+    }
+  },
+  "profileBeforeRecorderProbe": {
+    "heater": 2,
+    "zone": true,
+    "coins": 2470,
+    "pad": [
+      -147,
+      0,
+      -91
+    ],
+    "profile": 7,
+    "gate": {
+      "met": true,
+      "found": 4,
+      "need": 4,
+      "zone": "birch"
+    },
+    "stats": 5,
+    "trace": 8,
+    "bank": 1396.2570764872703,
+    "barrier": [
+      0,
+      3,
+      -636
+    ]
+  },
+  "warningsAndAudio": {
+    "server": {
+      "logs": {
+        "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+        "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+        "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+        "[PlayerData] QA failed this save for P": 2,
+        "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+        "[LiveOps] experience config unavailable (attempt 10): ConfigService: Failed to load config; live ops held until it reads": 1,
+        "[KillSwitch] experience config unavailable (attempt 10): ConfigService: Failed to load config": 1,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      "sounds": {
+        "playing": 0,
+        "all": 0
+      }
+    },
+    "client": {
+      "logs": {
+        "AssistantCommand:13: attempt to index nil with 'PrimaryPart'": 1,
+        "[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Scriptable back to Enum.CameraType.Custom": 1,
+        "AssistantCommand:32: no accessible core": 1,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      "sounds": {
+        "playing": 0,
+        "all": 0
+      }
+    }
+  }
+}

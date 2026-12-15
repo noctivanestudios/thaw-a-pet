@@ -1,0 +1,282 @@
+{
+ "ridge": {
+  "minimum": [
+   18,
+   0,
+   -10
+  ],
+  "maximum": [
+   22,
+   9,
+   10
+  ]
+ },
+ "unit": "stud",
+ "tolerance": 0.001,
+ "rows": [
+  {
+   "file": "r210-s160-hz30-p0.json",
+   "sz": 1.6,
+   "mode": "sampled",
+   "fps": 30,
+   "shape": "0",
+   "intersectingFrames": 12,
+   "minY": 0.8203,
+   "highY": 17.3222,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.4865,
+   "rise": {
+    "frames": 4,
+    "depth": 0.7013,
+    "part": "Firebox",
+    "frame": 40
+   },
+   "descent": {
+    "frames": 8,
+    "depth": 1.4301,
+    "part": "Pilot",
+    "frame": 63
+   }
+  },
+  {
+   "file": "r210-s160-hz30-pexact.json",
+   "sz": 1.6,
+   "mode": "sampled",
+   "fps": 30,
+   "shape": "exact",
+   "intersectingFrames": 0,
+   "minY": 0.8047,
+   "highY": 18.5902,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.7548,
+   "rise": {
+    "frames": 0,
+    "depth": 0
+   },
+   "descent": {
+    "frames": 0,
+    "depth": 0
+   }
+  },
+  {
+   "file": "r210-s160-hz60-p0.json",
+   "sz": 1.6,
+   "mode": "sampled",
+   "fps": 60,
+   "shape": "0",
+   "intersectingFrames": 24,
+   "minY": 0.82,
+   "highY": 17.3233,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.4266,
+   "rise": {
+    "frames": 9,
+    "depth": 0.6909,
+    "part": "Grille",
+    "frame": 80
+   },
+   "descent": {
+    "frames": 15,
+    "depth": 1.511,
+    "part": "Pilot",
+    "frame": 126
+   }
+  },
+  {
+   "file": "r210-s160-hz60-pexact.json",
+   "sz": 1.6,
+   "mode": "sampled",
+   "fps": 60,
+   "shape": "exact",
+   "intersectingFrames": 0,
+   "minY": 0.8772,
+   "highY": 18.5852,
+   "cuts": 0,
+   "peakFrameDisplacement": 0.9877,
+   "rise": {
+    "frames": 0,
+    "depth": 0
+   },
+   "descent": {
+    "frames": 0,
+    "depth": 0
+   }
+  },
+  {
+   "file": "r210-s210-hz30-p0.json",
+   "sz": 2.1,
+   "mode": "sampled",
+   "fps": 30,
+   "shape": "0",
+   "intersectingFrames": 23,
+   "minY": 0.8263,
+   "highY": 18.854,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.8417,
+   "rise": {
+    "frames": 10,
+    "depth": 1.6518,
+    "part": "Head",
+    "frame": 38
+   },
+   "descent": {
+    "frames": 13,
+    "depth": 2.2027,
+    "part": "Pilot",
+    "frame": 64
+   }
+  },
+  {
+   "file": "r210-s210-hz30-pexact.json",
+   "sz": 2.1,
+   "mode": "sampled",
+   "fps": 30,
+   "shape": "exact",
+   "intersectingFrames": 0,
+   "minY": 0.6324,
+   "highY": 20.8544,
+   "cuts": 0,
+   "peakFrameDisplacement": 2.142,
+   "rise": {
+    "frames": 0,
+    "depth": 0
+   },
+   "descent": {
+    "frames": 0,
+    "depth": 0
+   }
+  },
+  {
+   "file": "r210-s210-hz60-p0.json",
+   "sz": 2.1,
+   "mode": "sampled",
+   "fps": 60,
+   "shape": "0",
+   "intersectingFrames": 46,
+   "minY": 0.8258,
+   "highY": 18.8551,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.7791,
+   "rise": {
+    "frames": 21,
+    "depth": 1.6745,
+    "part": "Firebox",
+    "frame": 76
+   },
+   "descent": {
+    "frames": 25,
+    "depth": 2.3565,
+    "part": "Pilot",
+    "frame": 129
+   }
+  },
+  {
+   "file": "r210-s210-hz60-pexact.json",
+   "sz": 2.1,
+   "mode": "sampled",
+   "fps": 60,
+   "shape": "exact",
+   "intersectingFrames": 0,
+   "minY": 0.6264,
+   "highY": 20.824,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.3471,
+   "rise": {
+    "frames": 0,
+    "depth": 0
+   },
+   "descent": {
+    "frames": 0,
+    "depth": 0
+   }
+  },
+  {
+   "file": "r210-s260-hz30-p0.json",
+   "sz": 2.6,
+   "mode": "sampled",
+   "fps": 30,
+   "shape": "0",
+   "intersectingFrames": 34,
+   "minY": 0.8323,
+   "highY": 20.3858,
+   "cuts": 0,
+   "peakFrameDisplacement": 2.1969,
+   "rise": {
+    "frames": 15,
+    "depth": 2.8125,
+    "part": "Head",
+    "frame": 36
+   },
+   "descent": {
+    "frames": 19,
+    "depth": 2.6548,
+    "part": "Pilot",
+    "frame": 67
+   }
+  },
+  {
+   "file": "r210-s260-hz30-pexact.json",
+   "sz": 2.6,
+   "mode": "sampled",
+   "fps": 30,
+   "shape": "exact",
+   "intersectingFrames": 0,
+   "minY": 0.5906,
+   "highY": 23.1186,
+   "cuts": 0,
+   "peakFrameDisplacement": 2.7265,
+   "rise": {
+    "frames": 0,
+    "depth": 0
+   },
+   "descent": {
+    "frames": 0,
+    "depth": 0
+   }
+  },
+  {
+   "file": "r210-s260-hz60-p0.json",
+   "sz": 2.6,
+   "mode": "sampled",
+   "fps": 60,
+   "shape": "0",
+   "intersectingFrames": 66,
+   "minY": 0.8317,
+   "highY": 20.3869,
+   "cuts": 0,
+   "peakFrameDisplacement": 2.1318,
+   "rise": {
+    "frames": 30,
+    "depth": 2.7585,
+    "part": "Head",
+    "frame": 73
+   },
+   "descent": {
+    "frames": 36,
+    "depth": 2.6549,
+    "part": "Pilot",
+    "frame": 134
+   }
+  },
+  {
+   "file": "r210-s260-hz60-pexact.json",
+   "sz": 2.6,
+   "mode": "sampled",
+   "fps": 60,
+   "shape": "exact",
+   "intersectingFrames": 0,
+   "minY": 0.6861,
+   "highY": 23.0628,
+   "cuts": 0,
+   "peakFrameDisplacement": 1.6613,
+   "rise": {
+    "frames": 0,
+    "depth": 0
+   },
+   "descent": {
+    "frames": 0,
+    "depth": 0
+   }
+  }
+ ]
+}

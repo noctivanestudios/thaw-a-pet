@@ -1,0 +1,1 @@
+{"amount":"281B Coins","shown":false,"t":1797043478,"left":-1,"rate":"+1.1B/s  max 3.9T"}

@@ -1,0 +1,3 @@
+# FTUE toast retest
+
+Synced FtueController 23793, GuideLogic 25394, Ftu01.spec 22158 bytes. Ftu01 8/8. On a fresh iPhone 7 preset 666×374 in Studio, first and second pet praise chips were visible between thaws. After the next block was settled and confirmed there was no visible chip. The first praise timer was still running at 3.582 s during the second block. The second timer was still running at 3.433 s during the third block. Compare phone-birch-large-ready.jpg before to phone-ftue-large-ready.jpg after. Same tier and framing, randomized seam and species. See phone-ftue-*-after.json, *-during.json and *-ready.jpg. Tier 7, no bar, all three completed. This corrects the onboarding overlap in REPORT.md.

@@ -1,0 +1,155 @@
+blind,id,name,plan,ear,tail,fx,feature
+1,musk_ox,Musk Ox,quad,none,stub,"('horns_helmet', 'shaggy_skirt')",A shaggy skirt and helmet horns
+2,lanternwhale,Lanternwhale,whale,,,"('lantern_fin',)",A sky whale with a lantern on its fin
+3,ripple_otter,Ripple Otter,quad,tiny,long,"('held_shell', 'whiskers')",Long low otter clutching a river shell
+4,spore_dragon,Spore Dragon,quad,none,long,"('wings_cap',)",Wings made of mushroom caps
+5,longsnout,Longsnout Aardvark,quad,long,long,(),Tube snout and rabbit-long ears
+6,mist_steed,Mist Steed,quad,none,none,"('mist_foal_head', 'mist_hooves', 'mist_mane', 'mist_tail')",Its mane and tail are drifting mist
+7,hootlet,Hootlet,owl,feather,,"('face_disc',)",Owlet with ear tufts and a heart-shaped face disc
+8,frillgill_axolotl,Frillgill Axolotl,lizard,,fin,"('gills',)",Wide head with three paired frilly gills
+9,glowcap_slime,Glowcap Slime,blob,,,"('slime_glowcap',)",A tiny glowing mushroom grows on top
+10,reedling,Reedling,bird,,stub,"('reed_crest',)",A duckling with one reed feather on its head
+11,bubble_jelly,Bubble Jelly,jelly,,,(),A bell with six wavy tentacles
+12,acorn_squeak,Acorn Squeak,sitter,tuft,curl,"('held_acorn',)",Holds an acorn and a huge curled tail
+13,solar_phoenix,Solar Phoenix,bird,,flame,"('flame_crest', 'wings_feather')",Wings of fire and a trailing flame tail
+14,moon_maid,Moon Maid,heroine,,,(),A white apron over a black dress and a calm gaze
+15,crowned_slime,Crowned Slime,blob,,,"('slime_crown',)",A gold crown sits on its wobbly head
+16,tidepool_slime,Tidepool Slime,blob,,,"('slime_tide_shell',)",A little seashell sticks to its head
+17,wiggle_grub,Wiggle Grub,serpent,,,"('ring_bands',)",A plump grub with amber rings
+18,moon_rabbit,Moon Rabbit,sitter,long,fluffy,"('crescent_back', 'mortar')","Holds a mortar, a crescent moon behind it"
+19,rollshell,Rollshell Armadillo,quad,tiny,taper,"('banded_shell',)",Banded armour from neck to tail
+20,puffcap_frog,Puffcap Frog,frog,,,"('puff_throat', 'toe_pads')",A throat that puffs into a glowing bubble
+21,giltbun,Giltbun,sitter,long,fluffy,"('crystal_ear_tips', 'crystal_tail_tip', 'gold_veins_ears')",Crystal tips grow on its ears
+22,nightveil_kitsune,Nightveil Kitsune,quad,pointy,none,"('forehead_mark', 'multi_tails')",A night fox with five glowing tails
+23,ironclad_golem,Ironclad Golem,golem,,,"('ironclad_backplate', 'ironclad_chimneys', 'ironclad_face', 'ironclad_furnace', 'ironclad_rivets')",A little furnace glows in its belly
+24,drift_pika,Drift Pika,sitter,none,none,"('pika_ears', 'pika_grass')",Carries a tuft of dry grass everywhere
+25,gilded_slime,Gilded Slime,blob,,,"('slime_gilded',)",Gold flecks shimmer inside it
+26,aurora_reindeer,Aurora Reindeer,quad,pointy,stub,"('aurora_antlers',)",Antlers that glow like the aurora
+27,elderbark_bear,Elderbark Bear,sitter,round,stub,"('back_tree',)",A little birch tree grows on its back
+28,ember_salamander,Ember Salamander,lizard,,long,"('ember_spots',)",Black spots that glow like coals
+29,manta_glider,Manta Glider,ray,,,"('head_fins',)",Wide wings and curled head fins
+30,clockwork_centipede,Clockwork Centipede,serpent,,,"('antennae', 'gear_plates', 'wind_key')",A wind-up key turns on its back
+31,tunnel_ferret,Tunnel Ferret,quad,round,long,"('mask_band',)",The longest body in the quarry
+32,sproutling,Sproutling,plant,,,"('soft_blush',)",Two fresh leaves sprout from its head
+33,templeback,Templeback Tortoise,turtle,,,"('temple_shell',)",A stepped temple stands on its shell
+34,firefly_beetle,Firefly Beetle,insect,,,"('antennae', 'glow_tail')",A lantern-bright tail
+35,sunpatch_lynx,Sunpatch Lynx,quad,tuft,stub,"('cheek_ruff', 'spots')",Golden lynx with tufted ears and a cheek ruff
+36,midnight_puma,Midnight Puma,quad,nub,cat,"('glow_eyes',)",Sleek black cat with glowing eyes
+37,glintfox,Glintfox,quad,huge,none,"('crystal_ruff', 'crystal_tail', 'gold_veins_legs')",Its tail is half crystal
+38,sphinx_cat,Sphinx Cat,quad,tiny,cat,"('headdress', 'wings_feather')",A striped headdress and folded wings
+39,silverbirch_stag,Silverbirch Stag,quad,pointy,stub,"('antlers_big', 'bark_stripes')",Birch-white coat and branching antlers
+40,temple_mouse,Temple Mouse,sitter,round_big,whip,"('bell_collar',)",Big round ears and a golden bell
+41,sugar_glider,Sugar Glider,quad,round_big,glider,"('glide_membrane',)",Skin flaps between its paws for gliding
+42,flare_fennec,Flare Fennec,quad,huge,fluffy,"('flame_tips',)",Giant ears tipped with flame
+43,howl_wolf,Howl Wolf,quad,pointy,fluffy,"('cheek_ruff',)",Always howling with its head raised
+44,gildhorn_stag,Gildhorn Stag,quad,pointy,stub,"('crystal_antlers', 'crystal_pendant', 'gold_leaf_spots')",Its antlers have turned to crystal
+45,aurora_leviathan,Aurora Leviathan,serpent,,,"('aurora_fins', 'horns_straight')",A sky serpent with ribbon fins of light
+46,seraph_owl,Seraph Owl,owl,none,,"('heart_face', 'six_wings')",An owl with six golden wings
+47,fernfox,Fernfox,quad,pointy,fluffy,"('leaf_tail',)",Its fluffy tail ends in a fern leaf
+48,shrine_sparrow,Shrine Sparrow,bird,,fan,"('gold_band',)",A sparrow with a gold neck band
+49,beluga,Beluga,whale,,,"('melon_head',)",A bulging melon forehead
+50,cinder_griffin,Cinder Griffin,quad,tuft,long,"('wings_feather',)","Lion body, hawk head and ember wings"
+51,tusk_narwhal,Tusk Narwhal,whale,,,"('front_tusk', 'speckles')",A spiral tusk longer than its body
+52,jarling,Jarling,object,,,"('jar_beads',)",A clay jar that walks on two stubby feet
+53,prismquill,Prismquill,quad,tiny,none,"('crystal_quills',)",Every quill is a little crystal
+54,puddlehop,Puddlehop,frog,,,"('wide_mouth',)",Its mouth stretches across the whole face
+55,cloud_crane,Cloud Crane,crane,,,"('red_crown',)","Stilt legs, long neck and a red crown"
+56,forge_golem_pup,Forge Golem Pup,quad,floppy,stub,"('chest_core', 'rock_lumps')",A stone pup with a glowing chest core
+57,mosscoat_badger,Mosscoat Badger,quad,tiny,stub,"('face_stripe', 'moss_back')",Striped face and a mossy coat on its back
+58,obsidian_drake,Obsidian Drake,quad,none,long,"('back_plates', 'horns_straight', 'wings_bat')",A black drake with molten cracks
+59,pine_bat,Pine Bat,bat,,,"('fangs',)",Leathery wings and two tiny fangs
+60,star_mammoth,Star Mammoth,quad,wide,stub,"('shaggy_skirt', 'star_spots', 'tusks_curved')",Curved tusks and a coat full of stars
+61,walrus_pup,Walrus Pup,seal,,,"('tusks', 'whiskers')",Two ivory tusks and a bristly moustache
+62,dusty_mole,Dusty Mole,quad,none,stub,"('big_claws', 'pink_nose')",Shovel claws and a pink star nose
+63,pale_cavefish,Pale Cavefish,fish,,,"('long_fins', 'no_eyes')",Eyeless pink fish with trailing fins
+64,glowball_scarab,Glowball Scarab,insect,,,"('scarab_glowball', 'scarab_horn')",Pushes a glowing ball of amber
+65,dambuilder,Dambuilder Beaver,quad,nub,paddle,"('buck_teeth',)",Paddle tail and two big front teeth
+66,polar_cub,Polar Bear Cub,quad,tiny,stub,"('scarf',)",A bear cub in a red knitted scarf
+67,tidestar,Tidestar,star,,,"('dots',)",A five-armed star with bumpy dots
+68,moon_owl,Moon Owl,owl,none,,"('face_disc', 'moon_mark')",Grey owl with a crescent on its chest
+69,pine_marten,Pine Marten,quad,nub,brush,"('bib',)",Slim body with a golden bib
+70,pebbleback,Pebbleback,turtle,,,"('pebble_shell',)",Its shell is a dome of river pebbles
+71,glow_newt,Glow Newt,lizard,,blade,"('glow_dots', 'newt_crest')",Dark newt with glowing teal dots
+72,lantern_salamander,Lantern Salamander,lizard,,long,"('tail_lantern',)",Carries a glowing lantern on its tail
+73,ember_ram,Ember Ram,quad,floppy,stub,"('horns_curl', 'wool_puff')",Fluffy wool and glowing curled horns
+74,wandering_bellshrine,Wandering Bellshrine,object,,,"('shrine_bell',)",A bell rings under its little roof
+75,spore_snail,Spore Snail,snail,,,"('spore_dots',)",A spiral shell dusted with spores
+76,stripefin,Stripefin,fish,,,"('white_bands',)",Orange fish with three white bands
+77,eclipse_owlbear,Eclipse Owlbear,quad,nub,none,"('eclipse_ring', 'face_disc')","Half bear, half owl, with eclipse-ringed eyes"
+78,star_koi_dragon,Star Koi Dragon,serpent,,,"('barbels', 'horns_straight')",A koi becoming a dragon
+79,pinch_crab,Pinch Crab,crab,,,"('eye_stalks',)",Two big claws and eyes on stalks
+80,will_o_wisp,Will-o'-Wisp,spirit,,,"('soft_blush',)",A floating teal flame with a sleepy face
+81,snapbloom,Snapbloom,plant,,,(),Its bud snaps shut like a little mouth
+82,spark_gecko,Spark Gecko,lizard,,curl,"('sticky_toes',)",Round sticky toes and a curled tail
+83,cheeky_gopher,Cheeky Gopher,quad,none,stub,"('big_claws', 'buck_teeth', 'cheek_pouches')",Stuffed cheek pouches
+84,quarry_shrew,Quarry Shrew,quad,nub,long,(),Tiny shrew with a twitching long nose
+85,porcupine_grump,Porcupine Grump,quad,tiny,stub,"('big_quills', 'grumpy_brow')",Huge quills and a permanent frown
+86,arctic_kit,Arctic Fox Kit,quad,round,fluffy,"('fluff_collar',)",A snowball of fluff with tiny round ears
+87,lumenbark_bear,Lumenbark Bear,sitter,nub,stub,"('lumen_sapling',)",A crystal sapling grows on its back
+88,grotto_hydra,Grotto Hydra,hydra,,,"('multi_heads',)",Three heads on one coiled body
+89,night_moth,Night Moth,insect,,,"('eye_spots', 'feather_antennae')",Wide moth wings with eye spots
+90,shell_hermit,Shell Hermit,crab,,,"('spiral_house',)",Carries a spiral shell house
+91,magma_slime,Magma Slime,blob,,,"('crust_cap',)",A wobbly blob under a cooling crust
+92,coral_seahorse,Coral Seahorse,seahorse,,,"('crown_fins',)",Curled tail and a coral crown
+93,cobble_golem,Cobble Golem,golem,,,"('cobble_seams',)",A pebble golem with warm glowing seams
+94,olm_drifter,Olm Drifter,serpent,,,"('gills',)",A long pale olm with tiny legs
+95,guardian_lion_pup,Guardian Lion Pup,quad,round,fluffy,"('curl_mane',)",A curly stone-lion mane
+96,radiant_sentinel,Radiant Sentinel,golem,,,"('sentinel_core', 'sentinel_crystals', 'sentinel_helm')",A stone guardian with a glowing heart
+97,snow_hare,Snow Hare,sitter,long,fluffy,"('ear_tips',)",Huge snowshoe feet and black ear tips
+98,striped_skunk,Striped Skunk,quad,round,fluffy,"('back_stripe',)",A white stripe from nose to tail tip
+99,anvil_bull,Anvil Bull,quad,pointy,whip,"('horns_wide', 'nose_ring')","Built like an anvil, horns wide as a gate"
+100,geode_tortoise,Geode Tortoise,turtle,,,"('crystal_shell',)",Purple crystals crack through its shell
+101,coal_piglet,Coal Piglet,quad,floppy,curl,"('ember_spots',)",A sooty piglet with glowing spots
+102,myco_basilisk,Myco Basilisk,lizard,,long,"('back_sail', 'crown_crest')",A crowned lizard with a mushroom sail
+103,hypno_chameleon,Hypno Chameleon,lizard,,spiral,"('cone_eyes', 'head_casque')",Spiral tail and turret eyes
+104,drillhorn,Drillhorn Rhino,quad,pointy,stub,"('drill_horn',)",A spiral drill for a horn
+105,puffin_scout,Puffin Scout,penguin,,,"('striped_beak',)",A big striped beak
+106,glimmeye,Glimmeye,bat,,,(),One big glowing eye on little moth wings
+107,bellows_beetle,Bellows Beetle,insect,,,"('rhino_horn', 'shell_split')",A rhino-horn beetle that puffs smoke
+108,lookout_meerkat,Lookout Meerkat,sitter,tiny,long,"('eye_patches',)",Stands tall with dark eye patches
+109,capling,Capling,plant,,,"('soft_blush',)",A little mushroom that walks on its roots
+110,starlight_moth,Starlight Moth,insect,,,"('constellation_wings', 'feather_antennae')",Constellations drawn on its wings
+111,antler_moose,Antler Moose,quad,floppy,stub,"('dewlap', 'palm_antlers')",Wide palm antlers and a dangling dewlap
+112,dawnmane_qilin,Dawnmane Qilin,quad,pointy,fluffy,"('horns_straight', 'scales_gold', 'sun_crown')",A crown of sun spikes and golden scales
+113,highfin_orca,Highfin Orca,whale,,,"('eye_patch_white', 'tall_fin')",A dorsal fin taller than a door
+114,lilynewt,Lilynewt,lizard,,long,"('lily_hat',)",Wears a lily pad like a hat
+115,fungus_tortoise,Fungus Tortoise,turtle,,,"('mushroom_shell',)",A forest of pink mushrooms on its shell
+116,amberheart_wyrm,Amberheart Wyrm,serpent,,,"('amber_crystals', 'horns_straight')",A wyrm with glowing amber crystals down its spine
+117,frost_slime,Frost Slime,blob,,,"('slime_snow_cap',)",Wears a little cap of fresh snow
+118,honey_queen,Honey Queen,insect,,,"('queen_crown',)",A tiny crown sits between its antennae
+119,barkquill,Barkquill,quad,tiny,none,"('quills',)",A low hedgehog with bark-brown quills
+120,cloud_courier,Cloud Courier,heroine,,,(),Carries a little star satchel
+121,amber_beetle,Amber Beetle,insect,,,"('antennae', 'shell_split')",Glossy amber wing cases
+122,aurora_princess,Aurora Princess,heroine,,,(),Wears a tiny tiara over a rose braid
+123,orrery_beetle,Orrery Beetle,insect,,,"('orrery_rings',)",Tiny planets circle over its shell
+124,halo_unicorn,Halo Unicorn,quad,pointy,fluffy,"('halo', 'horn_single', 'mane')",A spiral horn and a floating halo
+125,hammerhead_pup,Hammerhead Pup,fish,,,"('dorsal_fin', 'hammer_head')",A head shaped like a hammer
+126,cinder_chick,Cinder Chick,bird,,stub,"('flame_crest',)",A chick with a little flame crest
+127,dream_tapir,Dream Tapir,quad,round,stub,"('dream_bubbles', 'saddle_white')","Black and white, blowing dream bubbles"
+128,minecart_rat,Minecart Rat,quad,round,whip,"('helmet_lamp',)",Wears a miner's helmet with a lamp
+129,tide_seal,Tide Seal,seal,,,"('whiskers',)",Round seal pup with long whiskers
+130,comet_seal,Comet Seal,seal,,,"('star_spots', 'star_tail')",A seal with a comet trail for a tail
+131,axolotl_king,Starlight Axolotl King,lizard,,fin,"('gills_crown', 'star_spots')",A crown of starry gills
+132,sap_slime,Sap Slime,blob,,,"('slime_sap_sprig',)",A pine cone is stuck in its sticky top
+133,shardling,Shardling,quad,none,none,"('shardling_core', 'shardling_crystals', 'shardling_ears')",Living crystal with a warm core
+134,kiln_tortoise,Kiln Tortoise,turtle,,,"('chimney_shell',)",A brick kiln with a chimney on its shell
+135,starback_boar,Starback Boar,quad,pointy,whip,"('star_ridge', 'tusks')",Bristly ridge sparkling with stars
+136,inky_octopus,Inky Octopus,octopus,,,"('suckers',)",Eight curling arms with pale suckers
+137,lava_crab,Lava Crab,crab,,,"('eye_stalks', 'glow_joints')",Obsidian armour with glowing joints
+138,snow_penguin,Snow Penguin,penguin,,,(),A waddling penguin with orange feet
+139,reef_turtle,Reef Turtle,turtle,,,"('hex_shell',)",Flat sea turtle with hexagon shell plates
+140,golden_monkey,Golden Monkey,sitter,side,curl_long,"('blue_face',)","Golden fur, blue face and a curling tail"
+141,gorge_possum,Gorge Possum,quad,nub,prehensile,"('pink_nose',)",A curled tail it hangs from upside down
+142,glowlure_angler,Glowlure Angler,fish,,,"('angler_lure',)",A little lantern dangles over its nose
+143,ice_wyvern,Ice Wyvern,wyvern,,,"('horns_straight', 'wings_bat')","Two legs, frost wings and a crystal tail"
+144,cap_toad,Cap Toad,frog,,,"('mushroom_cap',)",A toad wearing a red mushroom cap
+145,birch_fawn,Birchling Fawn,quad,deer,stub,"('spots',)",White birch-bark spots along its back
+146,jade_carp,Jade Carp,fish,,,"('barbels', 'scales_gold')",Jade scales and long whisker barbels
+147,lantern_watchcat,Lantern Watchcat,sitter,pointy,long,"('watchcat_face', 'watchcat_lantern')",A stone cat with a lantern on its back
+148,shieldhorn,Shieldhorn,quad,none,none,"('shieldhorn_beak', 'shieldhorn_frill', 'shieldhorn_horns', 'shieldhorn_plates')",A shield-like frill with a glowing gem
+149,masked_raccoon,Masked Raccoon,sitter,pointy,ringed,"('mask_band',)",Bandit mask and a ringed tail
+150,puff_blowfish,Puff Blowfish,blob,,,"('puff_spikes', 'small_fins')",Round as a ball with soft spikes
+151,pearl_leviathan,Pearl Leviathan,serpent,,,"('back_fins', 'cheek_fans')",A sea serpent guarding a giant pearl
+152,moss_bun,Mossbun,sitter,long,fluffy,"('moss_tuft',)",A moss tuft sprouts between its tall ears
+153,scaleroll,Scaleroll Pangolin,quad,none,thick,"('scales',)",Low back of overlapping scales and a thick tail
+154,gilled_hellbender,Gilled Hellbender,lizard,,fin,"('skin_folds',)",Flat as a doormat with wrinkly skin folds

@@ -1,0 +1,126 @@
+[
+ {
+  "arrows": 0,
+  "freed": 0,
+  "chip": "Follow the arrows to a frozen pet",
+  "guide": "ftue",
+  "stage": "spawn",
+  "delta": 0.29680395126342773
+ },
+ {
+  "arrows": 10,
+  "freed": 0,
+  "chip": "Follow the arrows to a frozen pet",
+  "guide": "ftue",
+  "stage": "walk",
+  "delta": 0.7306721210479736
+ },
+ {
+  "arrows": 3,
+  "freed": 0,
+  "chip": "Follow the arrows to a frozen pet",
+  "guide": "ftue",
+  "stage": "approach1",
+  "delta": 14.080713033676147
+ },
+ {
+  "freed": 0,
+  "chip": "Trace the crack",
+  "stage": "select1",
+  "delta": 15.84728193283081
+ },
+ {
+  "freed": 0,
+  "chip": "Trace the crack",
+  "stage": "trace1",
+  "delta": 16.71394395828247
+ },
+ {
+  "freed": 0,
+  "stage": "chase1",
+  "delta": 25.463352918624878
+ },
+ {
+  "freed": 1,
+  "stage": "result1",
+  "delta": 29.346039056777954
+ },
+ {
+  "freed": 1,
+  "chip": "Nice! Your pet follows you. Catch another!",
+  "stage": "praise1",
+  "delta": 30.3451828956604
+ },
+ {
+  "arrows": 0,
+  "freed": 1,
+  "chip": "Follow the arrows to your 2nd pet",
+  "guide": "ftue",
+  "stage": "approach2",
+  "delta": 34.19724106788635
+ },
+ {
+  "freed": 1,
+  "chip": "Trace the crack for your 2nd pet",
+  "stage": "select2",
+  "delta": 36.17962908744812
+ },
+ {
+  "freed": 1,
+  "chip": "Trace the crack for your 2nd pet",
+  "stage": "trace2",
+  "delta": 36.62898111343384
+ },
+ {
+  "freed": 1,
+  "stage": "chase2",
+  "delta": 44.92993092536926
+ },
+ {
+  "freed": 2,
+  "stage": "result2",
+  "delta": 48.34572696685791
+ },
+ {
+  "freed": 2,
+  "stage": "twoOwned",
+  "delta": 49.229257106781006
+ },
+ {
+  "freed": 2,
+  "chip": "Your 2nd pet earns Coins at base over time",
+  "stage": "praise2",
+  "delta": 49.662489891052246
+ },
+ {
+  "freed": 2,
+  "chip": "Your 2nd pet earns Coins at base over time",
+  "stage": "beforeHome",
+  "delta": 51.02919292449951
+ },
+ {
+  "arrows": 11,
+  "freed": 2,
+  "chip": "Your 2nd pet earns Coins at base over time",
+  "guide": "home",
+  "stage": "home",
+  "delta": 52.228874921798706
+ },
+ {
+  "arrows": 2,
+  "freed": 2,
+  "guide": "home",
+  "stage": "padWalk",
+  "delta": 70.92804193496704
+ },
+ {
+  "freed": 2,
+  "stage": "collected",
+  "delta": 71.81009793281555
+ },
+ {
+  "freed": 2,
+  "stage": "done",
+  "delta": 72.24385499954224
+ }
+]

@@ -1,0 +1,1784 @@
+{
+ "date": "2026-12-04",
+ "main": "804c4e1",
+ "place": 91425961797923,
+ "how": "Play (server + 1 client), QA:Invoke('runTests') inside task.spawn, results stored in Workspace attributes as JSON chunks and polled. Run 1 below is the full per-test result.",
+ "run1": {
+  "summary": {
+   "passed": 347,
+   "failed": 1,
+   "skipped": 1,
+   "total": 349
+  },
+  "fields": [
+   "name",
+   "ok",
+   "skipped",
+   "err"
+  ]
+ },
+ "results": [
+  [
+   "Weather.spec > five weathers with the R22 weights; Clear Skies first; 600 s",
+   true,
+   false
+  ],
+  [
+   "Weather.spec > 10,000 picks after each weather, day and night slots: never the same, Aurora only at night, shares within 2 points (AC1)",
+   true,
+   false
+  ],
+  [
+   "Weather.spec > day and night: clock, night factor, night slot (R24, WTH-01-AC4)",
+   true,
+   false
+  ],
+  [
+   "Weather.spec > the weather never sets the time of day (R24)",
+   true,
+   false
+  ],
+  [
+   "Weather.spec > effects (R22) and defaults",
+   true,
+   false
+  ],
+  [
+   "Weather.spec > HUD texts: a name, effect and icon for every weather",
+   true,
+   false
+  ],
+  [
+   "Weather.spec > a running server publishes the weather and its end (AC2, engine)",
+   true,
+   false
+  ],
+  [
+   "Ui.spec > HUD layout: buttons inside the safe frame, gap rule, clear of reserved zones",
+   true,
+   false
+  ],
+  [
+   "Ui.spec > panel card fits every frame, including narrow windows and portrait",
+   true,
+   false
+  ],
+  [
+   "Ui.spec > rail has the four spec buttons, no Trade (rev 11) and no Zones (2026-12-04)",
+   true,
+   false
+  ],
+  [
+   "Ui.spec > top strip: Home, Settings and Daily (rev 22) at 48 px with the gap rule, room for the chips",
+   true,
+   false
+  ],
+  [
+   "Ui.spec > glyph lint: no emoji, symbols above U+2000, middle dots or bullets in UI strings",
+   true,
+   false
+  ],
+  [
+   "Analytics.spec > funnel steps are logged in order, once per player, skipped steps filled in",
+   true,
+   false
+  ],
+  [
+   "Analytics.spec > economy: spec sources and sinks accepted, anything else refused",
+   true,
+   false
+  ],
+  [
+   "Analytics.spec > custom events: spec names only, string fields mapped to CustomField01..03",
+   true,
+   false
+  ],
+  [
+   "Analytics.spec > the real AnalyticsService accepts each funnel step and a source and a sink",
+   true,
+   false
+  ],
+  [
+   "Analytics.spec > a failed funnel call does not advance the saved cursor and is retried later",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > evenly spaced collinear row fails",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > mirrored layout fails",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > evenly spaced arc fails",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > grid fails",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > bare block and missing PropKind fail",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > floating and sunk decor fail unless elevated",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > architectural regularity passes",
+   true,
+   false
+  ],
+  [
+   "PlacementLint.spec > organic clumped placement passes",
+   true,
+   false
+  ],
+  [
+   "World.spec > the lobby and all eight zones are built",
+   true,
+   false
+  ],
+  [
+   "World.spec > lobby and zones pass placement lint",
+   true,
+   false
+  ],
+  [
+   "World.spec > every prop and landmark is one connected piece: nothing floats (ConnectLint)",
+   true,
+   false
+  ],
+  [
+   "World.spec > no coplanar overlaps in the world's structure (CoplanarLint: nothing flickers)",
+   true,
+   false
+  ],
+  [
+   "World.spec > no coplanar overlaps left in decor after the build (CoplanarLint.resolveDecor)",
+   true,
+   false
+  ],
+  [
+   "World.spec > a scattered lantern never stands near another lantern (owner review: three lamps by a pen)",
+   true,
+   false
+  ],
+  [
+   "World.spec > zones are connected directly: no portals, a frost barrier on every exit but the last",
+   true,
+   false
+  ],
+  [
+   "World.spec > the lobby has its bases, crater and an open gate to zone 1 (no trade building, rev 11)",
+   true,
+   false
+  ],
+  [
+   "World.spec > Warm Front has icicles to drip from: under every pen awning and in every zone",
+   true,
+   false
+  ],
+  [
+   "World.spec > ice field: one per zone, no fixed places, bands rise with depth, room for a full zone",
+   true,
+   false
+  ],
+  [
+   "World.spec > decor is grounded: SpatialAudit floating = 0, sunk = 0 in every area",
+   true,
+   false
+  ],
+  [
+   "World.spec > boundary walls are invisible blockers round the lobby and every zone",
+   true,
+   false
+  ],
+  [
+   "World.spec > every area is closed: a wall rises 40+ studs over the highest top near each wall face",
+   true,
+   false
+  ],
+  [
+   "World.spec > nothing a player can climb to from the ground is within a jump of a wall top",
+   true,
+   false
+  ],
+  [
+   "World.spec > the backdrop stays outside every wall: no ghost slab inside a walled area",
+   true,
+   false
+  ],
+  [
+   "World.spec > build is deterministic",
+   true,
+   false
+  ],
+  [
+   "World.spec > the installed world passed placement lint (World.ensure keeps LintFails = 0)",
+   true,
+   false
+  ],
+  [
+   "World.spec > the signature sees pitch and roll, not only yaw",
+   true,
+   false
+  ],
+  [
+   "World.spec > a world that fails lint is a build error (strict) and reported at runtime",
+   true,
+   false
+  ],
+  [
+   "Theme.spec > rarity colours equal the spec hex values",
+   true,
+   false
+  ],
+  [
+   "Theme.spec > no palette colour is brighter than the ice white",
+   true,
+   false
+  ],
+  [
+   "Theme.spec > gap rule",
+   true,
+   false
+  ],
+  [
+   "Guard.spec > invalid integers are rejected with a reason",
+   true,
+   false
+  ],
+  [
+   "Guard.spec > numbers, strings, enums, booleans and user ids",
+   true,
+   false
+  ],
+  [
+   "Guard.spec > argument lists: missing, extra and optional arguments",
+   true,
+   false
+  ],
+  [
+   "Guard.spec > token bucket: call 21 within 1 s is refused, refills after 1 s",
+   true,
+   false
+  ],
+  [
+   "Data.spec > v0 fixture migrates to version 2 with every field",
+   true,
+   false
+  ],
+  [
+   "Data.spec > v1 fixture: coins kept, heat/biomes/fr/sh mapped, stars 1",
+   true,
+   false
+  ],
+  [
+   "Data.spec > sanitize repairs invalid values",
+   true,
+   false
+  ],
+  [
+   "Data.spec > newer stored data is refused",
+   true,
+   false
+  ],
+  [
+   "Data.spec > live data only with DataStore access; otherwise the explicit mock (Stores.mode)",
+   true,
+   false
+  ],
+  [
+   "QA.spec > the gate: Studio plus the UserId allowlist",
+   true,
+   false
+  ],
+  [
+   "QA.spec > a non-Studio call is refused before any command runs",
+   true,
+   false
+  ],
+  [
+   "QA.spec > a player off the allowlist cannot be changed",
+   true,
+   false
+  ],
+  [
+   "Lighting.spec > Lighting values match §7",
+   true,
+   false
+  ],
+  [
+   "Lighting.spec > pale clouds cover the sky (spec rev 10)",
+   true,
+   false
+  ],
+  [
+   "Lighting.spec > at most three post effects in Lighting",
+   true,
+   false
+  ],
+  [
+   "Lighting.spec > every area has its own look and the border midpoints split the areas",
+   true,
+   false
+  ],
+  [
+   "Lighting.spec > the grade is cold in every area (spec rev 11)",
+   true,
+   false
+  ],
+  [
+   "Materials.spec > every palette role names a MaterialVariant in MaterialService on its base material",
+   true,
+   false
+  ],
+  [
+   "Materials.spec > the roles cover spec §7 Textures: ground, snow, ice, rock, walls, paths, wood",
+   true,
+   false
+  ],
+  [
+   "Materials.spec > a fresh build: every role part has its variant, no folded material left, <= 8 per area",
+   true,
+   false
+  ],
+  [
+   "Materials.spec > the live world in the Workspace passes the same material audit",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > SHP-01-AC1 the same PurchaseId delivered twice grants once",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > SHP-01-AC1 the same PurchaseId once more after 150 newer receipts grants nothing",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > SHP-01-AC1 PurchaseGranted only after the save that holds the PurchaseId",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > a failed save returns NotProcessedYet, grants nothing and leaves nothing in the profile",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > a write that lands after the save gave up is applied once at the next load",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > a save that lands without the PurchaseId (an older auto-save) does not confirm it",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > an unknown product is refused before anything is recorded",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > placeholder ids are refused for prompts and receipts",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > R16: restricted users cannot be prompted for paid rate boosts",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > a refused grant check records nothing",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > buyer not on this server or without a profile: NotProcessedYet, nothing recorded",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > malformed receipts are refused",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > a grant that cannot apply yet stays pending and is applied once later",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > a pending grant left by a crash after the save is applied at load, once",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > two deliveries of one PurchaseId at the same time grant once",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > coin pack amount is fixed when recorded and saved with the receipt",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > ledger: 90-day retention, at most 300 receipts, pending grants never dropped",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > timed boosts extend (R14), cap at 4 h, and a purchase that would be cut is not prompted",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > one purchase of a product at a time; a waiting one-time grant counts as bought",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > coin packs: minutes of income, at least the minimum x best zone base (§10)",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > platform lookups: pcall with retries, then give up",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > save data: older saves get the ledger fields; malformed entries are dropped, valid kept",
+   true,
+   false
+  ],
+  [
+   "Purchases.spec > §10 offers: kinds, prices, grant kinds, starter = Sunpatch Lynx + Heat Gun",
+   true,
+   false
+  ],
+  [
+   "Products.spec > SHP-01-AC2 every id > 0; GetProductInfoAsync returns the matching type and IsForSale",
+   true,
+   true,
+   "RELEASE BLOCKER: 14 placeholder ids: Wide Beam (pass), Double Coins (pass), Exhibit +3 (pass), Double Heat (pass), Twin Beam (pass), VIP (pass), Heat Rush (product), Income Rush (product), Coin Pouch (product), Coin Chest (product), Coin Vault (product), Thaw Charge (product), Thaw Festival (product), Starter Pack (product)"
+  ],
+  [
+   "Products.spec > placeholder ids never resolve to an offer",
+   true,
+   false
+  ],
+  [
+   "PurchasesEngine.spec > SHP-01-AC1 engine: one PurchaseId twice and after 150 newer receipts grants once",
+   true,
+   false
+  ],
+  [
+   "PurchasesEngine.spec > a failed save: NotProcessedYet, nothing in the profile or the stored copy",
+   true,
+   false
+  ],
+  [
+   "PurchasesEngine.spec > unknown and placeholder product ids are refused by the live ProcessReceipt callback",
+   true,
+   false
+  ],
+  [
+   "PurchasesEngine.spec > R16 and placeholders at the prompt: restricted users get no rate boost prompt",
+   true,
+   false
+  ],
+  [
+   "PurchasesEngine.spec > grant handlers: boost extends, coin pack pays its amount, starter gives the Bound Lynx",
+   true,
+   false
+  ],
+  [
+   "PurchasesEngine.spec > placeholder passes are never asked about",
+   true,
+   false
+  ],
+  [
+   "Heaters.spec > HTR-01-AC1 every heater: <= 60 parts, grip, tip, light, budget proxies",
+   true,
+   false
+  ],
+  [
+   "Heaters.spec > HTR-01 the fist and the grip do not cut through each other (owner screenshot 2026-12-04)",
+   true,
+   false
+  ],
+  [
+   "Heaters.spec > HTR-01-AC1 the beam colour differs per tier (CIE76 >= 30 between any two)",
+   true,
+   false
+  ],
+  [
+   "Heaters.spec > HTR-01-AC1 the tiers climb: bigger and more detailed each tier, distinct silhouettes",
+   true,
+   false
+  ],
+  [
+   "Heaters.spec > HTR-01 the held Tool is the shared model (what every player sees)",
+   true,
+   false
+  ],
+  [
+   "Heaters.spec > HTR-01 the grip weld sits on the hand's RightGripAttachment (where the post was fitted)",
+   true,
+   false
+  ],
+  [
+   "Beam.spec > UPG-01 beam: no heater -> the hand and the default colours",
+   true,
+   false
+  ],
+  [
+   "Beam.spec > UPG-01 beam: a held heater -> its Handle.Tip, BeamColor, BeamCore, wider per tier",
+   true,
+   false
+  ],
+  [
+   "Beam.spec > UPG-01 beam: fallbacks for a missing tip or bad colour attributes",
+   true,
+   false
+  ],
+  [
+   "Beam.spec > laser delay: beam and local heads from the first heating frame, sends wait for confirmation",
+   true,
+   false
+  ],
+  [
+   "Beam.spec > audit 3.1 touch: only the first finger steers the beam; another finger neither moves nor clears it",
+   true,
+   false
+  ],
+  [
+   "Beam.spec > heat lag: heads advanced before the confirmation are accepted by the server check",
+   true,
+   false
+  ],
+  [
+   "Thaw.spec > UPG-01 thaw: client rate from attributes equals the server rate for every block",
+   true,
+   false
+  ],
+  [
+   "Thaw.spec > UPG-01 thaw: R14 ratios per heater tier (Heat Gun ~1.93x, not the rev 1 1.18x)",
+   true,
+   false
+  ],
+  [
+   "Thaw.spec > ICE-03-AC1 budget: a Birch Small Common block at the Pocket Heater traces in 2-4 s",
+   true,
+   false
+  ],
+  [
+   "Thaw.spec > UPG-01 thaw engine: snapshot speed, client rate and Ice.rateFor agree; the server holds it",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02-AC1 unit: one locked of 3 identical ★1 is rejected; unlocked they give one ★2",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02 unit: species, variant and star must match; size and stamp may differ",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02 unit: malformed evolve requests are rejected whole",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02 unit: 81 ★1 evolve into one ★5 that keeps the largest size; x2.5 income per star",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02 unit: the panel proposes the chosen pet plus the two smallest usable matches",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02 unit: every evolve reason and panel line has text",
+   true,
+   false
+  ],
+  [
+   "Pets02.spec > PET-02-AC1 engine: rejected while one is locked; unlocked, one ★2 replaces the three",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC2 ZoneAction: travel, far unlock and garbage are refused with a reason, nothing changes",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC2 no remote moves a character: no travel remote, ZoneAction only unlocks",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC2 R13 presence: a player in a locked zone goes back to the last allowed area",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC1 unlock conditions: previous zone, then the EconomyData price, through UnlockLogic",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01 unlock cards: unlocked, next (price or shortfall) and far",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC1 guides: the trail follows the gates to the pen or the zone entry, ends on arrival",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01 rev 40 an unlock counts only at that zone's frost barrier (ZoneLogic.atBarrier)",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01 analytics: the unlock is a Zone sink, ZoneUnlocked and SecondZone exist",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC2 (a) server: a stationary player's requests are refused, nothing moves or changes",
+   false,
+   false,
+   "expected true, got false"
+  ],
+  [
+   "Zones.spec > ZON-01-AC2 (b) server: a player moved into a locked zone is back in the last allowed zone in 2 s",
+   true,
+   false
+  ],
+  [
+   "Zones.spec > ZON-01-AC1 server: 1,500 Coins unlock Amber through the wallet, Amber only, once",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every catalogue species builds within 40 parts",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every variant builds for every species within budget",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > pets are cubes and rectangles: Block and Wedge parts only, no meshes",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > no two same-facing faces share a plane (no z-fighting)",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > the z-fight check finds coplanar overlapping faces and only those",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > the connectivity check measures true shapes: it finds gaps over 0.05 and only those",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every part of every species and variant touches the body (no floating parts)",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every recipe value in the catalogue has a builder",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every fx id adds visible parts",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > model contract: anchored, no collision or queries, pivot at bottom centre facing -Z",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every pet has two eyes lying flat on a forward face, uncovered",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > the eye check finds eyes off the face, turned away or covered",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > every species has its own part sizes (no two share a size signature)",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > sizes are sane per body plan",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > no two species of one plan share colours or structure",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > variants change the look; tint flattens it",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > scale option scales the model; recipe scale applies",
+   true,
+   false
+  ],
+  [
+   "PetBuilder.spec > bad input errors",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > the Coins cap keeps whole-number debits exact and is above every price",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01-AC1 Heat Gun 3/100, Boots 60 -> 16.45, Net 7.3, slot 5 for 400, Large zone 2 heat 30",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01-AC1 thaw time at exactly the needed heat equals the class seconds (every zone, class)",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01 prices and caps of every level come from EconomyData",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01-AC2 refusals: short Coins, kind 'x', max level, stale level; nothing changes",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01-AC4 Speed card: 16.0 -> 16.45, 16.45 -> 16.9, 29.5 at the max",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01 other cards: heater opens classes, Beam, Net, slots before -> after",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > ALB-01 Bestiary Research row: last track, prices from EconomyData, 0..4, card texts",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01 heater opens only classes the zone spawns (rev 20: no Birch Titan or Core)",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01-AC3 data: every heater tier has a distinct part-built model with a grip and a tip",
+   true,
+   false
+  ],
+  [
+   "Upgrades.spec > UPG-01-AC2/AC4 server: BuyUpgrade refuses without change, buys spend and apply",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC3 unit: only the 5 unlocked Commons are planned; protected pets are kept",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC3 unit: 101 uids, a foreign uid and a repeated request are rejected whole",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC3 unit: malformed uid lists are rejected",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC2 unit: lock and follower reject forged, foreign and NaN uids",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC1 unit: the follower stays on its leash, trails right-behind, settles in its band",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC1 unit: turning 180 degrees in place moves neither the follower nor its facing",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC1 unit: facing turns smoothly; big pets keep their size and walk further out",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01 rev 38 size classes: every species has one, targets rise, every pet within 10 % of its target",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01 rev 38: at every size it can roll no pet clips its owner at the slot or its pedestal",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01 unit: Epic and rarer count for the confirm warning; every reason has text",
+   true,
+   false
+  ],
+  [
+   "Pets01.spec > PET-01-AC2/AC3 engine: lock, follower and bulk release through the server",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 cycle, UTC days and the floor ladder",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 Daily button dot: claimable today, not after a claim, never on a broken record",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 rev 34 payout scales with income from zone 2, never below the floor",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 rev 34 rounding: 2 significant digits, exact on the card, the ladder rises",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 rev 34 steady income leaves out Income Rush and the festival",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 rev 34 a claim pays at least what the card showed (fresh snapshot only)",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 rev 34 tiles: claimed days ticked, today highlighted, tomorrow outlined",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01 rev 34 card layout: twice the old card, inside every frame, gaps, no cramming",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01-AC1 day 3 pays the day-3 value; a second claim the same UTC day is refused",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01-AC2 the card's amounts are the server's; a claim pays at least the shown amount",
+   true,
+   false
+  ],
+  [
+   "Daily.spec > SOC-01-AC3 values a client sends are ignored (GetDaily, DailyClaim)",
+   true,
+   false
+  ],
+  [
+   "CatchEngine.spec > CAT-01-AC4 / ICE-04-AC2/AC3 every prize ends in one terminal state",
+   true,
+   false
+  ],
+  [
+   "CatchEngine.spec > a pet that gets away re-freezes on the ground: never on a player, a prop top or inside a block",
+   true,
+   false
+  ],
+  [
+   "CatchEngine.spec > CAT-01-AC5 a server teleport and a locked zone fail the movement check",
+   true,
+   false
+  ],
+  [
+   "CatchEngine.spec > CAT-03 10 runners steered by raycasts on zone 1: < 1 ms per tick, never inside a part or up a prop",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC1 class rolls in Birch follow the restricted class weights",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC1 rev 20: a refilled Birch slot rolls its class per spawn, then its rarity",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC3 rev 38: no block holds a species above its class, in any zone, class or seed",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC3 rev 38: an empty tier falls back to the nearest tier with a species that fits",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC3 rev 38: fixed rolls (Embers, QA) and re-frozen blocks take the species' minimum class",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC3 rev 38 engine: the server's re-frozen block class and spawn guard",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01 heat need per class and the heater that meets it",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > rev 19: no starter blocks at the pens",
+   true,
+   false
+  ],
+  [
+   "Ice01.spec > ICE-01-AC2 every spawned block replicates its server record",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01-AC1 ring fills at net rate / resist in range and Heavy fills slower",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01-AC1 ring drains 10 %/s only after 1 s out of range; paused while vanished",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01-AC1 the pet slows by 30 % after 25 s",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 rev 36 a chase never re-freezes while the owner keeps within CHASE_DIST",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 rev 36 closing in resets the give-up clock; a failed movement check freezes it",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 rev 40 a Phantom vanish pauses the re-freeze clocks; only net contact resets them",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01-AC2 runners stay within 45 studs of the block and inside the zone",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01-AC2 a block outside its zone (Ember at the base) keeps the runner at the block",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01-AC2 steering 10 runners costs well under 1 ms per tick (at most 10 probes each)",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 every archetype has tuning; in range is horizontal with a height limit",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 runner draw: frame-rate motion on the server's path between jittery 10 Hz stamps",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 runner draw: a blink jumps, stalls extrapolate briefly, bad stamps are ignored",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 it never picks a line into a wall when an open one exists",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 it stays inside the leash and the zone and turns along their edge",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 no stop-go: every archetype keeps running while chased",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 an owner right behind is fled from, not circled (lead never passes the gap)",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 tricks: sprinter bursts, dodger jukes sideways, phantom never blinks into a wall",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 in range counts where the owner's screen shows the runner (REWIND)",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 rev 41 a jump counts from the ground below; the look-back follows the ping",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 rev 41 an honest chaser is in range whenever the visible net covers the pet",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 runners are faster further out, catchable with the zone's expected gear",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 rev 40 tricks never beat the zone's walk speed; the sprint still bursts up to it",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 rev 27: it stands only on ground a player can walk, never on ledges or prop tops",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-03 rev 27: the Flyer flutters low; ground birds are not Flyers",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 rev 27: a pet that gets away re-freezes on the walkable floor where it stands",
+   true,
+   false
+  ],
+  [
+   "Catch.spec > CAT-01 rev 27: the re-frozen block's countdown and its off-screen arrow",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > ICE-02-AC1 (rev 19) TraceLogic: ahead advances at the rate, never past the beam, off pauses",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > ICE-02-AC2 TraceLogic.accept refuses jumps and NaN without moving the head",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > ICE-02-AC2/AC3 the server handlers refuse with a reason and change nothing",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > audit 1.3 engine: a jump after an idle pause is refused, tracing on is accepted",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > audit 2.2 engine: past the beam and a first progress away from the landing are refused",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > personal block ids pass the trace handlers' length check",
+   true,
+   false
+  ],
+  [
+   "Ice02.spec > R5 a server correction releases the player's reservation and resets its progress",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC3 stats equal the pre-ARC-01 formulas on the fixture grid",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC3 thaw times and spawn tilt equal the pre-ARC-01 index tables",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC3 one test-only modifier changes thaw speed without touching Ice",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC4 every species resolves to a known archetype",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC4 every EconomyData class is an IceClass",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC4 every biome carries its rules; starter is the first biome",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC4 Twin Beam and Wide Beam are Config/Abilities entries",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC5 unlock conditions: true exactly when met, else a reason",
+   true,
+   false
+  ],
+  [
+   "Arc01.spec > ARC-01-AC1 instant grants as before; deferred grants once, later, and refuses twice",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 19 layout: seeded, class seam count, rarity length, inside the face, no hot spots",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 33 every seam is at least MIN_SEAM (1.5 units) for every rarity x class x seed",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 31 no hot spots: each rarity's work (and so its thaw time) within 5 % of rev 30",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 19 layout: different blocks get different cracks (not one zigzag)",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 19 an ideal tracer completes every seam of every block from either end",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 19 pick: nearest unfinished seam, the current one is sticky, an untouched seam flips",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW audit 1.3 idle time in focus never pays for progress later",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW audit 2.2 verify: off the line, past the beam, first progress away from the chosen end",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW 2026-12-04 off the line: beside the seam by more than the tolerance never advances",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW calibration 2026-12-04: the head never passes the beam's nearest point",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW 2026-12-04 start end: heat grows from the end the beam starts at and never flips",
+   true,
+   false
+  ],
+  [
+   "Seams.spec > THAW rev 19 engine: the client builds the server's layout; parallel seams are refused",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 20 class roll: a refilled slot follows the per-spawn weights of the classes its zone allows",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 20 caps: a class at its cap in the zone is never rolled",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > audit 2.6 refill: a roll that cannot fit is held, not dropped; its slot rolls again",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > audit 2.6 refill: obstructed refills keep every class's share of the spawns",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 21 rarity on view: Birch under 0.5 Epic and 0.05 Legendary, every zone below the fixed layout",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > a block's footprint never reaches into a gate zone (Codex review 2026-12-04)",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 20 field attributes round-trip; an incomplete field is refused",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 20 position validator: rejects band, gate, sightline, landmark, path, gap and player",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 20 find: candidates stay in the band; a found place is valid and faces the entry",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 28 find: the valid candidate with the most room wins, the next one when it is blocked",
+   true,
+   false
+  ],
+  [
+   "IceSpawn.spec > rev 20 live zones: slot blocks at valid random places, caps kept, no starter blocks",
+   true,
+   false
+  ],
+  [
+   "Shake.spec > THAW shake: ramps in ~0.15 s, eases out with inertia over ~0.5 s, never leaves 0..1",
+   true,
+   false
+  ],
+  [
+   "Shake.spec > THAW shake: zero at rest, small, smooth, centred, a little stronger per heater tier",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > route shape: near points merged, ends kept, long segments split, corners rounded close to the path",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > sampling: horizontal arc length, a vertical step has no length, probes every 2 studs",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > chevrons: evenly spaced inside the window, flow forward, fade at both ends, stay put on a new route",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > lead-in (owner 2026-12-04): the trail starts under the player and blends into the route",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > stray detection: progress along the route, off by more than STRAY studs means a new route",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > ground: walkable floor only, no chevron across a step, forward follows the slope",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > FTUE reach 2026-12-04: the trail ends and the hand shows only where the block can be tapped",
+   true,
+   false
+  ],
+  [
+   "Guide.spec > FTUE prompt: the chip never claims arrows that are not shown, no silent 36-48 stud band",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC4 fixed numbers 1-120 in §4 order: zone, then rarity, then catalogue",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC4 an undiscovered species is only its number in the view (no name, model, zone, hint)",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC1 every zone's odds equal the spawn table and show exactly 100.00 %",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC1 a seeded sample of the real spawn roll matches the shown odds (Birch)",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01 rounding: hundredths add up exactly, tiny chances read <0.01%",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC5 research levels reveal description, zones, conditions, chances; looks only caught",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01 rev 42 dex: every species has a short, unique, plain entry that names no other species",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC6 research is the Upgrades track 'bestiary': prices, refusals, card texts",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC6 no Bestiary remote buys or acts: GetBestiary is a view with no arguments",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01 milestones: 5/10/15 per zone add +2/+3/+5 %, the 10 pays Coins and an Ember",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC3 (unit) an Ember picks from the rarest tier with an undiscovered species",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC3 (unit) Embers: a zone's own first, then a free one; a finished zone frees its Ember",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC2 engine: a pet traded away stays discovered with 0 owned",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC3 engine: the 10th Birch species pays its milestone; entering Birch uses its Ember, spent on the catch",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01 engine (audit 2.1): an Ember offer needs an unlocked zone; a locked zone keeps the Ember",
+   true,
+   false
+  ],
+  [
+   "Album.spec > ALB-01-AC6 engine: research bought in Upgrades spends once through the Bestiary sink",
+   true,
+   false
+  ],
+  [
+   "FocusFrame.spec > THAW focus frame: third person, the face at least 30 % of the view, the character beside it",
+   true,
+   false
+  ],
+  [
+   "FocusFrame.spec > THAW focus frame: on a phone, clear of the HUD band and the touch controls, seams a fingertip long",
+   true,
+   false
+  ],
+  [
+   "FocusFrame.spec > THAW focus frame: nearly square on to the face, from in front and a little above",
+   true,
+   false
+  ],
+  [
+   "FocusFrame.spec > THAW focus spot: beside the face, within reach, reached without walking through the block",
+   true,
+   false
+  ],
+  [
+   "FocusFrame.spec > THAW reach: from the block's surface; start within REACH, keep within REACH_KEEP",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > EXH-01-AC1 10 players joining at once get 10 different bases; a freed base goes to the next joiner",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > EXH-01-AC2 pets earning 1 + 2 + 4 for 60 s fill the collector with 420 +-7",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > EXH-01-AC2 the collector stops at 60 min of income and never drops a larger store",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > the collector board counts on between server updates, at most 1.5 s and never past the cap",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > COLLECT works at the base only: within 14 studs of the pad, 10 up or down",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > ExhibitAction argument specs refuse unknown actions, bad types, NaN and extra arguments",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > place: owned pet, whole active slot, not in a trade; everything else is refused",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > place moves a pet between slots and swaps out the pet that held the slot",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > auto fill (join, catch) puts the strongest unplaced pets on empty active slots only",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > only canonical slot keys count: '0', '-1', '01', '1.0' never earn or show and are cleaned",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > Best pets keeps the strongest pets where they are and fills the rest by strength",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > Show picks the lowest free slot, or swaps out the weakest pet when the exhibit is full",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > locked pedestals: Coin slots with their prices in order, then the pass and VIP slots",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > descriptors and the replicated exhibit string round-trip; only active slots are sent",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > pets fit their pedestals: bigger pets stand bigger, none wider than 4.2 or taller than 4.8",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > idle motion: a gentle bob never below the pedestal and a slow look left and right",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > declutter: shown labels never overlap; pinned labels always show; the nearest wins",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > pet tags: solid to 20 studs, gone at 30; a back-row tag sits 2.5 above its front-row tag",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > from the plaza (pitch 0-30, 4-20 studs out) no back-row tag meets its front-row tag",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > income text: one decimal under 100, whole numbers with separators, then K/M",
+   true,
+   false
+  ],
+  [
+   "Exhibit.spec > EXH-01 engine: base, AC2 accrual and collect, ExhibitAction refusals on the live player",
+   true,
+   false
+  ],
+  [
+   "IceSpread.spec > rev 29 spread: blocks cover the whole zone depth evenly, no clumps, the far end filled",
+   true,
+   false
+  ],
+  [
+   "PetsPanel.spec > Pets panel layout: one grid, one gap, shared edges, a pane only with room, else a page",
+   true,
+   false
+  ],
+  [
+   "PetsPanel.spec > Pets panel stat lines: size, income, on show, zone, date, evolve and state",
+   true,
+   false
+  ],
+  [
+   "PetsPanel.spec > Pets panel stat lines never overlap: measured heights on every frame (owner playtest)",
+   true,
+   false
+  ],
+  [
+   "PetsPanel.spec > Pets panel pane only where it shows the chips and three lines unscrolled (else the page)",
+   true,
+   false
+  ],
+  [
+   "PetsPanel.spec > Pets panel engine: a caught pet saves its zone; a forged zone is dropped",
+   true,
+   false
+  ],
+  [
+   "BandClear.spec > audit 3.5 BandClear: one scan per root, a registry kept by events, a pass only on change",
+   true,
+   false
+  ],
+  [
+   "IceLod.spec > tier: full within NEAR, cheap beyond FAR, kept inside the band",
+   true,
+   false
+  ],
+  [
+   "IceLod.spec > cost: a new block is shell + pet, a swap only the pet",
+   true,
+   false
+  ],
+  [
+   "IceLod.spec > take: nearest first, within the budget, always at least one",
+   true,
+   false
+  ],
+  [
+   "IceLod.spec > a stocked zone streaming in no longer builds in one frame (audit worst case)",
+   true,
+   false
+  ],
+  [
+   "IceLod.spec > fit keeps the old in-block fit (80 % width, 72 % height, 85 % depth)",
+   true,
+   false
+  ],
+  [
+   "IceLod.spec > bounds measure turned boxes; centred stands the shape on its pivot",
+   true,
+   false
+  ],
+  [
+   "GroundSample.spec > a pet never read reads at once",
+   true,
+   false
+  ],
+  [
+   "GroundSample.spec > a walking pet reads about 10 times a second at any frame rate",
+   true,
+   false
+  ],
+  [
+   "GroundSample.spec > a standing or creeping pet reads once a second",
+   true,
+   false
+  ],
+  [
+   "GroundSample.spec > 10 followers at 60 FPS: at most 100 reads a second (was 600)",
+   true,
+   false
+  ],
+  [
+   "Movement.spec > R21 rev 40 honest walking at the top Speed level passes: jumps, jitter, a 2 s stall",
+   true,
+   false
+  ],
+  [
+   "Movement.spec > R21 rev 40 a 2x speed hack overdraws within a few seconds and stays overdrawn",
+   true,
+   false
+  ],
+  [
+   "Movement.spec > R21 rev 40 the old 61 studs/s and a teleport fail; time refills an overdrawn budget",
+   true,
+   false
+  ],
+  [
+   "Movement.spec > R21 rev 40 engine: walking passes with the validated position; a 2x hack fails and returns",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC1 1e6 seeded rolls match the R26 weights; exact draw bounds; factors and mean",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC3 unit: the roll is one integer draw from its Random and takes nothing else",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01 unit: grade helpers reject garbage; the album best never goes down; catches by grade",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC2 income = income without Spark x factor; no rarity overlap; best Common < poorest Rare",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC4 fixture profiles load through Migrate and sanitize: invalid sk -> C+, album best",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC5 unit: evolution keeps the largest size and the best grade of the three",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01 unit: the pen descriptor carries the grade; pen income = the record's income",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC3 engine: grades from spawn, kept through catch, re-freeze, expiry, contest and charge",
+   true,
+   false
+  ],
+  [
+   "Spark.spec > QLT-01-AC5 engine: QA grade grant, PetEvolve keeps B, album best and byGrade on every catch",
+   true,
+   false
+  ],
+  [
+   "Economy.spec > ECO-02-AC6 zone unlocks and heater prices rise at every step",
+   true,
+   false
+  ],
+  [
+   "Economy.spec > ECO-02-AC6 the last heater is the most expensive purchase, below 1e18 and the 2^53 wallet",
+   true,
+   false
+  ],
+  [
+   "Economy.spec > ECO-02-AC6 fixed points: Heat Gun 100, Thermal Blaster 900, Amber 1,500 (UPG-01, ZON-01)",
+   true,
+   false
+  ],
+  [
+   "Economy.spec > ECO-02-AC6 Spark table: 9 grades, weights sum 10000, factors rise, highest / lowest < 1.5",
+   true,
+   false
+  ],
+  [
+   "Economy.spec > ECO-02-AC6 Field Notes rewards come from EconomyData (R28)",
+   true,
+   false
+  ]
+ ],
+ "notes": {
+  "zones_a_rerun": "Zones.spec alone (every other spec held out of ServerStorage.Tests in the Play server, QA runTests): 11 of 11 passed, including ZON-01-AC2 (a). The player stood at 0, 3.06, -214 (Birch entry), unmoved over 1.5 s, area birch.",
+  "skipped": "Products.spec SHP-01-AC2: 14 placeholder product ids (owner has not created the products).",
+  "flake": "Zones.spec ZON-01-AC2 (a) server failed in run 1 ('expected true, got false') and passed in run 2, in isolation (11/11) and in the QLT-01 agent's run (343/0/1). Cause not found; it reads the player's position over 1.5 s, so a character still moving from an earlier spec (order dependence) is the likely reason. Treat as a flaky test, not a verified defect.",
+  "slow_profile": "Run 2 sat about 90 s in PurchasesEngine.spec before the real Play player's profile loaded (ProfileStore session lock left by the ended playtest); it then completed."
+ },
+ "run2": {
+  "summary": {
+   "passed": 348,
+   "failed": 0,
+   "skipped": 1,
+   "total": 349
+  },
+  "note": "Second full run, same Play setup, same main 804c4e1, no code change in between. Per-test rows are not stored for run 2 (only the counts and the failure list: none)."
+ }
+}

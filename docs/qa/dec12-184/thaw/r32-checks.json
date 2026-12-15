@@ -1,0 +1,318 @@
+{
+    "Flight":  {
+                   "skipped":  1,
+                   "passed":  33,
+                   "failed":  0,
+                   "results":  [
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 the flight species: Flyers, Rare and up, zones 3-8; plain Flyers never fly",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 flightAllowed: zones 3-8 (the Heartwood is zone 8\u0027s), blocks in their zone, 25+ catches",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 spans: taller than 7.5 and at most 12; never over the 6-stud or the 16-stud ridge",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 the stored landing stays within 28 studs after Vector3 rounding",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 the eased climb clears a high ridge and reaches the farther landing",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a narrow landing window between two four-stud samples",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a second ridge beyond landing range cannot hide a crossing",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a runner can land before a second ridge within range",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 spans start within 12 studs on the flee line or 25 degrees either side",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a HazardPool box and a 6-stud no-floor gap are spans; a 3-stud gap is not",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a separate floor gap or an off-grid secret rules out a ridge route",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 side route: 8+ longer than straight, at most 2.0 s at walkOf; no way round, none",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 landing: walkable, never a drift, prop, roof or ledge over 2; room, edges, open above",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 never within 10 studs of a secret along the whole arc, 6 of the hazard box",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 arcs: clear everything by 2, peak at most 14, air max(0.9 + 0.02 L, L / (walkOf + 8))",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC2 a flight\u0027s poses: no two ticks apart more than SnapshotLogic.CUT (no false teleport)",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC2 the arc probes stay within the clearance margin and lift speed budget",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a decision counts every query, at most 64; at the cap it gives up",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 at most FLY_PER_TICK decisions a tick (World.decide); none while it says no",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 all 16 ready flyers share the two slots even in fixed player order",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 abandoned flight requests expire and duplicate requests spend only one slot",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 tell 0.4 s at 0.3 x, state() sends landing, TrickDur, TrickTop; air; landing 0.4 s at 0.5 x",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 every 7 s / trick rate (within 5 %), at most 3 a chase, none after 25 s",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 never landing within 10 studs of the last take-off within 12 s",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 no passing landing: no flight, it runs on and looks again 0.5 s later",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a carried tell reports only this tick\u0027s cover probes",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a previously clear ray does not use a cover probe after the runner moves",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 skip cover the flyer will reach before its next take-off",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 a ready flyer can leave a settled ground line for cover",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 the pull: while ready at most 2 head-height rays a tick, none when not ready",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 the `flight` switch: no take-off starts, a tell ends, a flight in the air lands as planned",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05-AC1 outside a flight every CAT-03-AC1 bound holds; never inside a box",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  false,
+                                       "name":  "Flight.spec \u003e CAT-05 the square shadow: footprint-sized on the ground, smaller and fainter higher",
+                                       "ok":  true
+                                   },
+                                   {
+                                       "skipped":  true,
+                                       "err":  "source scan runs offline (Lune)",
+                                       "name":  "Flight.spec \u003e CAT-05 Systems/Catch and CatchController: eligibility, the silent switch, no early landing",
+                                       "ok":  true
+                                   }
+                               ]
+               },
+    "CatchLag":  {
+                     "skipped":  0,
+                     "passed":  7,
+                     "failed":  0,
+                     "results":  [
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-03-AC8 a high-speed owner prediction eases out before a possible cut",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-03-AC8 drawLagMax: the drawn lag the look-back covers, with the measured pose trip",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-03-AC8 the pose trip: the client clock at a new pose less its stamp, followed slowly",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-03-AC8 a snapshot floor draws no further back than it; the vanish look keeps up",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-03-AC8 jitter model: the pet drawn in the net counts, also on a jittery connection",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-03-AC8 QA 2026-12-05 eve: the chase start and owner hops count too",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "CatchLag.spec \u003e CAT-05-AC2 a flight chase on a 50-350 ms jittery link: no false teleport, AC8 through tell and landing",
+                                         "ok":  true
+                                     }
+                                 ]
+                 },
+    "Encounter":  {
+                      "skipped":  0,
+                      "passed":  5,
+                      "failed":  0,
+                      "results":  [
+                                      {
+                                          "skipped":  false,
+                                          "name":  "Encounter.spec \u003e CAT-07-AC1 every species uses the physical size tiers, never the value of a roll",
+                                          "ok":  true
+                                      },
+                                      {
+                                          "skipped":  false,
+                                          "name":  "Encounter.spec \u003e CAT-07-AC1 one mammoth roll crosses tiers, the species style tunes commitment",
+                                          "ok":  true
+                                      },
+                                      {
+                                          "skipped":  false,
+                                          "name":  "Encounter.spec \u003e CAT-07-AC2 locked sweep catches a crowd, excludes sidesteps, jumps and the unmarked ends",
+                                          "ok":  true
+                                      },
+                                      {
+                                          "skipped":  false,
+                                          "name":  "Encounter.spec \u003e CAT-07 a committed charge stops at a wall or edge without sliding, a rest holds position",
+                                          "ok":  true
+                                      },
+                                      {
+                                          "skipped":  false,
+                                          "name":  "Encounter.spec \u003e CAT-07 a ready flyer gets the first decision, a miss permits a rush",
+                                          "ok":  true
+                                      }
+                                  ]
+                  },
+    "PetMetaEngine":  {
+                          "skipped":  0,
+                          "passed":  8,
+                          "failed":  0,
+                          "results":  [
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e TAL-01-AC3 engine: talents on show narrow the lines, speed the net, pay more Coins after the x6 cap, raise the collector cap; ExhibitRemove drops them within 1 s",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e TAL-01-AC4 engine: Show best protects followers and talents and improves steady income",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e SKL-01-AC2 engine: Sure-foot applies within 1 s of following and ends within 1 s of Store",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e SKL-01-AC3/AC8 engine: skill ties, net boundary and Steady grace survive a Store",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e SKL-01-AC4/AC8 engine: only the stronger Hearth narrows a trace and neither raises Heat",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e SKL-01-AC6 engine: Magnet pays the collector once through Wallet and resets it",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e HDL-01-AC2/AC4/AC6 engine: reveal at half, complete, HuddleBase, HuddleFollow and refusals",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e rev 90 engine: Systems/Heat counts research, a Heat talent on show, a Heat huddle; snapshot and thaw use it",
+                                              "ok":  true
+                                          }
+                                      ]
+                      },
+    "support-star-stop":  {
+                              "core":  20,
+                              "connected":  100,
+                              "center":  true,
+                              "lines":  [
+                                            {
+                                                "missed":  0,
+                                                "covered":  1010,
+                                                "n":  1010,
+                                                "closed":  false
+                                            }
+                                        ],
+                              "underFeet":  true,
+                              "layer":  1,
+                              "total":  100,
+                              "visible":  100
+                          }
+}

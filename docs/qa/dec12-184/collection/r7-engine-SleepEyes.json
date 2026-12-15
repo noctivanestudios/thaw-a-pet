@@ -1,0 +1,1 @@
+{"skipped":0,"passed":2,"failed":0,"results":[{"skipped":false,"name":"SleepEyes.spec > FOL-07 sleeping followers close every eye and restore the exact finishes on wake and release","ok":true},{"skipped":false,"name":"SleepEyes.spec > FOL-07 reduced motion skips yawning then closes lids on the first sleeping frame","ok":true}]}

@@ -1,0 +1,1093 @@
+{
+  "scripts": {
+    "ReplicatedStorage.Shared.Logic.BeamLogic": 1416565444,
+    "ReplicatedStorage.Shared.Logic.GuideTarget": 1480233038,
+    "ServerStorage.Tests.Beam.spec": 1485161927,
+    "ServerStorage.Tests.Guide.spec": 2542581469,
+    "ServerStorage.Tests.PetAnim.spec": 4105575453,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.BeamController": 1489944470,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.FtueController": 315933228,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.PetAnimController": 3850212480
+  },
+  "start": {
+    "sources": 690,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 690
+  },
+  "afterVsBefore": {
+    "sources": 683,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [
+      "ReplicatedStorage.Shared.HubLayout",
+      "ReplicatedStorage.Shared.Logic.FollowFormation",
+      "ServerStorage.Tests.HubGround.spec",
+      "ServerStorage.Tests.Wildlife.spec",
+      "ServerStorage.WorldBuilders.Hub",
+      "StarterPlayer.StarterPlayerScripts.Client.Controllers.FollowerController",
+      "StarterPlayer.StarterPlayerScripts.Client.Controllers.SpotlightController"
+    ],
+    "buffers": 683
+  },
+  "refreshed": {
+    "sources": 690,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 690
+  },
+  "tests": {
+    "Guide.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 16,
+      "fail": 0
+    },
+    "Beam.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 26,
+      "fail": 0
+    },
+    "PetAnim.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 28,
+      "fail": 0
+    }
+  },
+  "traces": {
+    "D": {
+      "longest": 0.018224500003270805,
+      "log": [
+        {
+          "heat": false,
+          "chip": "Hold and trace the crack slowly",
+          "progress": 0,
+          "t": 0.014210399996954948,
+          "aim": [
+            1217,
+            473
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "chip": "Hold and trace the crack slowly",
+          "progress": 0,
+          "t": 0.14800399998784997,
+          "aim": [
+            1217,
+            473
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "chip": "Hold and trace the crack slowly",
+          "progress": 0,
+          "t": 0.5825707000039984,
+          "aim": [
+            1217,
+            473
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "progress": 0.026302095880630955,
+          "t": 0.7486679999856278,
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.04835667028476539,
+          "t": 2.531429599999683,
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "chip": "Hold and trace the gap",
+          "progress": 0.04835667028476539,
+          "t": 3.7976994999917224,
+          "aim": [
+            1199,
+            494
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        }
+      ],
+      "heldOnGap": 108,
+      "heatOn": 0.5825707000039984,
+      "whileHeld": 1,
+      "heatOff": 2.531429599999683,
+      "final": 0.04835667028476539,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.09090909090909091
+        },
+        {
+          "closed": false,
+          "melt": 0
+        }
+      ],
+      "delay": 1.2662698999920394
+    },
+    "D2": {
+      "longest": 0.01898389999405481,
+      "log": [
+        {
+          "heat": false,
+          "chip": "Hold and trace the gap",
+          "progress": 0.04835667028476539,
+          "t": 0.015894899988779798,
+          "aim": [
+            1199,
+            494
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "chip": "Hold and trace the gap",
+          "progress": 0.04835667028476539,
+          "t": 0.14805729998624884,
+          "aim": [
+            1199,
+            494
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "chip": "Hold and trace the gap",
+          "progress": 0.04835667028476539,
+          "t": 0.8995614000014029,
+          "aim": [
+            1199,
+            494
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "progress": 0.04835667028476539,
+          "t": 0.915863599977456,
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.08059445047460898,
+          "t": 2.6674959999800194,
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "chip": "Hold and trace the gap",
+          "progress": 0.08059445047460898,
+          "t": 3.931698799977312,
+          "aim": [
+            1178,
+            510
+          ],
+          "focus": true,
+          "input": "MouseButton1",
+          "hand": true,
+          "synced": true
+        }
+      ],
+      "heldOnGap": 106,
+      "heatOn": 0.8995614000014029,
+      "whileHeld": 1,
+      "heatOff": 2.6674959999800194,
+      "final": 0.08059445047460898,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.15151515151515152
+        },
+        {
+          "closed": false,
+          "melt": 0
+        }
+      ],
+      "delay": 1.2642027999972925
+    },
+    "P": {
+      "longest": 0.01921639998909086,
+      "log": [
+        {
+          "offset": 61,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.08059445047460898,
+          "t": 0.014706799993291497,
+          "aim": [
+            397,
+            131
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 61,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.08059445047460898,
+          "t": 0.14809890001197346,
+          "aim": [
+            397,
+            131
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.08059445047460898,
+          "t": 0.6151211000105832,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "offset": 60,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.11283223066445257,
+          "t": 3.6143179000064265,
+          "aim": [
+            389,
+            134
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        }
+      ],
+      "heldOnGap": 0,
+      "whileHeld": 0,
+      "heatOff": false,
+      "final": 0.11283223066445257,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.21212121212121213
+        },
+        {
+          "closed": false,
+          "melt": 0
+        }
+      ]
+    },
+    "P1": {
+      "longest": 0.019144599995343015,
+      "upAt": 2.5658512000227347,
+      "whileHeld": 1,
+      "heldOnGap": 107,
+      "heatOff": 2.5659396999981254,
+      "downAt": 0.6334618999972008,
+      "heatOn": 0.6335722000221722,
+      "log": [
+        {
+          "offset": 63,
+          "heat": false,
+          "chip": "Touch the dot and drag slowly",
+          "progress": 0,
+          "t": 0.01612290000775829,
+          "aim": [
+            409,
+            126
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 63,
+          "heat": false,
+          "chip": "Touch the dot and drag slowly",
+          "progress": 0,
+          "t": 0.14836180000565946,
+          "aim": [
+            409,
+            126
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 63,
+          "heat": true,
+          "chip": "Touch the dot and drag slowly",
+          "progress": 0,
+          "t": 0.6335722000221722,
+          "aim": [
+            409,
+            126
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "progress": 0.026226960022127512,
+          "t": 0.798383700021077,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.04835667028476539,
+          "t": 2.5659396999981254,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "offset": 60,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.04835667028476539,
+          "t": 3.8323565000027884,
+          "aim": [
+            404,
+            133
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        }
+      ],
+      "final": 0.04835667028476539,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.09090909090909091
+        },
+        {
+          "closed": false,
+          "melt": 0
+        }
+      ],
+      "delay": 1.2665052999800537
+    },
+    "P2": {
+      "longest": 0.018396600004052743,
+      "upAt": 2.3665735999820754,
+      "whileHeld": 1,
+      "heldOnGap": 123,
+      "heatOff": 2.3666628999926616,
+      "downAt": 0.3158534999820404,
+      "heatOn": 0.31593969999812543,
+      "log": [
+        {
+          "offset": 60,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.11283223066445257,
+          "t": 0.016099900007247925,
+          "aim": [
+            389,
+            134
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 60,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.11283223066445257,
+          "t": 0.14963390000048093,
+          "aim": [
+            389,
+            134
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 60,
+          "heat": true,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.11283223066445257,
+          "t": 0.31593969999812543,
+          "aim": [
+            389,
+            134
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "progress": 0.11283223066445257,
+          "t": 0.3321040000009816,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.14507001085429616,
+          "t": 2.3666628999926616,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "offset": 57,
+          "heat": false,
+          "chip": "Drag from the dot over the gap",
+          "progress": 0.14507001085429616,
+          "t": 3.632873099995777,
+          "aim": [
+            393,
+            142
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        }
+      ],
+      "final": 0.14507001085429616,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.2727272727272727
+        },
+        {
+          "closed": false,
+          "melt": 0
+        }
+      ],
+      "delay": 1.2662995000137016
+    },
+    "Second": {
+      "longest": 0.018731399992248043,
+      "upAt": 2.414293500012718,
+      "whileHeld": 1,
+      "heldOnGap": 98,
+      "heatOff": 2.4144146000035107,
+      "downAt": 0.6309578999935184,
+      "heatOn": 0.6310424999974202,
+      "log": [
+        {
+          "offset": 56,
+          "heat": false,
+          "chip": "Touch the dot and drag slowly",
+          "progress": 0,
+          "t": 0.014732200012076646,
+          "aim": [
+            397,
+            145
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 56,
+          "heat": false,
+          "chip": "Touch the dot and drag slowly",
+          "progress": 0,
+          "t": 0.14890420000301674,
+          "aim": [
+            397,
+            145
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "offset": 56,
+          "heat": true,
+          "chip": "Touch the dot and drag slowly",
+          "progress": 0,
+          "t": 0.6310424999974202,
+          "aim": [
+            397,
+            145
+          ],
+          "focus": true,
+          "input": "Touch",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "progress": 0.014696414816589079,
+          "t": 0.7978057000145782,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.021125295041502956,
+          "t": 2.4144146000035107,
+          "focus": true,
+          "input": "Touch",
+          "hand": false,
+          "synced": true
+        }
+      ],
+      "final": 0.021125295041502956,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.04395604395604396
+        }
+      ]
+    },
+    "SecondD": {
+      "longest": 0.019424300000537187,
+      "whileHeld": 1,
+      "heldOnGap": 89,
+      "heatOff": 2.2334365000133403,
+      "heatOn": 0.5993718999961857,
+      "log": [
+        {
+          "heat": false,
+          "chip": "Trace the crack to free your 2nd pet",
+          "progress": 0,
+          "t": 0.0002502000133972615,
+          "aim": [
+            1037,
+            498
+          ],
+          "focus": true,
+          "input": "MouseMovement",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "chip": "Trace the crack to free your 2nd pet",
+          "progress": 0,
+          "t": 0.14960710000013933,
+          "aim": [
+            1037,
+            498
+          ],
+          "focus": true,
+          "input": "MouseMovement",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "chip": "Trace the crack to free your 2nd pet",
+          "progress": 0,
+          "t": 0.5993718999961857,
+          "aim": [
+            1037,
+            498
+          ],
+          "focus": true,
+          "input": "MouseMovement",
+          "hand": true,
+          "synced": true
+        },
+        {
+          "heat": true,
+          "progress": 0.015843971281127217,
+          "t": 0.7659697000053711,
+          "focus": true,
+          "input": "MouseMovement",
+          "hand": false,
+          "synced": true
+        },
+        {
+          "heat": false,
+          "progress": 0.017259880959642,
+          "t": 2.2334365000133403,
+          "focus": true,
+          "input": "MouseMovement",
+          "hand": false,
+          "synced": true
+        }
+      ],
+      "final": 0.017259880959642,
+      "perLine": [
+        {
+          "closed": false,
+          "melt": 0.03591315930251424
+        }
+      ]
+    }
+  },
+  "probe": {
+    "D0": [
+      {
+        "melt": 0.15151515151515152,
+        "length": 446.7673530578613,
+        "error": 0.8167141675949097,
+        "ratio": 0.015185191773044721
+      },
+      {
+        "melt": 0,
+        "length": 369.10666275024414,
+        "error": 209.12539672851562,
+        "ratio": 0.3793407998629834
+      }
+    ],
+    "D": [
+      {
+        "melt": 0.15151515151515152,
+        "length": 446.7673530578613,
+        "error": 0.480152428150177,
+        "ratio": 0.07708896862967253
+      },
+      {
+        "melt": 0,
+        "length": 369.10666275024414,
+        "error": 188.88864135742188,
+        "ratio": 0.40588433509254435
+      }
+    ],
+    "D2": [
+      {
+        "melt": 0.15151515151515152,
+        "length": 446.7673530578613,
+        "error": 0.43547067046165466,
+        "ratio": 0.1380566477360379
+      },
+      {
+        "melt": 0,
+        "length": 369.10666275024414,
+        "error": 175.6439666748047,
+        "ratio": 0.40588433509254435
+      }
+    ],
+    "P0": [
+      {
+        "melt": 0.15151515151515152,
+        "length": 148.65828227996826,
+        "error": 0.43033576011657715,
+        "ratio": 0.14248187876400434
+      },
+      {
+        "melt": 0,
+        "length": 122.81695938110352,
+        "error": 58.57969665527344,
+        "ratio": 0.4058787269578521
+      }
+    ],
+    "P": [
+      {
+        "melt": 0.21212121212121213,
+        "length": 148.65828227996826,
+        "error": 0.9028826951980591,
+        "ratio": 0.19986802761521932
+      },
+      {
+        "melt": 0,
+        "length": 122.81695938110352,
+        "error": 57.560340881347656,
+        "ratio": 0.43184451771537774
+      }
+    ],
+    "P1": [
+      {
+        "melt": 0,
+        "length": 136.82198429107666,
+        "error": 1.1900709867477417,
+        "ratio": 0.01599785976654222
+      },
+      {
+        "melt": 0,
+        "length": 113.5876944065094,
+        "error": 64.58709716796875,
+        "ratio": 0.37897729392341784
+      }
+    ],
+    "P2": [
+      {
+        "melt": 0.2727272727272727,
+        "length": 148.65828227996826,
+        "error": 0.06890987604856491,
+        "ratio": 0.2546407999139307
+      },
+      {
+        "melt": 0,
+        "length": 122.81695938110352,
+        "error": 48.77000045776367,
+        "ratio": 0.43184451771537774
+      }
+    ],
+    "P1after": [
+      {
+        "melt": 0.09090909090909091,
+        "length": 136.82198429107666,
+        "error": 0.28961899876594543,
+        "ratio": 0.07852486144198342
+      },
+      {
+        "melt": 0,
+        "length": 113.5876944065094,
+        "error": 57.81559753417969,
+        "ratio": 0.4054971901645854
+      }
+    ]
+  },
+  "ray": {
+    "phone": {
+      "off": "0, 58",
+      "within18": {
+        "LeftUpperArm": 26,
+        "UpperTorso": 5,
+        "Handle": 14
+      },
+      "px": [
+        303,
+        131
+      ],
+      "ice": 16.1803035736084
+    },
+    "secondPhone": {
+      "off": "0, 58",
+      "within18": {
+        "RightUpperArm": 4,
+        "Head": 2,
+        "RightHand": 1,
+        "RightFoot": 3,
+        "RightLowerArm": 3,
+        "RightUpperLeg": 6,
+        "UpperTorso": 12,
+        "Handle": 4,
+        "RightLowerLeg": 2,
+        "LeftUpperLeg": 1,
+        "LeftLowerLeg": 3
+      },
+      "px": [
+        523,
+        88
+      ],
+      "ice": 64.74671936035156
+    },
+    "secondDesktop": {
+      "off": "0, 58",
+      "within18": [],
+      "px": [
+        1577,
+        382
+      ],
+      "ice": 64.93331146240234
+    }
+  },
+  "animation": {
+    "desktop": {
+      "ok": true,
+      "rows": [
+        {
+          "vp": "1967, 1124",
+          "s": 1,
+          "camDrift": 0,
+          "max": -951.3720703125,
+          "fam": "slime",
+          "at": "center",
+          "min": -1015.62939453125,
+          "tier": 2,
+          "corners": 168,
+          "depth": 20,
+          "disp": 0.005491066258400679,
+          "posX": 0
+        },
+        {
+          "vp": "1967, 1124",
+          "s": 1,
+          "camDrift": 0,
+          "max": 119.15283203125,
+          "fam": "slime",
+          "at": "edgeSmall",
+          "min": 12.314697265625,
+          "tier": 0,
+          "corners": 0,
+          "depth": 20,
+          "disp": 0,
+          "posX": 25.957263837339834
+        },
+        {
+          "vp": "1967, 1124",
+          "s": 2.6,
+          "camDrift": 0,
+          "max": 228.52880859375,
+          "fam": "slime",
+          "at": "edgeGrown",
+          "min": -60.3785400390625,
+          "tier": 2,
+          "corners": 56,
+          "depth": 20,
+          "disp": 0.0010903967777267098,
+          "posX": 25.957263837339834
+        },
+        {
+          "vp": "1967, 1124",
+          "s": 1,
+          "camDrift": 0,
+          "max": 120.3642578125,
+          "fam": "slime",
+          "at": "edgeShrunk",
+          "min": 10.90771484375,
+          "tier": 0,
+          "corners": 0,
+          "depth": 20,
+          "disp": 0,
+          "posX": 25.957263837339834
+        },
+        {
+          "vp": "1967, 1124",
+          "s": 1,
+          "camDrift": 0,
+          "max": -975.8707885742188,
+          "fam": "slime",
+          "at": "slow",
+          "min": -991.1295776367188,
+          "tier": 1,
+          "corners": 168,
+          "depth": 85,
+          "disp": 0.009077953174710274,
+          "posX": 0
+        },
+        {
+          "vp": "1967, 1124",
+          "s": 1,
+          "camDrift": 0,
+          "max": -978.6716918945312,
+          "fam": "slime",
+          "at": "culled",
+          "min": -988.3285522460938,
+          "tier": 0,
+          "corners": 168,
+          "depth": 132,
+          "disp": 0,
+          "posX": 0
+        },
+        {
+          "vp": "1967, 1124",
+          "s": 1,
+          "camDrift": 0,
+          "max": -951.3191528320312,
+          "fam": "slime",
+          "at": "return",
+          "min": -1015.6822509765625,
+          "tier": 2,
+          "corners": 168,
+          "depth": 20,
+          "disp": 0.006237395573407412,
+          "posX": 0
+        }
+      ],
+      "clean": true
+    },
+    "phone": {
+      "ok": true,
+      "rows": [
+        {
+          "vp": "666, 374",
+          "s": 1,
+          "camDrift": 0,
+          "max": -322.3285217285156,
+          "fam": "slime",
+          "at": "center",
+          "min": -343.6716003417969,
+          "tier": 2,
+          "corners": 168,
+          "depth": 20,
+          "disp": 0.005424587056040764,
+          "posX": 0
+        },
+        {
+          "vp": "666, 374",
+          "s": 1,
+          "camDrift": 0,
+          "max": 39.7999267578125,
+          "fam": "slime",
+          "at": "edgeSmall",
+          "min": 4.00274658203125,
+          "tier": 0,
+          "corners": 0,
+          "depth": 20,
+          "disp": 0,
+          "posX": 26.38787275121212
+        },
+        {
+          "vp": "666, 374",
+          "s": 2.6,
+          "camDrift": 0,
+          "max": 76.32391357421875,
+          "fam": "slime",
+          "at": "edgeGrown",
+          "min": -20.2149658203125,
+          "tier": 2,
+          "corners": 56,
+          "depth": 20,
+          "disp": 0.004215913824737072,
+          "posX": 26.38787275121212
+        },
+        {
+          "vp": "666, 374",
+          "s": 1,
+          "camDrift": 0,
+          "max": 40.22955322265625,
+          "fam": "slime",
+          "at": "edgeShrunk",
+          "min": 3.50299072265625,
+          "tier": 0,
+          "corners": 0,
+          "depth": 20,
+          "disp": 0,
+          "posX": 26.38787275121212
+        },
+        {
+          "vp": "666, 374",
+          "s": 1,
+          "camDrift": 0,
+          "max": -330.4410400390625,
+          "fam": "slime",
+          "at": "slow",
+          "min": -335.5589904785156,
+          "tier": 1,
+          "corners": 168,
+          "depth": 85,
+          "disp": 0.0046889581717550755,
+          "posX": 0
+        },
+        {
+          "vp": "666, 374",
+          "s": 1,
+          "camDrift": 0,
+          "max": -331.3737487792969,
+          "fam": "slime",
+          "at": "culled",
+          "min": -334.62628173828125,
+          "tier": 0,
+          "corners": 168,
+          "depth": 132,
+          "disp": 0,
+          "posX": 0
+        },
+        {
+          "vp": "666, 374",
+          "s": 1,
+          "camDrift": 0,
+          "max": -322.3211364746094,
+          "fam": "slime",
+          "at": "return",
+          "min": -343.6789855957031,
+          "tier": 2,
+          "corners": 168,
+          "depth": 20,
+          "disp": 0.0015093685360625386,
+          "posX": 0
+        }
+      ],
+      "clean": true
+    }
+  },
+  "server": {
+    "logs": {
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "client": {
+    "logs": {
+      "[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Custom back to Enum.CameraType.Scriptable": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  }
+}

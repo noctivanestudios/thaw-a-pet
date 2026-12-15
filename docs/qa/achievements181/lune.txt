@@ -1,0 +1,25 @@
+ok  Achievements.spec > ZON-03-AC1 61 zone rows in the content order: 6/7/7/7/8/8/9/9
+ok  Achievements.spec > ZON-03-AC1 the 36 Field Notes keep their ids, rules and Coins (rev 136: Birch 20, Polar 24B, Sanctuary 720B)
+ok  Achievements.spec > ZON-03-AC1 every zone row is done exactly at its rule, never before, and once
+ok  Achievements.spec > ZON-03-AC1 nothing counts or completes before its zone is unlocked, for every row
+ok  Achievements.spec > ZON-03-AC1 rows of an unbuilt mechanic are not listed, never progress, and appear with the flag
+ok  Achievements.spec > ZON-03-AC1 rewards: look worn only from the default, item in an empty home slot, Income Rush
+ok  Achievements.spec > ACH-01 Income Rush: from the later of now and the current end, capped at 4 h
+ok  Achievements.spec > ACH-01-AC1 ids unique and <= 40, one rule and one reward per tier; 26 general rows, 55 tiers
+ok  Achievements.spec > ACH-01-AC1 each of the 53 titles rewards exactly one tier
+ok  Achievements.spec > ACH-01-AC1 a title tier is done exactly when the title is owned; counter tiers cascade
+ok  Achievements.spec > ACH-01-AC1 single general tiers one below and at: gallery, pack, huddle, research
+ok  Achievements.spec > ACH-01 secrets: the view shows unfound built secrets as "?" only, found ones with name and reward
+ok  Achievements.spec > ACH-01-AC2 version 3 fixtures migrate to version 4, pass sanitize and load twice
+ok  Achievements.spec > ACH-01-AC2 version handling: version 4 loads; a version 3 server refuses a version 4 profile
+ok  Achievements.spec > ACH-01-AC2 the backfill grants each met state tier once and never Coins
+ok  Achievements.spec > owner 2026-12-09: a removed beam look (Fern, Smoke Quartz) owned or worn loads safely, the default worn
+ok  Achievements.spec > ACH-01 repair: tiers clamped, title rows and unknown ids dropped, steps only for open chains
+ok  Achievements.spec > BST-00-AC6 pine.nightAll needs the 5 night species; a row earned with 4 stays earned
+ok  Achievements.spec > BST-00-AC6 a title earned with the old Birch page stays owned and equippable
+ok  EarnedRush.spec > R48 catalog: 12 offers and two bound rushes, no paid route to either
+ok  EarnedRush.spec > R48 all achievement grants keep their full duration near the 4h cap
+ok  EarnedRush.spec > R48 insufficient room keeps 15 min, 10 min fills exactly, repeat has no effect
+ok  EarnedRush.spec > R48 held, frozen and malformed states cannot spend
+ok  EarnedRush.spec > R48 broken grants cannot leave partial credits or silently switch origin
+passed 90, failed 0, skipped 4

@@ -1,0 +1,398 @@
+{
+  "served": "5173f76a",
+  "scope": "scratch Play, local dev, ProfileStore.Mock v7",
+  "suites": [
+    {
+      "spec": "ItemFreeze",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "spec": "EarnedItems",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "spec": "Recovery",
+      "passed": 11,
+      "failed": 0,
+      "skipped": 9
+    },
+    {
+      "spec": "Journal",
+      "passed": 45,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "spec": "Analytics",
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "spec": "TradeJournal",
+      "passed": 32,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "spec": "Data",
+      "passed": 15,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "spec": "VouchersEngine",
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "rerun": {
+    "receipt": {
+      "r": {
+        "achievement": true,
+        "repeatAchievement": false,
+        "earned": {
+          "incomeRush10": 1
+        },
+        "paid": {
+          "incomeRush": 1
+        },
+        "again": [
+          "PurchaseGranted",
+          "duplicate"
+        ],
+        "buy": [
+          "PurchaseGranted",
+          "granted"
+        ]
+      },
+      "v": {
+        "incomeRush10": {
+          "earned": 1,
+          "card": {
+            "total": 1,
+            "key": "incomeRush10",
+            "paid": 0,
+            "group": "Boosts",
+            "earned": 1,
+            "frozen": 0
+          }
+        },
+        "incomeRush": {
+          "paid": 1,
+          "card": {
+            "total": 1,
+            "key": "incomeRush",
+            "paid": 1,
+            "group": "Boosts",
+            "tradable": "Tradable in 24 h",
+            "earned": 0,
+            "frozen": 0
+          }
+        }
+      }
+    },
+    "locked": {
+      "r": {
+        "noReason": {
+          "ok": false,
+          "why": "reason (5-200 characters)"
+        },
+        "locks": {
+          "earned:incomeRush": {
+            "at": 1797183486,
+            "r": "QA partial earned lock",
+            "c": "qa353-freeze",
+            "n": 1
+          }
+        },
+        "grant": true,
+        "firstP": 1,
+        "first": {
+          "ok": true
+        },
+        "second": {
+          "ok": true
+        },
+        "paid": [],
+        "earned": {
+          "incomeRush": 1,
+          "incomeRush10": 1
+        },
+        "firstE": 1,
+        "third": {
+          "ok": false,
+          "why": "Under review"
+        },
+        "freeze": {
+          "ok": true
+        }
+      },
+      "v": {
+        "incomeRush10": {
+          "earned": 1,
+          "card": {
+            "total": 1,
+            "key": "incomeRush10",
+            "paid": 0,
+            "group": "Boosts",
+            "earned": 1,
+            "frozen": 0
+          }
+        },
+        "incomeRush": {
+          "earned": 1,
+          "card": {
+            "blocked": "Under review",
+            "total": 1,
+            "key": "incomeRush",
+            "paid": 0,
+            "group": "Boosts",
+            "earned": 1,
+            "frozen": 1
+          },
+          "blocked": "Under review",
+          "frozen": 1
+        }
+      }
+    },
+    "unlockedAndRepeat": {
+      "r": {
+        "locks": {
+          "earned:incomeRush10": {
+            "at": 1797183487,
+            "r": "QA item repeated freeze",
+            "c": "qa353-same-message",
+            "n": 1
+          }
+        },
+        "delivered": [
+          true,
+          true
+        ],
+        "marks": [
+          "qa353-same-message"
+        ],
+        "unlock": {
+          "ok": true
+        },
+        "handled": [
+          "qa353-same-message"
+        ]
+      },
+      "v": {
+        "incomeRush10": {
+          "earned": 1,
+          "card": {
+            "blocked": "Under review",
+            "total": 1,
+            "key": "incomeRush10",
+            "paid": 0,
+            "group": "Boosts",
+            "earned": 1,
+            "frozen": 1
+          },
+          "blocked": "Under review",
+          "frozen": 1
+        },
+        "incomeRush": {
+          "earned": 1,
+          "card": {
+            "total": 1,
+            "key": "incomeRush",
+            "paid": 0,
+            "group": "Boosts",
+            "earned": 1,
+            "frozen": 0
+          }
+        }
+      }
+    },
+    "trade": {
+      "ledger": "f08e96c5-82ea-4277-ac1b-7493a9524f14",
+      "paidAfterTwoSettles": 2,
+      "pending": "",
+      "flush": [
+        true,
+        true
+      ],
+      "buffered": 0,
+      "metadata": {
+        "d": {
+          "got": [],
+          "gave": [],
+          "vo": "paid",
+          "load": true,
+          "gotVouchers": {
+            "heatRush": 2
+          },
+          "id": "f08e96c5-82ea-4277-ac1b-7493a9524f14",
+          "w": 3,
+          "gaveVouchers": []
+        },
+        "k": "trade",
+        "t": 1797183494
+      }
+    },
+    "recoveryOnCopy": {
+      "removed": 1,
+      "after": 0,
+      "statuses": [
+        "denied",
+        "stale",
+        "stale",
+        "applied",
+        "duplicate"
+      ],
+      "receipt": true,
+      "before": 1,
+      "events": [
+        {
+          "t": 1797183495,
+          "k": "itemOut",
+          "d": {
+            "type": "incomeRush",
+            "origin": "earned",
+            "how": "case",
+            "ref": "c353",
+            "n": 1
+          }
+        }
+      ],
+      "calls": 1,
+      "n": 1,
+      "logged": [
+        true,
+        true
+      ],
+      "actual": 1
+    },
+    "aggregateReplay": {
+      "count": 8,
+      "events": [
+        {
+          "t": 1797183495,
+          "k": "itemOut",
+          "d": {
+            "type": "incomeRush",
+            "origin": "earned",
+            "how": "case",
+            "ref": "c353",
+            "n": 1
+          }
+        },
+        {
+          "d": {
+            "got": [],
+            "gave": [],
+            "vo": "paid",
+            "load": true,
+            "gotVouchers": {
+              "heatRush": 2
+            },
+            "id": "f08e96c5-82ea-4277-ac1b-7493a9524f14",
+            "w": 3,
+            "gaveVouchers": []
+          },
+          "k": "trade",
+          "t": 1797183494
+        },
+        {
+          "d": {
+            "type": "heatRush",
+            "origin": "paid",
+            "how": "trade",
+            "ref": "f08e96c5-82ea-4277-ac1b-7493a9524f14",
+            "n": 2
+          },
+          "k": "itemIn",
+          "t": 1797183494
+        },
+        {
+          "d": {
+            "type": "incomeRush",
+            "origin": "earned",
+            "how": "admin",
+            "ref": "qa353-admin",
+            "n": 2
+          },
+          "k": "itemIn",
+          "t": 1797183486
+        },
+        {
+          "d": {
+            "type": "incomeRush",
+            "origin": "earned",
+            "how": "use",
+            "ref": "earned:incomeRush:1",
+            "n": 1
+          },
+          "k": "itemOut",
+          "t": 1797183486
+        },
+        {
+          "d": {
+            "type": "incomeRush",
+            "origin": "paid",
+            "how": "use",
+            "ref": "paid:incomeRush:1",
+            "n": 1
+          },
+          "k": "itemOut",
+          "t": 1797183486
+        },
+        {
+          "d": {
+            "type": "incomeRush10",
+            "origin": "earned",
+            "how": "achievement",
+            "ref": "birch.found12",
+            "n": 1
+          },
+          "k": "itemIn",
+          "t": 1797183485
+        },
+        {
+          "d": {
+            "type": "incomeRush",
+            "origin": "paid",
+            "how": "buy",
+            "ref": "qa353-mock-1",
+            "n": 1
+          },
+          "k": "itemIn",
+          "t": 1797183485
+        }
+      ],
+      "append2": true,
+      "append1": true
+    },
+    "gameAudioSources": {
+      "server": {
+        "playing": 0,
+        "all": 0
+      },
+      "client": {
+        "playing": 0,
+        "all": 0
+      }
+    },
+    "teardown": {
+      "sources": 664,
+      "checked": 664,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 664
+    }
+  }
+}

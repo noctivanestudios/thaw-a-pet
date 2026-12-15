@@ -1,0 +1,1 @@
+{"small":[],"buttons":[["Close",577,16,48,48],["Entry51",49,84,558,60],["Entry52",49,156,558,60],["Entry53",49,228,558,60]],"shown":true,"zone":[],"overlap":[],"texts":[["Found","1 / 154 found",22,"115, 22","170, 26"],["Bonus","Heat +5%",18,"68, 18","68, 26"],["Next","Next: Pine Gorge 1 / 5, +2% income",18,"245, 18","568, 22"]]}

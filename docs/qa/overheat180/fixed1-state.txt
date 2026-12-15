@@ -1,0 +1,1 @@
+{"stats":{"mastery":0,"cooling":0,"limit":0,"emergency":0},"qa":false,"blockId":"daf42602-d680","cooldowns":[],"mode":"normal","tool":{"band":"fair","weak":false,"cap":10,"mastery":0,"cooling":0,"shared":false,"emergency":0},"meter":{"heat":0,"age":0,"vented":false,"peak":0,"over":false}}

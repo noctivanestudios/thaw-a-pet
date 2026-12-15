@@ -1,0 +1,4051 @@
+[
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "gilded_slime",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Any time / Blocks 19.36% / Abilities: none",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 19.36%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     116,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     118,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#141 ???",
+  "heart": false,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 141
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "giltbun",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Any time / Blocks 19.35% / Abilities: none",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 19.35%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     116,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     118,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#142 ???",
+  "heart": false,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 142
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "shardling",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Any time / Blocks 9.28% / Abilities: none",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 9.28%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     110,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     118,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#143 ???",
+  "heart": false,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 143
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "glintfox",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Any time / Blocks 9.28% / Abilities: none",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 9.28%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     110,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     118,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#144 ???",
+  "heart": false,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 144
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "prismquill",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Any time / Blocks 3.88%  Comets 17.32%  Starfall 10.00% / Abilities: none",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 3.88%  Comets 17.32%  Starfall 10.00%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     379,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Abilities: none",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     118,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#146 ???",
+  "heart": false,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 146
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "radiant_sentinel",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Heartwood only / Blocks 0.51% / Following: Steady",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.51%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     107,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Following: Steady",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     146,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#147 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 147
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "gildhorn_stag",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Heartwood only / Blocks 0.51% / On show: Cooling",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.51%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     107,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "On show: Cooling",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     146,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#148 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 148
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "shieldhorn",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Any time / Blocks 0.15%  Comets 5.20%  Starfall 10.00%  Great Ice 29.02% / Blocks & comets | at most 1 per zone every 30-60 min / On show: Emergency cooling",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     542.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Any time",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     201,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     571.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.15%  Comets 5.20%  Starfall 10.00%  Great Ice 29.02%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     520,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     600
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks & comets | at most 1 per zone every 30-60 min",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     447,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     628.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "On show: Emergency cooling",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     242,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     657.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#149 ???",
+  "heart": false,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 149
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "lumenbark_bear",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Heartwood only / Blocks 0.03%  Great Ice 8.80% / Blocks | at most 1 per zone every 1-2 h / On show: Thaw speed",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     542.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     571.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.03%  Great Ice 8.80%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     253,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     600
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks | at most 1 per zone every 1-2 h",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     316,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     628.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "On show: Thaw speed",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     182,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     657.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#150 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 150
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "wandering_bellshrine",
+  "lines": "? / 87.10% / ? / 10.00% / ? / 2.50% / ? / 0.40% / ? / Comets / ? / Great Ice / Habitat / Radiant Scar | Heartwood only / Blocks <0.01%  Great Ice 0.26% / Blocks | at most 1 per zone every 6-12 h / On show: Heat",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Look_normal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "87.10%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_normal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     58,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_frost",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "10.00%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_frost",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_golden",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     685
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "2.50%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_golden",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     54,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     755
+    ]
+   },
+   {
+    "group": "Look_crystal",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     732.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "0.40%",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_crystal",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     56,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     712.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_starfall",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     847.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Comets",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_starfall",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     66,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     827.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Look_radiant",
+    "text": "?",
+    "size": [
+     60,
+     60
+    ],
+    "color": "f2f7ff",
+    "px": 22,
+    "fit": true,
+    "name": "Q",
+    "font": "Font { Family = rbxasset://fonts/families/FredokaOne.json, Weight = Regular, Style = Normal }",
+    "bounds": [
+     12,
+     27
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     962.5,
+     797.5
+    ]
+   },
+   {
+    "group": "Looks",
+    "text": "Great Ice",
+    "size": [
+     100,
+     27.5
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Chance_radiant",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     77,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     942.5,
+     867.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     542.5
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     571.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks <0.01%  Great Ice 0.26%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     258,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     600
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks | at most 1 per zone every 6-12 h",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     327,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     628.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "On show: Heat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "9fd4f5",
+    "px": 18,
+    "fit": true,
+    "name": "Line4",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     122,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     657.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#151 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 151
+ }
+]

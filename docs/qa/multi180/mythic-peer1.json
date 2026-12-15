@@ -1,0 +1,79 @@
+{
+  "report": {
+    "thaws": [
+      [
+        "36975bcc-8ecf",
+        "birch_fawn",
+        true,
+        117.49945909999951
+      ],
+      [
+        "3c6c2578-070f",
+        "templeback",
+        true,
+        128.4159036000019
+      ],
+      [
+        "f2b7b01d-f1f9",
+        "templeback",
+        false,
+        136.8818566000009
+      ],
+      [
+        "2e585d05-df3e",
+        "amberheart_wyrm",
+        true,
+        144.63234400000147
+      ]
+    ],
+    "banners": [
+      [
+        "rareFind:09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        131.81490789999953
+      ],
+      [
+        "rareFind:09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        139.21404610000172
+      ],
+      [
+        "rareFind:23ab49d7-3440-4325-bd41-4634e8b15fa3",
+        "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        140.01472379999905
+      ],
+      [
+        "rareFind:4840bc71-d2ad-41e4-9548-d3c47a491154",
+        "You found a <font color=\"#ff4d7a\">Mythic Amberheart Wyrm</font>!",
+        148.88087219999943
+      ]
+    ],
+    "events": [
+      [
+        "09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "divine",
+        128.41993390000061
+      ],
+      [
+        "23ab49d7-3440-4325-bd41-4634e8b15fa3",
+        "divine",
+        136.88641590000043
+      ],
+      [
+        "4840bc71-d2ad-41e4-9548-d3c47a491154",
+        "mythic",
+        144.6361500999992
+      ]
+    ]
+  },
+  "last": {
+    "LastSkippable": false,
+    "LastTier": 6,
+    "LastSkipped": false,
+    "LastSeconds": 3
+  },
+  "state": {
+    "beacons": 0,
+    "queued": 0
+  }
+}

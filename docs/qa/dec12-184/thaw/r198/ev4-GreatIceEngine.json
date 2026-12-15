@@ -1,0 +1,22 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 0,
+  "passed": 2,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "GreatIceEngine.spec > SCAR-06-AC5/AC6 engine: announcement, rise, a burst, monotonic progress, sink, one end",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIceEngine.spec > SCAR-06-AC9 engine: a zone 8 cursor at the reference pace; Twin Beam kept at that pace",
+    "ok": true
+   }
+  ]
+ },
+ "name": "GreatIceEngine.spec",
+ "after": 1
+}

@@ -1,0 +1,74 @@
+[
+  [
+    "Segment1",
+    "Titles",
+    20,
+    "140, 48",
+    true,
+    "f2f7ff",
+    "49, 72"
+  ],
+  [
+    "Segment2",
+    "Beams",
+    20,
+    "140, 48",
+    true,
+    "f2f7ff",
+    "201, 72"
+  ],
+  [
+    "Segment3",
+    "Decor",
+    20,
+    "140, 48",
+    true,
+    "f2f7ff",
+    "353, 72"
+  ],
+  [
+    "TitleName",
+    "First Thaw",
+    20,
+    "248, 24",
+    true,
+    "b9c4cf",
+    "61, 144"
+  ],
+  [
+    "Status",
+    "Wearing",
+    18,
+    "132, 48",
+    true,
+    "5dd16b",
+    "61, 176"
+  ],
+  [
+    "Action",
+    "Take off",
+    18,
+    "104, 48",
+    true,
+    "f2f7ff",
+    "205, 176"
+  ],
+  [
+    "TitleName",
+    "Frostbitten",
+    20,
+    "248, 24",
+    true,
+    "5dd16b",
+    "345, 144"
+  ],
+  [
+    "Action",
+    "Wear",
+    18,
+    "104, 48",
+    true,
+    "f2f7ff",
+    "489, 176"
+  ]
+]

@@ -1,0 +1,330 @@
+{
+  "base": "dbaf8111",
+  "worktree": "4de1d59aef941d2627a2cacfd3055d472faf486e",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "cobble_golem",
+    "gildhorn_stag"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "cobble_golem",
+      "ironclad_golem",
+      0.7683,
+      0.7198
+    ],
+    [
+      "gildhorn_stag",
+      "silverbirch_stag",
+      0.7631,
+      0.7151
+    ],
+    [
+      "gildhorn_stag",
+      "aurora_reindeer",
+      0.6148,
+      0.6342
+    ],
+    [
+      "cobble_golem",
+      "radiant_sentinel",
+      0.5748,
+      0.5748
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "cobble_golem": {
+      "Height": 2.8928,
+      "Length": 1.35,
+      "PartCount": 31,
+      "Width": 3.549
+    },
+    "gildhorn_stag": {
+      "Height": 6.445,
+      "Length": 4.8568,
+      "PartCount": 34,
+      "Width": 3.7484
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.017,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.003
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.018,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.003
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 0
+    },
+    {
+      "q34f64": [],
+      "above80": 0
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "aftercobble_golem": 7.62939453125e-06,
+    "aftergildhorn_stag": 0.0,
+    "fivecobble_golem": 7.62939453125e-06,
+    "fivegildhorn_stag": 0.0
+  },
+  "panel": [
+    [
+      "cobble_golem",
+      "ironclad_golem",
+      0.75978,
+      0.72311,
+      0.20022,
+      0.2101
+    ],
+    [
+      "gildhorn_stag",
+      "silverbirch_stag",
+      0.72147,
+      0.69231,
+      0.19799,
+      0.23352
+    ],
+    [
+      "gildhorn_stag",
+      "aurora_reindeer",
+      0.68206,
+      0.67692,
+      0.25495,
+      0.24616
+    ],
+    [
+      "cobble_golem",
+      "radiant_sentinel",
+      0.66797,
+      0.63731,
+      0.24996,
+      0.25506
+    ]
+  ],
+  "panelSheet": "panel.png and panel5.png, Pets color #4A7FA8, before left after right.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7683,
+      "cobble_golem",
+      "ironclad_golem"
+    ],
+    [
+      0.7198,
+      "cobble_golem",
+      "ironclad_golem"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "cobble_golem",
+      "ironclad_golem",
+      0.72592,
+      0.69182,
+      0.18545,
+      0.19158
+    ],
+    [
+      "gildhorn_stag",
+      "silverbirch_stag",
+      0.668,
+      0.6434,
+      0.2274,
+      0.25639
+    ],
+    [
+      "cobble_golem",
+      "radiant_sentinel",
+      0.61115,
+      0.59016,
+      0.24658,
+      0.24908
+    ],
+    [
+      "gildhorn_stag",
+      "aurora_reindeer",
+      0.523,
+      0.55426,
+      0.28767,
+      0.28704
+    ]
+  ],
+  "fivePairs": [
+    0,
+    0
+  ],
+  "newPairsFive": [],
+  "reusedCards": "154 unchanged models, qa228, geometry verified at both star tiers. 12090 pairs per tier. No Studio.",
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "polar": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1193.3999999999999
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "intersectionAudit": "All block and wedge pairs checked at rest for 24 builds using SAT at 0.0001 studs. No new intersections. Removed pairs listed in sat.json.",
+  "selectedPass": {
+    "gildhorn_stag": 2,
+    "cobble_golem": 3
+  },
+  "pairSheet": "pair.png. Base above, max below. Pair order follows card group. Before left and after right, masks under each.",
+  "overlap": {
+    "scores": [
+      {
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "seraph_owl",
+          "iou": 0.79796,
+          "bright": 0.39799,
+          "dark": 0.39101,
+          "rms": 0.3945,
+          "panel": 0.3826
+        },
+        "highPairs": []
+      },
+      {
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "seraph_owl",
+          "iou": 0.79796,
+          "bright": 0.39799,
+          "dark": 0.39101,
+          "rms": 0.3945,
+          "panel": 0.3826
+        },
+        "highPairs": []
+      }
+    ],
+    "scores5": [
+      {
+        "highest": {
+          "left": "guardian_lion_pup",
+          "right": "dream_tapir",
+          "iou": 0.79924,
+          "bright": 0.29443,
+          "dark": 0.30716,
+          "rms": 0.3008,
+          "panel": 0.28862
+        },
+        "highPairs": []
+      },
+      {
+        "highest": {
+          "left": "guardian_lion_pup",
+          "right": "dream_tapir",
+          "iou": 0.79924,
+          "bright": 0.29443,
+          "dark": 0.30716,
+          "rms": 0.3008,
+          "panel": 0.28862
+        },
+        "highPairs": []
+      }
+    ]
+  },
+  "specs": "32 passed, 0 failed, 1 trade preview skipped (Model:GetBoundingBox unavailable in Lune). See finalcheck.log.",
+  "sheets": "base.png and max.png, all 156 species on the card background. 154 unchanged images from qa229, 2 new renders per stage."
+}

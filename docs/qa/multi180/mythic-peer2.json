@@ -1,0 +1,44 @@
+{
+  "report": {
+    "thaws": [],
+    "banners": [
+      [
+        "rareFind:09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "Player1 found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        127.54388639999888
+      ],
+      [
+        "rareFind:23ab49d7-3440-4325-bd41-4634e8b15fa3",
+        "Player1 found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        136.01076610000018
+      ],
+      [
+        "rareFind:4840bc71-d2ad-41e4-9548-d3c47a491154",
+        "Player1 found a <font color=\"#ff4d7a\">Mythic Amberheart Wyrm</font>!",
+        143.74426949999906
+      ]
+    ],
+    "events": [
+      [
+        "09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "divine",
+        127.42832989999806
+      ],
+      [
+        "23ab49d7-3440-4325-bd41-4634e8b15fa3",
+        "divine",
+        135.8942395999984
+      ],
+      [
+        "4840bc71-d2ad-41e4-9548-d3c47a491154",
+        "mythic",
+        143.6439614999981
+      ]
+    ]
+  },
+  "last": [],
+  "state": {
+    "beacons": 0,
+    "queued": 0
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "ms": 0.30189999961294234,
+  "result": [
+    {
+      "equipped": "firstThaw",
+      "reason": "not earned"
+    },
+    {
+      "equipped": "firstThaw",
+      "reason": "args"
+    },
+    {
+      "equipped": "firstThaw",
+      "reason": "args"
+    }
+  ],
+  "burst": [
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw",
+      "reason": "rate"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    },
+    {
+      "equipped": "firstThaw"
+    }
+  ],
+  "state": {
+    "rejections": [
+      "not earned",
+      "args",
+      "args",
+      "rate"
+    ],
+    "owned": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "equipped": "firstThaw",
+    "attribute": "firstThaw",
+    "announced": [
+      "firstThaw",
+      "frostbitten"
+    ]
+  }
+}

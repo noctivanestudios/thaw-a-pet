@@ -1,0 +1,71 @@
+{
+  "before": {
+    "rejections": [
+      "not earned",
+      "args",
+      "args",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate"
+    ],
+    "owned": [
+      "firstThaw",
+      "frostbitten",
+      "explorer"
+    ],
+    "equipped": "firstThaw",
+    "attribute": "firstThaw",
+    "announced": [
+      "firstThaw",
+      "frostbitten",
+      "explorer"
+    ]
+  },
+  "after": {
+    "rejections": [
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "not earned",
+      "not earned",
+      "not earned",
+      "not earned",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate",
+      "rate"
+    ],
+    "owned": [
+      "firstThaw",
+      "frostbitten",
+      "explorer"
+    ],
+    "equipped": "firstThaw",
+    "attribute": "firstThaw",
+    "announced": [
+      "firstThaw",
+      "frostbitten",
+      "explorer"
+    ]
+  },
+  "ms": 0.42580000081215985
+}

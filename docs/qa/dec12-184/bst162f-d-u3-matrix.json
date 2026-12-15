@@ -1,0 +1,444 @@
+[
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "radiant_sentinel",
+  "lines": "Habitat / Radiant Scar | Heartwood only / Blocks 0.51%",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     571.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     600
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.51%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     107,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     628.8
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#147 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 147
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "gildhorn_stag",
+  "lines": "Habitat / Radiant Scar | Heartwood only / Blocks 0.51%",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     571.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     600
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.51%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     107,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     628.8
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#148 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 148
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "lumenbark_bear",
+  "lines": "Habitat / Radiant Scar | Heartwood only / Blocks 0.03%  Great Ice 8.80% / Blocks | at most 1 per zone every 1-2 h",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks 0.03%  Great Ice 8.80%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     253,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks | at most 1 per zone every 1-2 h",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     316,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#150 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 150
+ },
+ {
+  "view": [
+   1967,
+   1124
+  ],
+  "same": false,
+  "lore": false,
+  "id": "wandering_bellshrine",
+  "lines": "Habitat / Radiant Scar | Heartwood only / Blocks <0.01%  Great Ice 0.26% / Blocks | at most 1 per zone every 6-12 h",
+  "warnings": [],
+  "body": [
+   993.8,
+   575
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Habitat",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "5dd16b",
+    "px": 18,
+    "fit": true,
+    "name": "Heading",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     64,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     556.3
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     261,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     585
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks <0.01%  Great Ice 0.26%",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line2",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     258,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     613.8
+    ]
+   },
+   {
+    "group": "Habitat",
+    "text": "Blocks | at most 1 per zone every 6-12 h",
+    "size": [
+     586.3,
+     25
+    ],
+    "color": "aeb8c9",
+    "px": 18,
+    "fit": true,
+    "name": "Line3",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal }",
+    "bounds": [
+     327,
+     22
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     1090,
+     642.5
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#151 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   693.8,
+   325
+  ],
+  "detail": [
+   993.8,
+   575
+  ],
+  "n": 151
+ }
+]

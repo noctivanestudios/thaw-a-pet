@@ -1,0 +1,262 @@
+{
+  "base": "7e134a5f",
+  "worktree": "f76d971d0bb9d030259409ae49ab4940cee5126d",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "pebbleback",
+    "fungus_tortoise",
+    "snow_hare",
+    "moon_rabbit"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "fungus_tortoise",
+      "templeback",
+      0.6006,
+      0.5405
+    ],
+    [
+      "pebbleback",
+      "fungus_tortoise",
+      0.689,
+      0.738
+    ],
+    [
+      "snow_hare",
+      "moon_rabbit",
+      0.7604,
+      0.713
+    ],
+    [
+      "pebbleback",
+      "reef_turtle",
+      0.5043,
+      0.5111
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "pebbleback": {
+      "Height": 1.839,
+      "Length": 3.7375,
+      "PartCount": 25,
+      "Width": 2.43
+    },
+    "fungus_tortoise": {
+      "Height": 2.2539,
+      "Length": 3.7375,
+      "PartCount": 25,
+      "Width": 2.7945
+    },
+    "snow_hare": {
+      "Height": 4.3693,
+      "Length": 2.4845,
+      "PartCount": 25,
+      "Width": 1.9914
+    },
+    "moon_rabbit": {
+      "Height": 6.9333,
+      "Length": 3.4964,
+      "PartCount": 28,
+      "Width": 3.2002
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (48 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 196,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0.011,
+          "tangle": 0.027,
+          "sink": 0.001
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 196,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0.012,
+          "tangle": 0.026,
+          "sink": 0.001
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterpebbleback": 7.62939453125e-06,
+    "afterfungus_tortoise": 0.0,
+    "aftersnow_hare": 0.0,
+    "aftermoon_rabbit": 0.06578729152679452,
+    "fivepebbleback": 7.62939453125e-06,
+    "fivefungus_tortoise": 0.04308438301086426,
+    "fivesnow_hare": 0.0,
+    "fivemoon_rabbit": 0.21423693895339957
+  },
+  "panel": [
+    [
+      "fungus_tortoise",
+      "templeback",
+      0.75714,
+      0.65081,
+      0.23576,
+      0.24999
+    ],
+    [
+      "pebbleback",
+      "fungus_tortoise",
+      0.74924,
+      0.77543,
+      0.17991,
+      0.20457
+    ],
+    [
+      "snow_hare",
+      "moon_rabbit",
+      0.69511,
+      0.61278,
+      0.21883,
+      0.2309
+    ],
+    [
+      "pebbleback",
+      "reef_turtle",
+      0.54956,
+      0.54104,
+      0.19764,
+      0.19907
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7604,
+      "snow_hare",
+      "moon_rabbit"
+    ],
+    [
+      0.738,
+      "pebbleback",
+      "fungus_tortoise"
+    ]
+  ],
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "polar": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 6,
+      "meanAt36": 1193.3999999999999
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1124.4705882352941
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "specs": "finalcheck.log 31 passed, 1 Studio trade preview skipped, 0 failures",
+  "remaining": [
+    {
+      "left": "elderbark_bear",
+      "right": "snow_penguin",
+      "iou": 0.81427,
+      "bright": 0.29556,
+      "dark": 0.2674,
+      "rms": 0.28148,
+      "panel": 0.26371
+    }
+  ],
+  "catalog": [
+    "indexed-final.png",
+    "focus-final.png"
+  ],
+  "review": "Snow Hare holds folded paws above the original snowshoes. Moon Rabbit has gold inner ears and a visible gold crescent, matte instead of white neon. Pebbleback crouches low under interlocking stones. Fungus Tortoise raises its head between three widely spaced mushroom caps. 64px silhouette overlap for this pair increased 0.74924 to 0.77543, but the color separation RMS increased 0.17991 to 0.20457. No new >=0.8 card pairs. The hare gained four parts. Restored original tail to rim offset to keep 0.024 bottom face clearance on evolved Pebbleback."
+}

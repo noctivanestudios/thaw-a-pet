@@ -1,0 +1,466 @@
+[
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.73961639404297,
+      2.996366024017334,
+      -688.0294189453125
+    ],
+    "goal": "134, 2.999999761581421, -688",
+    "start": [
+      111,
+      2.999999761581421,
+      -688
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.95267486572266,
+      2.9869863986968994,
+      -688.0147094726562
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_amber.Boundary.East",
+      "z": -688
+    },
+    "id": "amber",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.75489807128906,
+      2.9886634349823,
+      -692.9618530273438
+    ],
+    "goal": "-134, 2.999999761581421, -693",
+    "start": [
+      -111,
+      2.999999761581421,
+      -693
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.95042419433594,
+      2.9866206645965576,
+      -692.987548828125
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_amber.Boundary.West",
+      "z": -693
+    },
+    "id": "amber",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.73963165283203,
+      2.996365785598755,
+      -224.02906799316406
+    ],
+    "goal": "134, 2.999999761581421, -224",
+    "start": [
+      111,
+      2.999999761581421,
+      -224
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.95366668701172,
+      2.9870753288269043,
+      -224.01467895507812
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_birch.Boundary.East",
+      "z": -224
+    },
+    "id": "birch",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.7549057006836,
+      2.988664150238037,
+      -223.9614715576172
+    ],
+    "goal": "-134, 2.999999761581421, -224",
+    "start": [
+      -111,
+      2.999999761581421,
+      -224
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.96334838867188,
+      2.9982423782348633,
+      -223.9867706298828
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_birch.Boundary.West",
+      "z": -224
+    },
+    "id": "birch",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.73961639404297,
+      2.996366024017334,
+      -1157.029296875
+    ],
+    "goal": "134, 2.999999761581421, -1157",
+    "start": [
+      111,
+      2.999999761581421,
+      -1157
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.94485473632812,
+      2.9816219806671143,
+      -1157.0198974609375
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_coral.Boundary.East",
+      "z": -1157
+    },
+    "id": "coral",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.75489807128906,
+      2.988663673400879,
+      -1151.9615478515625
+    ],
+    "goal": "-134, 2.999999761581421, -1152",
+    "start": [
+      -111,
+      2.999999761581421,
+      -1152
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.96788024902344,
+      2.9895191192626953,
+      -1151.9808349609375
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_coral.Boundary.West",
+      "z": -1152
+    },
+    "id": "coral",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.73518371582031,
+      2.9976441860198975,
+      -2080.028076171875
+    ],
+    "goal": "134, 5.624819278717041, -2080",
+    "start": [
+      111,
+      5.624819278717041,
+      -2080
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.9659423828125,
+      3.0018091201782227,
+      -2080.017578125
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_forge.Boundary.East",
+      "z": -2080
+    },
+    "id": "forge",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.76004028320312,
+      2.9810469150543213,
+      -2079.97314453125
+    ],
+    "goal": "-134, 2.999999761581421, -2080",
+    "start": [
+      -111,
+      2.999999761581421,
+      -2080
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.93389892578125,
+      2.991830825805664,
+      -2080.024658203125
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_forge.Boundary.West",
+      "z": -2080
+    },
+    "id": "forge",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.7396240234375,
+      2.996366024017334,
+      -2544.02978515625
+    ],
+    "goal": "134, 2.999999761581421, -2544",
+    "start": [
+      111,
+      2.999999761581421,
+      -2544
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.9537353515625,
+      2.9870409965515137,
+      -2544.015625
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_grotto.Boundary.East",
+      "z": -2544
+    },
+    "id": "grotto",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -117.1859359741211,
+      2.999748468399048,
+      -2549.836181640625
+    ],
+    "goal": "-134, 2.999999761581421, -2549",
+    "start": [
+      -111,
+      2.999999761581421,
+      -2549
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.94572448730469,
+      2.995018482208252,
+      -2549.584228515625
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_grotto.Boundary.West",
+      "z": -2549
+    },
+    "id": "grotto",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.73961639404297,
+      2.996366024017334,
+      -1616.029296875
+    ],
+    "goal": "134, 2.999999761581421, -1616",
+    "start": [
+      111,
+      2.999999761581421,
+      -1616
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.95529174804688,
+      2.98756742477417,
+      -1616.0048828125
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_pine.Boundary.East",
+      "z": -1616
+    },
+    "id": "pine",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.75489807128906,
+      2.988663673400879,
+      -1615.9615478515625
+    ],
+    "goal": "-134, 2.999999761581421, -1616",
+    "start": [
+      -111,
+      2.999999761581421,
+      -1616
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.9459457397461,
+      2.9893085956573486,
+      -1616.0008544921875
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_pine.Boundary.West",
+      "z": -1616
+    },
+    "id": "pine",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.73955535888672,
+      2.996366500854492,
+      -3013.02978515625
+    ],
+    "goal": "134, 2.999999761581421, -3013",
+    "start": [
+      111,
+      2.999999761581421,
+      -3013
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.95381164550781,
+      2.987058162689209,
+      -3013.015625
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_polar.Boundary.East",
+      "z": -3013
+    },
+    "id": "polar",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.75489044189453,
+      2.9886634349823,
+      -3007.961669921875
+    ],
+    "goal": "-134, 3.2639997005462646, -3008",
+    "start": [
+      -111,
+      3.2639997005462646,
+      -3008
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.95059204101562,
+      2.9859917163848877,
+      -3007.98779296875
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_polar.Boundary.West",
+      "z": -3008
+    },
+    "id": "polar",
+    "side": "West"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      118.78356170654297,
+      2.9997830390930176,
+      -3472.029052734375
+    ],
+    "goal": "134, 2.999999761581421, -3472",
+    "start": [
+      111,
+      2.999999761581421,
+      -3472
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      118.94527435302734,
+      2.988865375518799,
+      -3471.9990234375
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": 119.5,
+      "name": "Workspace.World.Biomes.Biome_sanctum.Boundary.East",
+      "z": -3472
+    },
+    "id": "sanctum",
+    "side": "East"
+  },
+  {
+    "state": "Enum.HumanoidStateType.Running",
+    "mid": [
+      -118.75560760498047,
+      3.0118021965026855,
+      -3471.961669921875
+    ],
+    "goal": "-134, 3.0299997329711914, -3472",
+    "start": [
+      -111,
+      3.0299997329711914,
+      -3472
+    ],
+    "speed": 16,
+    "elapsed": 1.18,
+    "dest": [
+      -118.93907928466797,
+      3.011329412460327,
+      -3471.996826171875
+    ],
+    "expected": {
+      "d": 13.5,
+      "x": -119.5,
+      "name": "Workspace.World.Biomes.Biome_sanctum.Boundary.West",
+      "z": -3472
+    },
+    "id": "sanctum",
+    "side": "West"
+  }
+]

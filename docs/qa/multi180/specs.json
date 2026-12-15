@@ -1,0 +1,249 @@
+{
+  "ZoneGate.spec": {
+    "skipped": 0,
+    "passed": 9,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC1 every gate is a whole count within its zone's unconditioned Common-Rare species",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC1 the live counts never need a conditioned, inner-only, event-only or Epic+ species",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC2 synthetic catalogue: who counts towards a gate",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC3 ZoneLogic: species after the order, before the price; nothing changes",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC3 UnlockLogic: the species condition kind",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > ZON-10-AC3 the count reads on a dark plate on every host, above the player's name tag",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC4 never re-locks: unlocked zones stay open with an empty album",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC5 analytics: ZoneGateBlocked and ActivePlay are known events",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "ZoneGate.spec > RV150-AC5 server: a short gate is refused 'species' before range, nothing spent; logged once",
+        "ok": true
+      }
+    ]
+  },
+  "Titles.spec": {
+    "skipped": 0,
+    "passed": 10,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01 catalogue: about 45 titles, Common..Legendary, short plain texts, ids <= 40",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > Fairy title is pink, hidden until the first chase and granted once",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01 a title that names a pet rarity wears that rarity's colour",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01-AC1 every title: not earned one step below its threshold, earned at it",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01-AC1 release, sanitize and the title repair never remove an owned title",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01 catch counters, TitleEquip ownership, the tab view and the chat prefix",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01-AC4 layout: Titles cards and the Pets | Style tabs on every HUD frame (rev 111)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01-AC4 wardrobe card: name and Wear / Take off, no how-to line, on every HUD frame",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01-AC2 engine: First Thaw once, one TitleUnlocked, one toast, not again after a rejoin",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Titles.spec > TTL-01-AC3 engine: TitleEquip equips an owned title; every bad call is rejected and logged",
+        "ok": true
+      }
+    ]
+  },
+  "Flight.spec": {
+    "skipped": 1,
+    "passed": 25,
+    "failed": 0,
+    "results": [
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the flight species: Flyers, Rare and up, zones 3-8; plain Flyers never fly",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 flightAllowed: zones 3-8 (the Heartwood is zone 8's), blocks in their zone, 25+ catches",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 spans: taller than 7.5 and at most 12; never over the 6-stud or the 16-stud ridge",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the stored landing stays within 28 studs after Vector3 rounding",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a narrow landing window between two four-stud samples",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a second ridge beyond landing range cannot hide a crossing",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 spans start within 12 studs on the flee line or 25 degrees either side",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a HazardPool box and a 6-stud no-floor gap are spans; a 3-stud gap is not",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a separate floor gap or an off-grid secret rules out a ridge route",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 side route: 8+ longer than straight, at most 2.0 s at walkOf; no way round, none",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 landing: walkable, never a drift, prop, roof or ledge over 2; room, edges, open above",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 never within 10 studs of a secret along the whole arc, 6 of the hazard box",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 arcs: clear everything by 2, peak at most 14, air max(0.9 + 0.02 L, L / (walkOf + 8))",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC2 a flight's poses: no two ticks apart more than SnapshotLogic.CUT (no false teleport)",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a decision counts every query, at most 64; at the cap it gives up",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 at most FLY_PER_TICK decisions a tick (World.decide); none while it says no",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 tell 0.4 s at 0.3 x, state() sends landing, TrickDur, TrickTop; air; landing 0.4 s at 0.5 x",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 every 7 s / trick rate (within 5 %), at most 3 a chase, none after 25 s",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 never landing within 10 studs of the last take-off within 12 s",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 no passing landing: no flight, it runs on and looks again 0.5 s later",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 a carried tell reports only this tick's cover probes",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the pull: while ready at most 2 head-height rays a tick, none when not ready",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 the `flight` switch: no take-off starts, a tell ends, a flight in the air lands as planned",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05-AC1 outside a flight every CAT-03-AC1 bound holds; never inside a box",
+        "ok": true
+      },
+      {
+        "skipped": false,
+        "name": "Flight.spec > CAT-05 the square shadow: footprint-sized on the ground, smaller and fainter higher",
+        "ok": true
+      },
+      {
+        "skipped": true,
+        "err": "source scan runs offline (Lune)",
+        "name": "Flight.spec > CAT-05 Systems/Catch and CatchController: eligibility, the silent switch, no early landing",
+        "ok": true
+      }
+    ]
+  }
+}

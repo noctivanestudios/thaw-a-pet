@@ -1,0 +1,29 @@
+sourcemap.json
+roblox.yml
+build/
+Packages/
+DevPackages/
+ServerPackages/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+.env
+
+# Blender backups and Python caches
+*.blend1
+__pycache__/
+admin.sourcemap.json
+
+# QA evidence and art review renders stay outside Git (AGENTS.md "Git workflow")
+docs/qa/**/*.png
+docs/qa/**/*.jpg
+docs/qa/**/*.jpeg
+docs/qa/**/*.gif
+docs/qa/**/*.mp4
+docs/qa/**/*.webm
+art/review/
+
+# Local agent state
+.claude/worktrees/
+.claude/settings.local.json

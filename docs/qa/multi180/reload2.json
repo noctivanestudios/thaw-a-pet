@@ -1,0 +1,24 @@
+{
+  "before": {
+    "owned": [
+      "firstThaw"
+    ],
+    "rejections": [],
+    "announced": [
+      "firstThaw"
+    ],
+    "equipped": ""
+  },
+  "freed": 1,
+  "after": {
+    "owned": [
+      "firstThaw"
+    ],
+    "rejections": [],
+    "announced": [
+      "firstThaw"
+    ],
+    "equipped": ""
+  },
+  "loaded": 15
+}

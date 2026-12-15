@@ -1,0 +1,549 @@
+{
+  "build": "0e841cfb",
+  "scratch": {
+    "before": {
+      "sources": 650,
+      "checked": 650,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 650
+    },
+    "after": {
+      "sources": 650,
+      "checked": 650,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 650
+    },
+    "game": {
+      "enabled": true,
+      "auto": false,
+      "warn": [
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type"
+      ],
+      "boot": true,
+      "delivery": false,
+      "chat": "TextChatCommand",
+      "mock": true,
+      "deliveryExists": true,
+      "version": 7,
+      "remote": "RemoteEvent",
+      "staff": true,
+      "localOwner": true,
+      "alias": "/staff",
+      "ready": "[server] ready (51 systems)"
+    },
+    "client": {
+      "enabled": true,
+      "auto": false,
+      "warn": [
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type"
+      ],
+      "boot": false,
+      "delivery": false,
+      "chat": "TextChatCommand",
+      "silent": true,
+      "deliveryExists": true,
+      "controller": true,
+      "alias": "/staff",
+      "panel": false
+    },
+    "logs": {
+      "s": {
+        "playing": 0,
+        "gameSources": 0,
+        "logs": {
+          "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+          "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+          "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+          "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+        }
+      },
+      "c": {
+        "playing": 0,
+        "gameSources": 0,
+        "logs": {
+          "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+        }
+      }
+    }
+  },
+  "owner": {
+    "open": {
+      "canvas": 158,
+      "clipped": [],
+      "command": "summary",
+      "fits": true,
+      "children": [
+        [
+          "Argument",
+          16,
+          120,
+          544,
+          42
+        ],
+        [
+          "Reason",
+          16,
+          174,
+          544,
+          42
+        ],
+        [
+          "Activity",
+          16,
+          228,
+          544,
+          158
+        ],
+        [
+          "TextLabel",
+          16,
+          14,
+          390,
+          40
+        ],
+        [
+          "Close",
+          480,
+          14,
+          80,
+          40
+        ],
+        [
+          "Player",
+          16,
+          66,
+          266,
+          40
+        ],
+        [
+          "Command",
+          294,
+          66,
+          266,
+          40
+        ],
+        [
+          "Cancel",
+          16,
+          400,
+          160,
+          40
+        ],
+        [
+          "Submit",
+          188,
+          400,
+          372,
+          40
+        ]
+      ],
+      "size": "576, 456",
+      "panel": true,
+      "submit": "View",
+      "statusFits": true,
+      "clientViewport": "1967, 1124",
+      "argumentFits": true,
+      "reasonFits": true,
+      "reasonLength": 0,
+      "activityHeight": 158,
+      "status": "Select a player and command above.",
+      "buttonGap": 12,
+      "pos": "695.5, 305"
+    },
+    "cycle": {
+      "endState": "announce",
+      "summary": "summary | private",
+      "list": [
+        "summary",
+        "spectate",
+        "events",
+        "warn",
+        "kick",
+        "freeze",
+        "shortBan",
+        "longBan",
+        "killLocal",
+        "kill",
+        "announce"
+      ]
+    },
+    "preview": {
+      "canvas": 158,
+      "clipped": [],
+      "command": "announce",
+      "fits": true,
+      "children": [
+        [
+          "Argument",
+          16,
+          120,
+          544,
+          42
+        ],
+        [
+          "Reason",
+          16,
+          174,
+          544,
+          42
+        ],
+        [
+          "Activity",
+          16,
+          228,
+          544,
+          158
+        ],
+        [
+          "TextLabel",
+          16,
+          14,
+          390,
+          40
+        ],
+        [
+          "Close",
+          480,
+          14,
+          80,
+          40
+        ],
+        [
+          "Player",
+          16,
+          66,
+          266,
+          40
+        ],
+        [
+          "Command",
+          294,
+          66,
+          266,
+          40
+        ],
+        [
+          "Cancel",
+          16,
+          400,
+          160,
+          40
+        ],
+        [
+          "Submit",
+          188,
+          400,
+          372,
+          40
+        ]
+      ],
+      "size": "576, 456",
+      "panel": true,
+      "submit": "Confirm | announce",
+      "statusFits": true,
+      "clientViewport": "1967, 1124",
+      "argumentFits": true,
+      "reasonFits": true,
+      "reasonLength": 48,
+      "activityHeight": 158,
+      "status": "announce | This server | \nQA preview only. This message will be cancelled.",
+      "buttonGap": 12,
+      "pos": "695.5, 305"
+    },
+    "cancel": {
+      "cancel": {
+        "status": "",
+        "submit": "Preview",
+        "reason": 0
+      },
+      "canvas": 158,
+      "closed": true,
+      "previewFit": true,
+      "fieldWidth": 544,
+      "fieldFit": false,
+      "cancel2": "Preview",
+      "preview": "Confirm | announce",
+      "bounds": 1250,
+      "length": 200
+    },
+    "audit": {
+      "ok": true,
+      "events": [
+        {
+          "cmd": "summary",
+          "phase": "applied",
+          "via": "game"
+        },
+        {
+          "cmd": "summary",
+          "phase": "queued",
+          "via": "game"
+        }
+      ]
+    }
+  },
+  "guest": {
+    "handler": {
+      "kickPreview": false,
+      "commands": [],
+      "otherCalls": 0,
+      "opened": false
+    },
+    "ui": {
+      "panel": false
+    }
+  },
+  "roles": {
+    "Helper": {
+      "server": {
+        "kickPreview": false,
+        "commands": [
+          "summary",
+          "spectate",
+          "warn"
+        ],
+        "otherCalls": 0,
+        "opened": true
+      },
+      "client": {
+        "min": 12,
+        "fit": true,
+        "list": [
+          "summary",
+          "spectate",
+          "warn"
+        ],
+        "clipped": [],
+        "initial": "summary",
+        "closed": true
+      }
+    },
+    "Moderator": {
+      "server": {
+        "kickPreview": true,
+        "commands": [
+          "summary",
+          "spectate",
+          "events",
+          "warn",
+          "kick",
+          "freeze",
+          "shortBan"
+        ],
+        "otherCalls": 0,
+        "opened": true
+      },
+      "client": {
+        "min": 12,
+        "fit": true,
+        "list": [
+          "summary",
+          "spectate",
+          "events",
+          "warn",
+          "kick",
+          "freeze",
+          "shortBan"
+        ],
+        "clipped": [],
+        "initial": "summary",
+        "closed": true
+      }
+    },
+    "Admin": {
+      "server": {
+        "kickPreview": true,
+        "commands": [
+          "summary",
+          "spectate",
+          "events",
+          "warn",
+          "kick",
+          "freeze",
+          "shortBan",
+          "longBan",
+          "killLocal",
+          "kill",
+          "announce"
+        ],
+        "otherCalls": 0,
+        "opened": true
+      },
+      "client": {
+        "min": 12,
+        "fit": true,
+        "list": [
+          "summary",
+          "spectate",
+          "events",
+          "warn",
+          "kick",
+          "freeze",
+          "shortBan",
+          "longBan",
+          "killLocal",
+          "kill",
+          "announce"
+        ],
+        "clipped": [],
+        "initial": "summary",
+        "closed": true
+      }
+    }
+  },
+  "engine": [
+    {
+      "name": "StaffCommand",
+      "details": [
+        {
+          "skip": false,
+          "name": "StaffCommand.spec > RBAC-03 private role list, permissions, self and peer targets",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "StaffCommand.spec > RBAC-03 confirm binds actor and target, expires after 60 seconds and filters before visibility",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "StaffCommand.spec > RBAC-03 revoked access, outage, departure, cancellation, failure and pause all refuse",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "StaffCommand.spec > RBAC-01 staff writes stop at each role cap and denial appears in audit",
+          "ok": true
+        }
+      ],
+      "skipped": 0,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "name": "AdminCommands",
+      "details": [
+        {
+          "skip": false,
+          "name": "AdminCommands.spec > RBAC-02 all console writers resolve and staff lists contain distinct allowed names",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "AdminCommands.spec > RBAC-02 duration boundaries, local scope and normalized targets",
+          "ok": true
+        }
+      ],
+      "skipped": 0,
+      "passed": 2,
+      "failed": 0
+    },
+    {
+      "name": "Rbac",
+      "details": [
+        {
+          "skip": false,
+          "name": "Rbac.spec > RBAC-01 missing acknowledgement after roster write never repeats a grant",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "Rbac.spec > RBAC-01 every role on both surfaces, unknown commands and staff targets",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "Rbac.spec > RBAC-01 grants enforce rank, immutable root, revision and bounded roster",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "Rbac.spec > RBAC-01 configured rolling limits survive a second server, expire and exempt owner",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "Rbac.spec > RBAC-01 refresh, revoke, stale port and recovery",
+          "ok": true
+        }
+      ],
+      "skipped": 0,
+      "passed": 5,
+      "failed": 0
+    },
+    {
+      "name": "PetReg",
+      "details": [
+        {
+          "skip": false,
+          "name": "PetReg.spec > SAFE-07 same incident in scan and ledger scores once, including retries",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "PetReg.spec > SAFE-07 copied provenance at the right hop cannot replace the true holder",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "PetReg.spec > SAFE-07 canonical IDs and all revert keys round trip in a six-hop evolved record",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "PetReg.spec > SAFE-07 first, next, replay, divergent same-hop and removal tombstone",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "PetReg.spec > SAFE-07 async ordered retries never stall the caller or advance before prior success",
+          "ok": true
+        },
+        {
+          "skip": false,
+          "name": "PetReg.spec > SAFE-07 paginated chain spans more than the six saved ids, identifies both parties and origin",
+          "ok": true
+        }
+      ],
+      "skipped": 0,
+      "passed": 6,
+      "failed": 0
+    },
+    {
+      "name": "Suspicion",
+      "details": [
+        {
+          "skip": false,
+          "name": "Suspicion.spec > SAFE-07 deferred duplicate detection resolves with exactly the loaded case",
+          "ok": true
+        },
+        {
+          "skip": true,
+          "err": "source scan runs offline (Lune)",
+          "name": "Suspicion.spec > SAFE-03-AC3 wiring: every source hook is connected and nothing bans or kicks",
+          "ok": true
+        }
+      ],
+      "skipped": 1,
+      "passed": 31,
+      "failed": 0
+    }
+  ],
+  "lune": {
+    "passed": 49,
+    "failed": 0,
+    "skipped": 0
+  }
+}

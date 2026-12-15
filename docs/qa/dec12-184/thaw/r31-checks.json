@@ -1,0 +1,668 @@
+{
+    "Thaw":  {
+                 "skipped":  0,
+                 "passed":  18,
+                 "failed":  0,
+                 "results":  [
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC2 only Titan and Core zone blocks in Grotto, Polar and the Sanctuary take helpers",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC2 Helpers off or two helpers refuse with `helpers`; other blocks stay `reserved`",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC2 the Helpers setting defaults on; Warm Hands at 25 helped, Helping Hand at 1",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC1 offline: a line another player advanced in the last 2 s melts nothing for a helper",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC1 offline: each participant melts at its own seconds per spot",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC1 offline: helpers close their own lines; a closed layer moves everyone on",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e F-g offline: in lockstep the holder\u0027s line always advances; the second beam melts nothing on it",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e F-g offline (rev 161b): told the holds, the second tracer takes a free line and both progress",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e F-g offline (rev 161b): the holds a traceSync carries, read and applied on the client",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e F-g offline (rev 161b): a report that only warmed a line never pulls the shared melt back",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e COR-01-AC1 offline: two players on different lines are contributors; a watcher is not",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e COR-01-AC2 offline: a solo player traces every line and completes the Core Ice",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e COR-01 clock, fade, Coins floor, one rare reward per event, random order",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "CoThaw.spec \u003e ZON-07-AC3 logic: the Grotto glow by rarity; Low effects only Epic+ and at most 12",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "Thaw.spec \u003e R14 thaw: the client thaw from attributes equals the server thaw for every block",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "Thaw.spec \u003e R14 melt per heater tier (rev 124: no faster above the full-speed heat); width narrows, speed only melts faster",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "Thaw.spec \u003e ICE-03-AC1 budget: a Birch Small Common block at the Pocket Heater traces in 4-8 s (rev 136)",
+                                     "ok":  true
+                                 },
+                                 {
+                                     "skipped":  false,
+                                     "name":  "Thaw.spec \u003e R14 thaw engine: snapshot and server agree; honest samples melt, samples beside do not",
+                                     "ok":  true
+                                 }
+                             ]
+             },
+    "ThawStroke":  {
+                       "skipped":  0,
+                       "passed":  5,
+                       "failed":  0,
+                       "results":  [
+                                       {
+                                           "skipped":  false,
+                                           "name":  "ThawStroke.spec \u003e the shard starts on the closest cut and follows either drag direction",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "ThawStroke.spec \u003e a line completing on lift remembers its last drag through a pause",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "ThawStroke.spec \u003e idle, re-entry and retracing a closed seam produce no contact",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "ThawStroke.spec \u003e restored cuts stay quiet, a local cut survives reveal and resize until rollback",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "ThawStroke.spec \u003e the raised lip stays inside the groove, settles once and never flashes back",
+                                           "ok":  true
+                                       }
+                                   ]
+                   },
+    "ThawRegions":  {
+                        "skipped":  0,
+                        "passed":  4,
+                        "failed":  0,
+                        "results":  [
+                                        {
+                                            "skipped":  false,
+                                            "name":  "ThawRegions.spec \u003e THAW | each strip covers the face once and stays connected to a permanent pet core",
+                                            "ok":  true
+                                        },
+                                        {
+                                            "skipped":  false,
+                                            "name":  "ThawRegions.spec \u003e THAW | an entire crossing and a grazing rim both hold their backing",
+                                            "ok":  true
+                                        },
+                                        {
+                                            "skipped":  false,
+                                            "name":  "ThawRegions.spec \u003e THAW | the Dambuilder star never cuts out the pet or the next layer in either order",
+                                            "ok":  true
+                                        },
+                                        {
+                                            "skipped":  false,
+                                            "name":  "ThawRegions.spec \u003e THAW | three dense layers keep every open path on ice through the last sample",
+                                            "ok":  true
+                                        }
+                                    ]
+                    },
+    "ThawFeel":  {
+                     "skipped":  0,
+                     "passed":  10,
+                     "failed":  0,
+                     "results":  [
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 within reach: the player already stands in front of the face (rev 161g: stays if clear)",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 out of reach: behind the block, too far, far beside it or pressed to the face",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 walk legs: arrival ends a leg at once; a stall ends it after STALL_TIME, not LEG_MAX",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 a blocked walk holds the beam back for a moment, then one framing at most",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 miss glow: visible at once on a miss, no flicker, grows with the meter",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 hiss: follows the melt rate, eased, never switched per frame",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 strain: louder with the meter, one warning per crossing, re-armed below",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 125 corrections ease when small and snap when large; layers fade out",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 161g the character steps aside out of the focus view; the stance stays in reach",
+                                         "ok":  true
+                                     },
+                                     {
+                                         "skipped":  false,
+                                         "name":  "ThawFeel.spec \u003e rev 161g while tracing: a drift over the face steps aside again; the thaw spot never does",
+                                         "ok":  true
+                                     }
+                                 ]
+                 },
+    "SideCracks":  {
+                       "skipped":  0,
+                       "passed":  8,
+                       "failed":  0,
+                       "results":  [
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 side cracks: seeded, off the line with a kink, clear of every line, both sides",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 rev 161h side crack look: hidden until SHOW, START at once, full within GROW",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e Open tips stay legible up to the final cut without widening the target",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 rev 161h side crack colour: the cleared seam\u0027s at every stage, every zone",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 rev 161h side crack timing: shown on the paint its sample melts (instant and dwell, every zone)",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 rev 161h side crack timing: a seam cleared at once shows every crack at once",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 rev 161h side cracks: a traceSync that rolls the melt back hides them; a new melt shows them",
+                                           "ok":  true
+                                       },
+                                       {
+                                           "skipped":  false,
+                                           "name":  "SideCracks.spec \u003e TRC-05 rev 161e side crack width: the cleared seam\u0027s, always thinner and shorter than a line",
+                                           "ok":  true
+                                       }
+                                   ]
+                   },
+    "Breakout-command":  {
+                             "skipped":  0,
+                             "failed":  0,
+                             "passed":  5,
+                             "results":  [
+                                             {
+                                                 "ok":  true,
+                                                 "name":  "Breakout.spec \u003e rev 162b every ice class has a shard flight; an unknown class gets the longest",
+                                                 "skipped":  false
+                                             },
+                                             {
+                                                 "ok":  true,
+                                                 "name":  "Breakout.spec \u003e rev 162b the runner starts at or after the break\u0027s end + the beat, for every class",
+                                                 "skipped":  false
+                                             },
+                                             {
+                                                 "ok":  true,
+                                                 "name":  "Breakout.spec \u003e a delayed tick credits only the glance to the ring and only the tail to movement",
+                                                 "skipped":  false
+                                             },
+                                             {
+                                                 "ok":  true,
+                                                 "name":  "Breakout.spec \u003e rev 162b the beat\u0027s glance turns the drawn pet towards its owner\u0027s side, not round",
+                                                 "skipped":  false
+                                             },
+                                             {
+                                                 "ok":  true,
+                                                 "name":  "Breakout.spec \u003e rev 162b the client animation and the server hold read the same Config/Breakout",
+                                                 "skipped":  false
+                                             }
+                                         ]
+                         },
+    "Shake":  {
+                  "skipped":  0,
+                  "passed":  4,
+                  "failed":  0,
+                  "results":  [
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Shake.spec \u003e THAW | seam kick settles and release eases out within the breakout hold",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Shake.spec \u003e THAW shake: ramps in ~0.15 s, eases out with inertia over ~0.5 s, never leaves 0..1",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Shake.spec \u003e THAW shake: zero at rest, small, smooth, centred, a little stronger per heater tier",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Shake.spec \u003e THAW rev 161e shake: only while the beam heats, off by the setting or Reduced Motion, eases out",
+                                      "ok":  true
+                                  }
+                              ]
+              },
+    "ThawRejects":  {
+                        "skipped":  0,
+                        "passed":  2,
+                        "failed":  0,
+                        "results":  [
+                                        {
+                                            "skipped":  false,
+                                            "name":  "ThawRejects.spec \u003e ANA-01 RejectTally: per remote and reason, once per flush, bounded",
+                                            "ok":  true
+                                        },
+                                        {
+                                            "skipped":  false,
+                                            "name":  "ThawRejects.spec \u003e ANA-01 engine: refused thaw reports reach ThawRejected through Guard, once per pair",
+                                            "ok":  true
+                                        }
+                                    ]
+                    },
+    "PetMeta":  {
+                    "skipped":  0,
+                    "passed":  21,
+                    "failed":  0,
+                    "results":  [
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC1 each Epic-or-rarer species has one talent (55) or one skill (19); none below Epic",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC2 talent size, one copy per species, sum and cap, on show only",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC2 no Epic-or-rarer pet on show and no huddle: every stat as before (ARC-01-AC3)",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01 kinds act through their stats: income after the coin cap, catch Coins, ring rate, collector",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01 thaw talents and Hearth narrow the line width (rev 69 lineWidth, WIDTH_ON)",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC4 Show best keeps talents, upgrades stars, swaps an Income talent only when income rises",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC5 the bonus line: at most 40 characters, grey when it does not count, (max) at the cap",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC5 Bestiary L4: the abilities line names every talent kind and skill without a number",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e TAL-01-AC6 the Lynx\u0027s talent line is the Pets detail line; a bound Lynx counts like any pet",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e SKL-01-AC1 strength and every skill\u0027s value and limit for every species and star",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e FAIRY-01 one rarity-scaled skill per fairy and only one unit with a local follower",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e SKL-01 skills apply only while following; Wide net and Steady feed the catch stats",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e SKL-01-AC5 Keen nose: the rarest thawable, unreserved block in range, nearest on a tie",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e SKL-01-AC8 the same skill never stacks: the strongest applies, the other\u0027s line is grey",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01-AC1 25 huddles of 2-4 distinct species, the В§3 members, kinds and units, sized to the slots",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01-AC3 active only while every member is in its place; reveal at half; views name found members only",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01 completion, release keeps the member named, a 2-member huddle reveals and completes at once",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01-AC4 Follow them plans: stored first, free slots first, protected huddles, refusals",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01-AC6 Put on base plans: on show stays, stored first, free slots, then the weakest earners",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01 rev 129: the synergy achievement counts complete follow and base synergies alike",
+                                        "ok":  true
+                                    },
+                                    {
+                                        "skipped":  false,
+                                        "name":  "PetMeta.spec \u003e HDL-01-AC5 load repair drops unknown keys and values without s; the backfill reveals quietly",
+                                        "ok":  true
+                                    }
+                                ]
+                },
+    "Qlt02":  {
+                  "skipped":  0,
+                  "passed":  13,
+                  "failed":  0,
+                  "results":  [
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC1 texts: every grade, Spark\u0027s modifier only, no middle dot",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC1 no size line (rev 51), the Spark line Spark only",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC1 plate look: tier marks, readable colours, never a rarity colour",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC1 tier marks read apart in a still: each step changes two or more cues",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC1 Pets card corners: plate top right, badges clear by 12 px, tick clear",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC3 Keep best step fits every frame: 48 px buttons, 12 px gaps, texts fit",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC3 Keep best: beyond the top K by income, never protected, capped by rarity and S / S+",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC4 Spark titles: exact thresholds, never lost, Pristine Finder secret",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC5 glints: at most 20, the nearest S / S+ in range, none with Low effects",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC2 rules: the rare-find banner requires Mythic+ even for S+",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02 strings pass the glyph rule (no middle dot, no bullet)",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC2 engine: Best yet! only on a new best, one SparkBest, PetCaught grade",
+                                      "ok":  true
+                                  },
+                                  {
+                                      "skipped":  false,
+                                      "name":  "Qlt02.spec \u003e QLT-02-AC3 engine: a Keep best selection is re-checked under PetRelease",
+                                      "ok":  true
+                                  }
+                              ]
+              },
+    "PetMetaEngine":  {
+                          "skipped":  0,
+                          "passed":  6,
+                          "failed":  0,
+                          "results":  [
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e TAL-01-AC3 engine: talents on show narrow the lines, speed the net, pay more Coins after the x6 cap, raise the collector cap; ExhibitRemove drops them within 1 s",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e TAL-01-AC4 engine: Show best protects followers and talents and improves steady income",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e SKL-01-AC2 engine: Sure-foot applies within 1 s of following and ends within 1 s of Store",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e SKL-01-AC6 engine: Magnet pays the collector once through Wallet and resets it",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e HDL-01-AC2/AC4/AC6 engine: reveal at half, complete, HuddleBase, HuddleFollow and refusals",
+                                              "ok":  true
+                                          },
+                                          {
+                                              "skipped":  false,
+                                              "name":  "PetMetaEngine.spec \u003e rev 90 engine: Systems/Heat counts research, a Heat talent on show, a Heat huddle; snapshot and thaw use it",
+                                              "ok":  true
+                                          }
+                                      ]
+                      },
+    "support-star-stop":  {
+                              "core":  20,
+                              "connected":  100,
+                              "center":  true,
+                              "lines":  [
+                                            {
+                                                "missed":  0,
+                                                "covered":  1010,
+                                                "n":  1010,
+                                                "closed":  false
+                                            }
+                                        ],
+                              "underFeet":  true,
+                              "layer":  1,
+                              "total":  100,
+                              "visible":  100
+                          },
+    "support-star-closed":  {
+                                "core":  20,
+                                "connected":  70,
+                                "center":  true,
+                                "lines":  [
+                                              {
+                                                  "missed":  0,
+                                                  "covered":  808,
+                                                  "n":  808,
+                                                  "closed":  false
+                                              },
+                                              {
+                                                  "missed":  0,
+                                                  "covered":  505,
+                                                  "n":  505,
+                                                  "closed":  false
+                                              }
+                                          ],
+                                "underFeet":  true,
+                                "layer":  2,
+                                "total":  100,
+                                "visible":  70
+                            },
+    "support-arc-done":  {
+                             "core":  20,
+                             "connected":  48,
+                             "center":  true,
+                             "lines":  [
+                                           {
+                                               "missed":  287,
+                                               "covered":  521,
+                                               "n":  808,
+                                               "closed":  true
+                                           },
+                                           {
+                                               "missed":  0,
+                                               "covered":  505,
+                                               "n":  505,
+                                               "closed":  false
+                                           }
+                                       ],
+                             "underFeet":  true,
+                             "layer":  2,
+                             "total":  100,
+                             "visible":  48
+                         },
+    "support-arc-low":  {
+                            "core":  10,
+                            "connected":  40,
+                            "center":  true,
+                            "lines":  [
+                                          {
+                                              "missed":  251,
+                                              "covered":  557,
+                                              "n":  808,
+                                              "closed":  true
+                                          },
+                                          {
+                                              "missed":  0,
+                                              "covered":  505,
+                                              "n":  505,
+                                              "closed":  false
+                                          }
+                                      ],
+                            "underFeet":  true,
+                            "layer":  2,
+                            "total":  60,
+                            "visible":  40
+                        },
+    "support-arc-restored":  {
+                                 "core":  20,
+                                 "connected":  48,
+                                 "center":  true,
+                                 "lines":  [
+                                               {
+                                                   "missed":  287,
+                                                   "covered":  521,
+                                                   "n":  808,
+                                                   "closed":  true
+                                               },
+                                               {
+                                                   "missed":  0,
+                                                   "covered":  505,
+                                                   "n":  505,
+                                                   "closed":  false
+                                               }
+                                           ],
+                                 "underFeet":  true,
+                                 "layer":  2,
+                                 "total":  100,
+                                 "visible":  48
+                             }
+}

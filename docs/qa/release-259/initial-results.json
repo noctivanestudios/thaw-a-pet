@@ -1,0 +1,824 @@
+{
+  "baseline": "f0cacd0b",
+  "audit": {
+    "nodePassed": 2,
+    "lunePassed": {
+      "AdminCommands": 3,
+      "AdminGate": 7,
+      "Economy": 10,
+      "EconomyDays": 5,
+      "EconomyGuard": 3,
+      "Freeze": 4,
+      "Guard": 5,
+      "Journal": 13,
+      "KillSwitch": 21,
+      "KillSwitchGates": 5,
+      "PetReg": 6,
+      "Purchases": 25,
+      "Rbac": 5,
+      "Sanctions": 3,
+      "SecurityContract": 22,
+      "Shop": 11,
+      "StaffCommand": 5,
+      "Suspicion": 32,
+      "Trade": 16,
+      "TradeJournal": 32,
+      "VoucherRepair": 3,
+      "Vouchers": 10
+    },
+    "luneSkipped": [
+      "Guard.spec > audit A9 engine: 500 over-limit calls run the rejection hooks twice, with every drop counted"
+    ],
+    "extraOffline": [
+      "AdminActions.spec > ADM-02: Coins change by a whole delta and never go below 0",
+      "AdminActions.spec > ADM-02: Heat is set through the heater tier 1-12",
+      "AdminActions.spec > ADM-02: a pet is added with species, variant, size, stars and Spark grade",
+      "AdminActions.spec > ADM-02: a full collection refuses a new pet",
+      "AdminActions.spec > ADM-02: removing a pet leaves its place; a pet in a trade or an unsettled trade refuses",
+      "AdminActions.spec > ADM-02: boosts add minutes from now or from their end; 0 clears",
+      "AdminActions.spec > ADM-02: unknown kinds refuse; later features register theirs (vouchers)",
+      "AdminActions.spec > ADM-05: bans are timed or permanent, unban keeps the history, history is capped",
+      "AdminActions.spec > ADM-06: the audit log keeps who, when, target, action, before/after and reason",
+      "AdminActions.spec > ADM-01: the console shares the game's store names; per-player keys carry the UserId",
+      "KillAdmin.spec > SAFE-05 S5-M2 kill preview: omitted fields default, malformed ones are refused",
+      "KillAdmin.spec > SAFE-05 S5-M2 the confirm applies the stored preview only, never the commit's fields",
+      "KillAdmin.spec > SAFE-05 S5-M2 denied confirms write, mirror and ping nothing",
+      "KillAdmin.spec > SAFE-05 a channel change during a store-backed preview discards its token",
+      "KillAdmin.spec > SAFE-05 S5-M1 an unreadable stored record is never written over",
+      "StaffAdmin.spec > RBAC-02 Handler applies only the reviewed grant and shares its filtered audit and revision",
+      "StaffAdmin.spec > RBAC-02 Handler refuses peers, self, lower roles and non-owner Admin grants",
+      "StaffAdmin.spec > RBAC-02 Handler refuses stale previews, revocation, filter failure and expired confirms"
+    ]
+  },
+  "solo": {
+    "scope": {
+      "sources": 653,
+      "checked": 653,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 653
+    },
+    "repair": {
+      "note": [
+        {
+          "case": true,
+          "code": "invalid",
+          "phase": "applied",
+          "verb": "freeze",
+          "why": "Invalid pet repaired during load",
+          "system": true
+        }
+      ],
+      "after": {
+        "pets": 0,
+        "score": 0,
+        "tier": "none",
+        "loaded": true,
+        "cases": 0
+      },
+      "repeatNotes": 1,
+      "journal": true,
+      "prior": {
+        "pets": 0,
+        "score": 0,
+        "tier": "none",
+        "loaded": true,
+        "cases": 0
+      },
+      "stars": 1,
+      "sz": 1,
+      "repeatScore": {
+        "pets": 0,
+        "score": 0,
+        "tier": "none",
+        "loaded": true,
+        "cases": 0
+      },
+      "saved": true,
+      "input": [
+        9,
+        7
+      ],
+      "sameCase": true,
+      "portRead": true,
+      "freeze": "invalid"
+    },
+    "presentation": {
+      "collection": [
+        {
+          "txt": "Under review.",
+          "fit": true,
+          "name": "Value",
+          "size": "357.5, 30"
+        },
+        {
+          "txt": "Under review",
+          "fit": true,
+          "name": "Value",
+          "size": "357.5, 30"
+        }
+      ],
+      "simulatedPartner": {
+        "overlay": true,
+        "enabled": false,
+        "rendered": true,
+        "mask": 0.3799999952316284,
+        "size": "107.5, 107.5"
+      }
+    },
+    "tests": [
+      {
+        "name": "Guard",
+        "details": [
+          {
+            "skip": false,
+            "name": "Guard.spec > invalid integers are rejected with a reason",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "Guard.spec > numbers, strings, enums, booleans and user ids",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "Guard.spec > argument lists: missing, extra and optional arguments",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "Guard.spec > token bucket: call 21 within 1 s is refused, refills after 1 s",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "Guard.spec > audit A9 rate drops: the first of a window reported at once, the rest once, none lost",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "Guard.spec > audit A9 engine: 500 over-limit calls run the rejection hooks twice, with every drop counted",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "EconomyGuard.spec > SAFE-04 reconcile sources, sinks, admin adjustments and earned counter",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "EconomyGuard.spec > SAFE-04 per-source rates, nonrepeatable credits and reference integrity",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "EconomyGuard.spec > SAFE-04 uid substitution and thaw counts",
+            "ok": true
+          }
+        ],
+        "skipped": 0,
+        "passed": 9,
+        "failed": 0
+      },
+      {
+        "name": "VouchersEngine",
+        "details": [
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-01 the QA command validates amount, type, target and origin before granting",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-02 restricted prompts, cap and late receipts have distinct rules",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > INV-01 earned first, review, manual boost and duplicate unlock through server",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-04 Coin Pouch checks exact room before Wallet writes",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-02 failed festival save restores held unit, only confirmed debit starts festival",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-02 provisional debit reserves room until rollback",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-02 releasing while festival is provisional saves the refund once, even on late confirmation",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > paid receipt, discount, earned use, paid use and swap produce distinct events",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "VouchersEngine.spec > VOU-03 a pending trade defers a new receipt before recording it",
+            "ok": true
+          }
+        ],
+        "skipped": 0,
+        "passed": 9,
+        "failed": 0
+      },
+      {
+        "name": "PurchasesEngine",
+        "details": [
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > SHP-01-AC1 engine: one PurchaseId twice and after 150 newer receipts grants once",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > a failed save: NotProcessedYet, nothing in the profile or the stored copy",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > unknown and placeholder product ids are refused by the live ProcessReceipt callback",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > R16 and placeholders at the prompt: restricted users get no rate boost prompt",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > a receipt banks a voucher and only explicit use extends the clock or credits coins",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > audit A3 engine: a malformed coinsEarned or a failing analytics call never pays twice",
+            "ok": true
+          },
+          {
+            "skip": false,
+            "name": "PurchasesEngine.spec > placeholder passes are never asked about",
+            "ok": true
+          }
+        ],
+        "skipped": 0,
+        "passed": 7,
+        "failed": 0
+      }
+    ],
+    "ceiling": {
+      "before": {
+        "pets": 0,
+        "score": 111.99,
+        "tier": "review",
+        "loaded": true,
+        "cases": 2
+      },
+      "baseline": {
+        "pets": 0,
+        "score": 111.99,
+        "tier": "review",
+        "loaded": true,
+        "cases": 2
+      },
+      "cap": 50,
+      "t": 0.6837517000094522,
+      "after": {
+        "pets": 1,
+        "score": 121.99,
+        "tier": "review",
+        "loaded": true,
+        "cases": 2
+      },
+      "granted": 51,
+      "recentSignals": [
+        {
+          "signal": "net.forge",
+          "reference": "TitleEquip"
+        },
+        {
+          "signal": "net.forge",
+          "reference": "TitleEquip"
+        },
+        {
+          "signal": "net.forge",
+          "reference": "TitleEquip"
+        },
+        {
+          "signal": "econ.drift"
+        },
+        {
+          "signal": "econ.impossible"
+        },
+        {
+          "signal": "econ.pets",
+          "reference": "thaws 51"
+        }
+      ]
+    },
+    "sound": {
+      "s": {
+        "playing": 0,
+        "sources": 0
+      },
+      "c": {
+        "playing": 0,
+        "sources": 0
+      }
+    }
+  },
+  "pairs": {
+    "version": "b1bc192d",
+    "scope": {
+      "sources": 653,
+      "checked": 653,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 653
+    },
+    "columns": [
+      "guest",
+      "pets",
+      "freed",
+      "coins",
+      "heater",
+      "coinsEarned",
+      "followers",
+      "album",
+      "titles",
+      "zones",
+      "ftue",
+      "warmth",
+      "idle"
+    ],
+    "results": {
+      "SecurityFuzz": {
+        "passed": 12,
+        "failed": 2,
+        "skipped": 0,
+        "errors": [
+          [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the RemoteFunctions answer each player their own data",
+            "expected , got GetProfile Player2: not that player's state and pets\nGetProfile Player1: not that player's state and pets"
+          ],
+          [
+            "SecurityFuzz.spec > SAFE-01 SecurityFuzz requires executed cases",
+            "expected , got functions"
+          ]
+        ],
+        "before": [
+          [
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "after": [
+          [
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "drift": []
+      },
+      "TradeEngine": {
+        "passed": 0,
+        "failed": 19,
+        "skipped": 0,
+        "errors": [
+          [
+            "TradeEngine.spec > TRD-01-AC1 + QLT-03-AC1 engine: a change clears Ready; double confirm swaps, keeps sk, history on both",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > TRD-01-AC2 engine: forged offers are refused and the offer stays as it was",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > TRD-01-AC3 engine: prompt use, requests Off, a cancelled invite, 30 studs, walking away",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > TRD-02-AC2 engine: B leaves during the countdown: cancelled, pets unlocked, exhibits unchanged",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > crash after the decision, then both reload: one owner per pet, grades kept (QLT-03-AC1 run 2)",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > a pendingTrade save that throws aborts: nothing moves, the pets unlock",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > a ledger outage: undecided, pets stay locked; the next load settles it as aborted",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > a pet moved during the countdown, a double confirm and forged ids: one decision at most",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > audit M1 engine: Ready and Confirm for the offer before a swap are refused 'changed'",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > audit M2 engine: a second commit within 20 s is refused; a low budget aborts busy",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > audit M3 engine: gives of a set pendingTrade stay locked even after the open-trade lock is cleared",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > audit L5 engine: an invite to a player who is thawing is refused 'trade focus'",
+            "ServerStorage.TestsSubset.TradeEngine.spec:192: expected TradeInvite trade focus, got TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > audit #5 engine: accept re-checks thaw focus on both sides",
+            "ServerStorage.TestsSubset.TradeEngine.spec:192: expected true, got false"
+          ],
+          [
+            "TradeEngine.spec > VOU-03 swap journals each paid side once",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > VOU-03 gift journals each paid side once",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > VOU-03 recovery journals each paid side once",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > VOU-03 mixed journals each paid side once",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > INV-01 earned boosts are bound and respect the cap",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ],
+          [
+            "TradeEngine.spec > VOU-03 the private picker refreshes on spend and policy changes without changing the deal",
+            "ServerStorage.TestsSubset.TradeEngine.spec:119: no invite: TradeInvite starting"
+          ]
+        ],
+        "before": [
+          [
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "after": [
+          [
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "drift": [
+          -2,
+          -1
+        ]
+      },
+      "KillSwitchEngine": {
+        "passed": 3,
+        "failed": 2,
+        "skipped": 0,
+        "errors": [
+          [
+            "KillSwitchEngine.spec > SAFE-05-AC2 each mechanic: on, one paused refusal and toast, state unchanged; off, the work happens",
+            "ServerStorage.TestsSubset.KillSwitchEngine.spec:170: expected shop off:  0, got shop off: ShopAction:unavailable 1"
+          ],
+          [
+            "KillSwitchEngine.spec > SAFE-05-AC2 income: each source withheld exactly, the others pay, one notice; receipts still granted",
+            "ServerStorage.TestsSubset.KillSwitchEngine.spec:170: expected  0 prompts 1, got ShopAction:unavailable 1 prompts 0"
+          ]
+        ],
+        "before": [
+          [
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "after": [
+          [
+            -2,
+            0,
+            0,
+            173,
+            1,
+            173,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "drift": [
+          -2
+        ]
+      },
+      "SuspicionEngine": {
+        "passed": 4,
+        "failed": 2,
+        "skipped": 0,
+        "errors": [
+          [
+            "SuspicionEngine.spec > SAFE-03-AC2 engine: live ping and DeviceTrustLevel read; a real server hitch is seen",
+            "ServerStorage.TestsSubset.SuspicionEngine.spec:121: expected true, got false"
+          ],
+          [
+            "SuspicionEngine.spec > SAFE-03-AC3 engine (test store port): caps, S_ on the crossing and at leave, review list, no ban",
+            "ServerStorage.TestsSubset.SuspicionEngine.spec:121: expected 22 review, got 10 none"
+          ]
+        ],
+        "before": [
+          [
+            -2,
+            0,
+            0,
+            173,
+            1,
+            173,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "after": [
+          [
+            -2,
+            0,
+            0,
+            173,
+            1,
+            173,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ],
+          [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            1,
+            2,
+            0,
+            true
+          ]
+        ],
+        "drift": []
+      }
+    },
+    "audio": {
+      "server": {
+        "s": true,
+        "warn": 5,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "client-1": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 10,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "client-2": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 10,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "restoration": {
+      "restored": true,
+      "buffer": 1053756795,
+      "source": 1053756795
+    },
+    "groupsAfter": 0
+  }
+}

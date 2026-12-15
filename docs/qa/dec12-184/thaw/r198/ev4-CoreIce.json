@@ -1,0 +1,67 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 0,
+  "passed": 11,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC1 work = 75 x n^0.85, lines clamp(n + 3, 7, hi), 3 layers for n = 1..16",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC1 a burst re-sets n to the players who melted on that layer; the rest is rescaled",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC1 offline: two tracers burst layer 1 of a 4-player Core Ice; a watcher is not counted",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC1 the layout honours the count override; every seam keeps its length",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC1 the strength's work is the layout's melt / the factor (Systems/Ice thawFactor)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC2 contributors and Coins for 1, 7 and 16 tracers of unequal shares",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC3 Core Warmth x1.2 for 300 s from the latest reward, refreshed, never stacked",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC3 with every boost Core Warmth stays inside the R14 cap",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02-AC3 session only, never sold or granted: not in the save, no product or achievement",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02 the Core Ice titles' counter: 1, 25, then Core Warden at 100",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "CoreIce.spec > COR-02 the announcement starts 20 s before each rise; the court counts players flat",
+    "ok": true
+   }
+  ]
+ },
+ "name": "CoreIce.spec",
+ "after": 1
+}

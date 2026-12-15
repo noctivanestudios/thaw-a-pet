@@ -1,0 +1,196 @@
+{
+  "lift": 11.801,
+  "frames": 220,
+  "reason": "ready",
+  "liftN": 1,
+  "cover": {
+    "rm": false,
+    "order": 100,
+    "angle": 161.41281127929688,
+    "flake": [
+      942,
+      233.5,
+      83,
+      83,
+      true
+    ],
+    "font": "rbxasset://fonts/families/FredokaOne.json",
+    "title": "Thaw a Pet!",
+    "titleBox": [
+      12,
+      119,
+      1943,
+      80,
+      true
+    ],
+    "when": 1.808,
+    "fits": true,
+    "size": "1967, 1183",
+    "reset": false
+  },
+  "angle": 18.082853317260742,
+  "ready": 11.797,
+  "clear": 12.201,
+  "maxOther": 20,
+  "late": {
+    "notLoaded": [
+      "Art",
+      "Art"
+    ],
+    "home": [
+      220,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "images": 2,
+    "when": 16.814,
+    "coin": [
+      865,
+      10,
+      104,
+      65,
+      true
+    ],
+    "settings": [
+      280,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "coins": "0"
+  },
+  "first": {
+    "when": 1.808,
+    "hud": true,
+    "cover": true
+  },
+  "alpha": 0.19211362302303314,
+  "final": {
+    "notLoaded": [
+      "Art",
+      "Art"
+    ],
+    "home": [
+      220,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "images": 2,
+    "when": 12.267,
+    "coin": [
+      865,
+      10,
+      104,
+      65,
+      true
+    ],
+    "settings": [
+      280,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "coins": "0"
+  },
+  "char": 11.741,
+  "gone": 12.267,
+  "firstHUD": {
+    "notLoaded": [
+      "Art",
+      "Art"
+    ],
+    "home": [
+      220,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "images": 2,
+    "when": 11.848,
+    "coin": [
+      865,
+      10,
+      104,
+      65,
+      true
+    ],
+    "settings": [
+      280,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "coins": "0"
+  },
+  "atLift": {
+    "notLoaded": [
+      "Art",
+      "Art"
+    ],
+    "home": [
+      220,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "images": 2,
+    "when": 11.801,
+    "coin": [
+      865,
+      10,
+      104,
+      65,
+      true
+    ],
+    "settings": [
+      280,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "coins": "0"
+  },
+  "pre": 0,
+  "readyN": 1,
+  "atReady": {
+    "notLoaded": [
+      "Art",
+      "Art"
+    ],
+    "home": [
+      220,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "images": 2,
+    "when": 11.797,
+    "coin": [
+      865,
+      10,
+      104,
+      65,
+      true
+    ],
+    "settings": [
+      280,
+      -53,
+      48,
+      48,
+      true
+    ],
+    "coins": "0"
+  },
+  "coverAtChar": true
+}

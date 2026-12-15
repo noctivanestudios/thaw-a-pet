@@ -1,0 +1,124 @@
+{
+ "before": 1,
+ "name": "SkillFx.spec",
+ "res": {
+  "skipped": 6,
+  "passed": 15,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01 Keen nose colour stands off every zone's ice, every rarity and the Hearth glow",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01 Keen nose pulse is slow and calm, the outline never fades out, Low effects steady",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC5 Keen nose shows only with a target and never during Thaw focus",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC5 Keen nose mark returns within 0.2 s of leaving Thaw focus (first frame)",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (Studio plugin context or the offline runner)",
+    "name": "SkillFx.spec > SKL-01-AC5 Keen nose target goes to its owner only (KeenNose remote, no replicated attribute)",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (Studio plugin context or the offline runner)",
+    "name": "SkillFx.spec > SKL-01-AC5/AC7 rev 87: Keen nose draws the block outline only, never a screen pin",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC7 rev 89 Keen nose marker reads on a 667 x 375 phone at 20, 50, 90 and 150 studs",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > B68 D3 Keen marker clears the rarity chip with the camera far out and the player near",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (Studio plugin context or the offline runner)",
+    "name": "SkillFx.spec > SKL-01-AC5/AC7 rev 89 Keen nose marker is parts in the world: no GUI, quiet physics, a 4-part pool",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01 rev 89 Keen nose marker frame: tables reused, Size per band, calm motion, Low effects steady",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (Studio plugin context or the offline runner)",
+    "name": "SkillFx.spec > SKL-01-AC5 rev 89 Keen nose marker hides in Thaw focus, is back on the first frame, goes with the target",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01 rev 89 Keen nose marker colours: pink on dark ground and sky, a plum rim on snow",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (Studio plugin context or the offline runner)",
+    "name": "SkillFx.spec > SKL-01 Codex P3: Hearth glow steady state does no per-frame decode, scan or measure",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC4 Hearth reach ring is drawn at the server's radius (20 studs), faint",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC7 Hearth reach ring reads on every snow on a 667 x 375 phone (band px, colour)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC7 the translucent shell edge remains bounded from 20 to 150 studs",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (Studio plugin context or the offline runner)",
+    "name": "SkillFx.spec > SKL-01-AC7 B68-1 D2: the Keen outline adorns the block's drawn ice, never the invisible hitbox",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01 Wide net rim only while a Wide net line counts; Sure-foot prints once per footstep",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC7 Sure-foot print reads on every zone's snow and thawed ground (>= 3:1)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01-AC7 Sure-foot print is large on a 667 x 375 phone at the default camera",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "SkillFx.spec > SKL-01 Sure-foot prints come from a fixed pool (cap), fade, and leave both feet on landing",
+    "ok": true
+   }
+  ]
+ },
+ "ok": true,
+ "after": 1
+}

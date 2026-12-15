@@ -1,0 +1,28 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 1,
+  "passed": 2,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "EventGate.spec > RV158-AC1 who hears of an event: its zone, the hub for all, the Heartwood when open",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "EventGate.spec > RV158-AC2 world positions map to their place",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (the offline runner)",
+    "name": "EventGate.spec > RV158-AC3 no zone event is broadcast or published as a Workspace attribute",
+    "ok": true
+   }
+  ]
+ },
+ "name": "EventGate.spec",
+ "after": 1
+}

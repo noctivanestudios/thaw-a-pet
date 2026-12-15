@@ -1,0 +1,244 @@
+{
+  "base": "6dc06ab0",
+  "worktree": "7e134a5f0d634c83f045111d47279ef28c8d58cd",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "gorge_possum",
+    "cinder_griffin",
+    "arctic_kit",
+    "golden_monkey"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "cinder_griffin",
+      "obsidian_drake",
+      0.7725,
+      0.6823
+    ],
+    [
+      "gorge_possum",
+      "quarry_shrew",
+      0.683,
+      0.6733
+    ],
+    [
+      "arctic_kit",
+      "polar_cub",
+      0.6263,
+      0.4804
+    ],
+    [
+      "golden_monkey",
+      "hootlet",
+      0.6587,
+      0.6006
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "gorge_possum": {
+      "Height": 2.4938,
+      "Length": 6.6931,
+      "PartCount": 28,
+      "Width": 1.64
+    },
+    "cinder_griffin": {
+      "Height": 5.1239,
+      "Length": 7.0032,
+      "PartCount": 33,
+      "Width": 5.4944
+    },
+    "arctic_kit": {
+      "Height": 3.1274,
+      "Length": 4.8294,
+      "PartCount": 30,
+      "Width": 3.1291
+    },
+    "golden_monkey": {
+      "Height": 3.8507,
+      "Length": 4.2448,
+      "PartCount": 27,
+      "Width": 3.293
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (48 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 196,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0.023,
+          "tangle": 0.02,
+          "sink": 0.003
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 196,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.019,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.019,
+          "sink": 0.003
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "aftergorge_possum": 0.003232240676879883,
+    "aftercinder_griffin": 0.008593201637268066,
+    "afterarctic_kit": 4.5704841614480074e-05,
+    "aftergolden_monkey": 0.01983301639556867,
+    "fivegorge_possum": 0.018054962158203125,
+    "fivecinder_griffin": 0.5332118272781372,
+    "fivearctic_kit": 0.002916955947876332,
+    "fivegolden_monkey": 0.10945801734924299
+  },
+  "panel": [
+    [
+      "cinder_griffin",
+      "obsidian_drake",
+      0.78322,
+      0.77926,
+      0.25963,
+      0.31385
+    ],
+    [
+      "gorge_possum",
+      "quarry_shrew",
+      0.73842,
+      0.70749,
+      0.26668,
+      0.25211
+    ],
+    [
+      "arctic_kit",
+      "polar_cub",
+      0.70045,
+      0.55292,
+      0.24172,
+      0.28466
+    ],
+    [
+      "golden_monkey",
+      "hootlet",
+      0.63838,
+      0.65866,
+      0.24666,
+      0.24298
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7725,
+      "cinder_griffin",
+      "obsidian_drake"
+    ],
+    [
+      0.7337,
+      "gorge_possum",
+      "pine_marten"
+    ]
+  ],
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    }
+  },
+  "pineMeanAt36": 1194.3529411764705,
+  "specs": "finalcheck.log 30 passed, 1 Studio trade preview skipped, 0 failures",
+  "remaining": [
+    {
+      "left": "elderbark_bear",
+      "right": "snow_penguin",
+      "iou": 0.81427,
+      "bright": 0.29556,
+      "dark": 0.2674,
+      "rms": 0.28148,
+      "panel": 0.26371
+    }
+  ],
+  "catalog": [
+    "indexed.png",
+    "indexed-final.png",
+    "focus.png",
+    "focus-final.png"
+  ],
+  "review": "156 colored q34f 64px cards, panelLight. Identity judged from body, face, coloring, legs and tails, ignoring floating FX. Mask overlaps remain secondary. Golden Monkey arm changes rejected on 5-star start/stop at 10 FPS. Kept its original animated arms. Possum gained two eye patches. At 5 stars the griffin carries its wings higher and narrower. Remaining similar families include Snow Hare / Moon Rabbit, the shell profiles and the long-bodied small mammals."
+}

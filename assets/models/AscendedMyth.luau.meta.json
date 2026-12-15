@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-ascended-myth-v1",
+  "category": "model",
+  "title": "Five-star forms for 14 Mythic pets",
+  "file_path": "src/shared/PetParts/AscendedMyth.luau",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "procedural",
+  "created_at": "2026-12-13T23:27:00Z",
+  "created_by": "roblox-technical-artist",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Original Noctivane guardian designs using the studio's pet kit and native Roblox blocks and wedges. No external assets, textures, uploads or new animation dependencies."
+  },
+  "optimization": {
+    "status": "optimized",
+    "steps": [
+      "Native blocks and wedges within the forty-part species budget.",
+      "Keep the base pedestal envelope using the builder's uniform exhibit fit."
+    ]
+  },
+  "roblox": {
+    "moderation": "not_uploaded"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "base": "f5b82293",
+  "worktree": "0dae89f160dc349fe2d29b012634a2e060389523",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "polar_cub"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "polar_cub",
+      "forge_golem_pup",
+      0.7699,
+      0.7391
+    ],
+    [
+      "polar_cub",
+      "shardling",
+      0.7448,
+      0.7295
+    ],
+    [
+      "polar_cub",
+      "musk_ox",
+      0.6855,
+      0.6769
+    ],
+    [
+      "polar_cub",
+      "eclipse_owlbear",
+      0.7575,
+      0.7572
+    ],
+    [
+      "polar_cub",
+      "puffcap_frog",
+      0.7088,
+      0.6963
+    ],
+    [
+      "polar_cub",
+      "elderbark_bear",
+      0.6087,
+      0.6103
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "polar_cub": {
+      "Height": 4.106,
+      "Length": 5.0201,
+      "PartCount": 26,
+      "Width": 2.445
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models across Polar Bear Cub and Shardling, 12 each), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.002,
+          "sink": 0.002
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.018,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.002,
+          "sink": 0.002
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 1
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterpolar_cub": 4.606246948224424e-05,
+    "fivepolar_cub": 3.5476684570490136e-05
+  },
+  "panel": [
+    [
+      "polar_cub",
+      "forge_golem_pup",
+      0.78489,
+      0.77437,
+      0.41606,
+      0.40477
+    ],
+    [
+      "polar_cub",
+      "shardling",
+      0.77606,
+      0.7493,
+      0.23779,
+      0.24241
+    ],
+    [
+      "polar_cub",
+      "musk_ox",
+      0.7687,
+      0.755,
+      0.39265,
+      0.37934
+    ],
+    [
+      "polar_cub",
+      "eclipse_owlbear",
+      0.7509,
+      0.74188,
+      0.43251,
+      0.4207
+    ],
+    [
+      "polar_cub",
+      "puffcap_frog",
+      0.72705,
+      0.71789,
+      0.30482,
+      0.30097
+    ],
+    [
+      "polar_cub",
+      "elderbark_bear",
+      0.59559,
+      0.5914,
+      0.38882,
+      0.37905
+    ]
+  ],
+  "panelSheet": "panel.png and panel5.png: panelLight #4A7FA8. Before left and after right, no effects.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7699,
+      "forge_golem_pup",
+      "polar_cub"
+    ],
+    [
+      0.7572,
+      "polar_cub",
+      "eclipse_owlbear"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "polar_cub",
+      "forge_golem_pup",
+      0.825,
+      0.81672,
+      0.42899,
+      0.40951
+    ],
+    [
+      "polar_cub",
+      "shardling",
+      0.82117,
+      0.79704,
+      0.22929,
+      0.22826
+    ],
+    [
+      "polar_cub",
+      "puffcap_frog",
+      0.76937,
+      0.76679,
+      0.29092,
+      0.28012
+    ],
+    [
+      "polar_cub",
+      "eclipse_owlbear",
+      0.74976,
+      0.73492,
+      0.44541,
+      0.42453
+    ],
+    [
+      "polar_cub",
+      "musk_ox",
+      0.69796,
+      0.67578,
+      0.35753,
+      0.33972
+    ],
+    [
+      "polar_cub",
+      "elderbark_bear",
+      0.56204,
+      0.5599,
+      0.38772,
+      0.37196
+    ]
+  ],
+  "fivePairs": [
+    2,
+    1
+  ],
+  "newPairsFive": [],
+  "reusedCards": "155 unchanged models, qa226, geometry verified at both star tiers. 12090 pairs per tier. No Studio.",
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "polar": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1193.3999999999999
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "intersectionAudit": "Static separating-axis test for all pairs involving Ear, Foot, Nose or Scarf at rest for 12 builds. No new intersections. Removed pairs by tier in sat.json.",
+  "pairSheet": "pair.png. Left before, right after. First row base, third row five stars. Opaque masks below the color views.",
+  "selectedPass": {
+    "earsAndNose": 2,
+    "scarf": 3
+  },
+  "overlap": {
+    "scores": [
+      {
+        "average": 0.575043935483871,
+        "highest": {
+          "left": "polar_cub",
+          "right": "shrine_sparrow",
+          "iou": 0.79211,
+          "bright": 0.32124,
+          "dark": 0.36702,
+          "rms": 0.34413,
+          "panel": 0.33334
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      },
+      {
+        "average": 0.564076,
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "polar_cub",
+          "iou": 0.77437,
+          "bright": 0.42875,
+          "dark": 0.41005,
+          "rms": 0.4194,
+          "panel": 0.40477
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      }
+    ],
+    "scores5": [
+      {
+        "average": 0.567089935483871,
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "polar_cub",
+          "iou": 0.825,
+          "bright": 0.44707,
+          "dark": 0.4319,
+          "rms": 0.43948,
+          "panel": 0.42899
+        },
+        "highPairs": [
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.825,
+            "bright": 0.44707,
+            "dark": 0.4319,
+            "rms": 0.43948,
+            "panel": 0.42899
+          },
+          {
+            "left": "polar_cub",
+            "right": "shardling",
+            "iou": 0.82117,
+            "bright": 0.21062,
+            "dark": 0.26634,
+            "rms": 0.23848,
+            "panel": 0.22929
+          }
+        ]
+      },
+      {
+        "average": 0.5585676129032258,
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "polar_cub",
+          "iou": 0.81672,
+          "bright": 0.42434,
+          "dark": 0.41637,
+          "rms": 0.42035,
+          "panel": 0.40951
+        },
+        "highPairs": [
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.81672,
+            "bright": 0.42434,
+            "dark": 0.41637,
+            "rms": 0.42035,
+            "panel": 0.40951
+          }
+        ]
+      }
+    ]
+  },
+  "specs": "31 passed, 0 failed, 1 trade preview skipped (Model:GetBoundingBox unavailable in Lune). See finalcheck.log."
+}

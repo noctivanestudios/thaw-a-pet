@@ -1,0 +1,479 @@
+{
+ "before": {
+  "view": [
+   666,
+   374
+  ],
+  "lines": [
+   {
+    "i": 1,
+    "held": false,
+    "points": [
+     [
+      453.2454833984375,
+      210.19264221191406
+     ],
+     [
+      428.3655090332031,
+      203.40597534179688
+     ],
+     [
+      412.77606201171875,
+      213.5390625
+     ],
+     [
+      394.31182861328125,
+      204.08255004882812
+     ],
+     [
+      375.45538330078125,
+      209.30374145507812
+     ],
+     [
+      366.42962646484375,
+      204.80430603027344
+     ]
+    ],
+    "melted": 0,
+    "closed": false
+   },
+   {
+    "i": 2,
+    "held": false,
+    "points": [
+     [
+      333.1611022949219,
+      237.175537109375
+     ],
+     [
+      345.0475769042969,
+      234.09165954589844
+     ],
+     [
+      362.3541564941406,
+      231.88272094726562
+     ],
+     [
+      376.92584228515625,
+      231.98910522460938
+     ],
+     [
+      394.589111328125,
+      234.56459045410156
+     ],
+     [
+      413.7364807128906,
+      239.99432373046875
+     ],
+     [
+      430.1537780761719,
+      246.2869873046875
+     ],
+     [
+      431.5767822265625,
+      247.05966186523438
+     ]
+    ],
+    "melted": 0,
+    "closed": false
+   }
+  ],
+  "chip": {
+   "rotation": 0,
+   "center": [
+    333,
+    122
+   ],
+   "shown": true,
+   "size": [
+    291,
+    32
+   ],
+   "pos": [
+    187.5,
+    106
+   ]
+  },
+  "ft": {
+   "glow": false,
+   "chip": "Drag the dot to trace the crack",
+   "guide": false,
+   "freed": 0,
+   "touring": false,
+   "chipSize": [
+    291,
+    32
+   ],
+   "reached": "c0bd5347-8154",
+   "holding": true,
+   "guideTouchOffset": 54,
+   "target": "c0bd5347-8154",
+   "caught": 0,
+   "hand": true,
+   "guideAim": [
+    451,
+    151
+   ]
+  },
+  "cmd": [
+   451,
+   205
+  ],
+  "line": 1,
+  "dot": {
+   "rotation": 0,
+   "center": [
+    451,
+    263
+   ],
+   "shown": true,
+   "size": [
+    12,
+    12
+   ],
+   "pos": [
+    445,
+    257
+   ]
+  },
+  "inset": [
+   0,
+   58
+  ],
+  "tipError": 0,
+  "dotError": 1,
+  "touch": true,
+  "meltError": 0.5596731901168823,
+  "segment": 1,
+  "finger": {
+   "rotation": 0,
+   "center": [
+    451,
+    287
+   ],
+   "shown": true,
+   "size": [
+    40,
+    40
+   ],
+   "pos": [
+    431,
+    267
+   ]
+  },
+  "tip": [
+   451,
+   263
+  ],
+  "chipOverlap": false,
+  "model": {
+   "synced": true,
+   "layers": 1,
+   "confirmed": true,
+   "focus": true,
+   "progress": 0,
+   "face": 1,
+   "layer": 1,
+   "settled": true
+  },
+  "ring": {
+   "rotation": 0,
+   "center": [
+    451,
+    209
+   ],
+   "shown": true,
+   "size": [
+    30.499317169189453,
+    30.499317169189453
+   ],
+   "pos": [
+    435.7503356933594,
+    193.75033569335938
+   ]
+  },
+  "prompt": true,
+  "hand": true,
+  "gui": [
+   0,
+   0
+  ]
+ },
+ "actions": [
+  {
+   "action": "moveTo",
+   "x": 451,
+   "y": 205
+  },
+  {
+   "action": "mouseButtonDown",
+   "mouse_button": "left",
+   "x": 451,
+   "y": 205
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 320
+  },
+  {
+   "action": "moveTo",
+   "x": 448,
+   "y": 205
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "moveTo",
+   "x": 444,
+   "y": 204
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "moveTo",
+   "x": 441,
+   "y": 204
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "moveTo",
+   "x": 438,
+   "y": 203
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "moveTo",
+   "x": 435,
+   "y": 203
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "moveTo",
+   "x": 431,
+   "y": 202
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "moveTo",
+   "x": 428,
+   "y": 202
+  },
+  {
+   "action": "wait",
+   "wait_time_ms": 52
+  },
+  {
+   "action": "mouseButtonUp",
+   "mouse_button": "left"
+  }
+ ],
+ "result": [
+  "Success"
+ ],
+ "after": {
+  "view": [
+   666,
+   374
+  ],
+  "lines": [
+   {
+    "i": 1,
+    "held": false,
+    "points": [
+     [
+      453.33782958984375,
+      210.26760864257812
+     ],
+     [
+      428.4559631347656,
+      203.48207092285156
+     ],
+     [
+      412.86590576171875,
+      213.61500549316406
+     ],
+     [
+      394.400146484375,
+      204.15948486328125
+     ],
+     [
+      375.54254150390625,
+      209.380859375
+     ],
+     [
+      366.51605224609375,
+      204.8820037841797
+     ]
+    ],
+    "melted": 0.23610736470485738,
+    "closed": false
+   },
+   {
+    "i": 2,
+    "held": false,
+    "points": [
+     [
+      333.2464904785156,
+      237.25225830078125
+     ],
+     [
+      345.1336364746094,
+      234.16824340820312
+     ],
+     [
+      362.4413146972656,
+      231.95895385742188
+     ],
+     [
+      377.0140075683594,
+      232.06491088867188
+     ],
+     [
+      394.6784973144531,
+      234.6398468017578
+     ],
+     [
+      413.8272705078125,
+      240.06878662109375
+     ],
+     [
+      430.2458801269531,
+      246.36062622070312
+     ],
+     [
+      431.6690673828125,
+      247.13328552246094
+     ]
+    ],
+    "melted": 0,
+    "closed": false
+   }
+  ],
+  "chip": {
+   "rotation": 0,
+   "center": [
+    333,
+    122
+   ],
+   "shown": false,
+   "size": [
+    291,
+    32
+   ],
+   "pos": [
+    187.5,
+    106
+   ]
+  },
+  "ft": {
+   "glow": false,
+   "touring": false,
+   "guide": false,
+   "freed": 0,
+   "holding": true,
+   "target": "c0bd5347-8154",
+   "caught": 0,
+   "hand": false,
+   "reached": "c0bd5347-8154"
+  },
+  "cmd": [
+   448,
+   205
+  ],
+  "line": 1,
+  "dot": {
+   "rotation": 0,
+   "center": [
+    448,
+    263
+   ],
+   "shown": false,
+   "size": [
+    12,
+    12
+   ],
+   "pos": [
+    442,
+    257
+   ]
+  },
+  "inset": [
+   0,
+   58
+  ],
+  "tipError": 0,
+  "dotError": 0.333343505859375,
+  "touch": true,
+  "meltError": 0.7833178639411926,
+  "segment": 1,
+  "finger": {
+   "rotation": 0,
+   "center": [
+    448,
+    287
+   ],
+   "shown": false,
+   "size": [
+    40,
+    40
+   ],
+   "pos": [
+    428,
+    267
+   ]
+  },
+  "tip": [
+   448,
+   263
+  ],
+  "chipOverlap": false,
+  "model": {
+   "synced": true,
+   "layers": 1,
+   "confirmed": true,
+   "focus": true,
+   "progress": 0.11095701523661608,
+   "face": 1,
+   "layer": 1,
+   "settled": true
+  },
+  "ring": {
+   "rotation": 0,
+   "center": [
+    448,
+    208
+   ],
+   "shown": false,
+   "size": [
+    30.28449249267578,
+    30.28449249267578
+   ],
+   "pos": [
+    432.8577575683594,
+    192.85775756835938
+   ]
+  },
+  "prompt": false,
+  "hand": false,
+  "gui": [
+   0,
+   0
+  ]
+ }
+}

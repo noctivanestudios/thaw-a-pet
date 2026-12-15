@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Rejects agent attribution and a wrong commit identity before the commit exists
+# (owner rule 2026-12-15, AGENTS.md "Git workflow"). Enable once per clone:
+#   git config core.hooksPath .githooks
+set -euo pipefail
+
+WANT="noctivanestudios <363687665+noctivanestudios@users.noreply.github.com>"
+ATTRIBUTION='^[[:space:]]*(co-authored-by|generated-by|assisted-by|signed-off-by):|generated with|noreply@anthropic\.com|noreply@openai\.com|🤖'
+
+strip() { sed -E 's/ [0-9]+ [-+][0-9]{4}$//'; }
+author=$(git var GIT_AUTHOR_IDENT | strip)
+committer=$(git var GIT_COMMITTER_IDENT | strip)
+for who in "$author" "$committer"; do
+	if [ "$who" != "$WANT" ]; then
+		echo "commit-msg: identity must be '$WANT', got '$who'." >&2
+		echo "Fix: git config user.name noctivanestudios; git config user.email 363687665+noctivanestudios@users.noreply.github.com" >&2
+		exit 1
+	fi
+done
+
+if grep -vE '^#' "$1" | grep -qiE "$ATTRIBUTION"; then
+	echo "commit-msg: remove agent attribution (co-author trailers, 'Generated with' lines):" >&2
+	grep -vE '^#' "$1" | grep -iE "$ATTRIBUTION" | sed 's/^/  /' >&2
+	exit 1
+fi

@@ -1,0 +1,225 @@
+{
+  "base": "7b7b9103",
+  "worktree": "7b63fbc22a258249c88d8e2b234cf0bf3ef2f770",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "elderbark_bear",
+    "wiggle_grub",
+    "puffin_scout"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "elderbark_bear",
+      "snow_penguin",
+      0.7774,
+      0.7669
+    ],
+    [
+      "puffin_scout",
+      "seraph_owl",
+      0.7611,
+      0.7369
+    ],
+    [
+      "wiggle_grub",
+      "snow_penguin",
+      0.7246,
+      0.7304
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "elderbark_bear": {
+      "Height": 4.8373,
+      "Length": 3.8266,
+      "PartCount": 28,
+      "Width": 2.8286
+    },
+    "wiggle_grub": {
+      "Height": 2.6605,
+      "Length": 2.2909,
+      "PartCount": 33,
+      "Width": 1.28
+    },
+    "puffin_scout": {
+      "Height": 2.4786,
+      "Length": 2.4432,
+      "PartCount": 19,
+      "Width": 3.0207
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (36 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.018,
+          "detach": 0,
+          "tear": 0.003,
+          "tangle": 0.049,
+          "sink": 0
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 147,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.022,
+          "detach": 0,
+          "tear": 0.008,
+          "tangle": 0.041,
+          "sink": 0
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [
+        {
+          "left": "elderbark_bear",
+          "right": "snow_penguin",
+          "iou": 0.84545,
+          "bright": 0.28407,
+          "dark": 0.26156,
+          "rms": 0.27281,
+          "panel": 0.25834
+        },
+        {
+          "left": "puffin_scout",
+          "right": "seraph_owl",
+          "iou": 0.8181,
+          "bright": 0.41345,
+          "dark": 0.39618,
+          "rms": 0.40482,
+          "panel": 0.39455
+        },
+        {
+          "left": "wiggle_grub",
+          "right": "snow_penguin",
+          "iou": 0.80363,
+          "bright": 0.38774,
+          "dark": 0.37852,
+          "rms": 0.38313,
+          "panel": 0.3695
+        }
+      ],
+      "above80": 10
+    },
+    {
+      "q34f64": [
+        {
+          "left": "elderbark_bear",
+          "right": "snow_penguin",
+          "iou": 0.81427,
+          "bright": 0.29556,
+          "dark": 0.2674,
+          "rms": 0.28148,
+          "panel": 0.26371
+        }
+      ],
+      "above80": 8
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterelderbark_bear": 0.0,
+    "afterwiggle_grub": 0.0,
+    "afterpuffin_scout": 0.0,
+    "fiveelderbark_bear": 0.0,
+    "fivewiggle_grub": 0.0,
+    "fivepuffin_scout": 0.0
+  },
+  "panel": [
+    [
+      "elderbark_bear",
+      "snow_penguin",
+      0.84545,
+      0.81427,
+      0.25834,
+      0.26371
+    ],
+    [
+      "puffin_scout",
+      "seraph_owl",
+      0.8181,
+      0.78721,
+      0.39455,
+      0.39183
+    ],
+    [
+      "wiggle_grub",
+      "snow_penguin",
+      0.80363,
+      0.79582,
+      0.3695,
+      0.36351
+    ]
+  ],
+  "panelSheet": "panel.png: actual Pets panelLight #4A7FA8, before on the left, after on the right. Each pair has its revised species first. Control backgrounds #9FD4F5 and #223F58 in blind.png.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7774,
+      "elderbark_bear",
+      "snow_penguin"
+    ],
+    [
+      0.7669,
+      "elderbark_bear",
+      "snow_penguin"
+    ]
+  ],
+  "specs": "finalice.log 18 passed, 1 skipped (engine trade preview). regression.log includes an additional motion regression case. Both art tests passed.",
+  "discarded": "The larger bear paw had a 10Hz stop pop at 3s. Kept the stable second pass."
+}

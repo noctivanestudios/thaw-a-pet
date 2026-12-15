@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Glacier",
+    "ColorMap": "rbxassetid://13569650744",
+    "NormalMap": "rbxassetid://13547950083",
+    "RoughnessMap": "rbxassetid://13547973344",
+    "StudsPerTile": 12,
+    "MaterialPattern": "Organic"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Ice)"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-kilncoil-v1",
+  "category": "model",
+  "title": "Kilncoil",
+  "file_path": "src/shared/PetParts/Plans.luau",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "procedural",
+  "created_at": "2026-12-13T04:56:14Z",
+  "created_by": "roblox-technical-artist",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Original Noctivane voxel design and articulated rig built with native Roblox parts. No external models, textures or sounds."
+  },
+  "optimization": {
+    "status": "optimized",
+    "steps": [
+      "40 parts in the normal model. Segment groups share the existing pet animation scheduler.",
+      "Evolution modifies existing parts. No separate rig or imported mesh."
+    ]
+  },
+  "roblox": {
+    "moderation": "not_uploaded"
+  }
+}

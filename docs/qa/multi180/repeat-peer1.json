@@ -1,0 +1,66 @@
+{
+  "report": {
+    "thaws": [
+      [
+        "36975bcc-8ecf",
+        "birch_fawn",
+        true,
+        117.49945909999951
+      ],
+      [
+        "3c6c2578-070f",
+        "templeback",
+        true,
+        128.4159036000019
+      ],
+      [
+        "f2b7b01d-f1f9",
+        "templeback",
+        false,
+        136.8818566000009
+      ]
+    ],
+    "banners": [
+      [
+        "rareFind:09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        131.81490789999953
+      ],
+      [
+        "rareFind:09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        139.21404610000172
+      ],
+      [
+        "rareFind:23ab49d7-3440-4325-bd41-4634e8b15fa3",
+        "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+        140.01472379999905
+      ]
+    ],
+    "events": [
+      [
+        "09d2aefd-502d-4fdb-877d-7493b64e3ba6",
+        "divine",
+        128.41993390000061
+      ],
+      [
+        "23ab49d7-3440-4325-bd41-4634e8b15fa3",
+        "divine",
+        136.88641590000043
+      ]
+    ]
+  },
+  "last": {
+    "LastSkippable": true,
+    "LastTier": 9,
+    "LastSkipped": true,
+    "LastSeconds": 2.28
+  },
+  "state": {
+    "header": true,
+    "banner": "rareFind:23ab49d7-3440-4325-bd41-4634e8b15fa3",
+    "text": "You found a <font color=\"#fff1b8\">Divine Templeback Tortoise</font>!",
+    "queued": 0,
+    "beacons": 0
+  }
+}

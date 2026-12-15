@@ -1,0 +1,1587 @@
+{
+  "start": {
+    "sources": 691,
+    "checked": 691,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 691
+  },
+  "initial": {
+    "ReplicatedStorage.Shared.Logic.CrowdBudget": 2878147044,
+    "ReplicatedStorage.Shared.Logic.FollowFormation": 870782457,
+    "ReplicatedStorage.Shared.Logic.PetAnim": 344287148,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.ExhibitController": 2017847780,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.GlintController": 1263434868,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.PetAnimController": 53369017
+  },
+  "endVsStart": {
+    "sources": 690,
+    "checked": 691,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [
+      "ReplicatedStorage.Shared.Logic.FollowFormation"
+    ],
+    "buffers": 690
+  },
+  "endRefresh": {
+    "sources": 691,
+    "checked": 691,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 691
+  },
+  "final": {
+    "ReplicatedStorage.Shared.Logic.CrowdBudget": 2878147044,
+    "ReplicatedStorage.Shared.Logic.FollowFormation": 4021741587,
+    "ReplicatedStorage.Shared.Logic.PetAnim": 344287148,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.ExhibitController": 2017847780,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.GlintController": 1263434868,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.PetAnimController": 53369017
+  },
+  "tests": [
+    {
+      "name": "ExhibitSize",
+      "details": [],
+      "skipped": 0,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "name": "FollowFormation",
+      "details": [],
+      "skipped": 0,
+      "passed": 11,
+      "failed": 0
+    },
+    {
+      "name": "Exhibit",
+      "details": [
+        {
+          "skip": true,
+          "err": "needs the journal armed, then a client closed and one started (leaves 0, joins 0)",
+          "name": "Exhibit.spec > EXH-01-AC1 engine (Codex B11): a real leaver's base is cleared and goes to the next joiner",
+          "ok": true
+        },
+        {
+          "skip": true,
+          "err": "needs a player without a QA backup to leave with Coins in the collector and rejoin 10 min later",
+          "name": "Exhibit.spec > EXH-01-AC3 engine (Codex B11): a real rejoin after 10 min away gets the stored amount and cap",
+          "ok": true
+        }
+      ],
+      "skipped": 2,
+      "passed": 24,
+      "failed": 0
+    },
+    {
+      "name": "Qlt02",
+      "details": [],
+      "skipped": 0,
+      "passed": 13,
+      "failed": 0
+    },
+    {
+      "name": "Spark",
+      "details": [],
+      "skipped": 0,
+      "passed": 9,
+      "failed": 0
+    },
+    {
+      "name": "CrowdBudget",
+      "details": [],
+      "skipped": 0,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "name": "PetAnim",
+      "details": [],
+      "skipped": 0,
+      "passed": 28,
+      "failed": 0
+    }
+  ],
+  "camera": [
+    {
+      "before": {
+        "models": [
+          {
+            "lit": 1,
+            "name": "ExhibitPet1",
+            "yaw": "0.94 -0.00 0.34",
+            "tier": 2,
+            "parts": 35,
+            "emit": 1,
+            "pos": "-160.80 1.90 -118.00"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet2",
+            "yaw": "1.00 -0.00 0.01",
+            "tier": 2,
+            "parts": 39,
+            "emit": 1,
+            "pos": "-160.20 1.90 -113.33"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet3",
+            "yaw": "1.00 -0.00 0.07",
+            "tier": 2,
+            "parts": 29,
+            "emit": 1,
+            "pos": "-159.60 1.90 -108.67"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet4",
+            "yaw": "0.99 -0.00 -0.15",
+            "tier": 2,
+            "parts": 27,
+            "emit": 1,
+            "pos": "-159.00 1.90 -104.00"
+          }
+        ],
+        "animated": 4,
+        "low": false,
+        "anim": {
+          "low": false,
+          "medianMs": 0.2796000044327229,
+          "families": {
+            "snake": 1,
+            "quadruped": 2,
+            "flyer": 1
+          },
+          "full": 4,
+          "rigMs": 23.495599773013964,
+          "pets": 4,
+          "held": 0,
+          "frames": 300,
+          "rigs": 4,
+          "p95Ms": 0.4804000200238079,
+          "slow": 0,
+          "partsLastFrame": 122,
+          "views": 0
+        },
+        "glints": 4
+      },
+      "m": {
+        "ExhibitPet3": {
+          "maxYaw": 0.07334175303689122,
+          "minYaw": -0.1780328361848468,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 1,
+          "nYaw": 24,
+          "nPose": 59,
+          "deltaPos": 0.0016075365711003542
+        },
+        "ExhibitPet1": {
+          "maxYaw": 0.3499997082705658,
+          "minYaw": 0.27293359320412397,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 24,
+          "nPose": 63,
+          "deltaPos": 0.0015875741373747587
+        },
+        "ExhibitPet2": {
+          "maxYaw": 0.2416580997931106,
+          "minYaw": 0.006078116802179665,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 24,
+          "nPose": 63,
+          "deltaPos": 0.05240579694509506
+        },
+        "ExhibitPet4": {
+          "maxYaw": 0.10515413972429925,
+          "minYaw": -0.14894962962541355,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 24,
+          "nPose": 63,
+          "deltaPos": 0.08465598523616791
+        }
+      },
+      "elapsed": 1.050289500009967,
+      "n": 64,
+      "tag": "near"
+    },
+    {
+      "before": {
+        "models": [
+          {
+            "lit": 1,
+            "name": "ExhibitPet1",
+            "yaw": "0.96 -0.00 0.27",
+            "tier": 1,
+            "parts": 35,
+            "emit": 1,
+            "pos": "-160.80 1.90 -118.00"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet2",
+            "yaw": "0.97 -0.00 0.24",
+            "tier": 1,
+            "parts": 39,
+            "emit": 1,
+            "pos": "-160.20 1.90 -113.33"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet3",
+            "yaw": "0.98 -0.00 -0.18",
+            "tier": 1,
+            "parts": 29,
+            "emit": 1,
+            "pos": "-159.60 1.90 -108.67"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet4",
+            "yaw": "0.99 -0.00 0.10",
+            "tier": 1,
+            "parts": 27,
+            "emit": 1,
+            "pos": "-159.00 1.90 -104.00"
+          }
+        ],
+        "animated": 0,
+        "low": false,
+        "anim": {
+          "low": false,
+          "medianMs": 0.24870000197552145,
+          "families": {
+            "snake": 1,
+            "quadruped": 2,
+            "flyer": 1
+          },
+          "full": 0,
+          "rigMs": 23.53939990280196,
+          "pets": 4,
+          "held": 0,
+          "frames": 300,
+          "rigs": 4,
+          "p95Ms": 0.464899989310652,
+          "slow": 4,
+          "partsLastFrame": 37,
+          "views": 0
+        },
+        "glints": 4
+      },
+      "m": {
+        "ExhibitPet3": {
+          "maxYaw": -0.1780328361848468,
+          "minYaw": -0.1780328361848468,
+          "n": 65,
+          "tier": 1,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 11,
+          "deltaPos": 0.013353248126804829
+        },
+        "ExhibitPet1": {
+          "maxYaw": 0.2729336506024586,
+          "minYaw": 0.27293357713724004,
+          "n": 65,
+          "tier": 1,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 11,
+          "deltaPos": 0.009809006936848164
+        },
+        "ExhibitPet2": {
+          "maxYaw": 0.2416580997931106,
+          "minYaw": 0.2416580997931106,
+          "n": 65,
+          "tier": 1,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 10,
+          "deltaPos": 0.2938935458660126
+        },
+        "ExhibitPet4": {
+          "maxYaw": 0.10515413972429925,
+          "minYaw": 0.10515413972429925,
+          "n": 65,
+          "tier": 1,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 10,
+          "deltaPos": 0.03322917968034744
+        }
+      },
+      "elapsed": 1.0679367000120692,
+      "n": 65,
+      "tag": "far"
+    },
+    {
+      "before": {
+        "models": [
+          {
+            "lit": 1,
+            "name": "ExhibitPet1",
+            "yaw": "0.96 -0.00 0.27",
+            "tier": 0,
+            "parts": 35,
+            "emit": 1,
+            "pos": "-160.80 1.90 -118.00"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet2",
+            "yaw": "0.97 -0.00 0.24",
+            "tier": 0,
+            "parts": 39,
+            "emit": 1,
+            "pos": "-160.20 1.90 -113.33"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet3",
+            "yaw": "0.98 -0.00 -0.18",
+            "tier": 0,
+            "parts": 29,
+            "emit": 1,
+            "pos": "-159.60 1.90 -108.67"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet4",
+            "yaw": "0.99 -0.00 0.10",
+            "tier": 0,
+            "parts": 27,
+            "emit": 1,
+            "pos": "-159.00 1.90 -104.00"
+          }
+        ],
+        "animated": 0,
+        "low": false,
+        "anim": {
+          "low": false,
+          "medianMs": 0.1283000165130943,
+          "families": {
+            "snake": 1,
+            "quadruped": 2,
+            "flyer": 1
+          },
+          "full": 0,
+          "rigMs": 23.581799963722005,
+          "pets": 4,
+          "held": 4,
+          "frames": 300,
+          "rigs": 4,
+          "p95Ms": 0.42169998050667346,
+          "slow": 0,
+          "partsLastFrame": 0,
+          "views": 0
+        },
+        "glints": 4
+      },
+      "m": {
+        "ExhibitPet3": {
+          "maxYaw": -0.1780328361848468,
+          "minYaw": -0.1780328361848468,
+          "n": 64,
+          "tier": 0,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 0,
+          "deltaPos": 0
+        },
+        "ExhibitPet1": {
+          "maxYaw": 0.27293357713724004,
+          "minYaw": 0.27293357713724004,
+          "n": 64,
+          "tier": 0,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 0,
+          "deltaPos": 0
+        },
+        "ExhibitPet2": {
+          "maxYaw": 0.2416580997931106,
+          "minYaw": 0.2416580997931106,
+          "n": 64,
+          "tier": 0,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 0,
+          "deltaPos": 0
+        },
+        "ExhibitPet4": {
+          "maxYaw": 0.10515413972429925,
+          "minYaw": 0.10515413972429925,
+          "n": 64,
+          "tier": 0,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 0,
+          "deltaPos": 0
+        }
+      },
+      "elapsed": 1.0505506999907084,
+      "n": 64,
+      "tag": "away"
+    }
+  ],
+  "repeat": [
+    {
+      "before": {
+        "models": [
+          {
+            "lit": 1,
+            "name": "ExhibitPet1",
+            "yaw": "0.97 -0.00 0.25",
+            "tier": 2,
+            "parts": 35,
+            "emit": 1,
+            "pos": "-160.80 1.90 -118.00"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet2",
+            "yaw": "0.97 -0.00 0.26",
+            "tier": 2,
+            "parts": 39,
+            "emit": 1,
+            "pos": "-160.20 1.90 -113.33"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet3",
+            "yaw": "0.98 -0.00 -0.20",
+            "tier": 2,
+            "parts": 29,
+            "emit": 1,
+            "pos": "-159.60 1.90 -108.67"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet4",
+            "yaw": "0.99 -0.00 0.13",
+            "tier": 2,
+            "parts": 27,
+            "emit": 1,
+            "pos": "-159.00 1.90 -104.00"
+          }
+        ],
+        "animated": 4,
+        "low": false,
+        "anim": {
+          "low": false,
+          "medianMs": 0.21540001034736633,
+          "families": {
+            "snake": 1,
+            "quadruped": 2,
+            "flyer": 1
+          },
+          "full": 4,
+          "rigMs": 57.51780036371201,
+          "pets": 4,
+          "held": 0,
+          "frames": 300,
+          "rigs": 9,
+          "p95Ms": 0.39420000393874943,
+          "slow": 0,
+          "partsLastFrame": 122,
+          "views": 0
+        },
+        "glints": 4
+      },
+      "m": {
+        "ExhibitPet3": {
+          "maxYaw": -0.2000949977758189,
+          "minYaw": -0.34260442443392636,
+          "n": 65,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 25,
+          "nPose": 64,
+          "deltaPos": 0.0027447522152215242
+        },
+        "ExhibitPet1": {
+          "maxYaw": 0.255762583392883,
+          "minYaw": 0.022083428449155118,
+          "n": 65,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 25,
+          "nPose": 64,
+          "deltaPos": 0.001801118953153491
+        },
+        "ExhibitPet2": {
+          "maxYaw": 0.34997766862230995,
+          "minYaw": 0.2599361625695038,
+          "n": 65,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 24,
+          "nPose": 64,
+          "deltaPos": 0.05215272679924965
+        },
+        "ExhibitPet4": {
+          "maxYaw": 0.31749047510476464,
+          "minYaw": 0.12985364420046694,
+          "n": 65,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 25,
+          "nPose": 64,
+          "deltaPos": 0.006142314523458481
+        }
+      },
+      "elapsed": 1.0666550000023562,
+      "n": 65,
+      "tag": "near"
+    }
+  ],
+  "crowded": [
+    {
+      "before": {
+        "models": [
+          {
+            "lit": 1,
+            "name": "ExhibitPet1",
+            "yaw": "0.95 0.00 0.32",
+            "tier": 1,
+            "parts": 35,
+            "emit": 1,
+            "pos": "-160.80 1.90 -118.00"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet2",
+            "yaw": "0.99 -0.00 0.14",
+            "tier": 1,
+            "parts": 39,
+            "emit": 1,
+            "pos": "-160.20 1.90 -113.33"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet3",
+            "yaw": "1.00 -0.00 -0.08",
+            "tier": 1,
+            "parts": 29,
+            "emit": 1,
+            "pos": "-159.60 1.90 -108.67"
+          },
+          {
+            "lit": 1,
+            "name": "ExhibitPet4",
+            "yaw": "1.00 -0.00 0.01",
+            "tier": 1,
+            "parts": 27,
+            "emit": 1,
+            "pos": "-159.00 1.90 -104.00"
+          }
+        ],
+        "animated": 4,
+        "low": false,
+        "anim": {
+          "low": false,
+          "medianMs": 0.23029997828416526,
+          "families": {
+            "snake": 1,
+            "quadruped": 26,
+            "flyer": 1
+          },
+          "full": 24,
+          "rigMs": 38.35630044341087,
+          "pets": 28,
+          "held": 0,
+          "frames": 300,
+          "rigs": 5,
+          "p95Ms": 0.9352000197395682,
+          "slow": 4,
+          "partsLastFrame": 769,
+          "views": 0
+        },
+        "glints": 4
+      },
+      "m": {
+        "ExhibitPet3": {
+          "nPose": 10,
+          "yawOnly": 0,
+          "minYaw": -0.27944341662543454,
+          "deltaPos": 0.014959823340177536,
+          "tier": 1,
+          "maxYaw": -0.07841843407035093,
+          "nYaw": 10,
+          "poseOnly": 0,
+          "n": 64
+        },
+        "ExhibitPet1": {
+          "nPose": 10,
+          "yawOnly": 0,
+          "minYaw": 0.16526503986490004,
+          "deltaPos": 0.009602628648281097,
+          "tier": 1,
+          "maxYaw": 0.32491733870201595,
+          "nYaw": 10,
+          "poseOnly": 0,
+          "n": 64
+        },
+        "ExhibitPet2": {
+          "nPose": 11,
+          "yawOnly": 0,
+          "minYaw": 0.14295091566085472,
+          "deltaPos": 0.2845626175403595,
+          "tier": 1,
+          "maxYaw": 0.32474549522698115,
+          "nYaw": 11,
+          "poseOnly": 0,
+          "n": 64
+        },
+        "ExhibitPet4": {
+          "nPose": 10,
+          "yawOnly": 0,
+          "minYaw": 0.007376366409019794,
+          "deltaPos": 0.0327543169260025,
+          "tier": 1,
+          "maxYaw": 0.2304482199494935,
+          "nYaw": 10,
+          "poseOnly": 0,
+          "n": 64
+        }
+      },
+      "elapsed": 1.0509977999900002,
+      "n": 64,
+      "tag": "crowd"
+    }
+  ],
+  "lowPose": [
+    {
+      "before": {
+        "models": [
+          {
+            "lit": 0,
+            "name": "ExhibitPet1",
+            "yaw": "1.00 -0.00 -0.03",
+            "tier": 2,
+            "parts": 35,
+            "emit": 1,
+            "pos": "-160.80 1.90 -118.00"
+          },
+          {
+            "lit": 0,
+            "name": "ExhibitPet2",
+            "yaw": "0.94 -0.00 -0.34",
+            "tier": 2,
+            "parts": 39,
+            "emit": 1,
+            "pos": "-160.20 1.90 -113.33"
+          },
+          {
+            "lit": 0,
+            "name": "ExhibitPet3",
+            "yaw": "0.94 -0.00 0.33",
+            "tier": 2,
+            "parts": 29,
+            "emit": 1,
+            "pos": "-159.60 1.90 -108.67"
+          },
+          {
+            "lit": 0,
+            "name": "ExhibitPet4",
+            "yaw": "0.99 -0.00 0.10",
+            "tier": 2,
+            "parts": 27,
+            "emit": 1,
+            "pos": "-159.00 1.90 -104.00"
+          }
+        ],
+        "animated": 0,
+        "low": true,
+        "anim": {
+          "low": true,
+          "medianMs": 0.12159999459981918,
+          "families": {
+            "snake": 1,
+            "quadruped": 2,
+            "flyer": 1
+          },
+          "full": 4,
+          "rigMs": 25.302399968495592,
+          "pets": 4,
+          "held": 0,
+          "frames": 300,
+          "rigs": 4,
+          "p95Ms": 0.2193999825976789,
+          "slow": 0,
+          "partsLastFrame": 122,
+          "views": 0
+        },
+        "glints": 0
+      },
+      "m": {
+        "ExhibitPet3": {
+          "maxYaw": 0.3411541319347051,
+          "minYaw": 0.3411541319347051,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 57,
+          "deltaPos": 0.0013875961303710938
+        },
+        "ExhibitPet1": {
+          "maxYaw": -0.028844044678855388,
+          "minYaw": -0.028844044678855388,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 60,
+          "deltaPos": 0.0013734102249145508
+        },
+        "ExhibitPet2": {
+          "maxYaw": -0.3499982494144717,
+          "minYaw": -0.3499982494144717,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 60,
+          "deltaPos": 0.0014119148254394531
+        },
+        "ExhibitPet4": {
+          "maxYaw": 0.10515413972429925,
+          "minYaw": 0.10515413972429925,
+          "n": 64,
+          "tier": 2,
+          "yawOnly": 0,
+          "nYaw": 0,
+          "nPose": 60,
+          "deltaPos": 0.0013737678527832031
+        }
+      },
+      "elapsed": 1.0508380999963265,
+      "n": 64,
+      "tag": "low"
+    }
+  ],
+  "heartLow": {
+    "frames": [
+      {
+        "low": true,
+        "at": 59651.5067266,
+        "count": 4,
+        "lit": 4
+      },
+      {
+        "low": true,
+        "at": 59651.52225089999,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59651.5397088,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59651.5558307,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59651.572794899985,
+        "count": 0,
+        "lit": 0
+      }
+    ],
+    "prev": {
+      "low": false,
+      "at": 59651.4887897,
+      "count": 4,
+      "lit": 4
+    }
+  },
+  "renderLow": {
+    "frames": [
+      {
+        "low": true,
+        "at": 59660.62347019999,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59660.63884870001,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59660.6660008,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59660.67282800001,
+        "count": 0,
+        "lit": 0
+      },
+      {
+        "low": true,
+        "at": 59660.68939089999,
+        "count": 0,
+        "lit": 0
+      }
+    ],
+    "prev": {
+      "low": false,
+      "at": 59660.606482,
+      "count": 4,
+      "lit": 4
+    }
+  },
+  "renderNormal": {
+    "frames": [
+      {
+        "low": false,
+        "at": 59661.23920710001,
+        "count": 4,
+        "lit": 4
+      },
+      {
+        "low": false,
+        "at": 59661.25649500001,
+        "count": 4,
+        "lit": 4
+      },
+      {
+        "low": false,
+        "at": 59661.272471200005,
+        "count": 4,
+        "lit": 4
+      },
+      {
+        "low": false,
+        "at": 59661.28858739999,
+        "count": 4,
+        "lit": 4
+      },
+      {
+        "low": false,
+        "at": 59661.3169871,
+        "count": 4,
+        "lit": 4
+      }
+    ],
+    "prev": {
+      "low": true,
+      "at": 59661.222723099985,
+      "count": 0,
+      "lit": 0
+    }
+  },
+  "swaps": {
+    "ok": true,
+    "out": [
+      [
+        "begin1",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "3"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "3,5"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "3,5,13"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "3,4,5,13"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "3,4,5,11,13"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "end1",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "begin2",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "clear",
+        5,
+        70,
+        70,
+        "4,5,11,12,13"
+      ],
+      [
+        "clear",
+        4,
+        56,
+        56,
+        "4,11,12,13"
+      ],
+      [
+        "clear",
+        3,
+        42,
+        42,
+        "4,11,12"
+      ],
+      [
+        "clear",
+        2,
+        28,
+        28,
+        "11,12"
+      ],
+      [
+        "clear",
+        1,
+        14,
+        14,
+        "12"
+      ],
+      [
+        "clear",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "16"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "8,16"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "8,15,16"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "8,14,15,16"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "8,10,14,15,16"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "end2",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "begin3",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "clear",
+        5,
+        70,
+        70,
+        "8,9,10,14,15"
+      ],
+      [
+        "clear",
+        4,
+        56,
+        56,
+        "9,10,14,15"
+      ],
+      [
+        "clear",
+        3,
+        42,
+        42,
+        "9,10,14"
+      ],
+      [
+        "clear",
+        2,
+        28,
+        28,
+        "9,10"
+      ],
+      [
+        "clear",
+        1,
+        14,
+        14,
+        "9"
+      ],
+      [
+        "clear",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "3"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "3,5"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "3,5,13"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "3,4,5,13"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "3,4,5,11,13"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "end3",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "begin4",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "clear",
+        5,
+        70,
+        70,
+        "4,5,11,12,13"
+      ],
+      [
+        "clear",
+        4,
+        56,
+        56,
+        "4,11,12,13"
+      ],
+      [
+        "clear",
+        3,
+        42,
+        42,
+        "4,11,12"
+      ],
+      [
+        "clear",
+        2,
+        28,
+        28,
+        "11,12"
+      ],
+      [
+        "clear",
+        1,
+        14,
+        14,
+        "12"
+      ],
+      [
+        "clear",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "16"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "8,16"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "8,15,16"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "8,14,15,16"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "8,10,14,15,16"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "end4",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "begin5",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "clear",
+        5,
+        70,
+        70,
+        "8,9,10,14,15"
+      ],
+      [
+        "clear",
+        4,
+        56,
+        56,
+        "9,10,14,15"
+      ],
+      [
+        "clear",
+        3,
+        42,
+        42,
+        "9,10,14"
+      ],
+      [
+        "clear",
+        2,
+        28,
+        28,
+        "9,10"
+      ],
+      [
+        "clear",
+        1,
+        14,
+        14,
+        "9"
+      ],
+      [
+        "clear",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "3"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "3,5"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "3,5,13"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "3,4,5,13"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "3,4,5,11,13"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "end5",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "begin6",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "clear",
+        5,
+        70,
+        70,
+        "4,5,11,12,13"
+      ],
+      [
+        "clear",
+        4,
+        56,
+        56,
+        "4,11,12,13"
+      ],
+      [
+        "clear",
+        3,
+        42,
+        42,
+        "4,11,12"
+      ],
+      [
+        "clear",
+        2,
+        28,
+        28,
+        "11,12"
+      ],
+      [
+        "clear",
+        1,
+        14,
+        14,
+        "12"
+      ],
+      [
+        "clear",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "16"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "8,16"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "8,15,16"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "8,14,15,16"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "8,10,14,15,16"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "end6",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "begin7",
+        6,
+        84,
+        84,
+        "8,9,10,14,15,16"
+      ],
+      [
+        "clear",
+        5,
+        70,
+        70,
+        "8,9,10,14,15"
+      ],
+      [
+        "clear",
+        4,
+        56,
+        56,
+        "9,10,14,15"
+      ],
+      [
+        "clear",
+        3,
+        42,
+        42,
+        "9,10,14"
+      ],
+      [
+        "clear",
+        2,
+        28,
+        28,
+        "9,10"
+      ],
+      [
+        "clear",
+        1,
+        14,
+        14,
+        "9"
+      ],
+      [
+        "clear",
+        0,
+        0,
+        0,
+        ""
+      ],
+      [
+        "sync",
+        1,
+        14,
+        14,
+        "3"
+      ],
+      [
+        "sync",
+        2,
+        28,
+        28,
+        "3,5"
+      ],
+      [
+        "sync",
+        3,
+        42,
+        42,
+        "3,5,13"
+      ],
+      [
+        "sync",
+        4,
+        56,
+        56,
+        "3,4,5,13"
+      ],
+      [
+        "sync",
+        5,
+        70,
+        70,
+        "3,4,5,11,13"
+      ],
+      [
+        "sync",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "end7",
+        6,
+        84,
+        84,
+        "3,4,5,11,12,13"
+      ],
+      [
+        "cleanup",
+        0,
+        0,
+        0,
+        ""
+      ]
+    ],
+    "n": 0
+  },
+  "client": {
+    "logs": {
+      "[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Scriptable back to Enum.CameraType.Custom": 2,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "server": {
+    "logs": {
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  }
+}

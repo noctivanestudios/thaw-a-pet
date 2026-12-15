@@ -1,0 +1,10 @@
+# CAT-05 test review, 2026-12-12
+
+Independent Codex Astra review in integration-10. AC5 stays open. See [Studio evidence](../qa/2026-12-12-encounters.md).
+
+* Reproduced false detours around a ridge at (8,4,20,9). A path crossed a trench from x=13 to x=19 or came within the protected radius of a secret at (12.68,0,9.99). A second pass reproduced the smaller trench from x=2.8 to x=5.2 between probes. CatchLogic now measures the nearest point on a segment, checks low and high clearance and requires floor coverage on each leg. FlightWorld and the sim use exact rectangular breaks. The server advances across proven flat spans or samples irregular ground at 0.25 stud intervals. Sub-quarter-stud seams on irregular terrain remain a sampling limitation.
+* Flight.spec includes the regressions. Lune passed 22. Studio passed 21 with one offline-only skip in engine9.json. CatchLag.spec passed 7 in engine8.json, including jitter during flight. The live map still needs negative route and successful flight captures and a real chase engine suite.
+* The felt report defaulted to one lead bot and 40 runs. It now defaults to 200 per cell across all four profiles. Explicit bot selection uses the profile name and rejects unknown names. The smoke command in the evidence ran all 36 rows. The full run and balance gates remain open. Rev 173 named six species. The three rev 177 fairies bring the live list to nine.
+* A Manta could repeatedly charge before searching for cover. Ready flyers now evaluate a path first. Verify in Studio with reachable cover and collect timing with simultaneous runners. Do not treat a scripted arc as evidence of flight frequency.
+
+* Rev 185 also includes sir_briar (Princess Boris), bringing the count to ten. Height and run-up tests now include fractional boundaries and delayed take-off. The simulator used tick-end owner positions for path gain. 4a656a01 measures at the transition and checks that it lies inside the step. See [paired smoke results](../qa/2026-12-12-encounters.md#cat-05--approach-and-measurement-follow-up). Frequency, gain, Manta re-entry, full runs and live coverage remain open.

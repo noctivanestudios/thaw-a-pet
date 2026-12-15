@@ -1,0 +1,115 @@
+{
+  "name": "thaw-a-pet",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "StreamingEnabled": true
+      }
+    },
+    "TextChatService": {
+      "$className": "TextChatService",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "ChatVersion": "TextChatService",
+        "CreateDefaultCommands": true,
+        "CreateDefaultTextChannels": true
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "Technology": "ShadowMap",
+        "LightingStyle": "Soft",
+        "PrioritizeLightingQuality": true
+      }
+    },
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "$ignoreUnknownInstances": true,
+      "JoinRules": {
+        "$path": "src/first/JoinRules.luau"
+      },
+      "JoinCover": {
+        "$path": "src/first/JoinCover.client.luau"
+      }
+    },
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Packages": {
+        "$path": {
+          "optional": "Packages"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      },
+      "ServerPackages": {
+        "$path": {
+          "optional": "ServerPackages"
+        }
+      }
+    },
+    "ServerStorage": {
+      "Tests": {
+        "$path": "tests"
+      },
+      "WorldBuilders": {
+        "$path": {
+          "optional": "world"
+        }
+      },
+      "StudioTools": {
+        "$className": "Folder",
+        "ClearEye": {
+          "$path": "tools/studio/ClearEye.luau"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMaxZoomDistance": 60
+      },
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "SoundService": {
+      "$className": "SoundService",
+      "Music": {
+        "$className": "SoundGroup",
+        "$properties": {
+          "Volume": 0.6
+        }
+      },
+      "SFX": {
+        "$className": "SoundGroup",
+        "$properties": {
+          "Volume": 0.8
+        }
+      },
+      "UI": {
+        "$className": "SoundGroup",
+        "$properties": {
+          "Volume": 0.7
+        }
+      }
+    },
+    "MaterialService": {
+      "$className": "MaterialService",
+      "$ignoreUnknownInstances": true,
+      "Palette": {
+        "$path": "materials"
+      }
+    }
+  }
+}

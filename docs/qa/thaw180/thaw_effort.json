@@ -1,0 +1,77 @@
+{
+  "blocks": 300,
+  "natural": {
+    "core": 0.9963,
+    "large": 0.999,
+    "medium": 1,
+    "small": 1.0222,
+    "titan": 1.0013
+  },
+  "note": "active hand median / class seconds (trace_sim ICE-07 hand, natural mix and forced crack sets; rev 161)",
+  "seed": 69,
+  "shapes": {
+    "big:circle": {
+      "core": 1.0025,
+      "large": 1.0119,
+      "medium": 1.0194,
+      "small": 1.037,
+      "titan": 1.0093
+    },
+    "big:oval": {
+      "core": 1.0002,
+      "large": 1.0119,
+      "medium": 1.0083,
+      "small": 1.037,
+      "titan": 1.0128
+    },
+    "big:square": {
+      "core": 1.0106,
+      "large": 1.0129,
+      "medium": 1.0167,
+      "small": 1.0389,
+      "titan": 1.0115
+    },
+    "big:star": {
+      "core": 1.0033,
+      "large": 1.0099,
+      "medium": 1.0111,
+      "small": 1.025,
+      "titan": 1.0107
+    },
+    "cluster:circle": {
+      "core": 1.0179,
+      "large": 1.0198,
+      "medium": 1.035,
+      "small": 1.05,
+      "titan": 1.0268
+    },
+    "cluster:oval": {
+      "core": 1.0135,
+      "large": 1.0149,
+      "medium": 1.0264,
+      "small": 1.05,
+      "titan": 1.0268
+    },
+    "cluster:square": {
+      "core": 1.0095,
+      "large": 1.0298,
+      "medium": 1.0317,
+      "small": 1.05,
+      "titan": 1.0217
+    },
+    "cluster:star": {
+      "core": 1.0139,
+      "large": 1.0308,
+      "medium": 1.0403,
+      "small": 1.0528,
+      "titan": 1.0275
+    },
+    "lines": {
+      "core": 0.9782,
+      "large": 0.9851,
+      "medium": 0.9921,
+      "small": 1.0111,
+      "titan": 0.9847
+    }
+  }
+}

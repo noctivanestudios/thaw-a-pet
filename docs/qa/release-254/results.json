@@ -1,0 +1,511 @@
+{
+  "revision": "4281dedd",
+  "managedSourcesAndBuffers": 634,
+  "solo": {
+    "baseline": {
+      "state": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "mastery": 0,
+        "album": 0,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1,
+        "pets": 0,
+        "huddles": []
+      },
+      "mock": true,
+      "hb": [],
+      "loaded": true,
+      "mode": "memory",
+      "counts": []
+    },
+    "runtime": [
+      {
+        "warnings": 4,
+        "errors": 0,
+        "startup": [
+          "[server] world ready in 10.32s",
+          "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Mo",
+          "[server] ready (49 systems)"
+        ],
+        "cycles": []
+      },
+      {
+        "warnings": 1,
+        "errors": 0,
+        "startup": [
+          "[client] ready (52 controllers)",
+          "[client] join ready after 10.98 s",
+          "[JoinCover] lifted (ready) after 11.02 s"
+        ],
+        "cycles": []
+      }
+    ],
+    "suites": [
+      {
+        "name": "EconomyDays.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 5,
+        "failed": 0
+      },
+      {
+        "name": "Journal.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 42,
+        "failed": 0
+      },
+      {
+        "name": "EconomyGuard.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 3,
+        "failed": 0
+      },
+      {
+        "name": "Guard.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 9,
+        "failed": 0
+      }
+    ],
+    "guardExpansion": [
+      {
+        "cases": [
+          [
+            "Guard.spec > invalid integers are rejected with a reason",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > numbers, strings, enums, booleans and user ids",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > argument lists: missing, extra and optional arguments",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > token bucket: call 21 within 1 s is refused, refills after 1 s",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > audit A9 rate drops: the first of a window reported at once, the rest once, none lost",
+            true,
+            false
+          ],
+          [
+            "Guard.spec > audit A9 engine: 500 over-limit calls run the rejection hooks twice, with every drop counted",
+            true,
+            false
+          ],
+          [
+            "EconomyGuard.spec > SAFE-04 reconcile sources, sinks, admin adjustments and earned counter",
+            true,
+            false
+          ],
+          [
+            "EconomyGuard.spec > SAFE-04 per-source rates, nonrepeatable credits and reference integrity",
+            true,
+            false
+          ],
+          [
+            "EconomyGuard.spec > SAFE-04 uid substitution and thaw counts",
+            true,
+            false
+          ]
+        ],
+        "name": "Guard.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 9,
+        "failed": 0
+      }
+    ],
+    "transactions": [
+      {
+        "before": {
+          "score": 0,
+          "loaded": true,
+          "pets": 0,
+          "balance": 0,
+          "windows": [],
+          "mode": "memory",
+          "counts": [],
+          "hb": [],
+          "earn": 0,
+          "stored": 0,
+          "windowOpen": false,
+          "now": 1797176407,
+          "heater": 1,
+          "ex": 0,
+          "writes": 0
+        },
+        "after": {
+          "score": 0,
+          "loaded": true,
+          "pets": 2,
+          "balance": 32,
+          "windows": [
+            {
+              "last": 15,
+              "b": 0
+            },
+            {
+              "last": 30,
+              "b": 15
+            }
+          ],
+          "mode": "memory",
+          "counts": [],
+          "hb": {
+            "Income": 2,
+            "Catch": 30
+          },
+          "earn": 32,
+          "stored": 1.0488830000103917,
+          "sinks": [],
+          "windowOpen": true,
+          "sources": {
+            "Income": 2,
+            "Catch": 30
+          },
+          "now": 1797176411,
+          "heater": 1,
+          "closing": 32,
+          "ex": 1,
+          "opening": 0,
+          "writes": 0
+        },
+        "upgrade": false,
+        "reason": "not enough coins",
+        "collector": {
+          "ok": true,
+          "paid": 2
+        },
+        "grants": [
+          {
+            "ok": true,
+            "sp": "birch_fawn",
+            "credited": 15
+          },
+          {
+            "ok": true,
+            "sp": "sproutling",
+            "credited": 15
+          }
+        ]
+      },
+      {
+        "before": {
+          "score": 0,
+          "loaded": true,
+          "pets": 2,
+          "balance": 32,
+          "windows": [
+            {
+              "last": 15,
+              "b": 0
+            },
+            {
+              "last": 30,
+              "b": 15
+            }
+          ],
+          "mode": "memory",
+          "counts": [],
+          "hb": {
+            "Income": 2,
+            "Catch": 30
+          },
+          "earn": 32,
+          "stored": 8.115377000009175,
+          "sinks": [],
+          "windowOpen": true,
+          "sources": {
+            "Income": 2,
+            "Catch": 30
+          },
+          "now": 1797176418,
+          "heater": 1,
+          "closing": 32,
+          "ex": 1,
+          "opening": 0,
+          "writes": 0
+        },
+        "after": {
+          "score": 0,
+          "loaded": true,
+          "pets": 4,
+          "balance": 75,
+          "windows": [
+            {
+              "last": 15,
+              "b": 0
+            },
+            {
+              "last": 30,
+              "b": 15
+            },
+            {
+              "last": 47,
+              "b": 32
+            },
+            {
+              "last": 62,
+              "b": 47
+            }
+          ],
+          "mode": "memory",
+          "counts": [],
+          "hb": {
+            "Income": 15,
+            "Catch": 60
+          },
+          "earn": 75,
+          "stored": 3.215357800043421,
+          "sinks": [],
+          "windowOpen": true,
+          "sources": {
+            "Income": 15,
+            "Catch": 60
+          },
+          "now": 1797176421,
+          "heater": 1,
+          "closing": 75,
+          "ex": 3,
+          "opening": 0,
+          "writes": 0
+        },
+        "upgrade": false,
+        "reason": "not enough coins",
+        "collector": {
+          "ok": true,
+          "paid": 13
+        },
+        "grants": [
+          {
+            "ok": true,
+            "credited": 15
+          },
+          {
+            "ok": true,
+            "credited": 15
+          }
+        ]
+      },
+      {
+        "before": {
+          "score": 11.99,
+          "loaded": true,
+          "pets": 4,
+          "balance": 75,
+          "windows": [
+            {
+              "last": 15,
+              "b": 0
+            },
+            {
+              "last": 30,
+              "b": 15
+            },
+            {
+              "last": 47,
+              "b": 32
+            },
+            {
+              "last": 62,
+              "b": 47
+            }
+          ],
+          "mode": "memory",
+          "counts": {
+            "net.forge": 4
+          },
+          "hb": {
+            "Income": 15,
+            "Catch": 60
+          },
+          "earn": 75,
+          "stored": 43.71244180001668,
+          "sinks": [],
+          "windowOpen": true,
+          "sources": {
+            "Income": 15,
+            "Catch": 60
+          },
+          "now": 1797176434,
+          "heater": 1,
+          "closing": 75,
+          "ex": 3,
+          "opening": 0,
+          "writes": 0
+        },
+        "after": {
+          "score": 11.99,
+          "loaded": true,
+          "pets": 4,
+          "balance": 18,
+          "windows": [
+            {
+              "last": 15,
+              "b": 0
+            },
+            {
+              "last": 30,
+              "b": 15
+            },
+            {
+              "last": 47,
+              "b": 32
+            },
+            {
+              "last": 62,
+              "b": 47
+            },
+            {
+              "last": 118,
+              "b": 75
+            },
+            {
+              "last": 18,
+              "b": 118
+            }
+          ],
+          "mode": "memory",
+          "counts": {
+            "net.forge": 4
+          },
+          "hb": {
+            "Income": 58,
+            "Catch": 60
+          },
+          "earn": 118,
+          "stored": 0.712441800016677,
+          "sinks": {
+            "Heater:heatgun": 100
+          },
+          "windowOpen": true,
+          "sources": {
+            "Income": 58,
+            "Catch": 60
+          },
+          "now": 1797176435,
+          "heater": 2,
+          "closing": 18,
+          "ex": 3,
+          "opening": 0,
+          "writes": 0
+        },
+        "upgrade": true,
+        "collector": {
+          "ok": true,
+          "paid": 43
+        }
+      }
+    ],
+    "closed": {
+      "state": {
+        "score": 11.99,
+        "loaded": true,
+        "pets": 4,
+        "balance": 18,
+        "windows": [
+          {
+            "last": 15,
+            "b": 0
+          },
+          {
+            "last": 30,
+            "b": 15
+          },
+          {
+            "last": 47,
+            "b": 32
+          },
+          {
+            "last": 62,
+            "b": 47
+          },
+          {
+            "last": 118,
+            "b": 75
+          },
+          {
+            "last": 18,
+            "b": 118
+          },
+          {
+            "sink": {
+              "Heater:heatgun": 100
+            },
+            "last": 18,
+            "source": {
+              "Income": 58,
+              "Catch": 60
+            },
+            "b": 0
+          }
+        ],
+        "mode": "memory",
+        "counts": {
+          "net.forge": 8
+        },
+        "hb": {
+          "Income": 58,
+          "Catch": 30
+        },
+        "earn": 118,
+        "stored": 103.86401910000131,
+        "windowOpen": false,
+        "now": 1797176470,
+        "heater": 2,
+        "ex": 3,
+        "writes": 0
+      },
+      "closed": [
+        {
+          "time": 1797176400,
+          "data": {
+            "before": 0,
+            "sources": {
+              "Income": 58,
+              "Catch": 60
+            },
+            "after": 18,
+            "sinks": {
+              "Heater:heatgun": 100
+            },
+            "counterDrop": false
+          }
+        }
+      ]
+    },
+    "logs": {
+      "s": {
+        "playing": 0,
+        "gameSources": 0,
+        "logs": {
+          "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+          "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+          "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+          "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+        }
+      },
+      "c": {
+        "playing": 0,
+        "gameSources": 0,
+        "logs": {
+          "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+        }
+      }
+    }
+  }
+}

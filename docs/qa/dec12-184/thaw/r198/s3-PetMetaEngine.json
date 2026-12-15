@@ -1,0 +1,58 @@
+{
+ "before": 1,
+ "name": "PetMetaEngine.spec",
+ "res": {
+  "skipped": 0,
+  "passed": 9,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > TAL-01-AC3 engine: talents on show narrow the lines, speed the net, pay more Coins after the x6 cap, raise the collector cap; ExhibitRemove drops them within 1 s",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > TAL-01-AC4 engine: Show best protects followers and talents and improves steady income",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC2 engine: Sure-foot applies within 1 s of following and ends within 1 s of Store",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC3/AC8 engine: skill ties, net boundary and Steady grace survive a Store",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC3 engine: an active chase gains and loses Wide net and Steady on the same runner",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC4/AC8 engine: only the stronger Hearth narrows a trace and neither raises Heat",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC6 engine: Magnet pays the collector once through Wallet and resets it",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > HDL-01-AC2/AC4/AC6 engine: reveal at half, complete, HuddleBase, HuddleFollow and refusals",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > rev 90 engine: Systems/Heat counts research, a Heat talent on show, a Heat huddle; snapshot and thaw use it",
+    "ok": true
+   }
+  ]
+ },
+ "ok": true,
+ "after": 1
+}

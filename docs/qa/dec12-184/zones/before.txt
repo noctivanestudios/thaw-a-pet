@@ -1,0 +1,745 @@
+SpatialAudit Workspace.World.Biomes.Biome_birch.Dressing: 200 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 15
+  Edge/birch11 <-> Edge/birch27  7.0 studs
+  Cluster31/Hero <-> Edge/birch15  2.7 studs
+  Cluster19/Hero <-> Cluster19/bush1  1.8 studs
+  Cluster20/bush2 <-> Cluster20/bush4  1.7 studs
+  Cluster31/Hero <-> Cluster31/log4  1.5 studs
+  Cluster39/Hero <-> Cluster39/bush4  1.5 studs
+  Cluster34/Hero <-> Cluster34/log2  1.5 studs
+  PondSpots/Spot1/Hero <-> PondSpots/Spot1/bush3  1.3 studs
+  Cluster36/bush2 <-> Cluster36/rock5  1.3 studs
+  Cluster19/Hero <-> Cluster19/flowers2  1.3 studs
+  Cluster33/Hero <-> Cluster33/log2  1.0 studs
+  Edge/drift1 <-> Edge/bush23  0.9 studs
+  Cluster19/Hero <-> Cluster19/flowers3  0.7 studs
+  IceCluster8/drift1 <-> IceCluster8/drift2  0.6 studs
+  IceCluster4/Hero <-> IceCluster4/drift1  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 8
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.4x the Hero median
+
+[rows / grids] 1
+  birch                4 of 9 in an evenly spaced line (spacing CV 0.15)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 29 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 35%, cluttered cells (10+) 0, busiest cell 7
+    223..142
+    114..626
+    14.4.4.1
+    135..1.7
+    1.35..65
+    .....123
+    1....3.2
+    .....125
+    1.3.21..
+    124152.1
+    1.35.364
+    144.3423
+    2521..41
+    3131.132
+
+[materials] 2
+  1465 visible parts, 6 materials, 25 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 56%, Glacier/TP_Glacier 17%, Snow/TP_Snow 14%, Wood 9%, Rock/TP_Rock 5%, Grass/TP_Grass 0%
+
+NSIE >0.6 stud
+('IceCluster4.Hero(IceShard)', 'IceCluster4.drift1(Drift)', (0.61, 'Drift', 'Base'))
+('IceCluster7.iceShardSmall1(IceShardSmall)', 'IceCluster7.drift2(Drift)', (0.6757, 'Shard3', 'Middle'))
+('IceCluster8.drift1(Drift)', 'IceCluster8.drift2(Drift)', (0.6404, 'Base', 'Base'))
+('Cluster19.Hero(Birch)', 'Cluster19.bush1(Bush)', (1.7276, 'IceShell', 'Clump2'))
+('Cluster19.Hero(Birch)', 'Cluster19.flowers2(Flowers)', (1.2738, 'IceShell', 'Bloom2'))
+('Cluster19.Hero(Birch)', 'Cluster19.flowers3(Flowers)', (0.6713, 'IceChunk', 'Leaves'))
+('Cluster20.bush2(Bush)', 'Cluster20.bush4(Bush)', (1.7077, 'Clump', 'Clump'))
+('Cluster31.Hero(Birch)', 'Cluster31.log4(Log)', (1.5065, 'IceShell', 'Frost'))
+('Cluster33.Hero(Tree)', 'Cluster33.log2(Log)', (0.9034, 'IceChunk', 'Trunk'))
+('Cluster34.Hero(LogPile)', 'Cluster34.log2(Log)', (1.4528, 'Log2', 'Trunk'))
+('Cluster36.bush2(Bush)', 'Cluster36.rock5(Rock)', (1.3069, 'Clump', 'Stone'))
+('Cluster39.Hero(Birch)', 'Cluster39.bush4(Bush)', (1.3477, 'IceChunk', 'Frost'))
+('Cluster31.Hero(Birch)', 'Edge.birch15(Birch)', (2.7156, 'Frost', 'Canopy'))
+('Edge.drift1(Drift)', 'Edge.bush23(Bush)', (0.883, 'Middle', 'Clump'))
+('Edge.birch11(Birch)', 'Edge.birch27(Birch)', (6.9757, 'IceShell', 'IceShell'))
+('PondSpots.Spot1.Hero(Birch)', 'PondSpots.Spot1.bush3(Bush)', (1.3185, 'IceShell', 'Clump3'))
+
+SpatialAudit Workspace.World.Biomes.Biome_amber.Dressing: 182 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 22
+  Cluster21/Hero <-> Cluster21/rock2  2.9 studs
+  Cluster19/Hero <-> Edge/bigRock17  2.8 studs
+  Cluster20/rock1 <-> Edge/bigRock6  2.6 studs
+  Cluster18/rock1 <-> Cluster18/rock2  2.1 studs
+  Cluster37/Hero <-> Cluster37/rock3  2.0 studs
+  Cluster34/Hero <-> Cluster34/rock1  1.9 studs
+  Cluster29/rock2 <-> Cluster29/rock4  1.9 studs
+  Cluster39/Hero <-> Cluster39/rock2  1.8 studs
+  Cluster26/rock1 <-> Cluster26/rock2  1.7 studs
+  EntryGrove/Grove1/Hero <-> EntryGrove/Grove1/rock2  1.4 studs
+  Cluster22/Hero <-> Cluster22/rock2  1.3 studs
+  Cluster23/Hero <-> Cluster23/rock3  1.3 studs
+  IceCluster4/iceShardSmall1 <-> Cluster38/amberShard1  1.2 studs
+  Cluster35/drift1 <-> Edge/bigRock23  1.2 studs
+  IceCluster6/drift2 <-> Cluster25/rock4  1.2 studs
+  IceCluster3/Hero <-> Edge/drift4  1.1 studs
+  Cluster39/rock1 <-> Cluster39/rock2  1.0 studs
+  EntryGrove/Grove1/Hero <-> EntryGrove/Grove1/rock4  1.0 studs
+  Cluster30/Hero <-> Cluster30/drift1  0.7 studs
+  Cluster33/drift1 <-> Cluster33/rock5  0.6 studs
+  EntryGrove/Grove2/Hero <-> EntryGrove/Grove2/drift1  0.6 studs
+  IceCluster6/Hero <-> IceCluster6/drift2  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 6
+  Hero                                     2.0x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     1.8x the Hero median
+
+[rows / grids] 0
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 33%, cluttered cells (10+) 0, busiest cell 7
+    552..433
+    131..4.1
+    1.143.11
+    32.34215
+    13...512
+    ......11
+    12...221
+    212...31
+    24....1.
+    1312...1
+    ..714.33
+    3136.322
+    23531613
+    213..221
+
+[materials] 2
+  1081 visible parts, 7 materials, 20 colour buckets (8 levels per channel)
+  by surface area: Sandstone/TP_Sandstone 60%, Snow/TP_Snow 22%, Glacier/TP_Glacier 15%, SmoothPlastic 2%, Wood 0%, Neon 0%, Rock/TP_Rock 0%
+
+NSIE >0.6 stud
+('EntryGrove.Grove1.Hero(Hoodoo)', 'EntryGrove.Grove1.rock2(Rock)', (1.4208, 'Scree', 'Stone'))
+('EntryGrove.Grove1.Hero(Hoodoo)', 'EntryGrove.Grove1.rock4(Rock)', (0.8761, 'IceChunk', 'Frost'))
+('EntryGrove.Grove2.Hero(Hoodoo)', 'EntryGrove.Grove2.drift1(Drift)', (0.6385, 'IceShell', 'Lump'))
+('IceCluster6.Hero(IceShard)', 'IceCluster6.drift2(Drift)', (0.61, 'Drift', 'Base'))
+('Cluster18.rock1(Rock)', 'Cluster18.rock2(Rock)', (2.1421, 'Stone2', 'Stone'))
+('Cluster21.Hero(AmberOutcrop)', 'Cluster21.rock2(Rock)', (2.9043, 'Mass', 'Stone'))
+('Cluster22.Hero(BigRock)', 'Cluster22.rock2(Rock)', (1.3074, 'Pebble', 'Stone'))
+('Cluster23.Hero(AmberOutcrop)', 'Cluster23.rock3(Rock)', (1.2209, 'Slab', 'Pebble'))
+('IceCluster6.drift2(Drift)', 'Cluster25.rock4(Rock)', (1.1539, 'Middle', 'Stone'))
+('Cluster26.rock1(Rock)', 'Cluster26.rock2(Rock)', (1.7254, 'Stone', 'Stone2'))
+('Cluster29.rock2(Rock)', 'Cluster29.rock4(Rock)', (1.8851, 'Stone', 'Stone'))
+('Cluster30.Hero(BigRock)', 'Cluster30.drift1(Drift)', (0.6755, 'Stone2', 'Base'))
+('Cluster33.drift1(Drift)', 'Cluster33.rock5(Rock)', (0.6422, 'Base', 'Stone2'))
+('Cluster34.Hero(BigRock)', 'Cluster34.rock1(Rock)', (1.9313, 'Stone2', 'Stone'))
+('Cluster37.Hero(AmberOutcrop)', 'Cluster37.rock3(Rock)', (2.0065, 'Mass', 'Stone'))
+('IceCluster4.iceShardSmall1(IceShardSmall)', 'Cluster38.amberShard1(AmberShard)', (1.1987, 'Shard2', 'Frost'))
+('Cluster39.Hero(Hoodoo)', 'Cluster39.rock2(Rock)', (1.771, 'Drum1', 'Stone2'))
+('Cluster39.rock1(Rock)', 'Cluster39.rock2(Rock)', (1.0001, 'Stone2', 'Stone'))
+('IceCluster3.Hero(IceShard)', 'Edge.drift4(Drift)', (1.072, 'Drift', 'Middle'))
+('Cluster20.rock1(Rock)', 'Edge.bigRock6(BigRock)', (2.5737, 'Stone2', 'Stone'))
+('Cluster19.Hero(Hoodoo)', 'Edge.bigRock17(BigRock)', (2.8336, 'IceShell', 'Stone'))
+('Cluster19.drift2(Drift)', 'Edge.bigRock17(BigRock)', (1.0279, 'Lump', 'Stone2'))
+('Cluster35.drift1(Drift)', 'Edge.bigRock23(BigRock)', (1.1673, 'Base', 'Stone2'))
+
+SpatialAudit Workspace.World.Biomes.Biome_coral.Dressing: 194 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 19
+  Cluster30/Hero <-> Cluster30/rock1  4.2 studs
+  Cluster18/rock2 <-> Cluster21/rock3  3.2 studs
+  PondSpots/Spot2/palm1 <-> PondSpots/Spot2/rock2  2.5 studs
+  Cluster19/Hero <-> Cluster19/rock4  2.4 studs
+  Cluster33/Hero <-> Cluster33/rock1  2.2 studs
+  PondSpots/Spot2/Hero <-> PondSpots/Spot2/rock2  1.7 studs
+  PondSpots/Spot2/Hero <-> PondSpots/Spot2/palm1  1.6 studs
+  Cluster34/Hero <-> Cluster34/rock2  1.5 studs
+  Cluster27/Hero <-> Cluster27/rock1  1.4 studs
+  Cluster34/Hero <-> Cluster34/rock1  1.4 studs
+  Cluster27/rock2 <-> Cluster27/coralSmall5  1.4 studs
+  Edge/palm10 <-> Edge/coral27  1.3 studs
+  Edge/rock11 <-> Edge/drift26  1.3 studs
+  Cluster31/shell2 <-> Cluster31/rock3  1.0 studs
+  Cluster27/Hero <-> Cluster27/rock4  0.9 studs
+  Cluster36/Hero <-> Cluster36/shell1  0.8 studs
+  Cluster19/starfish1 <-> Cluster19/coralSmall5  0.7 studs
+  Cluster28/rock2 <-> Cluster31/rock3  0.7 studs
+  IceCluster6/Hero <-> IceCluster6/drift3  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 3
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+
+[rows / grids] 1
+  shell                4 of 41 in an evenly spaced line (spacing CV 0.01)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 29 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 38%, cluttered cells (10+) 1, busiest cell 10
+    35...332
+    361...41
+    54.6.1.7
+    152.4441
+    1.4.3115
+    1....4.3
+    .2...121
+    12.....1
+    1.2....5
+    ..413.12
+    1.1.1411
+    1..#2446
+    .12...19
+    2631.114
+
+[materials] 2
+  1615 visible parts, 6 materials, 35 colour buckets (8 levels per channel)
+  by surface area: Sandstone/TP_Sandstone 26%, SmoothPlastic 25%, Glacier/TP_Glacier 23%, Snow/TP_Snow 19%, Wood 8%, Grass/TP_Grass 0%
+
+NSIE >0.6 stud
+('IceCluster6.Hero(IceShard)', 'IceCluster6.drift3(Drift)', (0.61, 'Drift', 'Base'))
+('Cluster16.Hero(Palm)', 'Cluster16.starfish3(Starfish)', (1.0465, 'IceChunk', 'Arm5'))
+('Cluster19.Hero(Coral)', 'Cluster19.rock4(Rock)', (2.3532, 'IceShell', 'Stone2'))
+('Cluster19.starfish1(Starfish)', 'Cluster19.coralSmall5(Coral)', (0.7348, 'Arm3', 'IceChunk'))
+('Cluster18.rock2(Rock)', 'Cluster21.rock3(Rock)', (3.1897, 'Stone', 'Stone2'))
+('Cluster26.Hero(Palm)', 'Cluster26.shell2(Shell)', (1.4081, 'IceChunk', 'Hinge'))
+('Cluster27.Hero(Coral)', 'Cluster27.rock1(Rock)', (1.4493, 'Base', 'Stone2'))
+('Cluster27.Hero(Coral)', 'Cluster27.rock4(Rock)', (0.8965, 'Base', 'Stone2'))
+('Cluster27.rock2(Rock)', 'Cluster27.coralSmall5(Coral)', (1.3973, 'Stone', 'Frost'))
+('Cluster30.Hero(Palm)', 'Cluster30.rock1(Rock)', (4.1621, 'IceChunk', 'Stone'))
+('Cluster31.shell2(Shell)', 'Cluster31.rock3(Rock)', (1.0143, 'Hinge', 'Stone'))
+('Cluster28.rock2(Rock)', 'Cluster31.rock3(Rock)', (0.7117, 'Stone2', 'Stone2'))
+('Cluster33.Hero(Coral)', 'Cluster33.rock1(Rock)', (2.1641, 'IceShell', 'Stone2'))
+('Cluster34.Hero(Palm)', 'Cluster34.rock1(Rock)', (1.441, 'IceShell', 'Stone2'))
+('Cluster34.Hero(Palm)', 'Cluster34.rock2(Rock)', (1.3799, 'IceChunk', 'Frost'))
+('Cluster36.Hero(Palm)', 'Cluster36.shell1(Shell)', (0.7666, 'IceShell', 'Rib1'))
+('Edge.rock11(Rock)', 'Edge.drift26(Drift)', (1.2697, 'Stone2', 'Middle'))
+('Edge.palm10(Palm)', 'Edge.coral27(Coral)', (1.2809, 'IceShell', 'Frost'))
+('PondSpots.Spot2.Hero(Coral)', 'PondSpots.Spot2.palm1(Palm)', (1.6489, 'Base', 'IceShell'))
+('PondSpots.Spot2.Hero(Coral)', 'PondSpots.Spot2.rock2(Rock)', (1.7272, 'Base', 'Stone'))
+('PondSpots.Spot2.palm1(Palm)', 'PondSpots.Spot2.rock2(Rock)', (2.5007, 'IceShell', 'Stone'))
+
+SpatialAudit Workspace.World.Biomes.Biome_pine.Dressing: 191 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 18
+  Cluster27/Hero <-> Cluster27/bush2  1.9 studs
+  Cluster35/Hero <-> Cluster35/bush1  1.8 studs
+  Cluster25/log1 <-> Edge/rock25  1.7 studs
+  Cluster26/rock1 <-> Cluster26/log2  1.6 studs
+  EntryGrove/Grove1/Hero <-> EntryGrove/Grove1/rock4  1.4 studs
+  Cluster23/Hero <-> Cluster23/log3  1.4 studs
+  PondSpots/Spot1/Hero <-> PondSpots/Spot1/log2  1.3 studs
+  Cluster28/bush3 <-> Cluster28/bush4  1.3 studs
+  Cluster34/rock3 <-> Cluster34/bush4  1.2 studs
+  EntryGrove/Grove1/bush1 <-> EntryGrove/Grove1/rock2  1.1 studs
+  Cluster38/Hero <-> Cluster38/rock2  1.1 studs
+  Cluster13/Hero <-> Cluster13/log1  1.0 studs
+  Cluster36/Hero <-> Cluster36/rock1  1.0 studs
+  Cluster31/rock1 <-> Cluster31/stump4  0.7 studs
+  Cluster37/Hero <-> Cluster37/bush3  0.7 studs
+  IceCluster5/drift2 <-> Edge/pine3  0.7 studs
+  IceCluster9/drift2 <-> Cluster18/stump2  0.7 studs
+  IceCluster4/Hero <-> IceCluster4/drift1  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 2
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+
+[rows / grids] 2
+  rock                 4 of 41 in an evenly spaced line (spacing CV 0.13)
+  Hero                 4 of 41 in an evenly spaced line (spacing CV 0.05)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 38%, cluttered cells (10+) 0, busiest cell 7
+    215...31
+    34....21
+    4.3.1722
+    1.1.1122
+    4.34..53
+    .5..1.12
+    .2..1.25
+    ..2...26
+    ..52..41
+    1....322
+    .457.223
+    22134411
+    ..315434
+    2.2..621
+
+[materials] 2
+  1084 visible parts, 6 materials, 21 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 53%, Glacier/TP_Glacier 14%, Rock/TP_Rock 12%, Snow/TP_Snow 11%, Wood 9%, Grass/TP_Grass 1%
+
+NSIE >0.6 stud
+('EntryGrove.Grove1.bush1(Bush)', 'EntryGrove.Grove1.rock2(Rock)', (1.1476, 'Clump', 'Stone'))
+('EntryGrove.Grove1.Hero(Pine)', 'EntryGrove.Grove1.rock4(Rock)', (1.4163, 'IceChunk', 'Pebble'))
+('IceCluster4.Hero(IceShard)', 'IceCluster4.drift1(Drift)', (0.61, 'Drift', 'Base'))
+('Cluster13.Hero(LogPile)', 'Cluster13.log1(Log)', (1.0361, 'Log1', 'Trunk'))
+('IceCluster9.drift2(Drift)', 'Cluster18.stump2(Stump)', (0.667, 'Middle', 'Body'))
+('Cluster23.Hero(Pine)', 'Cluster23.log3(Log)', (1.3655, 'IceChunk', 'Trunk'))
+('Cluster26.rock1(Rock)', 'Cluster26.log2(Log)', (1.5674, 'Stone', 'Trunk'))
+('Cluster27.Hero(Pine)', 'Cluster27.bush2(Bush)', (1.8507, 'IceShell', 'IceChunk'))
+('Cluster28.bush3(Bush)', 'Cluster28.bush4(Bush)', (1.2963, 'Clump', 'Clump'))
+('Cluster31.rock1(Rock)', 'Cluster31.stump4(Stump)', (0.7452, 'Stone', 'Root2'))
+('Cluster34.rock3(Rock)', 'Cluster34.bush4(Bush)', (1.1865, 'Stone', 'Clump'))
+('Cluster35.Hero(Pine)', 'Cluster35.bush1(Bush)', (1.752, 'IceShell', 'Frost'))
+('Cluster36.Hero(LogPile)', 'Cluster36.rock1(Rock)', (0.9825, 'Log1', 'Stone2'))
+('Cluster37.Hero(Pine)', 'Cluster37.bush3(Bush)', (0.7359, 'Tier1', 'Frost'))
+('Cluster38.Hero(Pine)', 'Cluster38.rock2(Rock)', (1.1319, 'IceChunk', 'Pebble'))
+('Cluster25.log1(Log)', 'Edge.rock25(Rock)', (1.7452, 'Trunk', 'Stone'))
+('PondSpots.Spot1.Hero(LogPile)', 'PondSpots.Spot1.log2(Log)', (1.3362, 'Log2', 'Trunk'))
+
+SpatialAudit Workspace.World.Biomes.Biome_forge.Dressing: 190 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 27
+  Cluster30/Hero <-> Cluster30/rock3  1.9 studs
+  Cluster20/rock2 <-> Cluster20/rock5  1.8 studs
+  Cluster21/slag1 <-> Cluster21/drift4  1.6 studs
+  Cluster21/Hero <-> Cluster23/drift1  1.5 studs
+  Cluster30/rock3 <-> Cluster30/rock4  1.5 studs
+  Cluster13/drift4 <-> Edge/slag3  1.1 studs
+  Cluster24/slag3 <-> Cluster37/drift1  1.1 studs
+  Cluster14/Hero <-> Cluster14/rock3  1.1 studs
+  Edge/drift10 <-> Edge/basaltColumns23  1.1 studs
+  Cluster26/Hero <-> Cluster26/rock4  1.0 studs
+  Cluster13/slag1 <-> Edge/slag3  0.9 studs
+  EntryGrove/Grove1/drift2 <-> EntryGrove/Grove1/rock4  0.9 studs
+  Cluster32/Hero <-> Cluster32/drift5  0.9 studs
+  Cluster32/Hero <-> Cluster32/drift1  0.8 studs
+  Cluster15/Hero <-> Cluster15/drift3  0.8 studs
+  Cluster32/Hero <-> Cluster32/drift4  0.8 studs
+  Cluster15/rock1 <-> Cluster21/drift4  0.8 studs
+  Cluster33/Hero <-> Cluster33/slag1  0.7 studs
+  Cluster27/Hero <-> Cluster27/slag1  0.7 studs
+  Cluster38/Hero <-> Cluster38/slag2  0.7 studs
+  IceCluster2/Hero <-> IceCluster2/drift1  0.7 studs
+  Cluster11/Hero <-> Cluster11/drift1  0.7 studs
+  Cluster32/drift4 <-> Cluster32/drift5  0.7 studs
+  Cluster32/drift1 <-> Cluster32/drift5  0.7 studs
+  Edge/drift1 <-> Edge/drift18  0.7 studs
+  Cluster32/drift1 <-> Cluster32/drift4  0.7 studs
+  EntryGrove/Grove1/drift1 <-> EntryGrove/Grove1/drift3  0.7 studs
+
+[tilted] 0
+
+[scale outliers] 6
+  Hero                                     0.5x the Hero median
+  Hero                                     2.2x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     2.0x the Hero median
+  Hero                                     2.0x the Hero median
+
+[rows / grids] 1
+  Hero                 4 of 40 in an evenly spaced line (spacing CV 0.14)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 30 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 38%, cluttered cells (10+) 0, busiest cell 9
+    211..226
+    1....1.2
+    921.7822
+    .51..3.3
+    2.333.32
+    ..8...1.
+    31......
+    433...3.
+    13.12.13
+    32..3.13
+    .2..4122
+    2472.36.
+    211..111
+    2441.632
+
+[materials] 2
+  1062 visible parts, 5 materials, 11 colour buckets (8 levels per channel)
+  by surface area: Rock/TP_Rock 48%, Glacier/TP_Glacier 21%, Snow/TP_Snow 21%, SmoothPlastic 7%, Neon 3%
+
+NSIE >0.6 stud
+('EntryGrove.Grove1.drift1(Drift)', 'EntryGrove.Grove1.drift3(Drift)', (0.66, 'Base', 'Base'))
+('EntryGrove.Grove1.drift2(Drift)', 'EntryGrove.Grove1.rock4(LavaRock)', (0.8527, 'Middle', 'Slab'))
+('IceCluster2.Hero(IceShard)', 'IceCluster2.drift1(Drift)', (0.6959, 'Drift', 'Middle'))
+('Cluster11.Hero(Spire)', 'Cluster11.drift1(Drift)', (0.6781, 'IceShell', 'Base'))
+('Cluster14.Hero(Spire)', 'Cluster14.rock3(LavaRock)', (1.0712, 'Seg1', 'Chip'))
+('Cluster15.Hero(CharredTree)', 'Cluster15.drift3(Drift)', (0.7605, 'Trunk', 'Base'))
+('Cluster20.rock2(LavaRock)', 'Cluster20.rock5(LavaRock)', (1.8171, 'Lean', 'Lean'))
+('Cluster15.rock1(LavaRock)', 'Cluster21.drift4(Drift)', (0.7464, 'Chip', 'Base'))
+('Cluster21.slag1(Slag)', 'Cluster21.drift4(Drift)', (1.5668, 'Stone', 'Crest'))
+('Cluster21.Hero(BasaltColumns)', 'Cluster23.drift1(Drift)', (1.5276, 'Fallen', 'Middle'))
+('Cluster26.Hero(BasaltColumns)', 'Cluster26.rock4(LavaRock)', (1.0009, 'IceShell', 'Lean'))
+('Cluster27.Hero(BasaltColumns)', 'Cluster27.slag1(Slag)', (0.7196, 'IceShell', 'Pebble'))
+('Cluster30.Hero(Obsidian)', 'Cluster30.rock3(LavaRock)', (1.8434, 'Frost', 'Lean'))
+('Cluster30.rock3(LavaRock)', 'Cluster30.rock4(LavaRock)', (1.4247, 'Slab', 'Lean'))
+('Cluster32.Hero(LavaPool)', 'Cluster32.drift1(Drift)', (0.8321, 'Rock2', 'Base'))
+('Cluster32.Hero(LavaPool)', 'Cluster32.drift4(Drift)', (0.7389, 'Rock2', 'Base'))
+('Cluster32.drift1(Drift)', 'Cluster32.drift4(Drift)', (0.66, 'Base', 'Base'))
+('Cluster32.Hero(LavaPool)', 'Cluster32.drift5(Drift)', (0.8579, 'Rock1', 'Base'))
+('Cluster32.drift1(Drift)', 'Cluster32.drift5(Drift)', (0.66, 'Base', 'Base'))
+('Cluster32.drift4(Drift)', 'Cluster32.drift5(Drift)', (0.66, 'Base', 'Base'))
+('Cluster33.Hero(BasaltColumns)', 'Cluster33.slag1(Slag)', (0.7382, 'Fallen', 'Stone2'))
+('Cluster24.slag3(Slag)', 'Cluster37.drift1(Drift)', (1.1187, 'Stone2', 'Middle'))
+('Cluster13.slag1(Slag)', 'Edge.slag3(Slag)', (0.8999, 'Stone2', 'Stone'))
+('Cluster13.drift4(Drift)', 'Edge.slag3(Slag)', (1.1207, 'Crest', 'Stone'))
+('Edge.drift1(Drift)', 'Edge.drift18(Drift)', (0.66, 'Base', 'Base'))
+('Edge.drift10(Drift)', 'Edge.basaltColumns23(BasaltColumns)', (0.9846, 'Middle', 'Fallen'))
+
+SpatialAudit Workspace.World.Biomes.Biome_grotto.Dressing: 193 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 26
+  Cluster31/Hero <-> Cluster31/rock4  3.4 studs
+  Cluster12/Hero <-> Cluster12/rock5  3.0 studs
+  Cluster16/crystalSmall1 <-> Cluster16/rock4  2.7 studs
+  Cluster24/Hero <-> Cluster24/rock2  2.3 studs
+  Cluster29/rock1 <-> Cluster29/rock5  2.0 studs
+  Cluster39/Hero <-> Cluster39/mushroomSmall2  1.8 studs
+  Cluster31/mushroomSmall3 <-> Cluster31/rock4  1.7 studs
+  Cluster34/crystalSmall3 <-> Edge/drift21  1.6 studs
+  Cluster33/crystalSmall1 <-> Cluster33/rock2  1.5 studs
+  Cluster38/Hero <-> Cluster38/rock1  1.5 studs
+  Cluster30/Hero <-> Edge/mushroom1  1.4 studs
+  Cover <-> MushroomToad  1.4 studs
+  Edge/mushroom10 <-> Edge/drift26  1.4 studs
+  Cluster29/Hero <-> Cluster29/rock5  1.3 studs
+  Edge/mushroom1 <-> Edge/mushroom22  1.3 studs
+  Cluster27/mushroomSmall2 <-> Edge/drift19  1.2 studs
+  Cluster29/rock1 <-> Cluster29/rock2  1.2 studs
+  Cluster30/rock1 <-> Cluster30/rock2  1.2 studs
+  Cluster29/rock3 <-> Cluster29/rock5  1.1 studs
+  Cluster29/Hero <-> Cluster29/rock3  1.0 studs
+  Cluster10/Hero <-> Cluster10/rock4  1.0 studs
+  Cluster31/rock2 <-> Cluster31/rock4  0.9 studs
+  Cluster18/mushroomSmall1 <-> Cluster18/mushroomSmall2  0.8 studs
+  Cluster28/Hero <-> Cluster28/mushroomSmall2  0.7 studs
+  HideoutCrag <-> CaveGrotto  0.7 studs
+  Cluster12/crystalSmall2 <-> Cluster12/mushroomSmall4  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 1
+  Hero                                     0.4x the Hero median
+
+[rows / grids] 3
+  rock                 4 of 32 in an evenly spaced line (spacing CV 0.08)
+  mushroomSmall        4 of 50 in an evenly spaced line (spacing CV 0.11)
+  Hero                 4 of 41 in an evenly spaced line (spacing CV 0.07)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 29%, cluttered cells (10+) 0, busiest cell 8
+    521..143
+    343..121
+    22221.31
+    2..11221
+    13.1.582
+    32232.23
+    22.....1
+    272..2.1
+    11422.11
+    1.25.32.
+    .4..6116
+    1514.265
+    1.4...15
+    212..11.
+
+[materials] 2
+  1442 visible parts, 7 materials, 29 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 35%, Glacier/TP_Glacier 23%, Rock/TP_Rock 22%, Snow/TP_Snow 16%, Neon 4%, Glass 0%, Grass/TP_Grass 0%
+
+NSIE >0.6 stud
+('IceCluster4.drift1(Drift)', 'IceCluster4.iceShardSmall2(IceShardSmall)', (0.6309, 'Middle', 'Shard3'))
+('Cluster10.Hero(Crystal)', 'Cluster10.rock4(Rock)', (0.9648, 'IceShell', 'Pebble'))
+('Cluster12.crystalSmall2(CrystalSmall)', 'Cluster12.mushroomSmall4(MushroomSmall)', (0.6116, 'Shard2', 'Cap'))
+('Cluster12.Hero(Mushroom)', 'Cluster12.rock5(Rock)', (2.9866, 'IceChunk', 'Stone'))
+('Cluster16.crystalSmall1(CrystalSmall)', 'Cluster16.rock4(Rock)', (2.6924, 'IceShell', 'Stone2'))
+('Cluster18.mushroomSmall1(MushroomSmall)', 'Cluster18.mushroomSmall2(MushroomSmall)', (0.7197, 'IceChunk', 'Stem'))
+('Cluster24.Hero(Mushroom)', 'Cluster24.rock2(Rock)', (2.2673, 'IceChunk', 'Stone2'))
+('Cluster28.Hero(Mushroom)', 'Cluster28.mushroomSmall2(MushroomSmall)', (0.7493, 'Cap', 'Spot3'))
+('Cluster29.rock1(Rock)', 'Cluster29.rock2(Rock)', (1.2253, 'Stone', 'Stone2'))
+('Cluster29.Hero(Crystal)', 'Cluster29.rock3(Rock)', (0.9733, 'IceShell', 'Stone2'))
+('Cluster29.Hero(Crystal)', 'Cluster29.rock5(Rock)', (1.3417, 'Base', 'Stone'))
+('Cluster29.rock1(Rock)', 'Cluster29.rock5(Rock)', (1.9541, 'Stone', 'Stone'))
+('Cluster29.rock3(Rock)', 'Cluster29.rock5(Rock)', (1.085, 'Stone2', 'Stone'))
+('Cluster30.rock1(Rock)', 'Cluster30.rock2(Rock)', (1.1816, 'Stone', 'Stone2'))
+('Cluster31.Hero(Mushroom)', 'Cluster31.rock4(Rock)', (3.3981, 'Stem', 'Frost'))
+('Cluster31.rock2(Rock)', 'Cluster31.rock4(Rock)', (0.9359, 'Stone2', 'Stone'))
+('Cluster31.mushroomSmall3(MushroomSmall)', 'Cluster31.rock4(Rock)', (1.7005, 'Cap', 'Stone'))
+('Cluster33.crystalSmall1(CrystalSmall)', 'Cluster33.rock2(Rock)', (1.4022, 'Frost', 'Stone'))
+('Cluster38.Hero(Mushroom)', 'Cluster38.rock1(Rock)', (1.4611, 'IceShell', 'Stone2'))
+('Cluster39.Hero(Mushroom)', 'Cluster39.mushroomSmall2(MushroomSmall)', (1.7857, 'IceShell', 'IceChunk'))
+('Cluster30.Hero(Mushroom)', 'Edge.mushroom1(Mushroom)', (1.4456, 'Cap', 'Frost'))
+('Cluster27.mushroomSmall2(MushroomSmall)', 'Edge.drift19(Drift)', (1.2456, 'IceShell', 'Crest'))
+('Cluster34.crystalSmall3(CrystalSmall)', 'Edge.drift21(Drift)', (1.636, 'IceShell', 'Crest'))
+('Edge.mushroom1(Mushroom)', 'Edge.mushroom22(Mushroom)', (1.292, 'Cap', 'Cap'))
+('Edge.mushroom10(Mushroom)', 'Edge.drift26(Drift)', (1.357, 'Stem', 'Crest'))
+('Cover(Outcrop)', 'MushroomToad(MushroomToad)', (1.4, 'CapCrown', 'Cap'))
+('HideoutCrag(Outcrop)', 'CaveGrotto(CaveGrotto)', (0.7209, 'BackB2', 'Roof'))
+
+SpatialAudit Workspace.World.Biomes.Biome_polar.Dressing: 195 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 24
+  Cluster45/Hero <-> Cluster46/Hero  4.3 studs
+  Cluster33/Hero <-> Edge/snowPine23  4.1 studs
+  Cluster24/rock2 <-> Cluster37/Hero  2.7 studs
+  Cluster26/Hero <-> PondSpots/Spot1/snowPine1  2.5 studs
+  Cluster45/Hero <-> Cluster46/rock1  1.5 studs
+  Cluster23/drift1 <-> Cluster33/Hero  1.4 studs
+  Cluster43/drift1 <-> Cluster43/rock5  1.2 studs
+  PondSpots/Spot1/Hero <-> PondSpots/Spot1/rock2  1.2 studs
+  Cluster40/drift1 <-> Cluster40/rock2  0.9 studs
+  Cluster45/Hero <-> Edge/iceShard13  0.9 studs
+  Cluster39/Hero <-> Cluster39/drift4  0.8 studs
+  Cluster23/drift3 <-> Cluster33/Hero  0.7 studs
+  Cluster29/Hero <-> Cluster29/drift1  0.7 studs
+  PondSpots/Spot1/Hero <-> PondSpots/Spot1/drift3  0.7 studs
+  Cluster38/Hero <-> Cluster38/drift4  0.7 studs
+  IceCluster7/drift3 <-> Cluster37/drift2  0.7 studs
+  Cluster24/Hero <-> Cluster37/Hero  0.6 studs
+  PondSpots/Spot1/rock2 <-> PondSpots/Spot1/drift3  0.6 studs
+  IceCluster14/drift1 <-> IceCluster14/drift2  0.6 studs
+  IceCluster8/drift2 <-> IceCluster8/drift3  0.6 studs
+  Cluster25/drift1 <-> Cluster25/drift4  0.6 studs
+  IceCluster8/Hero <-> IceCluster8/drift3  0.6 studs
+  IceCluster6/Hero <-> IceCluster6/drift1  0.6 studs
+  Cluster19/Hero <-> Cluster19/drift2  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 8
+  Hero                                     2.2x the Hero median
+  Hero                                     2.2x the Hero median
+  Hero                                     2.2x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     2.0x the Hero median
+  Hero                                     1.9x the Hero median
+  Hero                                     2.2x the Hero median
+  Hero                                     0.5x the Hero median
+
+[rows / grids] 1
+  iceShardSmall        4 of 38 in an evenly spaced line (spacing CV 0.08)
+
+[mirrored] 0
+
+[density] 17
+  density map, 8 x 15 cells of 30 x 30 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 33%, cluttered cells (10+) 0, busiest cell 6
+    341.1321
+    252..33.
+    5261..23
+    2322..14
+    1.11....
+    1331.222
+    1.2.1..2
+    .......2
+    1....11.
+    64.34111
+    13.62.12
+    122.5.13
+    .4512342
+    52423446
+    1.1.11..
+
+[materials] 2
+  990 visible parts, 6 materials, 17 colour buckets (8 levels per channel)
+  by surface area: Snow/TP_Snow 63%, SmoothPlastic 21%, Glacier/TP_Glacier 11%, Rock/TP_Rock 3%, Wood 1%, Glass 0%
+
+NSIE >0.6 stud
+('IceCluster6.Hero(IceShard)', 'IceCluster6.drift1(Drift)', (0.61, 'Drift', 'Base'))
+('IceCluster8.Hero(IceShard)', 'IceCluster8.drift3(Drift)', (0.61, 'Drift', 'Base'))
+('IceCluster8.drift2(Drift)', 'IceCluster8.drift3(Drift)', (0.6125, 'Base', 'Base'))
+('IceCluster14.drift1(Drift)', 'IceCluster14.drift2(Drift)', (0.6141, 'Base', 'Base'))
+('Cluster19.Hero(IceShard)', 'Cluster19.drift2(Drift)', (0.61, 'Drift', 'Base'))
+('Cluster25.drift1(Drift)', 'Cluster25.drift4(Drift)', (0.6114, 'Base', 'Base'))
+('Cluster29.Hero(IceShard)', 'Cluster29.drift1(Drift)', (0.7409, 'Shard3', 'Crest'))
+('Cluster30.Hero(Igloo)', 'Cluster30.drift3(Drift)', (1.1695, 'Ring1', 'Crest'))
+('Cluster23.drift1(Drift)', 'Cluster33.Hero(Igloo)', (1.357, 'Crest', 'Ring1'))
+('Cluster23.drift3(Drift)', 'Cluster33.Hero(Igloo)', (0.7478, 'Middle', 'Ring1'))
+('Cluster24.rock2(Rock)', 'Cluster37.Hero(Igloo)', (2.7456, 'Stone', 'Ring1'))
+('Cluster24.Hero(SnowPine)', 'Cluster37.Hero(Igloo)', (0.6337, 'Tier2', 'TunnelTop'))
+('IceCluster7.drift3(Drift)', 'Cluster37.drift2(Drift)', (0.66, 'Base', 'Base'))
+('Cluster38.Hero(SnowPine)', 'Cluster38.drift4(Drift)', (0.6681, 'Trunk', 'Middle'))
+('Cluster39.Hero(IceShard)', 'Cluster39.drift4(Drift)', (0.8489, 'Drift', 'Lump'))
+('Cluster40.drift1(Drift)', 'Cluster40.rock2(Rock)', (0.905, 'Middle', 'Stone'))
+('Cluster43.drift1(Drift)', 'Cluster43.rock5(Rock)', (1.2217, 'Middle', 'Stone2'))
+('Cluster45.Hero(Igloo)', 'Cluster46.Hero(SnowPine)', (4.2539, 'Tunnel1', 'Tier1'))
+('Cluster45.Hero(Igloo)', 'Cluster46.rock1(Rock)', (1.5186, 'Ring1', 'Frost'))
+('Cluster45.Hero(Igloo)', 'Cluster46.drift4(Drift)', (1.2224, 'Ring1', 'Crest'))
+('Cluster45.Hero(Igloo)', 'Edge.iceShard13(IceShard)', (0.891, 'Ring1', 'Shard1'))
+('Cluster33.Hero(Igloo)', 'Edge.snowPine23(SnowPine)', (4.1046, 'Ring1', 'Trunk'))
+('Cluster26.Hero(Igloo)', 'PondSpots.Spot1.snowPine1(SnowPine)', (2.4948, 'Ring1', 'Tier1'))
+('PondSpots.Spot1.Hero(IceShard)', 'PondSpots.Spot1.rock2(Rock)', (1.1949, 'Drift', 'Stone2'))
+('PondSpots.Spot1.rock2(Rock)', 'PondSpots.Spot1.drift3(Drift)', (0.6319, 'Stone2', 'Base'))
+('PondSpots.Spot1.Hero(IceShard)', 'PondSpots.Spot1.drift3(Drift)', (0.6874, 'Drift', 'Lump'))
+
+SpatialAudit Workspace.World.Biomes.Biome_sanctum.Dressing: 294 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 27
+  Edge/boulder6 <-> Pocket1/Border1  3.3 studs
+  Pocket2/Tree5 <-> Pocket2/Tree11  3.1 studs
+  Cluster25/Hero <-> PondSpots/PocketSpot1/Hero  3.1 studs
+  Pocket1/Tree3 <-> Pocket1/Tree5  2.1 studs
+  Pocket2/Tree8 <-> Pocket2/Under2  2.0 studs
+  Pocket1/Tree5 <-> Pocket1/Under16  1.9 studs
+  Cluster28/Hero <-> Edge/willow7  1.9 studs
+  Cluster25/juniper2 <-> PondSpots/PocketSpot1/juniper2  1.7 studs
+  Pocket2/Under8 <-> Pocket2/Under10  1.6 studs
+  Pocket3/Tree5 <-> Pocket3/Under12  1.6 studs
+  Cluster17/boulder2 <-> Pocket1/Under16  1.4 studs
+  Cluster27/log3 <-> Cluster30/stump2  1.4 studs
+  Pocket3/Under3 <-> Pocket3/Under9  1.4 studs
+  Edge/juniper18 <-> Edge/drift27  1.4 studs
+  Cluster13/Hero <-> Cluster13/juniper1  1.0 studs
+  Cluster17/Hero <-> Pocket1/Tree5  1.0 studs
+  Cluster16/stump1 <-> Cluster28/boulder2  1.0 studs
+  Pocket3/Tree4 <-> Pocket3/Under8  0.9 studs
+  Pocket2/Tree4 <-> Pocket2/Under18  0.8 studs
+  Pocket3/Tree1 <-> Pocket3/Tree5  0.8 studs
+  Pocket2/Under4 <-> Pocket2/Under6  0.8 studs
+  Cluster10/log1 <-> Pocket3/Under7  0.8 studs
+  Pocket1/Tree2 <-> Pocket1/Under11  0.7 studs
+  Cluster35/stump2 <-> Cluster35/juniper3  0.7 studs
+  Cluster18/Hero <-> Cluster18/boulder3  0.7 studs
+  Pocket3/Tree4 <-> Pocket3/Tree8  0.6 studs
+  Pocket2/Tree1 <-> Pocket2/Tree11  0.6 studs
+
+[tilted] 0
+
+[scale outliers] 20
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Under2                                   0.5x the Under median
+  Under9                                   0.4x the Under median
+  Under15                                  0.4x the Under median
+  Under11                                  0.3x the Under median
+  Under12                                  0.3x the Under median
+  Under13                                  0.4x the Under median
+  Under19                                  0.4x the Under median
+  Under2                                   0.5x the Under median
+  Border1                                  1.8x the Border median
+  drift1                                   0.5x the drift median
+  drift2                                   0.5x the drift median
+  drift2                                   0.5x the drift median
+  drift1                                   0.4x the drift median
+  drift4                                   0.5x the drift median
+  juniper1                                 1.8x the juniper median
+  juniper2                                 1.9x the juniper median
+  juniper3                                 0.5x the juniper median
+
+[rows / grids] 2
+  Hero                 4 of 42 in an evenly spaced line (spacing CV 0.07)
+  Under                4 of 47 in an evenly spaced line (spacing CV 0.15)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 29 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 29%, cluttered cells (10+) 4, busiest cell 16
+    35..1125
+    264...23
+    7#7.31.3
+    12344115
+    34.794.3
+    .1..1232
+    1......1
+    12...313
+    ....2367
+    2144..#9
+    311.1275
+    5##32.14
+    587115..
+    142..112
+
+[materials] 3
+  3305 visible parts, 6 materials, 39 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 75%, Sandstone/TP_Sandstone 10%, Snow/TP_Snow 7%, Glacier/TP_Glacier 7%, Neon 0%, Grass/TP_Grass 0%
+  WARN default plastic covers 75% of the surface: give large surfaces a palette material
+
+NSIE >0.6 stud
+('Cluster16.stump1(StumpTurning)', 'Cluster28.boulder2(BoulderTurning)', (0.9603, 'Root2', 'Stone'))
+('Cluster27.log3(LogTurning)', 'Cluster30.stump2(StumpHallowed)', (1.4175, 'Trunk', 'Body'))
+('Cluster35.stump2(StumpHallowed)', 'Cluster35.juniper3(CrystalSprout)', (0.6916, 'Body', 'Shard2'))
+('Cluster28.Hero(WillowHallowed)', 'Edge.willow7(WillowTurning)', (1.9011, 'Canopy3', 'Canopy4'))
+('Edge.juniper18(JuniperTurning)', 'Edge.drift27(Drift)', (1.357, 'Clump2', 'Crest'))
+('Pocket1.Tree3(Rowan)', 'Pocket1.Tree5(Willow)', (2.1473, 'Clump3b', 'Canopy3'))
+('Cluster17.Hero(Fir)', 'Pocket1.Tree5(Willow)', (1.0054, 'Tier1', 'Strand8'))
+('Pocket1.Tree2(Fir)', 'Pocket1.Under11(Juniper)', (0.7402, 'Trunk', 'Frost'))
+('Cluster17.boulder2(Boulder)', 'Pocket1.Under16(Juniper)', (1.4375, 'Stone', 'Clump2'))
+('Pocket1.Tree5(Willow)', 'Pocket1.Under16(Juniper)', (1.9452, 'Trunk', 'Clump1'))
+('Edge.boulder6(BoulderTurning)', 'Pocket1.Border1(RowanTurning)', (3.3211, 'Stone', 'IceShell'))
+('Pocket2.Tree1(Fir)', 'Pocket2.Tree11(Fir)', (0.6209, 'Tier1', 'IceShell'))
+('Pocket2.Tree5(Fir)', 'Pocket2.Tree11(Fir)', (3.0705, 'IceShell', 'IceChunk'))
+('Pocket2.Tree8(Rowan)', 'Pocket2.Under2(Juniper)', (2.0388, 'Trunk', 'Frost'))
+('Pocket2.Under4(Boulder)', 'Pocket2.Under6(Juniper)', (0.7614, 'Stone2', 'Clump1'))
+('Pocket2.Under8(Juniper)', 'Pocket2.Under10(Juniper)', (1.6434, 'Clump2', 'Clump1'))
+('Pocket2.Tree4(Willow)', 'Pocket2.Under18(Juniper)', (0.7865, 'Root', 'Clump1'))
+('Pocket3.Tree1(Rowan)', 'Pocket3.Tree5(Rowan)', (0.7781, 'Clump1', 'Clump1'))
+('Pocket3.Tree4(Rowan)', 'Pocket3.Tree8(Willow)', (0.6457, 'Clump2', 'Canopy3'))
+('Cluster10.log1(Log)', 'Pocket3.Under7(Juniper)', (0.7554, 'Ring', 'Clump3'))
+('Pocket3.Tree4(Rowan)', 'Pocket3.Under8(Juniper)', (0.9382, 'Trunk', 'Clump1'))
+('Pocket3.Under3(Boulder)', 'Pocket3.Under9(Boulder)', (1.3632, 'Stone2', 'Stone2'))
+('Pocket3.Tree5(Rowan)', 'Pocket3.Under12(Stump)', (1.5124, 'IceChunk', 'Body'))
+('Cluster25.Hero(Rowan)', 'PondSpots.PocketSpot1.Hero(Boulder)', (3.0599, 'IceChunk', 'Stone'))
+('Cluster25.juniper2(Juniper)', 'PondSpots.PocketSpot1.juniper2(Juniper)', (1.6634, 'Clump1', 'Clump3'))

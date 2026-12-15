@@ -1,0 +1,285 @@
+{
+ "PetMeta.spec": {
+  "skipped": 0,
+  "passed": 21,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC1 each Epic-or-rarer species has one talent (55) or one skill (18); none below Epic",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC2 talent size, one copy per species, sum and cap, on show only",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC2 no Epic-or-rarer pet on show and no huddle: every stat as before (ARC-01-AC3)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01 kinds act through their stats: income after the coin cap, catch Coins, ring rate, collector",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01 thaw talents and Hearth narrow the line width (rev 69 lineWidth, WIDTH_ON)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC4 Show best keeps talents, upgrades stars, swaps an Income talent only when income rises",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC5 the bonus line: at most 40 characters, grey when it does not count, (max) at the cap",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC5 Bestiary L4: the abilities line names every talent kind and skill without a number",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > TAL-01-AC6 the Lynx's talent line is the Pets detail line; a bound Lynx counts like any pet",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > SKL-01-AC1 strength and every skill's value and limit for every species and star",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > FAIRY-01 one Celestial skill per fairy and only one unit with a local follower",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > SKL-01 skills apply only while following; Wide net and Steady feed the catch stats",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > SKL-01-AC5 Keen nose: the rarest thawable, unreserved block in range, nearest on a tie",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > SKL-01-AC8 the same skill never stacks: the strongest applies, the other's line is grey",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01-AC1 24 huddles of 2-4 distinct species, the \u00a73 members, kinds and units, sized to the slots",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01-AC3 active only while every member is in its place; reveal at half; views name found members only",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01 completion, release keeps the member named, a 2-member huddle reveals and completes at once",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01-AC4 Follow them plans: stored first, free slots first, protected huddles, refusals",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01-AC6 Put on base plans: on show stays, stored first, free slots, then the weakest earners",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01 rev 129: the synergy achievement counts complete follow and base synergies alike",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMeta.spec > HDL-01-AC5 load repair drops unknown keys and values without s; the backfill reveals quietly",
+    "ok": true
+   }
+  ]
+ },
+ "PetMetaEngine.spec": {
+  "skipped": 0,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > TAL-01-AC3 engine: talents on show narrow the lines, speed the net, pay more Coins after the x6 cap, raise the collector cap; ExhibitRemove drops them within 1 s",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > TAL-01-AC4 engine: Show best protects followers and talents and improves steady income",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC2 engine: Sure-foot applies within 1 s of following and ends within 1 s of Store",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > SKL-01-AC6 engine: Magnet pays the collector once through Wallet and resets it",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > HDL-01-AC2/AC4/AC6 engine: reveal at half, complete, HuddleBase, HuddleFollow and refusals",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "PetMetaEngine.spec > rev 90 engine: Systems/Heat counts research, a Heat talent on show, a Heat huddle; snapshot and thaw use it",
+    "ok": true
+   }
+  ]
+ },
+ "Exhibit.spec": {
+  "skipped": 2,
+  "passed": 23,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > EXH-01-AC1 10 players joining at once get 10 different bases; a freed base goes to the next joiner",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > EXH-01-AC2 pets earning 1 + 2 + 4 for 60 s fill the collector with 420 +-7",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > EXH-01-AC2 the collector stops at 60 min of income and never drops a larger store",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > the collector board counts on between server updates, at most 1.5 s and never past the cap",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > COLLECT works at the base only: within 14 studs of the pad, 10 up or down",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > ExhibitAction argument specs refuse unknown actions, bad types, NaN and extra arguments",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > place: owned pet, whole active slot, not in a trade; everything else is refused",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > place moves a pet between slots and swaps out the pet that held the slot",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > auto fill (join, catch) puts the strongest unplaced pets on empty active slots only",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > only canonical slot keys count: '0', '-1', '01', '1.0' never earn or show and are cleaned",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > Best pets keeps the strongest pets where they are and fills the rest by strength",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > Show picks the lowest free slot, or swaps out the weakest pet when the exhibit is full",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > locked pedestals: Coin slots with their prices in order, then the pass and VIP slots",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > descriptors and the replicated exhibit string round-trip; only active slots are sent",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > pets on show at their real relative size: bigger pets stand bigger, capped by the slot's room",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > idle motion: the pivot stays on the pedestal top (no bob) and looks slowly left and right",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > declutter: shown labels never overlap; pinned labels always show; the nearest wins",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > pet tags: solid to 20 studs, gone at 30; a back-row tag sits 2.5 above its front-row tag",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > from the plaza (pitch 0-30, 4-20 studs out) no back-row tag meets its front-row tag",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > income text: one decimal under 100, whole numbers with separators, then K/M",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > EXH-01-AC1 engine (Codex B11): every player holds a different base, no base keeps a leaver",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the journal armed, then a client closed and one started (leaves 0, joins 0)",
+    "name": "Exhibit.spec > EXH-01-AC1 engine (Codex B11): a real leaver's base is cleared and goes to the next joiner",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs a player without a QA backup to leave with Coins in the collector and rejoin 10 min later",
+    "name": "Exhibit.spec > EXH-01-AC3 engine (Codex B11): a real rejoin after 10 min away gets the stored amount and cap",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > EXH-01 engine: base, AC2 accrual and collect, ExhibitAction refusals on the live player",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Exhibit.spec > B68 D8 the pen focus card moves down under the HUD band, never off the screen",
+    "ok": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "t": 0.30411314964294434,
+    "chip": "Follow the arrows to a frozen pet",
+    "focus": false,
+    "freed": 0,
+    "arrows": 12,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 14.084922075271606,
+    "chip": "Follow the arrows to a frozen pet",
+    "focus": false,
+    "freed": 0,
+    "arrows": 11,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 15.418943166732788,
+    "chip": "Follow the arrows to a frozen pet",
+    "focus": false,
+    "freed": 0,
+    "arrows": 12,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 19.369874000549316,
+    "chip": "Tap the ice to start thawing",
+    "focus": false,
+    "freed": 0,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 20.705242156982422,
+    "chip": "Trace the crack",
+    "focus": true,
+    "freed": 0,
+    "progress": 0,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 21.217555046081543,
+    "chip": "Trace the crack",
+    "focus": true,
+    "freed": 0,
+    "progress": 0,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 25.43534803390503,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.22885467478921762,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 30.50548505783081,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.47236846936719135,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 35.53511118888855,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.5144657929766195,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 40.15079712867737,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.6218575238379029,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 44.73389911651611,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.7723307820627648,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 49.3340790271759,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.7725071098792738,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 53.650493144989014,
+    "focus": false,
+    "freed": 0,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 95.76741218566895,
+    "focus": false,
+    "freed": 1,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 97.6162760257721,
+    "chip": "Nice! Your pet follows you. Catch another!",
+    "focus": false,
+    "freed": 1,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 101.63300108909607,
+    "chip": "Follow the arrows to your 2nd pet",
+    "focus": false,
+    "freed": 1,
+    "arrows": 0,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 103.93212413787842,
+    "chip": "Tap the ice for your 2nd pet",
+    "focus": false,
+    "freed": 1,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 105.21632122993469,
+    "chip": "Trace the crack for your 2nd pet",
+    "focus": true,
+    "freed": 1,
+    "progress": 0,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 111.78169512748718,
+    "focus": true,
+    "freed": 1,
+    "progress": 0.4984793033191051,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 118.61467814445496,
+    "focus": true,
+    "freed": 1,
+    "progress": 0.5001800070182089,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 125.59810209274292,
+    "focus": false,
+    "freed": 1,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 161.2621660232544,
+    "focus": false,
+    "freed": 2,
+    "screen": "666, 374",
+    "touch": true
+  },
+  {
+    "t": 162.66226720809937,
+    "chip": "Your 2nd pet earns Coins at base over time",
+    "focus": false,
+    "freed": 2,
+    "screen": "666, 374",
+    "touch": true
+  }
+]

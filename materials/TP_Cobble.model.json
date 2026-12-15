@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Cobblestone",
+    "ColorMap": "rbxassetid://13520497745",
+    "NormalMap": "rbxassetid://13520574529",
+    "RoughnessMap": "rbxassetid://13520470567",
+    "StudsPerTile": 1.5,
+    "MaterialPattern": "Organic"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Cobblestone)"
+  }
+}

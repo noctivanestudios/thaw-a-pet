@@ -1,0 +1,886 @@
+{
+  "session": {
+    "before": {
+      "sources": 681,
+      "checked": 681,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 681
+    },
+    "after": {
+      "sources": 681,
+      "checked": 681,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 681
+    }
+  },
+  "suites": {
+    "FollowerContinuity.spec": {
+      "skipped": 0,
+      "passed": 5,
+      "failed": 0,
+      "results": [
+        {
+          "skipped": false,
+          "name": "FollowerContinuity.spec > FOL-06-AC2 sparse saved builds keep valid pets after a gap, in numeric order",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "FollowerContinuity.spec > FOL-06-AC2 gapped builds use the same order and capacity for copy, lookup and repair",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "FollowerContinuity.spec > FOL-06-AC1 both builds respect every capacity and held slot on replay",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "FollowerContinuity.spec > FOL-05/06 a Base apply invalidates a pending swap without disturbing a traded follower",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "FollowerContinuity.spec > FOL-07 a brief step during the yawn resets the full sleep window and cues once per transition",
+          "ok": true
+        }
+      ]
+    },
+    "CrowdBudget.spec": {
+      "skipped": 0,
+      "passed": 4,
+      "failed": 0,
+      "results": [
+        {
+          "skipped": false,
+          "name": "CrowdBudget.spec > SRV-01-AC4 followers: nearest 20 full (10 Low), silhouettes up to 45 drawn, the rest not drawn",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "CrowdBudget.spec > SRV-01-AC4 followers: a full 16-player crowd draws no more than a full 10-player one could",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "CrowdBudget.spec > SRV-01-AC4 exhibits: at most 6 pens, nearest first, built within 130 and kept to 170",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "CrowdBudget.spec > SRV-01-AC4 exhibits: anywhere in the 16-pen hub no more pens build than the 10-pen hub allowed",
+          "ok": true
+        }
+      ]
+    },
+    "KillSwitchEngine.spec": {
+      "skipped": 5,
+      "passed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "skipped": true,
+          "err": "needs a Studio test server with 2 players",
+          "name": "KillSwitchEngine.spec > SAFE-05-AC2 each mechanic: on, one paused refusal and toast, state unchanged; off, the work happens",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs a Studio test server with 2 players",
+          "name": "KillSwitchEngine.spec > SAFE-05-AC2 trade: every step refuses on a live window and a pending invite; decline and Cancel work",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs a Studio test server with 2 players",
+          "name": "KillSwitchEngine.spec > SAFE-05-AC2 trade commit: paused before the lock nothing moves; paused after the decision it settles once",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs a Studio test server with 2 players",
+          "name": "KillSwitchEngine.spec > SAFE-05-AC2 income: each source withheld exactly, the others pay, one notice; receipts still granted",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs a Studio test server with 2 players",
+          "name": "KillSwitchEngine.spec > SAFE-05-AC3 the live read loop: failing reads hold trade, the mirror poll recovers, failures hold",
+          "ok": true
+        }
+      ]
+    },
+    "SuspicionEngine.spec": {
+      "skipped": 6,
+      "passed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "skipped": true,
+          "err": "needs an isolated Studio server with exactly both named players",
+          "name": "SuspicionEngine.spec > SAFE-03-AC2 engine: live ping and DeviceTrustLevel read; a real server hitch is seen",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs an isolated Studio server with exactly both named players",
+          "name": "SuspicionEngine.spec > SAFE-03-AC2 engine: the 10 s spawn grace follows a real respawn and server moves, not corrections",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs an isolated Studio server with exactly both named players",
+          "name": "SuspicionEngine.spec > SAFE-03-AC2 engine: stale, error, paused and rate refusals through Guard add nothing; forge and args do",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs an isolated Studio server with exactly both named players",
+          "name": "SuspicionEngine.spec > SAFE-03-AC2 engine: 5 minutes of honest walking judged by Movement adds nothing",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs an isolated Studio server with exactly both named players",
+          "name": "SuspicionEngine.spec > SAFE-03-AC3 engine (Studio mode): forged offers and 2x speed for 5 minutes stay in memory",
+          "ok": true
+        },
+        {
+          "skipped": true,
+          "err": "needs an isolated Studio server with exactly both named players",
+          "name": "SuspicionEngine.spec > SAFE-03-AC3 engine (test store port): caps, S_ on the crossing and at leave, review list, no ban",
+          "ok": true
+        }
+      ]
+    },
+    "Heaters.spec": {
+      "skipped": 0,
+      "passed": 8,
+      "failed": 0,
+      "results": [
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01-AC1 every heater: <= 60 parts, grip, tip, light, budget proxies",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01 the fist grips a raked handle (owner screenshots 2026-12-04, five rounds)",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01 the Pocket Heater's sight is a small dull rear sight (owner 2026-12-04: a lamp)",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01 the owner's raised view sees the fingers on every tier (tier review 2026-12-04)",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01-AC1 the beam colour differs per tier (CIE76 >= 30 between any two)",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01-AC1 the tiers climb: bigger and more detailed each tier, distinct silhouettes",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01 the held Tool is the shared model (what every player sees)",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "Heaters.spec > HTR-01 the grip weld sits on the hand's RightGripAttachment (where the post was fitted)",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "movement": {
+    "walk": {
+      "elapsed": 1.1980494000017643,
+      "done": 4,
+      "distance": 18.375860959291458,
+      "walk": 16
+    },
+    "replay": {
+      "ping": 0.00013499999477062374,
+      "after": 0,
+      "live": 0,
+      "frames": 300,
+      "accepted": 300,
+      "tier": "none",
+      "trust": "Enum.PlayerDeviceTrustLevel.Pending",
+      "offset": 0,
+      "since": 31.959447900007945
+    }
+  },
+  "fallback": {
+    "initial": {
+      "on": "",
+      "k": true,
+      "r": 0
+    },
+    "startup": {
+      "grant": "birch_fawn",
+      "known": false,
+      "flight": false,
+      "delta": 5,
+      "trade": "starting",
+      "stun": false,
+      "paid": 5,
+      "owns": true,
+      "calls": {
+        "record": 1,
+        "config": 2,
+        "mirror": 1
+      }
+    },
+    "elapsed": 24.614496299996972,
+    "recoveredIn": 5.382357299997238,
+    "calls": {
+      "record": 1,
+      "config": 4,
+      "mirror": 4
+    },
+    "switch": {
+      "on": "trade",
+      "k": true,
+      "r": 5001
+    },
+    "restoredIn": 1.0334968999959528,
+    "pauseIn": 4.2003333999891765,
+    "recovered": true,
+    "final": {
+      "on": "",
+      "k": true,
+      "r": 0
+    },
+    "restored": true,
+    "holds": true,
+    "success": true,
+    "times": [
+      [
+        0.26657469998463057,
+        "fail",
+        5000
+      ],
+      [
+        8.383317999978317,
+        "ok",
+        5000
+      ],
+      [
+        16.498103099991567,
+        "fail",
+        5000
+      ],
+      [
+        24.614305199997034,
+        "ok",
+        5001
+      ]
+    ],
+    "failures": 1,
+    "pause": "paused",
+    "score": 0
+  },
+  "withhold": {
+    "ok": true,
+    "score": 0,
+    "rows": [
+      {
+        "resumed": 2,
+        "hold": 14,
+        "name": "Catch",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      },
+      {
+        "resumed": 2,
+        "hold": 15,
+        "name": "Income",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      },
+      {
+        "resumed": 2,
+        "hold": 16,
+        "name": "CoreIce",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      },
+      {
+        "resumed": 2,
+        "hold": 17,
+        "name": "GreatIce",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      },
+      {
+        "resumed": 2,
+        "hold": 18,
+        "name": "Comet",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      },
+      {
+        "resumed": 2,
+        "hold": 19,
+        "name": "Milestone",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      },
+      {
+        "resumed": 2,
+        "hold": 20,
+        "name": "VipDaily",
+        "credit": 0,
+        "earned": 0,
+        "coins": 0,
+        "passed": 6,
+        "notices": 1
+      }
+    ],
+    "delta": 182,
+    "restored": true
+  },
+  "logs": {
+    "client": {
+      "logs": {
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      "sounds": {
+        "playing": 0,
+        "all": 0
+      }
+    },
+    "server": {
+      "logs": {
+        "[KillSwitch] experience config unavailable (attempt 1): down (engine test)": 1,
+        "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+        "[KillSwitch] record read failed (1 so far): down (engine test)": 1,
+        "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 3,
+        "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+        "[KillSwitch] mirror read failed (1 so far): down (engine test)": 1,
+        "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+        "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      "sounds": {
+        "playing": 0,
+        "all": 0
+      }
+    }
+  },
+  "crowd": {
+    "low": {
+      "n": 100,
+      "peak": 45,
+      "peakFull": 10,
+      "over": 0,
+      "peakSil": 35
+    },
+    "restored": {
+      "n": 50,
+      "peak": 45,
+      "peakFull": 20,
+      "over": 0,
+      "peakSil": 25
+    },
+    "reentry": {
+      "n": 80,
+      "peak": 45,
+      "peakFull": 20,
+      "over": 0,
+      "peakSil": 25
+    },
+    "far": {
+      "n": 55,
+      "peak": 45,
+      "peakFull": 20,
+      "over": 0,
+      "peakSil": 25
+    },
+    "replace": {
+      "n": 75,
+      "peak": 45,
+      "peakFull": 20,
+      "over": 0,
+      "peakSil": 25
+    },
+    "normal": {
+      "n": 180,
+      "peak": 45,
+      "peakFull": 20,
+      "over": 0,
+      "peakSil": 25
+    },
+    "bots": 15,
+    "clean": {
+      "n": 10,
+      "peak": 0,
+      "peakFull": 0,
+      "over": 0,
+      "peakSil": 0
+    }
+  },
+  "pool": [
+    [
+      "birch",
+      "birch_fawn",
+      "runner",
+      3
+    ],
+    [
+      "birch",
+      "moss_bun",
+      "jumper",
+      3
+    ],
+    [
+      "birch",
+      "reedling",
+      "runner",
+      3
+    ],
+    [
+      "birch",
+      "puddlehop",
+      "jumper",
+      3
+    ],
+    [
+      "birch",
+      "acorn_squeak",
+      "jumper",
+      3
+    ],
+    [
+      "amber",
+      "dusty_mole",
+      "runner",
+      4.597313551263947
+    ],
+    [
+      "amber",
+      "wiggle_grub",
+      "trickster",
+      4.92357451296655
+    ],
+    [
+      "amber",
+      "lookout_meerkat",
+      "jumper",
+      4.597313551263947
+    ],
+    [
+      "amber",
+      "cheeky_gopher",
+      "jumper",
+      4.597313551263947
+    ],
+    [
+      "birch",
+      "sproutling",
+      "runner",
+      3
+    ]
+  ],
+  "catches": [
+    {
+      "key": "fawn",
+      "species": "birch_fawn",
+      "zone": "birch",
+      "gear": [
+        0,
+        0
+      ],
+      "elapsed": 27.80277790001128,
+      "held": 0.42385630001546815,
+      "target": 3,
+      "from": 0,
+      "to": 0,
+      "near": 22,
+      "miss": 16,
+      "clientChecks": 22,
+      "clientMiss": 15,
+      "rewind": 0.30295099988579755,
+      "jumpCommands": 0,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 16,
+          "count": 1376,
+          "hop": 0
+        },
+        "burst": {
+          "max": 22.5,
+          "count": 123,
+          "hop": 0
+        },
+        "tired": {
+          "max": 8.986972932071307,
+          "count": 102,
+          "hop": 0
+        },
+        "freezing": {
+          "max": 6.290242245486332,
+          "count": 33,
+          "hop": 0
+        },
+        "breakout": {
+          "max": 0,
+          "count": 35,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 59.99848322783983
+    },
+    {
+      "key": "birch",
+      "species": "birch_fawn",
+      "zone": "birch",
+      "gear": [
+        0,
+        0
+      ],
+      "elapsed": 3.6004198000009637,
+      "held": 3.084430999995675,
+      "target": 3,
+      "from": 0,
+      "to": 1,
+      "near": 54,
+      "miss": 0,
+      "clientChecks": 126,
+      "clientMiss": 0,
+      "rewind": 0.3017280000029132,
+      "jumpCommands": 3,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 16,
+          "count": 68,
+          "hop": 0
+        },
+        "burst": {
+          "max": 22.494142725188517,
+          "count": 63,
+          "hop": 0
+        },
+        "rushTell": {
+          "max": 0,
+          "count": 41,
+          "hop": 0
+        },
+        "breakout": {
+          "max": 0,
+          "count": 31,
+          "hop": 0
+        },
+        "rush": {
+          "max": 16,
+          "count": 13,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 59.93377844863407
+    },
+    {
+      "key": "moss",
+      "species": "moss_bun",
+      "zone": "birch",
+      "gear": [
+        0,
+        0
+      ],
+      "elapsed": 3.3833541000203695,
+      "held": 3.0021760999853724,
+      "target": 3,
+      "from": 1,
+      "to": 2,
+      "near": 134,
+      "miss": 0,
+      "clientChecks": 158,
+      "clientMiss": 0,
+      "rewind": 0.3010339999571443,
+      "jumpCommands": 0,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 16,
+          "count": 168,
+          "hop": 1.5852107224537513
+        },
+        "breakout": {
+          "max": 0,
+          "count": 35,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 59.98419024540839
+    },
+    {
+      "key": "dusty",
+      "species": "dusty_mole",
+      "zone": "amber",
+      "gear": [
+        5,
+        3
+      ],
+      "elapsed": 6.566255700017791,
+      "held": 6.184529900002526,
+      "target": 4.597313551263947,
+      "from": 2,
+      "to": 3,
+      "near": 168,
+      "miss": 0,
+      "clientChecks": 348,
+      "clientMiss": 0,
+      "rewind": 0.30310300011187796,
+      "jumpCommands": 6,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 20.8,
+          "count": 155,
+          "hop": 0
+        },
+        "breakout": {
+          "max": 0,
+          "count": 36,
+          "hop": 0
+        },
+        "burst": {
+          "max": 27.244381676100133,
+          "count": 107,
+          "hop": 0
+        },
+        "dig": {
+          "max": 23.856555972468637,
+          "count": 96,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 59.992950996740326
+    },
+    {
+      "key": "meerkat",
+      "species": "lookout_meerkat",
+      "zone": "amber",
+      "gear": [
+        5,
+        3
+      ],
+      "elapsed": 5.784189500001958,
+      "held": 4.619811899993802,
+      "target": 4.597313551263947,
+      "from": 3,
+      "to": 4,
+      "near": 121,
+      "miss": 0,
+      "clientChecks": 223,
+      "clientMiss": 0,
+      "rewind": 0.3029339999891818,
+      "jumpCommands": 5,
+      "score": 0,
+      "phase": {
+        "vault": {
+          "max": 24.8,
+          "count": 27,
+          "hop": 3.568154308788175
+        },
+        "breakout": {
+          "max": 0,
+          "count": 36,
+          "hop": 0
+        },
+        "running": {
+          "max": 20.8,
+          "count": 284,
+          "hop": 1.5850249285146283
+        }
+      },
+      "stops": 0,
+      "frameRate": 59.985785045097586
+    },
+    {
+      "key": "grub",
+      "species": "wiggle_grub",
+      "zone": "amber",
+      "gear": [
+        5,
+        3
+      ],
+      "elapsed": 5.748974799993448,
+      "held": 5.035107999986503,
+      "target": 4.92357451296655,
+      "from": 4,
+      "to": 5,
+      "near": 74,
+      "miss": 1,
+      "clientChecks": 193,
+      "clientMiss": 7,
+      "rewind": 0.3029740000609309,
+      "jumpCommands": 5,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 20.8,
+          "count": 135,
+          "hop": 0
+        },
+        "breakout": {
+          "max": 0,
+          "count": 31,
+          "hop": 0
+        },
+        "cutTell": {
+          "max": 20.8,
+          "count": 60,
+          "hop": 0
+        },
+        "cut": {
+          "max": 28.8,
+          "count": 119,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 60.000210702617736
+    },
+    {
+      "key": "grubD",
+      "species": "wiggle_grub",
+      "zone": "amber",
+      "gear": [
+        5,
+        3
+      ],
+      "elapsed": 5.615859300014563,
+      "held": 5.018003200010862,
+      "target": 4.92357451296655,
+      "from": 5,
+      "to": 6,
+      "near": 67,
+      "miss": 0,
+      "safe": 9,
+      "off": [],
+      "clientChecks": 193,
+      "clientMiss": 0,
+      "rewind": 0.3019430000102148,
+      "jumpCommands": 5,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 20.8,
+          "count": 122,
+          "hop": 0
+        },
+        "breakout": {
+          "max": 0,
+          "count": 35,
+          "hop": 0
+        },
+        "cutTell": {
+          "max": 20.8,
+          "count": 60,
+          "hop": 0
+        },
+        "cut": {
+          "max": 28.8,
+          "count": 120,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 60.00056465521456
+    },
+    {
+      "key": "grubP",
+      "species": "wiggle_grub",
+      "zone": "amber",
+      "gear": [
+        5,
+        3
+      ],
+      "elapsed": 5.615731800004141,
+      "held": 5.001560300011188,
+      "target": 4.92357451296655,
+      "from": 6,
+      "to": 7,
+      "near": 63,
+      "miss": 0,
+      "safe": 8,
+      "off": [],
+      "clientChecks": 173,
+      "clientMiss": 0,
+      "rewind": 0.3010199999669567,
+      "jumpCommands": 5,
+      "score": 0,
+      "phase": {
+        "running": {
+          "max": 20.8,
+          "count": 123,
+          "hop": 0
+        },
+        "breakout": {
+          "max": 0,
+          "count": 34,
+          "hop": 0
+        },
+        "cutTell": {
+          "max": 20.8,
+          "count": 61,
+          "hop": 0
+        },
+        "cut": {
+          "max": 28.8,
+          "count": 119,
+          "hop": 0
+        }
+      },
+      "stops": 0,
+      "frameRate": 60.005292225656476
+    }
+  ]
+}

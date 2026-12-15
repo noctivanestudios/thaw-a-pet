@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-heartwood-avatar-v1",
+  "category": "model",
+  "title": "Avatar of Heartwood",
+  "file_path": "src/server/Art/HeartwoodAvatar.luau",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "procedural",
+  "created_at": "2026-12-13T21:53:26Z",
+  "created_by": "roblox-technical-artist",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Original Noctivane sculpture using native Roblox blocks, wedges and spheres, with a built-in Roblox glow sprite. Owner image informed the pose and silhouette only. No imported meshes, textures or audio."
+  },
+  "optimization": {
+    "status": "optimized",
+    "texture_resolution": "none",
+    "steps": [
+      "154 visible primitives and a transparent pivot. Blocks and wedges total 1428 triangles. The three native spheres use engine tessellation.",
+      "One anchored pivot, 14 animated joints and 140 rigid welds while following. All parts are noncolliding, nontouching, nonqueryable and cast no shadows.",
+      "Only the summoned follower adds an attachment and one additive emitter using rbxasset://textures/glow.png. The static preview uses just the opaque core and two translucent rims."
+    ]
+  },
+  "roblox": { "moderation": "not_uploaded" }
+}

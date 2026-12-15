@@ -1,0 +1,78 @@
+[S6] end held: burst at frame 449, old probe 1, new probe 0
+[rev 121] closed line 90 + bare ice 30 frames, open spot 240 frames: ember warm 8, hot 29; frames off the open spot 323 (same beam)
+[rev 121 blink] 52 frames: raw ember flips 31, hit flips 29; held ember on/off flips 0, beam styles 1
+[05c #1] exits at frames 2-60 of a stroke over a 24-frame camera blend: most samples left 0 (exit at 0), rate drops 0, reports in the 1 s run 11
+[05c #2] frame path: closing sample 0.010 s (lift 0.010 s into a 0.200 s frame)
+[05c #4] stale sync layer 1, server layer 2, taken false
+ok  Beam.spec > UPG-01 beam: no heater -> the hand and the default colours
+ok  Beam.spec > UPG-01 beam: a held heater -> its Handle.Tip, BeamColor, BeamCore, wider per tier
+ok  Beam.spec > UPG-01 beam: fallbacks for a missing tip or bad colour attributes
+ok  Beam.spec > rev 149: a worn look is drawn in its own colours at every overheat tint; the heater's own keeps it
+ok  Beam.spec > rev 149: the look follows BeamLook at once: first frame, wear, swap, take off, respawn, re-equip
+ok  Beam.spec > laser delay: beam and local heads from the first heating frame, sends wait for confirmation
+ok  Beam.spec > round 4 phone: a finger reaches every row of a 667 x 375 view, the bottom edge included
+ok  Beam.spec > audit 3.1 touch: only the first finger steers the beam; another finger neither moves nor clears it
+ok  Beam.spec > heat lag: samples melted before the confirmation are taken whole by the server's bank
+ok  Beam.spec > rev 105 lag spike: a reliable-ordered stall of up to BANK_MAX s cuts nothing; the server keeps the melt
+ok  Beam.spec > rev 105 gamepad cursor: starts on the open line, a held stick is latched, a curved response
+ok  Beam.spec > round 5 C1: a release and a new press between two frames still lifts the old stroke
+ok  Beam.spec > round 5 C2: Exit right after a closing stroke sends it before TraceEnd; the server applies it
+ok  Beam.spec > round 6 S5: an honest re-entry reports only after the server's melt: no drift; forged drift re-syncs
+ok  Beam.spec > round 6 S6: the frame that bursts a layer is not an off-line melt; the new layer melts nothing
+ok  Beam.spec > rev 121: one beam look on and off the lines (only the mode changes it); no white piece; the ember only while melting
+ok  Beam.spec > rev 121: a held beam that melts on some frames and not on the next does not blink
+ok  Beam.spec > audit 05c #1: Exit while the camera settles sends every queued sample; the server melt matches
+ok  Beam.spec > audit 05c #2: the closing stroke counts beam time only up to the lift; a cancelled touch adds none
+ok  Beam.spec > audit 05c #4: a re-entry ignores the previous visit's traceSync and waits for its own
+ok  Beam.spec > rev 160: a refused TraceBegin ends its own unconfirmed focus at once, never another
+ok  Overheat.spec > OVH-01-AC1: EconomyData.overheat holds R42's numbers
+ok  Overheat.spec > OVH-01-AC1: single misses of 0.10 / 0.25 / 0.5 / 0.75 / 1 s cost 0 / 0.3 / 1 / 2 / 3 (+/- 0.02)
+ok  Overheat.spec > OVH-01-AC1: a still or slow miss costs like a sweep; a pause goes on with the same excursion
+ok  Overheat.spec > OVH-01-AC1: the corridor of an open, dim or another player's line costs nothing
+ok  Overheat.spec > OVH-01-AC1: rev 105's slip grace counts as on the line; the excursion's own 0.10 s follows it
+ok  Overheat.spec > OVH-01-AC1: tracing lowers the meter 0.35 a unit, never below 0; still on a line, lift and release change nothing
+ok  Overheat.spec > rev 149: holding still on a cleared line costs exactly what a still miss off every line costs
+ok  Overheat.spec > rev 149: a closed stretch of an open line is cleared ice; its open part and a still-melting spot are not
+ok  Overheat.spec > rev 149: a spot held until it closes, then held on: the slip grace first, then the miss curve
+ok  Overheat.spec > rev 149: cleared ice gives no progress: no melt, no Twin Beam spill onto the next line
+ok  Overheat.spec > rev 149: the server replay gives the client's meter on cleared ice and overheats on the same report
+ok  Overheat.spec > rev 149: zone 1 and Core Ice still cannot fail on cleared ice (no meter)
+ok  Overheat.spec > OVH-01-AC1: the cost is x the mode's factor x (1 - Cooling)
+ok  Overheat.spec > OVH-01-AC1: no meter in zone 1 or on Core Ice; capacity x (1 + Overheat Limit)
+ok  Overheat.spec > OVH-01-AC1: the §3 worked example (Polar, Normal) overheats 0.925 s into its 1 s miss
+ok  Overheat.spec > OVH-01-AC1: Emergency Cooling vents once per attempt to 100 % less its share
+ok  Overheat.spec > OVH-01-AC1: at capacity the attempt ends: nothing more melts or costs
+ok  Overheat.spec > OVH-01-AC2: the server replay gives the client's meter and overheats on the same report
+ok  Overheat.spec > OVH-01-AC2: samples beyond the bank add no heat
+ok  Overheat.spec > OVH-01-AC5: the client's heat on the wire: a number 0..1.5 or nothing; drift is 2 % of capacity
+ok  Overheat.spec > rev 124: an overheat the client's bar did not show holds the meter at 95 % once
+ok  Overheat.spec > rev 124: the hold's numbers (shown 75 %, held at 95 %, 0.75 s)
+ok  Overheat.spec > OVH-02-AC1: the mode's seconds per spot; Overdrive bursts a pure layer at 75 % closed
+ok  Overheat.spec > OVH-02-AC1: a mixed or shared layer needs every line; Low and Normal never burst
+ok  Overheat.spec > rev 157: no-fail ice melts in Normal whatever mode is chosen; ice with a meter in the chosen
+ok  Overheat.spec > OVH-02-AC7 (TraceLogic part): a last layer burst in Overdrive marks the crack
+ok  Overheat.spec > OVH-04-AC1: the R45 bands from the fixture heaters and blocks
+ok  Overheat.spec > R45 rev 136: instant layers only on weak ice (P >= instantFrom); Magma in Pine never
+ok  Overheat.spec > OVH-04-AC1: brittle lines close whole after 0.1 s of contact; one stroke closes every line it touches
+ok  Overheat.spec > OVH-04-AC1: a shatter tool cracks the block on the first face sample
+ok  Overheat.spec > OVH-01: a re-sync carries the tool, mode and meter (client takes the server's)
+ok  Power.spec > OVH-02-AC1: mode factors are the spec's (melt, corridor, overheat, burst)
+ok  Power.spec > OVH-02-AC1: Overdrive Mastery removes up to half of Overdrive's penalties, nothing else
+ok  Power.spec > OVH-02-AC1: the corridor, at most x1.8
+ok  Power.spec > OVH-02-AC1 / ZON-06-AC3: melt speed inside the x40 cap with the vent, weather and every boost
+ok  Power.spec > OVH-02-AC2: wire values are whole numbers 1..3; anything else is malformed
+ok  Power.spec > OVH-02-AC2 (rev 109): Low opens with Amber Quarry, Overdrive with the Obsidian Forge
+ok  Power.spec > OVH-02-AC2: settings.power saves low, normal or overdrive; locked or unknown loads as normal
+ok  Power.spec > OVH-02-AC4: no key has two actions in one context; mode keys only in the Power context
+ok  Power.spec > OVH-02-AC4: 1/2/3 pick open modes only; L1/R1 step one mode without wrap
+ok  Power.spec > OVH-02-AC5 (rev 121): the tool cluster centred at the bottom on the 13 HUD frames, 56 px modes, 12 px clear
+ok  Power.spec > OVH-02-AC5: no cluster with one open mode (rev 128: no Charge button)
+ok  Power.spec > OVH-02-AC5 (rev 121): no number glyphs for the keyboard; L1 / R1 inside the end buttons, 18 px text
+ok  Power.spec > OVH-02-AC6 (pure part): the bar cuts per serious error, pulses from 75 %, deepens with Reduced Motion
+ok  Power.spec > OVH-02-AC7: ThawModes counts beam seconds per mode used, in mode order
+ok  Power.spec > OVH-02-AC7: the Forge achievement 'Burst a layer in Overdrive' counts only an Overdrive burst crack
+ok  Power.spec > ZON-06-AC3: a block within 14 studs (horizontal) of a vent is warm; numbers in EconomyData vents
+ok  Power.spec > rev 157: the three mode icons differ by shape, fit the button and stay under ICE_WHITE
+ok  ThawRejects.spec > ANA-01 RejectTally: per remote and reason, once per flush, bounded
+SKIP  ThawRejects.spec > ANA-01 engine: refused thaw reports reach ThawRejected through Guard, once per pair  -- needs Play with a player
+passed 70, failed 0, skipped 1

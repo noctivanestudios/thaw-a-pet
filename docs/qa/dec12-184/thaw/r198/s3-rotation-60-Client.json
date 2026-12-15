@@ -1,0 +1,134 @@
+{
+ "longsnout": {
+  "flat": 0,
+  "n": 946,
+  "colors": {
+   "a0ffe1": 944,
+   "aeb8c9": 2
+  },
+  "maxWidth": 228,
+  "maxHeight": 18,
+  "uid": "f7c2606d-1b41-4ab8-8e8f-e6707230bab4",
+  "bad": 0,
+  "valueSize": "234, 24",
+  "start": 1797128440.891841,
+  "sp": "longsnout",
+  "finish": 1797128503.886676,
+  "texts": {
+   "Following: Magnet, every 12 min": 946
+  }
+ },
+ "sir_briar": {
+  "flat": 0,
+  "n": 953,
+  "colors": {
+   "a0ffe1": 946,
+   "aeb8c9": 7
+  },
+  "maxWidth": 208,
+  "maxHeight": 36,
+  "uid": "b49fc63f-2a04-47c8-badf-f71350daa835",
+  "bad": 0,
+  "valueSize": "234, 38",
+  "start": 1797128377.363642,
+  "sp": "sir_briar",
+  "finish": 1797128440.822904,
+  "texts": {
+   "Following: Frost aura, cooling +8%": 953
+  }
+ },
+ "moon_maid": {
+  "flat": 0,
+  "n": 946,
+  "colors": {
+   "a0ffe1": 944,
+   "aeb8c9": 2
+  },
+  "maxWidth": 224,
+  "maxHeight": 18,
+  "uid": "9ede44aa-d5fa-4b08-8388-968c0e868014",
+  "bad": 0,
+  "valueSize": "234, 24",
+  "start": 1797128186.972167,
+  "sp": "moon_maid",
+  "finish": 1797128249.964043,
+  "texts": {
+   "Following: Keen nose, 160 studs": 946
+  }
+ },
+ "nightveil_kitsune": {
+  "flat": 0,
+  "n": 946,
+  "colors": {
+   "a0ffe1": 944,
+   "aeb8c9": 2
+  },
+  "maxWidth": 224,
+  "maxHeight": 18,
+  "uid": "02055621-8b15-43bc-9b3b-6365961c1a00",
+  "bad": 0,
+  "valueSize": "234, 24",
+  "start": 1797128123.540889,
+  "sp": "nightveil_kitsune",
+  "finish": 1797128186.499472,
+  "texts": {
+   "Following: Keen nose, 140 studs": 946
+  }
+ },
+ "walrus_pup": {
+  "flat": 0,
+  "n": 953,
+  "colors": {
+   "a0ffe1": 946,
+   "aeb8c9": 7
+  },
+  "maxWidth": 208,
+  "maxHeight": 36,
+  "uid": "a8d2ee20-155c-41b1-8423-30fb6d847e79",
+  "bad": 0,
+  "valueSize": "234, 38",
+  "start": 1797128250.432972,
+  "sp": "walrus_pup",
+  "finish": 1797128313.893536,
+  "texts": {
+   "Following: Frost aura, cooling +4%": 953
+  }
+ },
+ "golden_monkey": {
+  "flat": 0,
+  "n": 1128,
+  "colors": {
+   "a0ffe1": 1128
+  },
+  "maxWidth": 222,
+  "maxHeight": 18,
+  "uid": "1f00fff4-8946-4e6c-9fd7-f12833471d17",
+  "bad": 0,
+  "valueSize": "234, 24",
+  "start": 1797128504.357952,
+  "sp": "golden_monkey",
+  "finish": 1797128567.885028,
+  "texts": {
+   "Following: Magnet, every 4 min": 1128
+  }
+ },
+ "beluga": {
+  "flat": 0,
+  "n": 946,
+  "colors": {
+   "a0ffe1": 943,
+   "aeb8c9": 3
+  },
+  "maxWidth": 208,
+  "maxHeight": 36,
+  "uid": "72f90bb2-4e57-4562-8792-67b140d63d75",
+  "bad": 0,
+  "valueSize": "234, 38",
+  "start": 1797128313.965214,
+  "sp": "beluga",
+  "finish": 1797128376.958289,
+  "texts": {
+   "Following: Frost aura, cooling +8%": 946
+  }
+ }
+}

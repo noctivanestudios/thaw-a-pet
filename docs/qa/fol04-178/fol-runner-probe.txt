@@ -1,0 +1,1 @@
+[["Workspace.Runners.Runner",{"PetAnim":true,"PrizeId":"3828247f-aef8-4209-9c2e-e176900e2305","Width":6.9126367077561909,"Plan":"quad","Stars":1,"PartCount":36,"Variant":"normal","Height":11.392160456331304,"Species":"star_mammoth","LookView":"runner","Length":15.600000000000002},"6.91268253326416, 11.392160415649414, 15.600014686584473"]]

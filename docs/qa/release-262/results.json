@@ -1,0 +1,1122 @@
+{
+  "revision": "9b22a371",
+  "servingComparison": {
+    "count": 628,
+    "diff": [
+      "src/client/Controllers/AchievementsController.luau",
+      "src/client/Controllers/BestiaryController.luau",
+      "src/client/Controllers/CollectionController.luau",
+      "src/client/Controllers/FollowerController.luau",
+      "src/client/Controllers/HudController.luau",
+      "src/client/Controllers/RevealController.luau",
+      "src/client/Controllers/StyleController.luau",
+      "src/client/Controllers/VouchersController.luau",
+      "src/server/Systems/Catch.luau",
+      "src/server/Systems/Exhibit.luau",
+      "src/server/Systems/Rewards.luau",
+      "src/shared/Config/Archetypes.luau",
+      "src/shared/Config/EconomyData.json",
+      "src/shared/Config/Pets.luau",
+      "src/shared/Config/UiText.luau",
+      "src/shared/Logic/AchievementsLayout.luau",
+      "src/shared/Logic/CatchLogic.luau",
+      "src/shared/Logic/CollectionLayout.luau",
+      "src/shared/Logic/EncounterLogic.luau",
+      "src/shared/Logic/ExhibitLogic.luau",
+      "src/shared/Logic/FollowFormation.luau",
+      "src/shared/Logic/PetAnim.luau",
+      "src/shared/Logic/PetLogic.luau",
+      "src/shared/Logic/QuickFollow.luau",
+      "src/shared/Logic/SpeciesMastery.luau",
+      "src/shared/PetParts/Features.luau",
+      "src/shared/PetParts/Fx.luau",
+      "tests/Catch.spec.luau",
+      "tests/Encounter.spec.luau",
+      "tests/EncounterEngine.spec.luau",
+      "tests/EscapeFelt.spec.luau",
+      "tests/Exhibit.spec.luau",
+      "tests/FollowFormation.spec.luau",
+      "tests/PetAnim.spec.luau",
+      "tests/Pets02.spec.luau",
+      "tests/QuickFollow.spec.luau",
+      "tests/SpeciesMastery.spec.luau"
+    ]
+  },
+  "start": {
+    "sources": 657,
+    "checked": 657,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 657
+  },
+  "peers": {
+    "client-1": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "marker": true,
+      "err": 0,
+      "gameSources": 0,
+      "playing": 0
+    },
+    "client-2": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+      ],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "marker": true,
+      "err": 1,
+      "gameSources": 0,
+      "playing": 0
+    },
+    "server": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "err": 0,
+      "gameSources": 0,
+      "playing": 0
+    }
+  },
+  "probeReady": {
+    "rules": [
+      "memory",
+      false
+    ],
+    "loaded": true,
+    "known": true,
+    "pending": false,
+    "delay": 0.09530799998901784,
+    "blocked": [
+      false,
+      false
+    ]
+  },
+  "probe": {
+    "inputs": [
+      "4bf050e9-1c8d-4a27-beed-572cad30ec8d",
+      "4f13d3b4-cf04-4ba2-abf4-f13fb5311c7f",
+      "2d299748-8146-4a8e-a4a4-db50d9ea15c0"
+    ],
+    "after": [
+      {
+        "score": 0,
+        "cases": 0,
+        "econ": 0,
+        "dupe": 0,
+        "anomaly": 0
+      },
+      {
+        "score": 0,
+        "cases": 0,
+        "econ": 0,
+        "dupe": 0,
+        "anomaly": 0
+      }
+    ],
+    "audit": "58d3d498-9c81-4204-92ee-fe0d3582cff5",
+    "origins": {
+      "core": {
+        "bytes": [
+          64,
+          89,
+          115,
+          141,
+          167,
+          193,
+          219,
+          219
+        ],
+        "uid": "128e1856-f5e2-43c6-9ccd-d27c965106cd",
+        "initial": {
+          "tr": [],
+          "h": 0,
+          "s": "studio",
+          "z": "hub",
+          "t": 1797181242,
+          "o": "core"
+        },
+        "rolled": {
+          "tr": [
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC",
+            "~Y_MZ-mq6RVWmZxMknH4jLC",
+            "~WN8ItFEnSz6MRZor754EPA",
+            "~S5OzLbgXSd69UeCsH3nAXC"
+          ],
+          "h": 7,
+          "s": "studio",
+          "z": "hub",
+          "t": 1797181242,
+          "o": "core"
+        },
+        "reversed": {
+          "tr": [
+            "~Qr5_ELA6TKOemRSHtn-VEB",
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC"
+          ],
+          "h": 4,
+          "s": "studio",
+          "z": "hub",
+          "t": 1797181242,
+          "o": "core"
+        }
+      },
+      "admin": {
+        "bytes": [
+          98,
+          123,
+          149,
+          175,
+          201,
+          227,
+          253,
+          253
+        ],
+        "uid": "d7863617-6619-45ad-99ca-e1be10ae03eb",
+        "initial": {
+          "tr": [],
+          "h": 0,
+          "s": "studio",
+          "t": 1797181242,
+          "o": "admin",
+          "a": "58d3d498-9c81-4204-92ee-fe0d3582cff5"
+        },
+        "rolled": {
+          "tr": [
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC",
+            "~Y_MZ-mq6RVWmZxMknH4jLC",
+            "~WN8ItFEnSz6MRZor754EPA",
+            "~S5OzLbgXSd69UeCsH3nAXC"
+          ],
+          "h": 7,
+          "s": "studio",
+          "t": 1797181242,
+          "o": "admin",
+          "a": "58d3d498-9c81-4204-92ee-fe0d3582cff5"
+        },
+        "reversed": {
+          "tr": [
+            "~Qr5_ELA6TKOemRSHtn-VEB",
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC"
+          ],
+          "h": 4,
+          "s": "studio",
+          "t": 1797181242,
+          "o": "admin",
+          "a": "58d3d498-9c81-4204-92ee-fe0d3582cff5"
+        }
+      },
+      "great": {
+        "bytes": [
+          71,
+          96,
+          122,
+          148,
+          174,
+          200,
+          226,
+          226
+        ],
+        "uid": "d9c733ba-27ac-47f7-a163-9b13f4082630",
+        "initial": {
+          "tr": [],
+          "h": 0,
+          "s": "studio",
+          "z": "heartwood",
+          "t": 1797181242,
+          "o": "great"
+        },
+        "rolled": {
+          "tr": [
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC",
+            "~Y_MZ-mq6RVWmZxMknH4jLC",
+            "~WN8ItFEnSz6MRZor754EPA",
+            "~S5OzLbgXSd69UeCsH3nAXC"
+          ],
+          "h": 7,
+          "s": "studio",
+          "z": "heartwood",
+          "t": 1797181242,
+          "o": "great"
+        },
+        "reversed": {
+          "tr": [
+            "~Qr5_ELA6TKOemRSHtn-VEB",
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC"
+          ],
+          "h": 4,
+          "s": "studio",
+          "z": "heartwood",
+          "t": 1797181242,
+          "o": "great"
+        }
+      },
+      "evolve": {
+        "bytes": [
+          152,
+          177,
+          203,
+          229,
+          255,
+          281,
+          307,
+          307
+        ],
+        "uid": "a06e6c0b-0d0a-4c21-8da3-48e4bdf1f39d",
+        "initial": {
+          "tr": [],
+          "h": 0,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "evolve",
+          "p": [
+            "~S_BQ6RyNSie-7VcsrTDsjB",
+            "~TxPTtM8ES6Kr9PE_tTEcfD",
+            "~LSmXSIFGSo6kpNtQ2eoVwA"
+          ]
+        },
+        "rolled": {
+          "tr": [
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC",
+            "~Y_MZ-mq6RVWmZxMknH4jLC",
+            "~WN8ItFEnSz6MRZor754EPA",
+            "~S5OzLbgXSd69UeCsH3nAXC"
+          ],
+          "h": 7,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "evolve",
+          "p": [
+            "~S_BQ6RyNSie-7VcsrTDsjB",
+            "~TxPTtM8ES6Kr9PE_tTEcfD",
+            "~LSmXSIFGSo6kpNtQ2eoVwA"
+          ]
+        },
+        "reversed": {
+          "tr": [
+            "~Qr5_ELA6TKOemRSHtn-VEB",
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC"
+          ],
+          "h": 4,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "evolve",
+          "p": [
+            "~S_BQ6RyNSie-7VcsrTDsjB",
+            "~TxPTtM8ES6Kr9PE_tTEcfD",
+            "~LSmXSIFGSo6kpNtQ2eoVwA"
+          ]
+        }
+      },
+      "comet": {
+        "bytes": [
+          67,
+          92,
+          118,
+          144,
+          170,
+          196,
+          222,
+          222
+        ],
+        "uid": "7a7a53f2-cf00-4358-96e5-4305a9b077f6",
+        "initial": {
+          "tr": [],
+          "h": 0,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "comet"
+        },
+        "rolled": {
+          "tr": [
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC",
+            "~Y_MZ-mq6RVWmZxMknH4jLC",
+            "~WN8ItFEnSz6MRZor754EPA",
+            "~S5OzLbgXSd69UeCsH3nAXC"
+          ],
+          "h": 7,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "comet"
+        },
+        "reversed": {
+          "tr": [
+            "~Qr5_ELA6TKOemRSHtn-VEB",
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC"
+          ],
+          "h": 4,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "comet"
+        }
+      },
+      "thaw": {
+        "bytes": [
+          66,
+          91,
+          117,
+          143,
+          169,
+          195,
+          221,
+          221
+        ],
+        "uid": "d8355e56-2c12-4022-8389-88359c533fa1",
+        "initial": {
+          "tr": [],
+          "h": 0,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "thaw"
+        },
+        "rolled": {
+          "tr": [
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC",
+            "~Y_MZ-mq6RVWmZxMknH4jLC",
+            "~WN8ItFEnSz6MRZor754EPA",
+            "~S5OzLbgXSd69UeCsH3nAXC"
+          ],
+          "h": 7,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "thaw"
+        },
+        "reversed": {
+          "tr": [
+            "~Qr5_ELA6TKOemRSHtn-VEB",
+            "~sZajaojWTryubmARYLkYyD",
+            "~ix5slGdJTWOXb6GhgAMhgC",
+            "@ix5slGdJTWOXb6GhgAMhgC"
+          ],
+          "h": 4,
+          "s": "studio",
+          "z": "birch",
+          "t": 1797181242,
+          "o": "thaw"
+        }
+      }
+    },
+    "passed": true,
+    "final": [
+      {
+        "score": 0,
+        "cases": 0,
+        "econ": 0,
+        "dupe": 0,
+        "anomaly": 0
+      },
+      {
+        "score": 0,
+        "cases": 0,
+        "econ": 0,
+        "dupe": 0,
+        "anomaly": 0
+      }
+    ],
+    "before": [
+      {
+        "score": 0,
+        "cases": 0,
+        "econ": 0,
+        "dupe": 0,
+        "anomaly": 0
+      },
+      {
+        "score": 0,
+        "cases": 0,
+        "econ": 0,
+        "dupe": 0,
+        "anomaly": 0
+      }
+    ],
+    "conflicts": [],
+    "legacy": {
+      "bytes": 29,
+      "pv": {
+        "o": "legacy",
+        "t": 1797181242
+      },
+      "unchanged": true
+    },
+    "cleaned": true,
+    "hops": [
+      {
+        "at": 1797181242,
+        "to": -1,
+        "from": -2,
+        "id": "42be7f10-b03a-4ca3-9e99-1487b67f9511"
+      },
+      {
+        "at": 1797181242,
+        "to": -2,
+        "from": -1,
+        "id": "b196a36a-88d6-4ebc-ae6e-601160b918cb"
+      },
+      {
+        "at": 1797181242,
+        "to": -1,
+        "from": -2,
+        "id": "8b1e6c94-6749-4d63-976f-a1a180032182"
+      },
+      {
+        "at": 1797181242,
+        "to": -2,
+        "from": -1,
+        "id": "8b1e6c94-6749-4d63-976f-a1a180032182-R1",
+        "reverse": "8b1e6c94-6749-4d63-976f-a1a180032182"
+      },
+      {
+        "at": 1797181242,
+        "to": -1,
+        "from": -2,
+        "id": "63f319fa-6aba-4555-a667-13249c7e232e"
+      },
+      {
+        "at": 1797181242,
+        "to": -2,
+        "from": -1,
+        "id": "58df08b4-5127-4b3e-8c45-9a2bef9e043c"
+      },
+      {
+        "at": 1797181242,
+        "to": -1,
+        "from": -2,
+        "id": "4b93b32d-b817-49de-bd51-e0ac1f79c05e"
+      }
+    ]
+  },
+  "tests": {
+    "PetReg": {
+      "ready": {
+        "rules": [
+          "memory",
+          false
+        ],
+        "loaded": true,
+        "known": true,
+        "pending": false,
+        "delay": 0.09541459998581558,
+        "blocked": [
+          false,
+          false
+        ]
+      },
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "PetReg.spec > SAFE-07 each origin survives three transfers and a reversal",
+        "PetReg.spec > SAFE-07 same incident in scan and ledger scores once, including retries",
+        "PetReg.spec > SAFE-07 copied provenance at the right hop cannot replace the true holder",
+        "PetReg.spec > SAFE-07 canonical IDs and all revert keys round trip in a six-hop evolved record",
+        "PetReg.spec > SAFE-07 first, next, replay, divergent same-hop and removal tombstone",
+        "PetReg.spec > SAFE-07 async ordered retries never stall the caller or advance before prior success",
+        "PetReg.spec > SAFE-07 paginated chain spans more than the six saved ids, identifies both parties and origin"
+      ],
+      "passed": 7,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "TradeJournal": {
+      "ready": {
+        "rules": [
+          "memory",
+          false
+        ],
+        "loaded": true,
+        "known": true,
+        "pending": false,
+        "delay": 0.08123409998370335,
+        "blocked": [
+          false,
+          false
+        ]
+      },
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "TradeJournal.spec > SAFE-07 corrupt source never reaches pending saves or ledger decision",
+        "TradeJournal.spec > SAFE-07 malformed provenance stops a decision before any removal",
+        "TradeJournal.spec > SAFE-04 old pending trade is repaired before the first frame",
+        "TradeJournal.spec > TRD-02 no fault: committed, both applied, one ledger write, a second recovery is a no-op",
+        "TradeJournal.spec > TRD-02-AC1 crash after checked: one owner per pet on reload",
+        "TradeJournal.spec > TRD-02-AC1 crash after indexed: one owner per pet on reload",
+        "TradeJournal.spec > TRD-02-AC1 crash after pendingSet: one owner per pet on reload",
+        "TradeJournal.spec > TRD-02-AC1 crash after pendingSaved: one owner per pet on reload",
+        "TradeJournal.spec > TRD-02-AC1 crash after decided: one owner per pet on reload",
+        "TradeJournal.spec > TRD-02-AC1 crash after applied1: one owner per pet on reload",
+        "TradeJournal.spec > TRD-02-AC1 crash after applied2: one owner per pet on reload",
+        "TradeJournal.spec > a pendingTrade save that fails or throws aborts; nothing moves",
+        "TradeJournal.spec > a player who leaves at each step: aborted before the decision, settled at load after it",
+        "TradeJournal.spec > a ledger that says aborted (a reload won the race) aborts; an unknown answer keeps pendingTrade",
+        "TradeJournal.spec > a pet already moved, a forged party or a full collection abort at step 1",
+        "TradeJournal.spec > a step-4 save that fails, then a crash: the load applies the side that was not saved",
+        "TradeJournal.spec > BST-09 traded fairies unlock their entries without awarding the chase title",
+        "TradeJournal.spec > apply twice, apply to a stranger, apply an aborted ledger: nothing doubles",
+        "TradeJournal.spec > recover: a committed ledger this user is not part of is cleared; an unreadable one refuses",
+        "TradeJournal.spec > R48: a mixed v2 trade settles paid stacks and history exactly once across crashes",
+        "TradeJournal.spec > R48: a participant who leaves after the decision applies vouchers on reload",
+        "TradeJournal.spec > R48: known pending voucher receipts block trades, unknown grants are preserved",
+        "TradeJournal.spec > R48: repeat capacity, policy and grant checks after pending saves",
+        "TradeJournal.spec > R48: v1 replays without voucher effects and the admin revert guard detects mixed v2 ledgers",
+        "TradeJournal.spec > audit M2: a low DataStore budget aborts busy before pendingTrade is set; nothing written",
+        "TradeJournal.spec > audit M3: a given pet that leaves during the pending save aborts 'changed' before the decision",
+        "TradeJournal.spec > audit L6: a collection filled during the pending save aborts 'full' before the decision",
+        "TradeJournal.spec > audit M3: apply reports a give that is already gone (the caller alerts); the other side still r",
+        "TradeJournal.spec > audit M2: the ledger record stays compact (6 + 6 pets under 4 KB: the rebuild fields and rev 16",
+        "TradeJournal.spec > Codex M1: both players' trade index lists the id before the ledger can hold their UserIds",
+        "TradeJournal.spec > Codex M1: a failed index write aborts 'index' before the decision; nothing moves",
+        "TradeJournal.spec > Codex H1: stats.trades is a durable watermark; a save after a trade counts it"
+      ],
+      "passed": 32,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "TradeEngine": {
+      "ready": {
+        "rules": [
+          "memory",
+          false
+        ],
+        "loaded": true,
+        "known": true,
+        "pending": false,
+        "delay": 0.09562239999650046,
+        "blocked": [
+          false,
+          false
+        ]
+      },
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "TradeEngine.spec > TRD-01-AC1 + QLT-03-AC1 engine: a change clears Ready; double confirm swaps, keeps sk, history o",
+        "TradeEngine.spec > TRD-01-AC2 engine: forged offers are refused and the offer stays as it was",
+        "TradeEngine.spec > TRD-01-AC3 engine: prompt use, requests Off, a cancelled invite, 30 studs, walking away",
+        "TradeEngine.spec > TRD-02-AC2 engine: B leaves during the countdown: cancelled, pets unlocked, exhibits unchanged",
+        "TradeEngine.spec > crash after the decision, then both reload: one owner per pet, grades kept (QLT-03-AC1 run 2)",
+        "TradeEngine.spec > a pendingTrade save that throws aborts: nothing moves, the pets unlock",
+        "TradeEngine.spec > a ledger outage: undecided, pets stay locked; the next load settles it as aborted",
+        "TradeEngine.spec > a pet moved during the countdown, a double confirm and forged ids: one decision at most",
+        "TradeEngine.spec > audit M1 engine: Ready and Confirm for the offer before a swap are refused 'changed'",
+        "TradeEngine.spec > audit M2 engine: a second commit within 20 s is refused; a low budget aborts busy",
+        "TradeEngine.spec > audit M3 engine: gives of a set pendingTrade stay locked even after the open-trade lock is clear",
+        "TradeEngine.spec > audit L5 engine: an invite to a player who is thawing is refused 'trade focus'",
+        "TradeEngine.spec > audit #5 engine: accept re-checks thaw focus on both sides",
+        "TradeEngine.spec > VOU-03 swap journals each paid side once",
+        "TradeEngine.spec > VOU-03 gift journals each paid side once",
+        "TradeEngine.spec > VOU-03 recovery journals each paid side once",
+        "TradeEngine.spec > VOU-03 mixed journals each paid side once",
+        "TradeEngine.spec > INV-01 earned boosts are bound and respect the cap",
+        "TradeEngine.spec > VOU-03 the private picker refreshes on spend and policy changes without changing the deal"
+      ],
+      "passed": 19,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "KillSwitchEngine": {
+      "ready": {
+        "rules": [
+          "memory",
+          false
+        ],
+        "loaded": true,
+        "known": true,
+        "pending": false,
+        "delay": 0.08998829999472946,
+        "blocked": [
+          false,
+          false
+        ]
+      },
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "KillSwitchEngine.spec > SAFE-05-AC2 each mechanic: on, one paused refusal and toast, state unchanged; off, the work",
+        "KillSwitchEngine.spec > SAFE-05-AC2 trade: every step refuses on a live window and a pending invite; decline and Ca",
+        "KillSwitchEngine.spec > SAFE-05-AC2 trade commit: paused before the lock nothing moves; paused after the decision i",
+        "KillSwitchEngine.spec > SAFE-05-AC2 income: each source withheld exactly, the others pay, one notice; receipts stil",
+        "KillSwitchEngine.spec > SAFE-05-AC3 the live read loop: failing reads hold trade, the mirror poll recovers, failure"
+      ],
+      "passed": 5,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    }
+  },
+  "logs": {
+    "atStartup": {
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "afterProbe": {
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "afterPetReg": {
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "afterTradeJournal": {
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "afterTradeEngine": {
+      "[Trade] pendingTrade save for Player1 threw: ServerScriptService.Server.Systems.Trade:717: QA: save failure": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 2): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 3): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[Pets] remove a63395c8-685a-43ea-832b-9d1bbdf87257 of Player2 refused: in a trade": 1,
+      "[Trade] trade 2f8a4454-6411-47e8-b527-4a3f99df8038 undecided: ServerScriptService.Server.Systems.Trade:785: QA crash at decided": 1,
+      "[Trade] trade a42bf131-cdb1-4126-a8bb-c64d5cdb028c undecided: ledger unknown": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[PlayerData] repaired fields for Player2: stats.byRarity[common] from the album": 3,
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 4): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[Trade] trade 8063df4e-fd4e-4f3f-9173-b337716e2e04 undecided: ServerScriptService.Server.Systems.Trade:785: QA crash at pendingSaved": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 1): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[Trade] trade 06b65953-7a81-483e-99b5-aad6d333d12f undecided: ServerScriptService.Server.Systems.Trade:785: QA crash at decided": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "afterKillSwitchEngine": {
+      "[Trade] pendingTrade save for Player1 threw: ServerScriptService.Server.Systems.Trade:717: QA: save failure": 1,
+      "[PlayerData] repaired fields for Player2: stats.byRarity[common] from the album": 3,
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): down (engine test)": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 2): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[Trade] trade 2f8a4454-6411-47e8-b527-4a3f99df8038 undecided: ServerScriptService.Server.Systems.Trade:785: QA crash at decided": 1,
+      "[KillSwitch] record read failed (1 so far): down (engine test)": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 4): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[Trade] trade a42bf131-cdb1-4126-a8bb-c64d5cdb028c undecided: ledger unknown": 1,
+      "[KillSwitch] mirror read failed (1 so far): down (engine test)": 1,
+      "[Trade] trade 8063df4e-fd4e-4f3f-9173-b337716e2e04 undecided: ServerScriptService.Server.Systems.Trade:785: QA crash at pendingSaved": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 3): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[TradeStore] decide trade_a42bf131-cdb1-4126-a8bb-c64d5cdb028c failed (attempt 1): ServerScriptService.Server.Data.TradeStore:50: QA: ledger failure": 1,
+      "[Pets] remove a63395c8-685a-43ea-832b-9d1bbdf87257 of Player2 refused: in a trade": 1,
+      "[Trade] trade 06b65953-7a81-483e-99b5-aad6d333d12f undecided: ServerScriptService.Server.Systems.Trade:785: QA crash at decided": 1
+    },
+    "guests": [
+      {
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!": 10,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      {
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!": 10,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      }
+    ]
+  },
+  "exitPeers": {
+    "server": {
+      "s": true,
+      "warn": 20,
+      "place": 0,
+      "errors": [],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "err": 0,
+      "gameSources": 0,
+      "playing": 0
+    },
+    "client-1": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+      ],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "marker": true,
+      "err": 10,
+      "gameSources": 0,
+      "playing": 0
+    },
+    "client-2": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+      ],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "marker": true,
+      "err": 10,
+      "gameSources": 0,
+      "playing": 0
+    }
+  },
+  "groupCountAfter": 0,
+  "restored": {
+    "restored": true,
+    "buffer": 1053756795,
+    "source": 1053756795
+  },
+  "changedDuringPlay": [
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.CollectionController",
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.HudController",
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.RevealController",
+    "ReplicatedStorage.Shared.Config.UiText",
+    "ReplicatedStorage.Shared.Logic.AchievementsLayout",
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.BestiaryController",
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.StyleController",
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.VouchersController",
+    "ServerScriptService.Server.Systems.Achievements",
+    "ServerScriptService.Server.Systems.Album",
+    "ServerScriptService.Server.Systems.Sync",
+    "ServerStorage.Tests.AchievementsUi.spec"
+  ],
+  "finish": {
+    "sources": 657,
+    "checked": 657,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 657
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "revision": "6b2dc4f5",
+  "managedSources": 631,
+  "editorBuffers": 631,
+  "scope": "isolated scratch only",
+  "solo": {
+    "achievementRuns": [
+      {
+        "newStored": 0,
+        "after": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "mastery": 0,
+          "album": 0,
+          "balance": 0,
+          "follow": 0,
+          "exhibit": 1,
+          "pets": 0,
+          "huddles": []
+        },
+        "oldStored": 0,
+        "before": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "album": 0,
+          "balance": 0,
+          "exhibit": 1,
+          "mastery": 0,
+          "huddles": [],
+          "pets": 0,
+          "follow": 0
+        },
+        "failed": 0,
+        "passed": 5,
+        "out": [
+          ".collector.lastAt",
+          ".lastSeen",
+          ".stats.playSeconds"
+        ],
+        "albumBonus": 0,
+        "milestones": [],
+        "delay": 5.5665430999943055,
+        "replicated": 0
+      },
+      {
+        "newStored": 0,
+        "after": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "mastery": 0,
+          "album": 0,
+          "balance": 0,
+          "follow": 0,
+          "exhibit": 1,
+          "pets": 0,
+          "huddles": []
+        },
+        "oldStored": 0,
+        "before": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "album": 0,
+          "balance": 0,
+          "exhibit": 1,
+          "mastery": 0,
+          "huddles": [],
+          "pets": 0,
+          "follow": 0
+        },
+        "failed": 0,
+        "passed": 5,
+        "out": [
+          ".collector.lastAt",
+          ".lastSeen",
+          ".stats.playSeconds"
+        ],
+        "albumBonus": 0,
+        "milestones": [],
+        "delay": 5.567366300005233,
+        "replicated": 0
+      },
+      {
+        "newStored": 0,
+        "after": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "mastery": 0,
+          "album": 0,
+          "balance": 0,
+          "follow": 0,
+          "exhibit": 1,
+          "pets": 0,
+          "huddles": []
+        },
+        "oldStored": 0,
+        "before": {
+          "earn": 0,
+          "done": [],
+          "freed": 0,
+          "album": 0,
+          "balance": 0,
+          "exhibit": 1,
+          "mastery": 0,
+          "huddles": [],
+          "pets": 0,
+          "follow": 0
+        },
+        "failed": 0,
+        "passed": 5,
+        "out": [
+          ".collector.lastAt",
+          ".lastSeen",
+          ".stats.playSeconds"
+        ],
+        "albumBonus": 0,
+        "milestones": [],
+        "delay": 5.565985699999146,
+        "replicated": 0
+      }
+    ],
+    "checks": [
+      {
+        "name": "EconomyDays.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 2,
+        "failed": 0
+      },
+      {
+        "name": "Journal.spec",
+        "errors": [],
+        "skipped": 0,
+        "passed": 42,
+        "failed": 0
+      }
+    ]
+  },
+  "group": {
+    "preflight": {
+      "client-1": {
+        "s": true,
+        "warn": 3,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.Modules.PlayerPermissionsModule] Invalid value for enum CreatorType",
+          "[Roblox][CoreGui.RobloxGui.Modules.PlayerList.Thunks.MakePlayerInfoRequests] Requested module experienced an error while loading",
+          "[Roblox][CoreGui.RobloxGui.Modules.PlayerList.Components.Connection.PlayerServiceConnector] Requested module experienced an error while loading",
+          "[Roblox][CoreGui.RobloxGui.Modules.PlayerList.Components.Connection.EventConnections] Requested module experienced an error while loading"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 13,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "client-2": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 1,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "server": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "snapshotKeys": [
+      "studioUserId",
+      "pets",
+      "freed",
+      "coins",
+      "heater",
+      "coinsEarned",
+      "followers",
+      "album",
+      "titles",
+      "zones",
+      "ftueKeys",
+      "warmth",
+      "idle"
+    ],
+    "snapshotDelaySeconds": 0.45,
+    "results": [
+      {
+        "name": "SecurityFuzz",
+        "rep": {
+          "drift": [],
+          "after": [
+            [
+              -2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ]
+          ],
+          "errors": [],
+          "skipped": 0,
+          "multi": [
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: the boot bound every declared remote with its class (BootBindsEveryDeclared",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: every remote's corpus through its real handler; refused calls change no sta",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: SettingSet refuses invalid values for known keys (SettingSetRejectsInvalidV",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: PetAction validates list members per action (PetActionsValidateListMembersB",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: a claimable VIP daily refuses extra arguments (ClaimableVipDailyRejectsExtr",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine: refused trace reports keep the melt and the reservation (RefusedTracePreser",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the RemoteFunctions answer each player their own data",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): the corpus carries the other player's real Player and character",
+            "SecurityFuzz.spec > SAFE-01-AC2 engine (2 players): an active trade refuses a foreign offer; its remotes' corpus mo",
+            "SecurityFuzz.spec > SAFE-01-AC3 engine: 500 calls of every remote in one second; literal budgets; the other remote ",
+            "SecurityFuzz.spec > SAFE-01-AC3 engine (2 players): another player's valid calls in the flooded second all pass",
+            "SecurityFuzz.spec > SAFE-01-AC3 engine: a drop window's timer reports the drops left (real clock)",
+            "SecurityFuzz.spec > SAFE-05 engine: kill-switch refusals are class paused, told once, change nothing (KillSwitchRef",
+            "SecurityFuzz.spec > SAFE-01 SecurityFuzz requires executed cases"
+          ],
+          "passed": 14,
+          "before": [
+            [
+              -2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ]
+          ],
+          "failed": 0,
+          "calm": true
+        }
+      },
+      {
+        "name": "ShopEngine",
+        "rep": {
+          "drift": [],
+          "after": [
+            [
+              -2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ]
+          ],
+          "errors": [],
+          "skipped": 0,
+          "multi": [
+            "ShopEngine.spec > SHP-03-AC1 festival redemption: x2 Coins for all players 15 min, banner names the buyer, +15 min",
+            "ShopEngine.spec > VOU-04 a second player extends the Festival only after a successful save",
+            "ShopEngine.spec > SHP-03 VIP daily: VIP only, 20 min of steady income (min 500) once per UTC day, args ignored",
+            "ShopEngine.spec > SHP-03 VIP daily: a free trial or a failed lookup never pays (real ownership)",
+            "ShopEngine.spec > SHP-02-AC2 engine: ShopAction buy prompts each offer's own id (pass or product)"
+          ],
+          "passed": 5,
+          "before": [
+            [
+              -2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ]
+          ],
+          "failed": 0,
+          "calm": true
+        }
+      },
+      {
+        "name": "VouchersEngine",
+        "rep": {
+          "drift": [],
+          "after": [
+            [
+              -2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ]
+          ],
+          "errors": [],
+          "skipped": 0,
+          "multi": [
+            "VouchersEngine.spec > VOU-01 the QA command validates amount, type, target and origin before granting",
+            "VouchersEngine.spec > VOU-02 restricted prompts, cap and late receipts have distinct rules",
+            "VouchersEngine.spec > VOU-04 Coin Pouch checks exact room before Wallet writes",
+            "VouchersEngine.spec > VOU-02 failed festival save restores held unit, only confirmed debit starts festival",
+            "VouchersEngine.spec > VOU-02 provisional debit reserves room until rollback",
+            "VouchersEngine.spec > VOU-02 releasing while festival is provisional saves the refund once, even on late confirmati",
+            "VouchersEngine.spec > VOU-03 a pending trade defers a new receipt before recording it"
+          ],
+          "passed": 9,
+          "before": [
+            [
+              -2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              true
+            ]
+          ],
+          "failed": 0,
+          "calm": true
+        }
+      }
+    ],
+    "end": {
+      "remainingGroups": 0,
+      "scratchGuard": {
+        "restored": true,
+        "buffer": 1053756795,
+        "source": 1053756795
+      },
+      "guardRolesChecked": 62,
+      "soundConstructorCalls": 0
+    }
+  }
+}

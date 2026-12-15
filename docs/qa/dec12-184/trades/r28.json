@@ -1,0 +1,554 @@
+{
+  "TradeEngine": {
+    "skipped": 0,
+    "failed": 0,
+    "passed": 19,
+    "results": [
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > TRD-01-AC1 + QLT-03-AC1 engine: a change clears Ready; double confirm swaps, keeps sk, history on both",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > TRD-01-AC2 engine: forged offers are refused and the offer stays as it was",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > TRD-01-AC3 engine: prompt use, requests Off, a cancelled invite, 30 studs, walking away",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > TRD-02-AC2 engine: B leaves during the countdown: cancelled, pets unlocked, exhibits unchanged",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > crash after the decision, then both reload: one owner per pet, grades kept (QLT-03-AC1 run 2)",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > a pendingTrade save that throws aborts: nothing moves, the pets unlock",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > a ledger outage: undecided, pets stay locked; the next load settles it as aborted",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > a pet moved during the countdown, a double confirm and forged ids: one decision at most",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > audit M1 engine: Ready and Confirm for the offer before a swap are refused 'changed'",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > audit M2 engine: a second commit within 20 s is refused; a low budget aborts busy",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > audit M3 engine: gives of a set pendingTrade stay locked even after the open-trade lock is cleared",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > audit L5 engine: an invite to a player who is thawing is refused 'trade focus'",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > audit #5 engine: accept re-checks thaw focus on both sides",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > VOU-03 swap journals each paid side once",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > VOU-03 gift journals each paid side once",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > VOU-03 recovery journals each paid side once",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > VOU-03 mixed journals each paid side once",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > INV-01 earned boosts are bound and respect the cap",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeEngine.spec > VOU-03 the private picker refreshes on spend and policy changes without changing the deal",
+        "skipped": false
+      }
+    ]
+  },
+  "TradeJournal": {
+    "skipped": 0,
+    "failed": 0,
+    "passed": 29,
+    "results": [
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02 no fault: committed, both applied, one ledger write, a second recovery is a no-op",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after checked: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after indexed: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after pendingSet: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after pendingSaved: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after decided: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after applied1: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > TRD-02-AC1 crash after applied2: one owner per pet on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > a pendingTrade save that fails or throws aborts; nothing moves",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > a player who leaves at each step: aborted before the decision, settled at load after it",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > a ledger that says aborted (a reload won the race) aborts; an unknown answer keeps pendingTrade",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > a pet already moved, a forged party or a full collection abort at step 1",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > a step-4 save that fails, then a crash: the load applies the side that was not saved",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > BST-09 traded fairies unlock their entries without awarding the chase title",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > apply twice, apply to a stranger, apply an aborted ledger: nothing doubles",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > recover: a committed ledger this user is not part of is cleared; an unreadable one refuses",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > R48: a mixed v2 trade settles paid stacks and history exactly once across crashes",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > R48: a participant who leaves after the decision applies vouchers on reload",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > R48: known pending voucher receipts block trades, unknown grants are preserved",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > R48: repeat capacity, policy and grant checks after pending saves",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > R48: v1 replays without voucher effects and the admin revert guard detects mixed v2 ledgers",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > audit M2: a low DataStore budget aborts busy before pendingTrade is set; nothing written",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > audit M3: a given pet that leaves during the pending save aborts 'changed' before the decision",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > audit L6: a collection filled during the pending save aborts 'full' before the decision",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > audit M3: apply reports a give that is already gone (the caller alerts); the other side still receives",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > audit M2: the ledger record stays compact (6 + 6 pets under 4 KB: the rebuild fields and rev 164's audit fields)",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > Codex M1: both players' trade index lists the id before the ledger can hold their UserIds",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > Codex M1: a failed index write aborts 'index' before the decision; nothing moves",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "TradeJournal.spec > Codex H1: stats.trades is a durable watermark; a save after a trade counts it",
+        "skipped": false
+      }
+    ]
+  },
+  "Soc02": {
+    "skipped": 0,
+    "failed": 0,
+    "passed": 15,
+    "results": [
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02 unit: zones from the players on the server, chain order, uniform pick",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02 unit: a comet fades after 3 minutes unclaimed, never while reserved or cracked",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02 unit: plain announcement texts; the comet titles are live",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC2 rev 110 comet odds: one tier up, never below Rare, in every zone",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC2 rev 110 comet roll: sampled tiers follow the comet odds; Starfall 1 in 10",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > CNT-02-AC5 rev 110 Starfall is comet-only: never in an ordinary roll; rev 122 earns as Normal",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC2 rev 110 rests: a comet obeys them; all resting gives Rare or Epic",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC2 rev 110 the Bestiary shows the comet odds and Starfall's source",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > CNT-02-AC5 rev 110 Starfall: a look like the others, counted in titles and the album",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC3 rev 110 fall: one shared path, it lands at the impact time, shake only near",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC3 impact cleanup follows server time even on late frames",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC3 unit (closing fix 2026-12-10): the shockwave is a square frame of 4 bars that butt",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC1 engine: one comet in an unlocked zone, one announcement, reserve, 3 min fade",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02 engine: a comet grant pays `Comet`, counts stats.comets, logs CometClaimed, Stargazer",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Soc02.spec > SOC-02-AC3 engine rev 110: it falls first; the block appears only at the impact",
+        "skipped": false
+      }
+    ]
+  },
+  "Pets01": {
+    "skipped": 0,
+    "failed": 0,
+    "passed": 13,
+    "results": [
+      {
+        "ok": true,
+        "name": "Pets01.spec > Follow | preserve clearance after long pets turn away from one another",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > Follow | face the final step after lateral formation correction",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC3 unit: only the 5 unlocked Commons are planned; protected pets are kept",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC3 unit: 101 uids, a foreign uid and a repeated request are rejected whole",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC3 unit: malformed uid lists are rejected",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC2 unit: lock and follow reject forged, foreign and NaN uids",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC1 unit: the follower stays on its leash, trails right-behind, settles in its band",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC1 unit: turning 180 degrees in place moves neither the follower nor its facing",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC1 unit: facing turns smoothly; big pets keep their size and walk further out",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01 rev 38 size classes: every species has one, targets rise, every pet within 10 % of its target",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01 rev 38: at every size it can roll no pet clips its owner at the slot or its pedestal",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01 unit: Epic and rarer count for the confirm warning; every reason has text",
+        "skipped": false
+      },
+      {
+        "ok": true,
+        "name": "Pets01.spec > PET-01-AC2/AC3 engine: lock, follow and bulk release through the server",
+        "skipped": false
+      }
+    ]
+  },
+  "tr-bothready": [
+    {
+      "ready": true,
+      "confirmed": false,
+      "offers": 1
+    },
+    {
+      "ready": true,
+      "confirmed": false,
+      "offers": 1
+    }
+  ],
+  "tr-change": [
+    {
+      "ready": false,
+      "confirmed": false,
+      "offers": 2
+    },
+    {
+      "ready": false,
+      "confirmed": false,
+      "offers": 1
+    }
+  ],
+  "tr-reready": [
+    {
+      "ready": true,
+      "confirmed": false,
+      "offers": 2
+    },
+    {
+      "ready": true,
+      "confirmed": false,
+      "offers": 1
+    }
+  ],
+  "tr-confirm": [
+    {
+      "ready": true,
+      "confirmed": true,
+      "offers": 2
+    },
+    {
+      "ready": true,
+      "confirmed": true,
+      "offers": 1
+    }
+  ],
+  "1-tr-post-row": {
+    "row": [
+      {
+        "y": 134,
+        "h": 60,
+        "name": "Sort",
+        "visible": true,
+        "text": "Sort\nRarity",
+        "w": 110,
+        "x": 1103
+      },
+      {
+        "y": 134,
+        "h": 60,
+        "name": "BestPets",
+        "visible": true,
+        "text": "Show best",
+        "w": 160,
+        "x": 1403
+      },
+      {
+        "y": 134,
+        "h": 60,
+        "name": "Trades",
+        "visible": true,
+        "text": "Trades",
+        "w": 160,
+        "x": 1228
+      }
+    ],
+    "hist": 1
+  },
+  "2-tr-post-row": {
+    "row": [
+      {
+        "y": 76,
+        "h": 48,
+        "name": "Tile1",
+        "visible": true,
+        "text": "",
+        "w": 48,
+        "x": 49
+      },
+      {
+        "y": 76,
+        "h": 48,
+        "name": "Filter",
+        "visible": true,
+        "text": "",
+        "w": 48,
+        "x": 289
+      },
+      {
+        "y": 76,
+        "h": 48,
+        "name": "Sort",
+        "visible": true,
+        "text": "Sort\nRarity",
+        "w": 88,
+        "x": 189
+      },
+      {
+        "y": 76,
+        "h": 48,
+        "name": "BestPets",
+        "visible": true,
+        "text": "Show best",
+        "w": 128,
+        "x": 489
+      },
+      {
+        "y": 76,
+        "h": 48,
+        "name": "Trades",
+        "visible": true,
+        "text": "Trades",
+        "w": 128,
+        "x": 349
+      }
+    ],
+    "hist": 1
+  },
+  "tr-post": {
+    "pending": [
+      "",
+      ""
+    ],
+    "hist": [
+      1,
+      1
+    ],
+    "errors": [
+      [],
+      []
+    ]
+  }
+}

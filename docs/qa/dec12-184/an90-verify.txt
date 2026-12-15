@@ -1,0 +1,9 @@
+pets 7, 244 frames in 5 s, PetAnim median 0.5510999981197529 ms, p95 0.8331999997608364 ms
+0 of 7 failed
+PASS Followers/Follower_-1_1 (birch_fawn): |X| 0.611 of 0.529, |Z| 1.256 of 1.249, part err 0.081 of size, body moved 0.079, ortho 1.2e-07, drift 0.0000
+PASS Followers/Follower_-1_2 (hootlet): |X| 0.387 of 0.387, |Z| 0.328 of 0.328, part err 0.135 of size, body moved 0.058, ortho 0.0e+00, drift 0.0000
+PASS Followers/Follower_-1_3 (cloud_courier): |X| 0.729 of 0.698, |Z| 0.619 of 0.597, part err 0.096 of size, body moved 0.162, ortho 3.6e-07, drift 0.0000
+PASS Followers/Follower_-1_4 (star_mammoth): |X| 0.944 of 0.944, |Z| 2.213 of 2.215, part err 0.062 of size, body moved 0.241, ortho 6.0e-08, drift 0.0000
+PASS Followers/Follower_-2_1 (jade_carp): |X| 1.146 of 1.146, |Z| 2.918 of 2.918, part err 0.026 of size, body moved 0.099, ortho 3.6e-07, drift 0.0000
+PASS Followers/Follower_-2_2 (glowcap_slime): |X| 1.467 of 1.358, |Z| 2.834 of 2.624, part err 0.165 of size, body moved 0.414, ortho 0.0e+00, drift 0.0000
+PASS Followers/Follower_-2_3 (pearl_leviathan): |X| 2.017 of 2.017, |Z| 7.744 of 7.744, part err 0.058 of size, body moved 0.180, ortho 1.9e-09, drift 0.0000

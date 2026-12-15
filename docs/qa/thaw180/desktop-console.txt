@@ -1,0 +1,19 @@
+ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type
+[server] world ready in 13.86s
+[PlayerData] store "ThawPet_dev_v1" channel=dev (Studio) mock
+ConfigService: Config value not found for key "killswitch".
+ConfigService: Config value not found for key "security_tuning".
+ConfigService: Config value not found for key "liveops_paused".
+[server] ready (47 systems)
+[client] ready (51 controllers)
+[JoinCover] lifted (timeout) after 15.00 s
+[client] join cover timed out waiting on: character, streamed
+[ftue] NoctivaneDev Spawned at +1.2 s from join, +-1.0 s from handoff
+[client] join ready after 15.08 s
+[ftue] NoctivaneDev IceTargeted at +36.0 s from join, +34.8 s from handoff
+Stack Begin
+Script 'Players.NoctivaneDev.PlayerScripts.QA180Trace', Line 1
+Stack End
+[ftue] NoctivaneDev TraceStarted at +115.9 s from join, +114.7 s from handoff
+[ftue] NoctivaneDev TraceCompleted at +150.2 s from join, +149.0 s from handoff
+[ftue] NoctivaneDev FirstPet at +150.2 s from join, +149.0 s from handoff

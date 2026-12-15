@@ -1,0 +1,760 @@
+{
+  "base": "44524b8d",
+  "viewport": "1967, 1124",
+  "images": "1890x1080",
+  "notes": "Client virtual mouse to label centers. Six wheel events over the Recovery body before first Close. Vertical containment uses rounded pixel boundaries.",
+  "baseline": {
+    "client": "a806244b977030c39df5fbdfa7fe3ae114db60e4",
+    "source": {
+      "bytes": 53251,
+      "same": true
+    },
+    "entry": {
+      "Server": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "Client": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "marker": true,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "exit": {
+      "Client": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "marker": true,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "Server": {
+        "s": true,
+        "warn": 4,
+        "place": 0,
+        "errors": [
+          "PetMeta is not a valid member of ServerScriptService \"ServerScriptService\"",
+          "Requested module experienced an error while loading",
+          "Requested module experienced an error while loading",
+          "Requested module experienced an error while loading",
+          "Secrets is not a valid member of ServerScriptService \"ServerScriptService\"",
+          "Requested module experienced an error while loading",
+          "Requested module experienced an error while loading",
+          "Requested module experienced an error while loading"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "err": 8,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "caseDecision": [
+      "Confirm: Review c1 for 1",
+      "before: {at=4, id=c1, recoverable=false, reference=open-evidence, signal=pet.dupe, state=open}\ndecision: Confirm evidence\ntarget: 1",
+      "Reason"
+    ],
+    "overturn": [
+      "Confirm: Review c1 for 1",
+      "before: {at=4, id=c1, recoverable=false, reference=open-evidence, signal=pet.dupe, state=open}\ndecision: Overturn case\ntarget: 1",
+      "Reason"
+    ],
+    "closed": [
+      "Previewing Recovery c5 for 1..."
+    ],
+    "body": [
+      {
+        "txt": "caseId: c5\nprofiles:\n    1: {after={coins=0, pets=1}, before={coins=100, pets=2}}\n    2: {after={coins=100, pets=1}, before={coins=100, pets=0}}\n    3: {after={coins=100, pets=0}, before={coins=100, pets=1}}\n    4: {after={coins=100, pets=0}, before={coins=100, pets=1}}\nskipped: {}\nsteps:\n    1:\n        changes:\n            after: {3={coins=100, pets=0}}\n            before: {3={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=2, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=petRemove, trade=one, uid=bad}\n        users: {3}\n    2:\n        changes:\n            after: {4={coins=100, pets=0}}\n            before: {4={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=1, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=petRemove, trade=other, uid=bad}\n        users: {4}\n    3:\n        changes:\n            after: {1={coins=100, pets=1}, 2={coins=100, pets=1}}\n            before: {1={coins=100, pets=2}, 2={coins=100, pets=0}}\n            outstanding: 0\n        op: {k=restoreGiven, trade=one, uid=gift}\n        users: {1, 2}\n    4:\n        changes: {after={1={coins=0, pets=1}}, before={1={coins=100, pets=1}}, outstanding=20}\n        op: {amount=120, k=coinsClaw}\n        users: {1}\n    5:\n        changes:\n            after: {1={coins=0, pets=1, units=1}}\n            before: {1={coins=0, pets=1, units=2}}\n            outstanding: 0\n        op: {amount=1, k=voucherRemove, sku=incomeRush}\n        users: {1}\n    6:\n        changes:\n            after: {1={coins=0, pets=1}}\n            before: {1={coins=0, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=ok, pv={h=0, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=unfreeze, uid=ok}\n        users: {1}\ntarget: 1",
+        "fits": false,
+        "bounds": "729, 705",
+        "size": "730, 705"
+      }
+    ],
+    "scroll": {
+      "lines": 48,
+      "auto": "Enum.AutomaticSize.Y",
+      "window": "752, 723.679932",
+      "cut": "None",
+      "bounds": "729, 705",
+      "wrap": true,
+      "canvas": "752, 723.679932",
+      "pos": "0, 0",
+      "fits": false,
+      "clip": false,
+      "size": "730, 705"
+    },
+    "repeat": {
+      "lines": 48,
+      "auto": "Enum.AutomaticSize.Y",
+      "window": "752, 723.679932",
+      "cut": "None",
+      "bounds": "729, 705",
+      "wrap": true,
+      "canvas": "752, 723.679932",
+      "pos": "0, 0",
+      "fits": false,
+      "clip": false,
+      "size": "730, 705"
+    },
+    "scrollImageIdentical": true,
+    "clicks": [
+      [
+        "Player",
+        {
+          "x": 85,
+          "y": 122
+        },
+        "Success"
+      ],
+      [
+        "Find",
+        {
+          "x": 488,
+          "y": 19
+        },
+        "Success"
+      ],
+      [
+        "Actions",
+        {
+          "x": 85,
+          "y": 266
+        },
+        "Success"
+      ],
+      [
+        "Cases",
+        {
+          "x": 1020,
+          "y": 145
+        },
+        "Success"
+      ],
+      [
+        "Confirm...",
+        {
+          "x": 1764,
+          "y": 222
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Overturn...",
+        {
+          "x": 1882,
+          "y": 222
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Recovery...",
+        {
+          "x": 1764,
+          "y": 279
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Recovery...",
+        {
+          "x": 1764,
+          "y": 279
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Cases",
+        {
+          "x": 1020,
+          "y": 145
+        },
+        "Success"
+      ]
+    ],
+    "server": {
+      "unchanged": true,
+      "requests": [
+        "hello",
+        "liveops",
+        "findUser",
+        "profile",
+        "cases",
+        "preview",
+        "preview",
+        "preview",
+        "preview",
+        "cases"
+      ],
+      "alerts": [],
+      "sessionReleased": true,
+      "auth": 14,
+      "rejected": [],
+      "preview": [
+        {
+          "confirm": true,
+          "id": "c1",
+          "kind": "confirmCase",
+          "allowed": true,
+          "decision": "Confirm evidence"
+        },
+        {
+          "confirm": false,
+          "id": "c1",
+          "kind": "confirmCase",
+          "allowed": true,
+          "decision": "Overturn case"
+        },
+        {
+          "steps": 6,
+          "id": "c5",
+          "kind": "recovery",
+          "allowed": true
+        },
+        {
+          "steps": 6,
+          "id": "c5",
+          "kind": "recovery",
+          "allowed": true
+        }
+      ],
+      "writes": 0,
+      "commits": 0
+    },
+    "parity": {
+      "sources": 659,
+      "checked": 659,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 659
+    }
+  },
+  "retake": {
+    "client": "e84851bdc32c6253458b893d900844470e780b0e",
+    "source": {
+      "bytes": 53420,
+      "same": true
+    },
+    "entry": {
+      "Server": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "Client": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "marker": true,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "exit": {
+      "Client": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "marker": true,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "Server": {
+        "s": true,
+        "warn": 4,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 1,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "caseDecision": [
+      "Confirm: Review c1 for 1",
+      "before: {at=4, id=c1, recoverable=false, reference=open-evidence, signal=pet.dupe, state=open}\ndecision: Confirm evidence\ntarget: 1",
+      "Reason"
+    ],
+    "overturn": [
+      "Confirm: Review c1 for 1",
+      "before: {at=4, id=c1, recoverable=false, reference=open-evidence, signal=pet.dupe, state=open}\ndecision: Overturn case\ntarget: 1",
+      "Reason"
+    ],
+    "closed": [
+      "",
+      "",
+      ""
+    ],
+    "top": {
+      "targetVisible": false,
+      "fit": true,
+      "canvas": 846,
+      "stale": false,
+      "unfreezeVisible": false,
+      "window": 723.679931640625,
+      "pos": 0,
+      "labels": [
+        {
+          "within": true,
+          "start": 8,
+          "text": "caseId: c5\nprofiles:\n    1: {after={coins=0, pets=1}, before={coins=100, pets=2}}\n    2: {after={coins=100, pets=1}, before={coins=100, pets=0}}\n    3: {after={coins=100, pets=0}, before={coins=100, pets=1}}\n    4: {after={coins=100, pets=0}, before={coins=100, pets=1}}",
+          "fits": true,
+          "finish": 98
+        },
+        {
+          "within": true,
+          "start": 102,
+          "text": "skipped: {}\nsteps:\n    1:\n        changes:\n            after: {3={coins=100, pets=0}}\n            before: {3={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=2, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}",
+          "fits": true,
+          "finish": 222
+        },
+        {
+          "within": true,
+          "start": 226,
+          "text": "            outstanding: 0\n        op: {k=petRemove, trade=one, uid=bad}\n        users: {3}\n    2:\n        changes:\n            after: {4={coins=100, pets=0}}",
+          "fits": true,
+          "finish": 316
+        },
+        {
+          "within": true,
+          "start": 320.0000305175781,
+          "text": "            before: {4={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=1, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=petRemove, trade=other, uid=bad}\n        users: {4}\n    3:\n        changes:",
+          "fits": true,
+          "finish": 440.0000305175781
+        },
+        {
+          "within": true,
+          "start": 444.0000305175781,
+          "text": "            after: {1={coins=100, pets=1}, 2={coins=100, pets=1}}\n            before: {1={coins=100, pets=2}, 2={coins=100, pets=0}}\n            outstanding: 0\n        op: {k=restoreGiven, trade=one, uid=gift}\n        users: {1, 2}\n    4:",
+          "fits": true,
+          "finish": 534.0000305175781
+        },
+        {
+          "within": true,
+          "start": 538.0000305175781,
+          "text": "        changes: {after={1={coins=0, pets=1}}, before={1={coins=100, pets=1}}, outstanding=20}\n        op: {amount=120, k=coinsClaw}\n        users: {1}\n    5:\n        changes:\n            after: {1={coins=0, pets=1, units=1}}",
+          "fits": true,
+          "finish": 628.0000305175781
+        },
+        {
+          "within": true,
+          "start": 632.0000305175781,
+          "text": "            before: {1={coins=0, pets=1, units=2}}\n            outstanding: 0\n        op: {amount=1, k=voucherRemove, sku=incomeRush}\n        users: {1}\n    6:\n        changes:",
+          "fits": true,
+          "finish": 722.0000305175781
+        },
+        {
+          "within": false,
+          "start": 726.0000305175781,
+          "text": "            after: {1={coins=0, pets=1}}\n            before: {1={coins=0, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=ok, pv={h=0, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=unfreeze, uid=ok}\n        users: {1}\ntarget: 1",
+          "fits": true,
+          "finish": 846.0000305175781
+        }
+      ]
+    },
+    "bottom": {
+      "targetVisible": true,
+      "fit": true,
+      "canvas": 846,
+      "stale": false,
+      "unfreezeVisible": true,
+      "window": 723.679931640625,
+      "pos": 122.320068359375,
+      "labels": [
+        {
+          "within": false,
+          "start": -114,
+          "text": "caseId: c5\nprofiles:\n    1: {after={coins=0, pets=1}, before={coins=100, pets=2}}\n    2: {after={coins=100, pets=1}, before={coins=100, pets=0}}\n    3: {after={coins=100, pets=0}, before={coins=100, pets=1}}\n    4: {after={coins=100, pets=0}, before={coins=100, pets=1}}",
+          "fits": true,
+          "finish": -24
+        },
+        {
+          "within": false,
+          "start": -20,
+          "text": "skipped: {}\nsteps:\n    1:\n        changes:\n            after: {3={coins=100, pets=0}}\n            before: {3={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=2, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}",
+          "fits": true,
+          "finish": 100
+        },
+        {
+          "within": true,
+          "start": 104,
+          "text": "            outstanding: 0\n        op: {k=petRemove, trade=one, uid=bad}\n        users: {3}\n    2:\n        changes:\n            after: {4={coins=100, pets=0}}",
+          "fits": true,
+          "finish": 194
+        },
+        {
+          "within": true,
+          "start": 198,
+          "text": "            before: {4={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=1, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=petRemove, trade=other, uid=bad}\n        users: {4}\n    3:\n        changes:",
+          "fits": true,
+          "finish": 318
+        },
+        {
+          "within": true,
+          "start": 322.0000305175781,
+          "text": "            after: {1={coins=100, pets=1}, 2={coins=100, pets=1}}\n            before: {1={coins=100, pets=2}, 2={coins=100, pets=0}}\n            outstanding: 0\n        op: {k=restoreGiven, trade=one, uid=gift}\n        users: {1, 2}\n    4:",
+          "fits": true,
+          "finish": 412.0000305175781
+        },
+        {
+          "within": true,
+          "start": 416.0000305175781,
+          "text": "        changes: {after={1={coins=0, pets=1}}, before={1={coins=100, pets=1}}, outstanding=20}\n        op: {amount=120, k=coinsClaw}\n        users: {1}\n    5:\n        changes:\n            after: {1={coins=0, pets=1, units=1}}",
+          "fits": true,
+          "finish": 506.0000305175781
+        },
+        {
+          "within": true,
+          "start": 510.0000305175781,
+          "text": "            before: {1={coins=0, pets=1, units=2}}\n            outstanding: 0\n        op: {amount=1, k=voucherRemove, sku=incomeRush}\n        users: {1}\n    6:\n        changes:",
+          "fits": true,
+          "finish": 600.0000305175781
+        },
+        {
+          "within": true,
+          "start": 604.0000305175781,
+          "text": "            after: {1={coins=0, pets=1}}\n            before: {1={coins=0, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=ok, pv={h=0, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=unfreeze, uid=ok}\n        users: {1}\ntarget: 1",
+          "fits": true,
+          "finish": 724.0000305175781
+        }
+      ]
+    },
+    "reopen": {
+      "targetVisible": false,
+      "fit": true,
+      "canvas": 846,
+      "stale": false,
+      "unfreezeVisible": false,
+      "window": 723.679931640625,
+      "pos": 0,
+      "labels": [
+        {
+          "within": true,
+          "start": 8,
+          "text": "caseId: c5\nprofiles:\n    1: {after={coins=0, pets=1}, before={coins=100, pets=2}}\n    2: {after={coins=100, pets=1}, before={coins=100, pets=0}}\n    3: {after={coins=100, pets=0}, before={coins=100, pets=1}}\n    4: {after={coins=100, pets=0}, before={coins=100, pets=1}}",
+          "fits": true,
+          "finish": 98
+        },
+        {
+          "within": true,
+          "start": 102,
+          "text": "skipped: {}\nsteps:\n    1:\n        changes:\n            after: {3={coins=100, pets=0}}\n            before: {3={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=2, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}",
+          "fits": true,
+          "finish": 222
+        },
+        {
+          "within": true,
+          "start": 226,
+          "text": "            outstanding: 0\n        op: {k=petRemove, trade=one, uid=bad}\n        users: {3}\n    2:\n        changes:\n            after: {4={coins=100, pets=0}}",
+          "fits": true,
+          "finish": 316
+        },
+        {
+          "within": true,
+          "start": 320.0000305175781,
+          "text": "            before: {4={coins=100, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=bad, pv={h=1, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=petRemove, trade=other, uid=bad}\n        users: {4}\n    3:\n        changes:",
+          "fits": true,
+          "finish": 440.0000305175781
+        },
+        {
+          "within": true,
+          "start": 444.0000305175781,
+          "text": "            after: {1={coins=100, pets=1}, 2={coins=100, pets=1}}\n            before: {1={coins=100, pets=2}, 2={coins=100, pets=0}}\n            outstanding: 0\n        op: {k=restoreGiven, trade=one, uid=gift}\n        users: {1, 2}\n    4:",
+          "fits": true,
+          "finish": 534.0000305175781
+        },
+        {
+          "within": true,
+          "start": 538.0000305175781,
+          "text": "        changes: {after={1={coins=0, pets=1}}, before={1={coins=100, pets=1}}, outstanding=20}\n        op: {amount=120, k=coinsClaw}\n        users: {1}\n    5:\n        changes:\n            after: {1={coins=0, pets=1, units=1}}",
+          "fits": true,
+          "finish": 628.0000305175781
+        },
+        {
+          "within": true,
+          "start": 632.0000305175781,
+          "text": "            before: {1={coins=0, pets=1, units=2}}\n            outstanding: 0\n        op: {amount=1, k=voucherRemove, sku=incomeRush}\n        users: {1}\n    6:\n        changes:",
+          "fits": true,
+          "finish": 722.0000305175781
+        },
+        {
+          "within": false,
+          "start": 726.0000305175781,
+          "text": "            after: {1={coins=0, pets=1}}\n            before: {1={coins=0, lock={at=6, c=c5, r=pet.dupe}, pets=1, record={at=1, fz={at=6, c=c5, r=pet.dupe}, id=ok, pv={h=0, o=thaw, s=studio, t=1, tr={...}}, sk=4, sp=birch_fawn, src=thaw, stars=1, sz=1, va=normal}}}\n            outstanding: 0\n        op: {k=unfreeze, uid=ok}\n        users: {1}\ntarget: 1",
+          "fits": true,
+          "finish": 846.0000305175781
+        }
+      ]
+    },
+    "clicks": [
+      [
+        "Player",
+        {
+          "x": 85,
+          "y": 122
+        },
+        "Success"
+      ],
+      [
+        "Find",
+        {
+          "x": 488,
+          "y": 19
+        },
+        "Success"
+      ],
+      [
+        "Actions",
+        {
+          "x": 85,
+          "y": 266
+        },
+        "Success"
+      ],
+      [
+        "Cases",
+        {
+          "x": 1020,
+          "y": 145
+        },
+        "Success"
+      ],
+      [
+        "Confirm...",
+        {
+          "x": 1764,
+          "y": 222
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Overturn...",
+        {
+          "x": 1882,
+          "y": 222
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Recovery...",
+        {
+          "x": 1764,
+          "y": 279
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Recovery...",
+        {
+          "x": 1764,
+          "y": 279
+        },
+        "Success"
+      ],
+      [
+        "Close",
+        {
+          "x": 836,
+          "y": 892
+        },
+        "Success"
+      ],
+      [
+        "Cases",
+        {
+          "x": 1020,
+          "y": 145
+        },
+        "Success"
+      ]
+    ],
+    "server": {
+      "unchanged": true,
+      "requests": [
+        "hello",
+        "liveops",
+        "findUser",
+        "profile",
+        "cases",
+        "preview",
+        "preview",
+        "preview",
+        "preview",
+        "cases"
+      ],
+      "alerts": [],
+      "sessionReleased": true,
+      "auth": 14,
+      "rejected": [],
+      "preview": [
+        {
+          "confirm": true,
+          "id": "c1",
+          "kind": "confirmCase",
+          "allowed": true,
+          "decision": "Confirm evidence"
+        },
+        {
+          "confirm": false,
+          "id": "c1",
+          "kind": "confirmCase",
+          "allowed": true,
+          "decision": "Overturn case"
+        },
+        {
+          "steps": 6,
+          "id": "c5",
+          "kind": "recovery",
+          "allowed": true
+        },
+        {
+          "steps": 6,
+          "id": "c5",
+          "kind": "recovery",
+          "allowed": true
+        }
+      ],
+      "writes": 0,
+      "commits": 0
+    },
+    "casesFinal": [
+      "Evidence for 1 | 2 cases | Decisions do not change a profile or impose a ban.",
+      "c1 | open | pet.dupe | 1970-01-01 00:00:04 UTC",
+      "open-evidence",
+      "c5 | confirmed | pet.dupe | 1970-01-01 00:00:06 UTC",
+      "bad",
+      ""
+    ],
+    "serverWarnings": {
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "clientWarnings": {
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "parity": {
+      "sources": 659,
+      "checked": 659,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 659
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "before": {
+    "owned": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "rejections": [],
+    "announced": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "equipped": ""
+  },
+  "freed": 1,
+  "after": {
+    "owned": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "rejections": [],
+    "announced": [
+      "firstThaw",
+      "frostbitten"
+    ],
+    "equipped": ""
+  },
+  "loaded": 15
+}

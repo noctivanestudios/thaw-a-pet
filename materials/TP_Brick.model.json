@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Brick",
+    "ColorMap": "rbxassetid://13590132669",
+    "NormalMap": "rbxassetid://13590133274",
+    "RoughnessMap": "rbxassetid://13590133725",
+    "StudsPerTile": 1,
+    "MaterialPattern": "Regular"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Stone Bricks)"
+  }
+}

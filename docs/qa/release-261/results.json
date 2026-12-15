@@ -1,0 +1,556 @@
+{
+  "target": "87396288",
+  "preflight": {
+    "sources": 657,
+    "checked": 657,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 657
+  },
+  "columns": [
+    "guest",
+    "pets",
+    "freed",
+    "coins",
+    "heater",
+    "coinsEarned",
+    "followers",
+    "album",
+    "titles",
+    "zones",
+    "ftue",
+    "warmth",
+    "idle"
+  ],
+  "compare": [
+    "album",
+    "speciesRecords",
+    "milestones",
+    "bestiaryLevel",
+    "tradeHistory",
+    "coins",
+    "ftue",
+    "titles",
+    "achievements",
+    "style",
+    "areas",
+    "followers",
+    "huddles",
+    "boosts",
+    "earnedItems",
+    "earnedStats",
+    "purchases",
+    "pendingGrants",
+    "vouchers",
+    "voucherStats",
+    "voucherHolds",
+    "vip",
+    "exhibit",
+    "settings",
+    "pets",
+    "pendingTrade",
+    "loadouts",
+    "stats except playSeconds",
+    "policy",
+    "VIP override",
+    "bonus quiet"
+  ],
+  "results": {
+    "readyForTradeEngine": {
+      "rules": [
+        "memory",
+        false
+      ],
+      "loaded": true,
+      "known": true,
+      "pending": false,
+      "delay": 0.08901729999342933,
+      "blocked": [
+        false,
+        false
+      ]
+    },
+    "TradeEngine": {
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "TradeEngine.spec > TRD-01-AC1 + QLT-03-AC1 engine: a change clears Ready; double confirm swaps, keeps sk, history o",
+        "TradeEngine.spec > TRD-01-AC2 engine: forged offers are refused and the offer stays as it was",
+        "TradeEngine.spec > TRD-01-AC3 engine: prompt use, requests Off, a cancelled invite, 30 studs, walking away",
+        "TradeEngine.spec > TRD-02-AC2 engine: B leaves during the countdown: cancelled, pets unlocked, exhibits unchanged",
+        "TradeEngine.spec > crash after the decision, then both reload: one owner per pet, grades kept (QLT-03-AC1 run 2)",
+        "TradeEngine.spec > a pendingTrade save that throws aborts: nothing moves, the pets unlock",
+        "TradeEngine.spec > a ledger outage: undecided, pets stay locked; the next load settles it as aborted",
+        "TradeEngine.spec > a pet moved during the countdown, a double confirm and forged ids: one decision at most",
+        "TradeEngine.spec > audit M1 engine: Ready and Confirm for the offer before a swap are refused 'changed'",
+        "TradeEngine.spec > audit M2 engine: a second commit within 20 s is refused; a low budget aborts busy",
+        "TradeEngine.spec > audit M3 engine: gives of a set pendingTrade stay locked even after the open-trade lock is clear",
+        "TradeEngine.spec > audit L5 engine: an invite to a player who is thawing is refused 'trade focus'",
+        "TradeEngine.spec > audit #5 engine: accept re-checks thaw focus on both sides",
+        "TradeEngine.spec > VOU-03 swap journals each paid side once",
+        "TradeEngine.spec > VOU-03 gift journals each paid side once",
+        "TradeEngine.spec > VOU-03 recovery journals each paid side once",
+        "TradeEngine.spec > VOU-03 mixed journals each paid side once",
+        "TradeEngine.spec > INV-01 earned boosts are bound and respect the cap",
+        "TradeEngine.spec > VOU-03 the private picker refreshes on spend and policy changes without changing the deal"
+      ],
+      "passed": 19,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "readyForKillSwitchEngine": {
+      "rules": [
+        "memory",
+        false
+      ],
+      "loaded": true,
+      "known": true,
+      "pending": false,
+      "delay": 0.09181390001322143,
+      "blocked": [
+        false,
+        false
+      ]
+    },
+    "KillSwitchEngine": {
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "KillSwitchEngine.spec > SAFE-05-AC2 each mechanic: on, one paused refusal and toast, state unchanged; off, the work",
+        "KillSwitchEngine.spec > SAFE-05-AC2 trade: every step refuses on a live window and a pending invite; decline and Ca",
+        "KillSwitchEngine.spec > SAFE-05-AC2 trade commit: paused before the lock nothing moves; paused after the decision i",
+        "KillSwitchEngine.spec > SAFE-05-AC2 income: each source withheld exactly, the others pay, one notice; receipts stil",
+        "KillSwitchEngine.spec > SAFE-05-AC3 the live read loop: failing reads hold trade, the mirror poll recovers, failure"
+      ],
+      "passed": 5,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "readyForRecovery": {
+      "rules": [
+        "memory",
+        false
+      ],
+      "loaded": true,
+      "known": true,
+      "pending": false,
+      "delay": 0.080436499993084,
+      "blocked": [
+        false,
+        false
+      ]
+    },
+    "Recovery": {
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "Recovery.spec > SAFE-09 resolve duplicate branches, preview each participant and leave inputs alone",
+        "Recovery.spec > SAFE-09 response loss after every step, resume and replay with no repeated debit",
+        "Recovery.spec > SAFE-09 unaffiliated accounts, case substitution, new ownership and concurrent trades fail closed",
+        "Recovery.spec > SAFE-09 two returned gifts, earned-only reversal and durable compact IDs",
+        "Recovery.spec > SAFE-09 whole reversal only with both original recipients and an intact ledger"
+      ],
+      "passed": 5,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "readyForSanctionWave": {
+      "rules": [
+        "memory",
+        false
+      ],
+      "loaded": true,
+      "known": true,
+      "pending": false,
+      "delay": 0.09098070001346059,
+      "blocked": [
+        false,
+        false
+      ]
+    },
+    "SanctionWave": {
+      "drift": [],
+      "after": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "errors": [],
+      "skipped": 0,
+      "multi": [
+        "SanctionWave.spec > SAFE-10 scheduling requires reviewed cases, rank, typed production confirmation and unique targ",
+        "SanctionWave.spec > SAFE-10 two workers, 120 confirmed, one overturned, bounded retries and 30-day retention",
+        "SanctionWave.spec > SAFE-10 Studio records only and unknown delivery is never retried blindly"
+      ],
+      "passed": 3,
+      "before": [
+        [
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          true
+        ]
+      ],
+      "fields": [],
+      "calm": true,
+      "failed": 0,
+      "delayed": []
+    },
+    "unfreeze": {
+      "after": true,
+      "ids": [
+        1,
+        1
+      ],
+      "released": true,
+      "duplicateAccepted": true,
+      "before": true,
+      "both": true,
+      "unblocked": true,
+      "audit": [
+        {
+          "actor": true,
+          "scope": "account",
+          "reason": "QA review cleared",
+          "phase": "applied",
+          "kind": "freeze",
+          "on": false,
+          "case": true
+        },
+        {
+          "actor": true,
+          "scope": "account",
+          "reason": "QA review started",
+          "phase": "applied",
+          "kind": "freeze",
+          "on": true,
+          "case": true
+        }
+      ],
+      "between": false,
+      "frozen": true
+    }
+  },
+  "peers": {
+    "server": {
+      "s": true,
+      "warn": 17,
+      "place": 0,
+      "errors": [],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "err": 0,
+      "gameSources": 0,
+      "playing": 0
+    },
+    "client-1": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+      ],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "marker": true,
+      "err": 10,
+      "gameSources": 0,
+      "playing": 0
+    },
+    "client-2": {
+      "s": true,
+      "warn": 1,
+      "place": 0,
+      "errors": [
+        "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+      ],
+      "live": false,
+      "universe": 0,
+      "safe": true,
+      "count": 2,
+      "marker": true,
+      "err": 10,
+      "gameSources": 0,
+      "playing": 0
+    }
+  },
+  "soundGuard": {
+    "restored": true,
+    "buffer": 1053756795,
+    "source": 1053756795
+  },
+  "groupsLeft": 0,
+  "finished": {
+    "sources": 657,
+    "checked": 657,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 657
+  }
+}

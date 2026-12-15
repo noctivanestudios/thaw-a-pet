@@ -1,0 +1,61 @@
+ok  EventGate.spec > RV158-AC1 who hears of an event: its zone, the hub for all, the Heartwood when open
+ok  EventGate.spec > RV158-AC2 world positions map to their place
+ok  EventGate.spec > RV158-AC3 no zone event is broadcast or published as a Workspace attribute
+ok  PetMeta.spec > TAL-01-AC1 each Epic-or-rarer species has one talent (55) or one skill (19); none below Epic
+ok  PetMeta.spec > TAL-01-AC2 talent size, one copy per species, sum and cap, on show only
+ok  PetMeta.spec > TAL-01-AC2 no Epic-or-rarer pet on show and no huddle: every stat as before (ARC-01-AC3)
+ok  PetMeta.spec > TAL-01 kinds act through their stats: income after the coin cap, catch Coins, ring rate, collector
+ok  PetMeta.spec > TAL-01 thaw talents and Hearth narrow the line width (rev 69 lineWidth, WIDTH_ON)
+ok  PetMeta.spec > TAL-01-AC4 Show best keeps talents, upgrades stars, swaps an Income talent only when income rises
+ok  PetMeta.spec > TAL-01-AC5 the bonus line: at most 40 characters, grey when it does not count, (max) at the cap
+ok  PetMeta.spec > TAL-01-AC5 Bestiary L4: the abilities line names every talent kind and skill without a number
+ok  PetMeta.spec > TAL-01-AC6 the Lynx's talent line is the Pets detail line; a bound Lynx counts like any pet
+ok  PetMeta.spec > SKL-01-AC1 strength and every skill's value and limit for every species and star
+ok  PetMeta.spec > FAIRY-01 one rarity-scaled skill per fairy and only one unit with a local follower
+ok  PetMeta.spec > SKL-01 skills apply only while following; Wide net and Steady feed the catch stats
+ok  PetMeta.spec > SKL-01-AC5 Keen nose: the rarest thawable, unreserved block in range, nearest on a tie
+ok  PetMeta.spec > SKL-01-AC8 the same skill never stacks: the strongest applies, the other's line is grey
+ok  PetMeta.spec > HDL-01-AC1 25 huddles of 2-4 distinct species, the §3 members, kinds and units, sized to the slots
+ok  PetMeta.spec > HDL-01-AC3 active only while every member is in its place; reveal at half; views name found members only
+ok  PetMeta.spec > HDL-01 completion, release keeps the member named, a 2-member huddle reveals and completes at once
+ok  PetMeta.spec > HDL-01-AC4 Follow them plans: stored first, free slots first, protected huddles, refusals
+ok  PetMeta.spec > HDL-01-AC6 Put on base plans: on show stays, stored first, free slots, then the weakest earners
+ok  PetMeta.spec > HDL-01 rev 129: the synergy achievement counts complete follow and base synergies alike
+ok  PetMeta.spec > HDL-01-AC5 load repair drops unknown keys and values without s; the backfill reveals quietly
+ok  SkillFx.spec > SKL-01 Keen nose colour stands off every zone's ice, every rarity and the Hearth glow
+ok  SkillFx.spec > SKL-01 Keen nose pulse is slow and calm, the outline never fades out, Low effects steady
+ok  SkillFx.spec > SKL-01-AC5 Keen nose shows only with a target and never during Thaw focus
+ok  SkillFx.spec > SKL-01-AC5 Keen nose mark returns within 0.2 s of leaving Thaw focus (first frame)
+ok  SkillFx.spec > SKL-01-AC5 Keen nose target goes to its owner only (KeenNose remote, no replicated attribute)
+ok  SkillFx.spec > SKL-01-AC5/AC7 rev 87: Keen nose draws the block outline only, never a screen pin
+ok  SkillFx.spec > SKL-01-AC7 rev 89 Keen nose marker reads on a 667 x 375 phone at 20, 50, 90 and 150 studs
+ok  SkillFx.spec > B68 D3 Keen marker clears the rarity chip with the camera far out and the player near
+ok  SkillFx.spec > SKL-01-AC5/AC7 rev 89 Keen nose marker is parts in the world: no GUI, quiet physics, a 4-part pool
+ok  SkillFx.spec > SKL-01 rev 89 Keen nose marker frame: tables reused, Size per band, calm motion, Low effects steady
+ok  SkillFx.spec > SKL-01-AC5 rev 89 Keen nose marker hides in Thaw focus, is back on the first frame, goes with the target
+ok  SkillFx.spec > SKL-01 rev 89 Keen nose marker colours: pink on dark ground and sky, a plum rim on snow
+ok  SkillFx.spec > SKL-01 Codex P3: Hearth glow steady state does no per-frame decode, scan or measure
+ok  SkillFx.spec > SKL-01-AC4 Hearth reach ring is drawn at the server's radius (20 studs), faint
+ok  SkillFx.spec > SKL-01-AC7 Hearth reach ring reads on every snow on a 667 x 375 phone (band px, colour)
+ok  SkillFx.spec > SKL-01-AC7 the translucent shell edge remains bounded from 20 to 150 studs
+ok  SkillFx.spec > SKL-01-AC7 B68-1 D2: the Keen outline adorns the block's drawn ice, never the invisible hitbox
+ok  SkillFx.spec > SKL-01 Wide net rim only while a Wide net line counts; Sure-foot prints once per footstep
+ok  SkillFx.spec > SKL-01-AC7 Sure-foot print reads on every zone's snow and thawed ground (>= 3:1)
+ok  SkillFx.spec > SKL-01-AC7 Sure-foot print is large on a 667 x 375 phone at the default camera
+ok  SkillFx.spec > SKL-01 Sure-foot prints come from a fixed pool (cap), fade, and leave both feet on landing
+ok  Soc02.spec > SOC-02 unit: zones from the players on the server, chain order, uniform pick
+ok  Soc02.spec > SOC-02 unit: a comet fades after 3 minutes unclaimed, never while reserved or cracked
+ok  Soc02.spec > SOC-02 unit: plain announcement texts; the comet titles are live
+ok  Soc02.spec > SOC-02-AC2 rev 110 comet odds: one tier up, never below Rare, in every zone
+ok  Soc02.spec > SOC-02-AC2 rev 110 comet roll: sampled tiers follow the comet odds; Starfall 1 in 10
+ok  Soc02.spec > CNT-02-AC5 rev 110 Starfall is comet-only: never in an ordinary roll; rev 122 earns as Normal
+ok  Soc02.spec > SOC-02-AC2 rev 110 rests: a comet obeys them; all resting gives Rare or Epic
+ok  Soc02.spec > SOC-02-AC2 rev 110 the Bestiary shows the comet odds and Starfall's source
+ok  Soc02.spec > CNT-02-AC5 rev 110 Starfall: a look like the others, counted in titles and the album
+ok  Soc02.spec > SOC-02-AC3 rev 110 fall: one shared path, it lands at the impact time, shake only near
+ok  Soc02.spec > SOC-02-AC3 impact cleanup follows server time even on late frames
+ok  Soc02.spec > SOC-02-AC3 unit (closing fix 2026-12-10): the shockwave is a square frame of 4 bars that butt
+SKIP  Soc02.spec > SOC-02-AC1 engine: one comet in an unlocked zone, one announcement, reserve, 3 min fade  -- needs Play with a player
+SKIP  Soc02.spec > SOC-02 engine: a comet grant pays `Comet`, counts stats.comets, logs CometClaimed, Stargazer  -- needs Play with a player
+SKIP  Soc02.spec > SOC-02-AC3 engine rev 110: it falls first; the block appears only at the impact  -- needs Play with a player
+passed 57, failed 0, skipped 3

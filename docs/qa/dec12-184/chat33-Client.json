@@ -1,0 +1,218 @@
+{
+  "tx": {
+    "ChatWindowConfiguration": "true",
+    "ChannelTabsConfiguration": "false",
+    "CreateDefaultCommands": "true",
+    "CreateDefaultTextChannels": "true",
+    "BubbleChatConfiguration": "true",
+    "ChatInputBarConfiguration": "true",
+    "ChatVersion": "Enum.ChatVersion.LegacyChatService"
+  },
+  "coreChat": "true",
+  "scripts": [
+    [
+      "StarterPlayer.StarterPlayerScripts.BubbleChat",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Chat.ChatServiceRunner",
+      "Script",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Chat.ChatScript",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Chat.BubbleChat",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerScripts.BubbleChat",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerScripts.ChatScript",
+      "LocalScript",
+      "true",
+      "Enum.RunContext.Legacy"
+    ]
+  ],
+  "chatUI": [
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain.ChatBar",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain.ChatWindow",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "StarterPlayer.StarterPlayerScripts.ChatScript.ChatMain.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "ReplicatedStorage.DefaultChatSystemChatEvents",
+      "Folder",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatServiceRunner.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatServiceRunner.ChatService",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain.ChatWindow",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain.ChatBar",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatScript.ChatMain.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules",
+      "Folder",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.ChatLocalization",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.ChatSettings",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.ChatConstants",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.MessageCreatorModules.DefaultChatMessage",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ClientChatModules.CommandModules.SwallowGuestChat",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules",
+      "Folder",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.ChatMessageValidator",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.ChatFloodDetector",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.ChatCommandsTeller",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Chat.ChatModules.TeamChat",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerScripts.ChatScript.ChatMain",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerScripts.ChatScript.ChatMain.ChatBar",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerScripts.ChatScript.ChatMain.ChatWindow",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerScripts.ChatScript.ChatMain.ChatChannel",
+      "ModuleScript",
+      "unavailable"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerGui.BubbleChat",
+      "ScreenGui",
+      "true"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerGui.Chat",
+      "ScreenGui",
+      "true"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerGui.Chat.Frame.ChatBarParentFrame",
+      "Frame",
+      "unavailable"
+    ],
+    [
+      "Players.NoctivaneDev.PlayerGui.Chat.Frame.ChatChannelParentFrame",
+      "Frame",
+      "unavailable"
+    ]
+  ],
+  "legacy": [
+    "ChatServiceRunner Script",
+    "ChatScript LocalScript",
+    "BubbleChat LocalScript",
+    "ChatLocalization LocalizationTable",
+    "ClientChatModules Folder",
+    "ChatModules Folder"
+  ],
+  "LoadDefaultChat": "true",
+  "channels": []
+}

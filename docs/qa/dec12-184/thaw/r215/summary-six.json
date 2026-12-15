@@ -1,0 +1,938 @@
+{
+  "commit": "5bb5128279b94dee6785aba1585b64aafd87ff89",
+  "species": 156,
+  "models": 936,
+  "pairs": 12090,
+  "method": "Normal q34f EEVEE 64x64 at actual PetDisplay fit. No text, no ground. Silhouette uses opaque alpha >=128, higher IoU means nearer. Colors scored by RGB RMS difference over mask union per backdrop, averaged, lower means nearer. No rescaling or alignment per pair. All 156 cards rerendered; 21 transparent models separately rendered opaque for silhouette. Panel is RGB RMS on #4A7FA8.",
+  "changed": {
+    "qa210": [
+      "ripple_otter",
+      "moon_owl",
+      "pine_marten",
+      "ember_salamander",
+      "coal_piglet",
+      "musk_ox",
+      "gilded_slime",
+      "clockwork_centipede",
+      "ironclad_golem",
+      "giltbun"
+    ],
+    "qa212": [
+      "ember_salamander",
+      "coal_piglet",
+      "musk_ox",
+      "gilded_slime",
+      "clockwork_centipede",
+      "ironclad_golem",
+      "giltbun"
+    ],
+    "qa213": [
+      "ember_salamander",
+      "gilded_slime",
+      "clockwork_centipede",
+      "ironclad_golem",
+      "giltbun"
+    ]
+  },
+  "maxSimilarity": [
+    {
+      "left": "elderbark_bear",
+      "right": "snow_penguin",
+      "iou": 0.84545,
+      "bright": 0.28407,
+      "dark": 0.26156,
+      "rms": 0.27281,
+      "panel": 0.25834
+    },
+    {
+      "left": "geode_tortoise",
+      "right": "templeback",
+      "iou": 0.82911,
+      "bright": 0.2467,
+      "dark": 0.23995,
+      "rms": 0.24333,
+      "panel": 0.22626
+    },
+    {
+      "left": "magma_slime",
+      "right": "crowned_slime",
+      "iou": 0.8284,
+      "bright": 0.35506,
+      "dark": 0.32425,
+      "rms": 0.33965,
+      "panel": 0.32788
+    },
+    {
+      "left": "amberheart_wyrm",
+      "right": "aurora_leviathan",
+      "iou": 0.81875,
+      "bright": 0.30766,
+      "dark": 0.32005,
+      "rms": 0.31386,
+      "panel": 0.30782
+    },
+    {
+      "left": "jarling",
+      "right": "drift_pika",
+      "iou": 0.81848,
+      "bright": 0.32211,
+      "dark": 0.33793,
+      "rms": 0.33002,
+      "panel": 0.3186
+    },
+    {
+      "left": "puffin_scout",
+      "right": "seraph_owl",
+      "iou": 0.8181,
+      "bright": 0.41345,
+      "dark": 0.39618,
+      "rms": 0.40482,
+      "panel": 0.39455
+    },
+    {
+      "left": "kiln_tortoise",
+      "right": "templeback",
+      "iou": 0.8139,
+      "bright": 0.2538,
+      "dark": 0.28978,
+      "rms": 0.27179,
+      "panel": 0.26116
+    },
+    {
+      "left": "puff_blowfish",
+      "right": "shardling",
+      "iou": 0.81273,
+      "bright": 0.28373,
+      "dark": 0.29893,
+      "rms": 0.29133,
+      "panel": 0.27984
+    }
+  ],
+  "closestControl": [
+    {
+      "left": "rollshell",
+      "right": "longsnout",
+      "iou": 0.79456,
+      "bright": 0.15192,
+      "dark": 0.1712,
+      "rms": 0.16156,
+      "panel": 0.13615
+    },
+    {
+      "left": "geode_tortoise",
+      "right": "fungus_tortoise",
+      "iou": 0.77789,
+      "bright": 0.19842,
+      "dark": 0.18382,
+      "rms": 0.19112,
+      "panel": 0.15971
+    },
+    {
+      "left": "glow_newt",
+      "right": "myco_basilisk",
+      "iou": 0.69826,
+      "bright": 0.22754,
+      "dark": 0.15988,
+      "rms": 0.19371,
+      "panel": 0.14929
+    },
+    {
+      "left": "glow_newt",
+      "right": "gilled_hellbender",
+      "iou": 0.7907,
+      "bright": 0.20714,
+      "dark": 0.19405,
+      "rms": 0.2006,
+      "panel": 0.1776
+    },
+    {
+      "left": "lantern_salamander",
+      "right": "myco_basilisk",
+      "iou": 0.68217,
+      "bright": 0.23897,
+      "dark": 0.17227,
+      "rms": 0.20562,
+      "panel": 0.16452
+    },
+    {
+      "left": "glow_newt",
+      "right": "lantern_salamander",
+      "iou": 0.76953,
+      "bright": 0.22078,
+      "dark": 0.19202,
+      "rms": 0.2064,
+      "panel": 0.18033
+    },
+    {
+      "left": "ripple_otter",
+      "right": "pine_marten",
+      "iou": 0.74877,
+      "bright": 0.24094,
+      "dark": 0.17757,
+      "rms": 0.20926,
+      "panel": 0.17663
+    },
+    {
+      "left": "pebbleback",
+      "right": "fungus_tortoise",
+      "iou": 0.74924,
+      "bright": 0.20954,
+      "dark": 0.21322,
+      "rms": 0.21138,
+      "panel": 0.17991
+    }
+  ],
+  "closestPanel": [
+    {
+      "left": "rollshell",
+      "right": "longsnout",
+      "iou": 0.79456,
+      "bright": 0.15192,
+      "dark": 0.1712,
+      "rms": 0.16156,
+      "panel": 0.13615
+    },
+    {
+      "left": "hammerhead_pup",
+      "right": "tusk_narwhal",
+      "iou": 0.3841,
+      "bright": 0.25576,
+      "dark": 0.22761,
+      "rms": 0.24169,
+      "panel": 0.13778
+    },
+    {
+      "left": "hammerhead_pup",
+      "right": "howl_wolf",
+      "iou": 0.45082,
+      "bright": 0.24415,
+      "dark": 0.22942,
+      "rms": 0.23678,
+      "panel": 0.14607
+    },
+    {
+      "left": "glow_newt",
+      "right": "myco_basilisk",
+      "iou": 0.69826,
+      "bright": 0.22754,
+      "dark": 0.15988,
+      "rms": 0.19371,
+      "panel": 0.14929
+    },
+    {
+      "left": "hammerhead_pup",
+      "right": "night_moth",
+      "iou": 0.37452,
+      "bright": 0.27708,
+      "dark": 0.22274,
+      "rms": 0.24991,
+      "panel": 0.15146
+    },
+    {
+      "left": "geode_tortoise",
+      "right": "fungus_tortoise",
+      "iou": 0.77789,
+      "bright": 0.19842,
+      "dark": 0.18382,
+      "rms": 0.19112,
+      "panel": 0.15971
+    },
+    {
+      "left": "tide_seal",
+      "right": "hammerhead_pup",
+      "iou": 0.4773,
+      "bright": 0.24651,
+      "dark": 0.23628,
+      "rms": 0.2414,
+      "panel": 0.16198
+    },
+    {
+      "left": "hammerhead_pup",
+      "right": "ice_wyvern",
+      "iou": 0.356,
+      "bright": 0.27026,
+      "dark": 0.24869,
+      "rms": 0.25947,
+      "panel": 0.16261
+    }
+  ],
+  "closestAt75": [
+    {
+      "left": "rollshell",
+      "right": "longsnout",
+      "iou": 0.79456,
+      "bright": 0.15192,
+      "dark": 0.1712,
+      "rms": 0.16156,
+      "panel": 0.13615
+    },
+    {
+      "left": "geode_tortoise",
+      "right": "fungus_tortoise",
+      "iou": 0.77789,
+      "bright": 0.19842,
+      "dark": 0.18382,
+      "rms": 0.19112,
+      "panel": 0.15971
+    },
+    {
+      "left": "glow_newt",
+      "right": "gilled_hellbender",
+      "iou": 0.7907,
+      "bright": 0.20714,
+      "dark": 0.19405,
+      "rms": 0.2006,
+      "panel": 0.1776
+    },
+    {
+      "left": "glow_newt",
+      "right": "lantern_salamander",
+      "iou": 0.76953,
+      "bright": 0.22078,
+      "dark": 0.19202,
+      "rms": 0.2064,
+      "panel": 0.18033
+    },
+    {
+      "left": "forge_golem_pup",
+      "right": "eclipse_owlbear",
+      "iou": 0.79178,
+      "bright": 0.25331,
+      "dark": 0.18683,
+      "rms": 0.22007,
+      "panel": 0.1937
+    },
+    {
+      "left": "cobble_golem",
+      "right": "ironclad_golem",
+      "iou": 0.75978,
+      "bright": 0.25595,
+      "dark": 0.2077,
+      "rms": 0.23183,
+      "panel": 0.20022
+    },
+    {
+      "left": "dusty_mole",
+      "right": "coal_piglet",
+      "iou": 0.7908,
+      "bright": 0.26565,
+      "dark": 0.18993,
+      "rms": 0.22779,
+      "panel": 0.20246
+    },
+    {
+      "left": "mosscoat_badger",
+      "right": "dusty_mole",
+      "iou": 0.774,
+      "bright": 0.235,
+      "dark": 0.2371,
+      "rms": 0.23605,
+      "panel": 0.21366
+    },
+    {
+      "left": "shrine_sparrow",
+      "right": "guardian_lion_pup",
+      "iou": 0.75255,
+      "bright": 0.23191,
+      "dark": 0.24633,
+      "rms": 0.23912,
+      "panel": 0.2167
+    }
+  ],
+  "fields": [
+    "left",
+    "right",
+    "beforeIoU",
+    "afterIoU",
+    "beforeRMS",
+    "afterRMS"
+  ],
+  "comparisons": {
+    "844f0fdd": {
+      "beforeCount": 26,
+      "afterCount": 15,
+      "changedPairsAmongStatic": 0,
+      "resolved": [
+        [
+          "ember_salamander",
+          "lantern_salamander",
+          0.85041,
+          0.63287,
+          0.3058,
+          0.34436
+        ],
+        [
+          "ripple_otter",
+          "pine_marten",
+          0.84937,
+          0.74877,
+          0.16657,
+          0.20926
+        ],
+        [
+          "ember_salamander",
+          "glow_newt",
+          0.84818,
+          0.6708,
+          0.29843,
+          0.33845
+        ],
+        [
+          "coal_piglet",
+          "musk_ox",
+          0.83912,
+          0.75372,
+          0.20839,
+          0.27855
+        ],
+        [
+          "polar_cub",
+          "musk_ox",
+          0.83054,
+          0.7687,
+          0.40182,
+          0.4049
+        ],
+        [
+          "coal_piglet",
+          "polar_cub",
+          0.82667,
+          0.76512,
+          0.46591,
+          0.46072
+        ],
+        [
+          "hootlet",
+          "moon_owl",
+          0.82284,
+          0.66497,
+          0.22397,
+          0.25802
+        ],
+        [
+          "moon_owl",
+          "jarling",
+          0.81085,
+          0.63987,
+          0.28919,
+          0.30813
+        ],
+        [
+          "moon_owl",
+          "glowcap_slime",
+          0.80959,
+          0.52675,
+          0.3266,
+          0.32911
+        ],
+        [
+          "tunnel_ferret",
+          "pine_marten",
+          0.80786,
+          0.74932,
+          0.38967,
+          0.38917
+        ],
+        [
+          "moon_owl",
+          "moon_maid",
+          0.80588,
+          0.65287,
+          0.31535,
+          0.33099
+        ]
+      ],
+      "added": [],
+      "remaining": [
+        [
+          "elderbark_bear",
+          "snow_penguin",
+          0.84545,
+          0.84545,
+          0.27281,
+          0.27281
+        ],
+        [
+          "geode_tortoise",
+          "templeback",
+          0.82911,
+          0.82911,
+          0.24333,
+          0.24333
+        ],
+        [
+          "magma_slime",
+          "crowned_slime",
+          0.8284,
+          0.8284,
+          0.33965,
+          0.33965
+        ],
+        [
+          "amberheart_wyrm",
+          "aurora_leviathan",
+          0.81875,
+          0.81875,
+          0.31386,
+          0.31386
+        ],
+        [
+          "jarling",
+          "drift_pika",
+          0.81848,
+          0.81848,
+          0.33002,
+          0.33002
+        ],
+        [
+          "puffin_scout",
+          "seraph_owl",
+          0.8181,
+          0.8181,
+          0.40482,
+          0.40482
+        ],
+        [
+          "kiln_tortoise",
+          "templeback",
+          0.8139,
+          0.8139,
+          0.27179,
+          0.27179
+        ],
+        [
+          "puff_blowfish",
+          "shardling",
+          0.81273,
+          0.81273,
+          0.29133,
+          0.29133
+        ],
+        [
+          "geode_tortoise",
+          "porcupine_grump",
+          0.8112,
+          0.8112,
+          0.26239,
+          0.26239
+        ],
+        [
+          "polar_cub",
+          "shardling",
+          0.80709,
+          0.80709,
+          0.24081,
+          0.24081
+        ],
+        [
+          "rollshell",
+          "dream_tapir",
+          0.80544,
+          0.80544,
+          0.29198,
+          0.29198
+        ],
+        [
+          "dambuilder",
+          "midnight_puma",
+          0.80394,
+          0.80394,
+          0.25107,
+          0.25107
+        ],
+        [
+          "wiggle_grub",
+          "snow_penguin",
+          0.80363,
+          0.80363,
+          0.38313,
+          0.38313
+        ],
+        [
+          "cheeky_gopher",
+          "puff_blowfish",
+          0.80176,
+          0.80176,
+          0.26717,
+          0.26717
+        ],
+        [
+          "halo_unicorn",
+          "dawnmane_qilin",
+          0.8003,
+          0.8003,
+          0.30388,
+          0.30388
+        ]
+      ]
+    },
+    "93750c51": {
+      "beforeCount": 20,
+      "afterCount": 15,
+      "changedPairsAmongStatic": 0,
+      "resolved": [
+        [
+          "ember_salamander",
+          "lantern_salamander",
+          0.85041,
+          0.63287,
+          0.3058,
+          0.34436
+        ],
+        [
+          "ember_salamander",
+          "glow_newt",
+          0.84818,
+          0.6708,
+          0.29843,
+          0.33845
+        ],
+        [
+          "coal_piglet",
+          "musk_ox",
+          0.83912,
+          0.75372,
+          0.20839,
+          0.27855
+        ],
+        [
+          "polar_cub",
+          "musk_ox",
+          0.83054,
+          0.7687,
+          0.40182,
+          0.4049
+        ],
+        [
+          "coal_piglet",
+          "polar_cub",
+          0.82667,
+          0.76512,
+          0.46591,
+          0.46072
+        ]
+      ],
+      "added": [],
+      "remaining": [
+        [
+          "elderbark_bear",
+          "snow_penguin",
+          0.84545,
+          0.84545,
+          0.27281,
+          0.27281
+        ],
+        [
+          "geode_tortoise",
+          "templeback",
+          0.82911,
+          0.82911,
+          0.24333,
+          0.24333
+        ],
+        [
+          "magma_slime",
+          "crowned_slime",
+          0.8284,
+          0.8284,
+          0.33965,
+          0.33965
+        ],
+        [
+          "amberheart_wyrm",
+          "aurora_leviathan",
+          0.81875,
+          0.81875,
+          0.31386,
+          0.31386
+        ],
+        [
+          "jarling",
+          "drift_pika",
+          0.81848,
+          0.81848,
+          0.33002,
+          0.33002
+        ],
+        [
+          "puffin_scout",
+          "seraph_owl",
+          0.8181,
+          0.8181,
+          0.40482,
+          0.40482
+        ],
+        [
+          "kiln_tortoise",
+          "templeback",
+          0.8139,
+          0.8139,
+          0.27179,
+          0.27179
+        ],
+        [
+          "puff_blowfish",
+          "shardling",
+          0.81273,
+          0.81273,
+          0.29133,
+          0.29133
+        ],
+        [
+          "geode_tortoise",
+          "porcupine_grump",
+          0.8112,
+          0.8112,
+          0.26239,
+          0.26239
+        ],
+        [
+          "polar_cub",
+          "shardling",
+          0.80709,
+          0.80709,
+          0.24081,
+          0.24081
+        ],
+        [
+          "rollshell",
+          "dream_tapir",
+          0.80544,
+          0.80544,
+          0.29198,
+          0.29198
+        ],
+        [
+          "dambuilder",
+          "midnight_puma",
+          0.80394,
+          0.80394,
+          0.25107,
+          0.25107
+        ],
+        [
+          "wiggle_grub",
+          "snow_penguin",
+          0.80363,
+          0.80363,
+          0.38313,
+          0.38313
+        ],
+        [
+          "cheeky_gopher",
+          "puff_blowfish",
+          0.80176,
+          0.80176,
+          0.26717,
+          0.26717
+        ],
+        [
+          "halo_unicorn",
+          "dawnmane_qilin",
+          0.8003,
+          0.8003,
+          0.30388,
+          0.30388
+        ]
+      ]
+    },
+    "b57cad9f": {
+      "beforeCount": 17,
+      "afterCount": 15,
+      "changedPairsAmongStatic": 0,
+      "resolved": [
+        [
+          "ember_salamander",
+          "lantern_salamander",
+          0.85041,
+          0.63287,
+          0.3058,
+          0.34436
+        ],
+        [
+          "ember_salamander",
+          "glow_newt",
+          0.84818,
+          0.6708,
+          0.29843,
+          0.33845
+        ]
+      ],
+      "added": [],
+      "remaining": [
+        [
+          "elderbark_bear",
+          "snow_penguin",
+          0.84545,
+          0.84545,
+          0.27281,
+          0.27281
+        ],
+        [
+          "geode_tortoise",
+          "templeback",
+          0.82911,
+          0.82911,
+          0.24333,
+          0.24333
+        ],
+        [
+          "magma_slime",
+          "crowned_slime",
+          0.8284,
+          0.8284,
+          0.33965,
+          0.33965
+        ],
+        [
+          "amberheart_wyrm",
+          "aurora_leviathan",
+          0.81875,
+          0.81875,
+          0.31386,
+          0.31386
+        ],
+        [
+          "jarling",
+          "drift_pika",
+          0.81848,
+          0.81848,
+          0.33002,
+          0.33002
+        ],
+        [
+          "puffin_scout",
+          "seraph_owl",
+          0.8181,
+          0.8181,
+          0.40482,
+          0.40482
+        ],
+        [
+          "kiln_tortoise",
+          "templeback",
+          0.8139,
+          0.8139,
+          0.27179,
+          0.27179
+        ],
+        [
+          "puff_blowfish",
+          "shardling",
+          0.81273,
+          0.81273,
+          0.29133,
+          0.29133
+        ],
+        [
+          "geode_tortoise",
+          "porcupine_grump",
+          0.8112,
+          0.8112,
+          0.26239,
+          0.26239
+        ],
+        [
+          "polar_cub",
+          "shardling",
+          0.80709,
+          0.80709,
+          0.24081,
+          0.24081
+        ],
+        [
+          "rollshell",
+          "dream_tapir",
+          0.80544,
+          0.80544,
+          0.29198,
+          0.29198
+        ],
+        [
+          "dambuilder",
+          "midnight_puma",
+          0.80394,
+          0.80394,
+          0.25107,
+          0.25107
+        ],
+        [
+          "wiggle_grub",
+          "snow_penguin",
+          0.80363,
+          0.80363,
+          0.38313,
+          0.38313
+        ],
+        [
+          "cheeky_gopher",
+          "puff_blowfish",
+          0.80176,
+          0.80176,
+          0.26717,
+          0.26717
+        ],
+        [
+          "halo_unicorn",
+          "dawnmane_qilin",
+          0.8003,
+          0.8003,
+          0.30388,
+          0.30388
+        ]
+      ]
+    }
+  },
+  "beforeAfterRows": [
+    [
+      "ripple_otter",
+      "pine_marten",
+      "tunnel_ferret"
+    ],
+    [
+      "moon_owl",
+      "snow_penguin",
+      "capling"
+    ],
+    [
+      "coal_piglet",
+      "musk_ox",
+      "polar_cub"
+    ],
+    [
+      "ember_salamander",
+      "lantern_salamander",
+      "glow_newt"
+    ]
+  ],
+  "threeViews": {
+    "above80": 0,
+    "top": [
+      [
+        0.7896,
+        "cloud_courier",
+        "sir_briar"
+      ],
+      [
+        0.7832,
+        "snow_penguin",
+        "capling"
+      ],
+      [
+        0.782,
+        "puffcap_frog",
+        "eclipse_owlbear"
+      ],
+      [
+        0.7812,
+        "kiln_tortoise",
+        "templeback"
+      ],
+      [
+        0.7795,
+        "magma_slime",
+        "crowned_slime"
+      ]
+    ]
+  }
+}

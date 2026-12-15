@@ -1,0 +1,469 @@
+{
+  "_comment": "Single source of the rev 3 economy numbers. Rojo serves this file as a ModuleScript (ReplicatedStorage.Shared.Config.EconomyData); tools/sim/economy_sim.mjs reads the same file. Change numbers here, then run the sim.",
+  "thawRewardSeconds": 15,
+  "_blocks": "Spec rev 20 (owner 2026-12-04): every zone keeps blocksPerZone blocks; a refilled slot rolls its class from classes[].spawnWeight among the classes still below their cap in that zone (classes[].spawnCap, overridden per zone by zones[].spawnCaps; Birch has no Titan or Core blocks), then the rarity from the class weights (Logic/IceSpawnLogic).",
+  "blocksPerZone": 30,
+  "thaw": {
+    "_comment": "Spec rev 69 (R14): the base thaw time of a block is its class seconds (classes[].seconds) x rarity[tier] (Common..Divine). Spec rev 136 (owner 2026-12-06: every crack segment thaws twice as long, and a stronger rarity multiplier): class seconds x2 (6 / 10 / 14 / 18 / 24, were 3 / 5 / 7 / 9 / 12) and rarity 1, 1.2, 1.45, 1.9, 2.8, 4.2, 6, 8.5, 12 (the owner's draft; were 1, 1, 1, 1.35, 1.84, 3.04, 4.16, 5.2, 7.36: rev 124's x0.8 of 2.3, 3.8, 5.2, 6.5, 9.2 on Legendary to Divine and the 7.36 Divine stopgap). The rev 69 targets (Common a few s, Epic about 15 s, the top rarity about 45 s with full zone 8 upgrades and the synergy kit) are replaced by the times table in docs/notes/ECONOMY-PASS-136.md (trace_sim --only zonetimes; Divine core with the kit 134.8 s, the trace_sim times gate). Read by EconomyLogic.baseSeconds and tools/sim/economy_model.mjs.",
+    "exponent": 0.6,
+    "minSeconds": 0.6,
+    "overheadSeconds": 5,
+    "rarity": [1, 1.2, 1.45, 1.9, 2.8, 4.2, 6, 8.5, 12]
+  },
+  "refreeze": {
+    "_comment": "R19 / R20 (review 2026-12-08, medium 2; spec rev 139): a re-frozen personal block lasts max(windowMin, windowFactor x its expected no-kit thaw time) seconds, then its prize is discarded. The expected time is R14's at the block's full-speed Heat, speed 1 and full line width, with the re-frozen thaw factor (EconomyLogic.thawTimeAt: class seconds x rarity / thawFactor; EconomyLogic.refreezeSeconds). Before: a literal 90 s, too short since rev 136 for a Divine in a Titan block (108 s of dwell alone). windowFactor from trace_sim --only refreeze (docs/notes/ECONOMY-PASS-136.md, Re-freeze window): every class x rarity cell's no-kit P90 at full-speed Heat x 1.25 plus a 10 s walk and aim allowance fits in its window, and so does the no-kit P90 at the block's needed Heat plus 10 s (k = 2 left a Medium Transcendent at its needed Heat 78 s P90 + 10 s of a 90 s window).",
+    "thawFactor": 2,
+    "windowMin": 90,
+    "windowFactor": 2.5
+  },
+  "_rarities": "R204. Zone base x rarity x 2^(stars-1) x Spark. Keep the R136 guarantee at equal stars. Even the weakest Spark Epic beats the best Spark Rare one zone ahead. Keep the first three bases unchanged and ease into the lower late-game base. The high tiers above Epic climb about 2.67x each.",
+  "rarities": [
+    {
+      "id": "common",
+      "income": 1,
+      "catch": [2, 4]
+    },
+    {
+      "id": "uncommon",
+      "income": 1.5,
+      "catch": [4, 6]
+    },
+    {
+      "id": "rare",
+      "income": 3,
+      "catch": [6, 10]
+    },
+    {
+      "id": "epic",
+      "income": 45,
+      "catch": [8, 12]
+    },
+    {
+      "id": "legendary",
+      "income": 135,
+      "catch": [10, 16]
+    },
+    {
+      "id": "mythic",
+      "income": 360,
+      "catch": [12, 20]
+    },
+    {
+      "id": "celestial",
+      "income": 960,
+      "catch": [16, 24]
+    },
+    {
+      "id": "transcendent",
+      "income": 2560,
+      "catch": [20, 30]
+    },
+    {
+      "id": "divine",
+      "income": 6800,
+      "catch": [24, 40]
+    }
+  ],
+  "zones": [
+    {
+      "id": "birch",
+      "income": 1,
+      "heat": 10,
+      "unlock": 0,
+      "gear": 0,
+      "mix": [6, 4, 3, 3, 1, 0, 0, 0, 0],
+      "spawnCaps": { "titan": 0, "core": 0 }
+    },
+    {
+      "id": "amber",
+      "income": 10,
+      "heat": 30,
+      "unlock": 1000,
+      "gear": 3,
+      "mix": [4, 4, 5, 2, 1, 1, 0, 0, 0]
+    },
+    {
+      "id": "coral",
+      "income": 100,
+      "heat": 100,
+      "unlock": 28000,
+      "gear": 6,
+      "mix": [5, 4, 3, 2, 2, 1, 0, 0, 0]
+    },
+    {
+      "id": "pine",
+      "income": 925,
+      "heat": 300,
+      "unlock": 640000,
+      "gear": 9,
+      "mix": [4, 3, 4, 3, 2, 1, 0, 0, 0]
+    },
+    {
+      "id": "forge",
+      "income": 8500,
+      "heat": 1000,
+      "unlock": 30000000,
+      "gear": 12,
+      "mix": [3, 3, 3, 3, 4, 3, 3, 0, 0]
+    },
+    {
+      "id": "grotto",
+      "income": 85000,
+      "heat": 3000,
+      "unlock": 1900000000,
+      "gear": 15,
+      "mix": [3, 3, 2, 5, 2, 3, 3, 4, 0]
+    },
+    {
+      "id": "polar",
+      "income": 850000,
+      "heat": 10000,
+      "unlock": 55000000000,
+      "gear": 18,
+      "mix": [2, 2, 2, 2, 4, 2, 4, 5, 0]
+    },
+    {
+      "id": "sanctum",
+      "income": 6000000,
+      "heat": 30000,
+      "unlock": 1200000000000,
+      "gear": 21,
+      "mix": [3, 3, 3, 3, 2, 3, 4, 2, 8]
+    }
+  ],
+  "classes": [
+    {
+      "id": "small",
+      "heat": 1,
+      "need": 1,
+      "seconds": 6,
+      "seams": [1, 2],
+      "size": [0.8, 1.0],
+      "spawnWeight": 65,
+      "weights": [100, 35, 10, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "id": "medium",
+      "heat": 3,
+      "need": 1.5,
+      "seconds": 10,
+      "seams": [2, 3],
+      "size": [1.0, 1.25],
+      "spawnWeight": 26,
+      "weights": [70, 45, 20, 2.5, 0, 0, 0, 0, 0]
+    },
+    {
+      "id": "large",
+      "heat": 10,
+      "need": 5,
+      "seconds": 14,
+      "seams": [3, 4],
+      "size": [1.25, 1.6],
+      "spawnWeight": 7,
+      "spawnCap": 3,
+      "weights": [0, 50, 35, 10, 1, 0.2, 0, 0, 0]
+    },
+    {
+      "id": "titan",
+      "heat": 25,
+      "need": 15,
+      "seconds": 18,
+      "seams": [4, 5],
+      "size": [1.6, 2.1],
+      "spawnWeight": 1.5,
+      "spawnCap": 1,
+      "weights": [0, 0, 50, 30, 7, 2, 0.6, 0.15, 0]
+    },
+    {
+      "id": "core",
+      "heat": 50,
+      "need": 50,
+      "seconds": 24,
+      "seams": [5, 6],
+      "size": [2.1, 2.6],
+      "spawnWeight": 0.5,
+      "spawnCap": 1,
+      "weights": [0, 0, 0, 55, 22, 10, 4, 1.5, 0.4]
+    }
+  ],
+  "heaters": [
+    {
+      "id": "pocket",
+      "name": "Pocket Heater",
+      "heat": 10,
+      "price": 0
+    },
+    {
+      "id": "heatgun",
+      "name": "Heat Gun",
+      "heat": 30,
+      "price": 100
+    },
+    {
+      "id": "blaster",
+      "name": "Thermal Blaster",
+      "heat": 100,
+      "price": 600
+    },
+    {
+      "id": "lance",
+      "name": "Flame Lance",
+      "heat": 300,
+      "price": 8300
+    },
+    {
+      "id": "magma",
+      "name": "Magma Cannon",
+      "heat": 1000,
+      "price": 200000
+    },
+    {
+      "id": "plasma",
+      "name": "Plasma Reactor",
+      "heat": 3000,
+      "price": 7200000
+    },
+    {
+      "id": "furnace",
+      "name": "Star Furnace",
+      "heat": 10000,
+      "price": 350000000
+    },
+    {
+      "id": "comet",
+      "name": "Comet Torch",
+      "heat": 30000,
+      "price": 8800000000
+    },
+    {
+      "id": "nova",
+      "name": "Nova Lance",
+      "heat": 100000,
+      "price": 400000000000
+    },
+    {
+      "id": "solar",
+      "name": "Solar Forge",
+      "heat": 300000,
+      "price": 16000000000000
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora Engine",
+      "heat": 1000000,
+      "price": 3600000000000000
+    },
+    {
+      "id": "divine",
+      "name": "Divine Sun",
+      "heat": 3000000,
+      "price": 5400000000000000
+    }
+  ],
+  "beam": {
+    "maxLevel": 20,
+    "timeCut": 0.04,
+    "base": 90,
+    "growth": 2.1
+  },
+  "boots": {
+    "_comment": "Speed (Boots), spec rev 100 (owner 2026-12-05: 'more Speed levels'; ECO-01-AC3: every one-way walk from pen 1 to a zone entry <= 60 s at the free profile's median Speed when the zone unlocks and at max Speed). 0..48 levels, walk 16 + 1 x level studs/s (64 at 48; was 0..30, 16 + 0.45 x level, 29.5). Price base x growth^level on the old curve: growth 1.6135 = 2.15^(5/8), so level 8m costs what level 5m cost before (60 x 2.15^x sampled 1.6 times as densely). perGear: Speed levels per zone gear step (Net and zone gear keep 0..30 and 0, 3, .., 21): the zone's expected Speed is gear x 1.6 and Boots counts as level / 1.6 in the catch factor (CatchLogic.bootsGear, speedCap). Walk table: docs/ECONOMY_SIM.md 'Walking from pen 1'.",
+    "maxLevel": 48,
+    "walkSpeed": 16,
+    "speedStep": 1,
+    "base": 60,
+    "growth": 1.6135,
+    "perGear": 1.6
+  },
+  "net": {
+    "maxLevel": 30,
+    "radius": 7,
+    "radiusStep": 0.3,
+    "rateStep": 0.06,
+    "base": 60,
+    "growth": 2.15
+  },
+  "catch": {
+    "_comment": "Spec rev 51 (R19, owner: 'rebalance the net catch time: double all of them, and add a per-zone multiplier'). rarities[].catch doubled (Common [1, 2] -> [2, 4]); in zone k a pet needs (1 + net.rateStep x zone gear) x (rarity x archetype resist x (1 + zoneTimeStep)^(k-1) + zoneRunUp x (k-1)) seconds in range at net rate 1 (Logic/CatchLogic.ringSeconds). The first factor cancels the zone's expected Net level, so an owner with the zone's gear holds a pet rarity x archetype x 1.10^(k-1) + 1.1 x (k-1) s; zoneRunUp makes up for the shorter run-up (a bigger net and a faster owner reach the pet sooner), so the whole gear-matched chase rises with the zone. Spec rev 100: Speed 0..48 makes the zone's owner walk 16 + 1.6 x gear (49.6 in zone 8, was 25.5), so zoneRunUp 0.6 -> 1.1; zoneSpeedStep stays 0.08 (runners scaled with the walk, 0.2 or 0.3 a zone, got stuck in the catch sim). Gated by `lune run tools/sim/catch_sim.luau --check`; the economy model's catch time uses the same terms. R199 keeps full gear lead up to fullLead, then adds extra / (1 + extra / extraLead) to the exponent advantage. R203 adds approachAdjustment by zone id in matched seconds before Net compensation. Defaults to zero.",
+    "gearRatio": 1.2,
+    "fullLead": 3,
+    "extraLead": 2,
+    "extraLeadByZone": { "grotto": 0.65, "polar": 0.42, "sanctum": 0.42 },
+    "minFactor": 0.15,
+    "maxFactor": 1.8,
+    "zoneSpeedStep": 0.08,
+    "softContactSeconds": 3,
+    "zoneTimeStep": 0.1,
+    "zoneRunUp": 1.1,
+    "approachAdjustment": { "amber": 0.25, "grotto": -0.35, "polar": -0.75 },
+    "zoneChase": {
+      "_comment": "Multiply each archetype's speed after zoneSpeedStep. Keep the first two zones unchanged. From Forge onward the fastest normal Runner reaches 90-94% of the matched walk speed, rewarding interception. Only Polar and Sanctum expand the chase space. Flight and stun species use flightStunSpeed (default 1), including when their action is disabled.",
+      "coral": { "speed": 1.18, "space": 1 },
+      "pine": { "speed": 1.3, "space": 1 },
+      "forge": { "speed": 1.33, "runnerSpeed": 1.625, "space": 1 },
+      "grotto": { "speed": 1.36, "runnerSpeed": 1.735, "space": 1 },
+      "polar": { "speed": 1.39, "runnerSpeed": 1.875, "flightStunSpeed": 1.2, "space": 2.4 },
+      "sanctum": { "speed": 1.42, "runnerSpeed": 1.965, "flightStunSpeed": 1.2, "space": 2.4 }
+    }
+  },
+  "slots": {
+    "free": 4,
+    "prices": [400, 3500, 30000, 300000, 3000000, 30000000],
+    "pass": 3,
+    "vip": 1,
+    "max": 14
+  },
+  "follow": {
+    "_comment": "Spec rev 60 (R40, §3 Follow slots, owner 2026-12-04: 'new slots for following pets, up to 5 in the late game'). DRAFT, provisional until ECO-03's sim models the purchases. Slot 1 is free; slot n (2..5) costs the (n-1)th entry of prices and opens when the (n-1)th entry of zones is unlocked (slot 2: 3000 Coins, amber); bought one at a time (BuyUpgrade 'follow'). Draft rule: about twice the opening zone's unlock price. Coins only: no pass or product adds a slot. Read by Logic/EconomyLogic (followSlotCost, followSlotZone) for the Upgrades row and BuyUpgrade('follow', n) (FOL-02).",
+    "free": 1,
+    "max": 5,
+    "prices": [3000, 75000, 50000000, 50000000000],
+    "zones": ["amber", "coral", "forge", "polar"]
+  },
+  "variants": [
+    {
+      "_comment": "Spec rev 122 (owner 2026-12-05: 'варіація пета не має впливати на те скільки він приносить доходу. лише візуально'). A variant is visual only: no income field (were x1 / x1.5 / x3 / x8, Starfall x5); the chances, the album, titles and achievements stay.",
+      "id": "normal",
+      "chance": 1
+    },
+    {
+      "id": "frost",
+      "chance": 0.1
+    },
+    {
+      "id": "golden",
+      "chance": 0.025
+    },
+    {
+      "id": "crystal",
+      "chance": 0.004
+    },
+    {
+      "_comment": "Spec rev 110 (owner 2026-12-05, comets: 'Обидва'). Starfall drops only from comets (source 'comet'): never in the ordinary roll (Config/Economy keeps it out of VARIANTS); a comet pet is Starfall with `chance` (one draw before the usual variant roll, no weather multiplier), else Normal/Frost/Golden/Crystal as usual. Playtest value.",
+      "id": "starfall",
+      "chance": 0.1,
+      "source": "comet"
+    },
+    {
+      "_comment": "Spec rev 147 (R47, SCAR-06; owner 2026-12-08). Radiant comes only from the Great Ice (source 'great'): every Great Ice reward pet has it (chance 1), never the ordinary roll, a comet or any other block. Visual only (rev 122). Ship it with or before the event: an older server repairs an unknown variant to normal (Data/Migrate).",
+      "id": "radiant",
+      "chance": 1,
+      "source": "great"
+    }
+  ],
+  "evolution": {
+    "inputs": 3,
+    "maxStar": 5,
+    "incomePerStar": 2
+  },
+  "spark": {
+    "_comment": "Spec rev 39 (R26, §3 Spark, owner 2026-12-04): one grade per pet, stored as 1..9 = letters (spec rev 170, owner 2026-12-10: C is the median and the most common grade, x1.00). The server draws one integer r in 1..sum(weights) per prize and takes the first grade whose cumulative weight reaches r (Logic/SparkLogic); factors multiply the pet's income. A missing or invalid stored grade becomes `default` (C) on load. Free randomness at spawn: nothing sold changes a grade or its odds (MONETIZATION_POLICY R1, R3, R4).",
+    "letters": ["F", "D", "C-", "C", "C+", "B", "A", "S", "S+"],
+    "weights": [150, 450, 1000, 3700, 2300, 1400, 800, 199, 1],
+    "factors": [0.85, 0.9, 0.96, 1.0, 1.03, 1.07, 1.13, 1.2, 1.25],
+    "default": 4
+  },
+  "bestiary": {
+    "_comment": "ALB-01 (GAME_SPEC §4 Bestiary): research[i] is the Coins price of research level i (1..4), bought one level at a time (sink 'Bestiary'). The 10-found milestone of a zone pays milestoneIncomeSeconds of the player's exhibit income, at least milestoneMinBase x that zone's base income. Provisional numbers (placed against docs/ECONOMY_SIM.md income: L1 at about 5 min, L2 about zone 3, L3 about zone 4, L4 about zone 5); ECO-01 tunes them.",
+    "research": [400, 40000, 2000000, 75000000],
+    "milestoneIncomeSeconds": 300,
+    "milestoneMinBase": 600
+  },
+  "heat": {
+    "_comment": "Spec rev 90 (R18, §3 Heat; owner 2026-12-05). PROVISIONAL, tuned with tools/sim/economy_sim.mjs. A player's Heat = floor(heater heat x (1 + bonus)); bonus = Heat talents and Heat huddles (talents kind 'heat', capped at talents.caps.heat) + research x the Bestiary research level, then at most cap. A cap below +200 % keeps every heater needed: heater k-1 x (1 + cap) stays under zone k's Small need (heaters climb x3 or x3.33). Paid boosts and Thaw Speed never count as Heat. Rev 90 let the bonus speed the R14 melt (up to 2^0.6 = x1.52) and raised the last three heaters for it (13T, 750T, 5.4Qa; were 11T, 500T, 3.6Qa). Rev 124 (Heat is access only): Heat above a block's full-speed heat adds no speed; the raised prices stay (re-checked with economy_sim: every gate passes either way; the rev 89 prices would lift the x24 stress tail from 5.37e15 to 6.46e15 against the 9.01e15 clamp).",
+    "cap": 1.0,
+    "research": 0.05
+  },
+  "notes": {
+    "_comment": "Field Notes rewards (GAME_SPEC R28, rev 44): a done note pays once share x the unlock price of the zone after the note's zone (the Sanctuary, the last zone: its own price x lastStep), rounded to 2 significant digits (Logic/DailyLogic.nice), source Milestone. Tuned by ECO-02 with tools/sim/economy_sim.mjs (docs/ECONOMY_SIM.md, Field Notes).",
+    "share": 0.02,
+    "lastStep": 30
+  },
+  "vents": {
+    "_comment": "ZON-06 Forge warm vents (GAME_SPEC R30): a block whose centre is within radius studs (horizontal) of a WarmVent prop's centre is warm and thaws mult faster (inside the R14 x40 cap). Logic/VentLogic reads them; tools/sim/economy_model.mjs WARM_MULT models the same 1.2. Moved here from the retired `overdrive` block (spec rev 106, OVH-02).",
+    "radius": 14,
+    "mult": 1.2
+  },
+  "power": {
+    "_comment": "Power modes (GAME_SPEC R43, spec rev 106; rev 109: Overdrive opens with the Obsidian Forge, owner 2026-12-05). Playtest values read by Logic/PowerLogic: melt = thaw speed factor (inside the R14 x40 cap), corridor = the crack corridor factor (at most corridorMax), overheat = the overheat cost factor, burst = 1 (every sample required in every mode). opens = the zone whose unlock opens the mode (none: always open). Overdrive Mastery removes up to masteryMax of Overdrive's corridor and overheat penalties. Replaces the rev 39/44 `overdrive` meter.",
+    "order": ["low", "normal", "overdrive"],
+    "low": { "opens": "amber", "melt": 0.7, "corridor": 1.4, "overheat": 0.4, "burst": 1 },
+    "normal": { "melt": 1, "corridor": 1, "overheat": 1, "burst": 1 },
+    "overdrive": { "opens": "forge", "melt": 1.5, "corridor": 0.8, "overheat": 2.0, "burst": 1 },
+    "masteryMax": 0.5,
+    "corridorMax": 1.8
+  },
+  "talents": {
+    "_comment": "Pet meta, spec rev 55 (R36, §3 Talents; TAL-01). PROVISIONAL until ECO-03. A talent = steps[kind] x units[rarity] x (1 + starStep x (stars - 1)); per kind the counting talents and the active huddles add, then caps[kind] applies. income, thaw, catch, coins and heat (rev 90) are fractions (0.05 = +5 %); collector is minutes added to the R8 cap (60 min, at most 60 + caps.collector). Rev 106 (R44, OVH-03): the four tool kinds cooling, capacity (Overheat Limit), emergency (Emergency Cooling) and mastery (Overdrive Mastery) are fractions too; their caps are the pets' caps of the tool stats (Logic/OverheatLogic adds the Upgrades rows and Frost aura after them, then overheat.caps). Species -> kind: Config/Talents.luau.",
+    "units": { "epic": 1, "legendary": 2, "mythic": 3, "celestial": 4, "transcendent": 5, "divine": 6 },
+    "starStep": 0.25,
+    "steps": { "income": 0.05, "thaw": 0.04, "catch": 0.05, "coins": 0.08, "collector": 5, "heat": 0.05, "cooling": 0.05, "capacity": 0.08, "emergency": 0.1, "mastery": 0.08 },
+    "caps": { "income": 1.0, "thaw": 0.6, "catch": 0.6, "coins": 1.5, "collector": 60, "heat": 0.8, "cooling": 0.4, "capacity": 0.6, "emergency": 0.6, "mastery": 0.5 }
+  },
+  "huddles": {
+    "_comment": "Pet meta, spec rev 55 (R37, §3 Huddles; HDL-01). PROVISIONAL until ECO-03. Units = perMember x members + base + rareBonus x (members of rareFrom or rarer); value = units x talents.steps[kind], no star scaling, added to the kind's talent sum before its cap. Fairy pairs use fairyUnits instead. Members and kinds in server/PetMeta/Huddles.luau.",
+    "perMember": 2,
+    "base": -1,
+    "rareBonus": 1,
+    "fairyUnits": 1,
+    "rareFrom": "legendary"
+  },
+  "skills": {
+    "_comment": "Pet meta, spec rev 55 (R38, §3 Follower skills; SKL-01). PROVISIONAL until ECO-03. Strength s = talents.units[rarity] x (1 + talents.starStep x (stars - 1)). magnet: the collector pays every minutes / s min, at least minMinutes. sureFoot: walk +walkStep x s, at most walkCap; on slick ice the velocity change limit is slickAccel studs/s^2. wideNet: net radius +radiusStep x s, at most radiusCap. hearth: thaw help +thawStep x s, at most thawCap, for the owner and every player within radius studs of the owner (the strongest near a player). keenNose: radius base + step x s studs, at most cap, checked every interval s. steady: ring drain x (1 - drainStep x s), at least drainFloor; drain starts after graceBase + graceStep x s s, at most graceCap. frostAura (rev 106, R44): Cooling +coolStep x s, at most overheat.auraCap, for the owner and every player within radius studs of the owner (the strongest near a player), fixed at the start of each attempt.",
+    "magnet": { "minutes": 12, "minMinutes": 3 },
+    "sureFoot": { "walkStep": 0.03, "walkCap": 0.12, "slickAccel": 40 },
+    "wideNet": { "radiusStep": 0.05, "radiusCap": 0.25 },
+    "hearth": { "thawStep": 0.03, "thawCap": 0.15, "radius": 20 },
+    "keenNose": { "base": 80, "step": 20, "cap": 200, "interval": 1 },
+    "steady": { "drainStep": 0.15, "drainFloor": 0.5, "graceBase": 1, "graceStep": 0.5, "graceCap": 3 },
+    "frostAura": { "coolStep": 0.04, "radius": 20 }
+  },
+  "rare": {
+    "_comment": "Rare rest, spec rev 55 (R35, §3 Rare rest; RAR-01, built by the thaw owner after the P0 merge; modelled by ECO-03). PROVISIONAL. Minutes. Per server and zone: a Legendary-or-rarer spawn rests the shared clock for sharedMinutes and its own tier's clock for own[tier] (Legendary uses the shared clock only). Server start: the shared clock has startShared left, each tier clock 0 to its own minimum. Uniform whole seconds.",
+    "sharedMinutes": [30, 60],
+    "own": { "mythic": [60, 120], "celestial": [120, 240], "transcendent": [240, 480], "divine": [360, 720] },
+    "startShared": [0, 30]
+  },
+  "tool": {
+    "_comment": "Tool rows (GAME_SPEC R44, §3 Overheat and tool power, §4 Upgrades; spec rev 106; OVH-03). DRAFT prices, provisional until economy_sim retunes them (they are retuned first when a §1 window moves). Two Upgrades rows bought with Coins (sink Tool, sku <row><n>): cooling (Cooling) and capacity (Overheat Limit), levels 0..max, each level adding steps[row] to that stat (fractions). The rows are hidden until opens (Amber Quarry) is unlocked; level n of every row opens when zones[n] is unlocked (zone n + 1) and costs prices[n]. Draft rule: about 3 % of the unlock price of the zone after the one that opens the level (level 7: the Sanctuary's own price x notes.lastStep x 3 %), so the two rows together cost about 6 % of the next unlock. Spec rev 136: set to that rule again by the economy pass refit (tools/sim/economy_refit.mjs --ovh --tool-share 0.03); after the rev 122 and rev 129 zone refits they had drifted to 3.7-5.5 % of the next unlock (Tool sink 18.1 % of the free player's Coins). Read by Logic/UpgradeLogic and Logic/OverheatLogic.",
+    "rows": ["cooling", "capacity"],
+    "max": 7,
+    "opens": "amber",
+    "steps": { "cooling": 0.06, "capacity": 0.12 },
+    "prices": [840, 19000, 690000, 29000000, 1200000000, 36000000000, 1100000000000],
+    "zones": ["amber", "coral", "pine", "forge", "grotto", "polar", "sanctum"]
+  },
+  "overheat": {
+    "_comment": "Overheat meter and strong tools on weak ice (GAME_SPEC R42, R44, R45, §3 Overheat and tool power; spec rev 106, rev 114; OVH-01, OVH-04). Playtest values read by Logic/OverheatLogic. One unit is a serious error (rev 125: one 0.5 s miss off the lines; rev 106: 1 s). An excursion counts the beam's time off every line, moving or still (rev 125, owner: a still miss counts too; rev 106 counted only moving time): the first slip seconds are free (0.10 s, shortEnd 0.40 s since the Dec 12 playtest), then shortRate a second up to shortEnd, then longRate a second (rev 125: the rev 106 curve about twice as fast, slip 0.25 -> 0.15, shortEnd 0.75 -> 0.35, shortRate 1 -> 2, longRate 2 -> 4; owner: overheat must build faster). movingSpeed (the beam point at least that many screen-consistent units/s) now only decides whether a melt lowers the meter. Low and Normal lower the meter by tracePerUnit per unit of line melted while moving, never below 0. Overdrive instead gains overdriveHeatPerSecond per active beam second times the effective overheat factor, in addition to miss costs. capacity: serious errors before an overheat per zone (the owner's table; 0 = no meter), x (1 + Overheat Limit). cooldown: seconds the failing player waits on that block only. brittle / shatter: the power ratio P (Heat / full-speed heat) bands of R45; instantFrom (rev 136, owner 2026-12-06: a Magma Cannon must not thaw Pine Gorge segments at once): the P from which rev 105's instant layers (a layer whose dwell is under Config/Trace INSTANT_SECONDS) are allowed, above the most a player reaches in the zone they work through (heater k+2 with the +100 % Heat cap: P 20 on zone k's Small blocks), so speed alone never pops a layer there (Core Ice keeps the dwell rule). petCaps / caps: the tool stats' pet sum caps and total caps (R44; petCaps equal talents.caps of the tool kinds, `limit` = kind `capacity`, checked by tests/Ovh03.spec); auraCap: Frost aura's most Cooling (skills.frostAura). syncGap: share of the capacity a client's meter may differ before the server re-syncs it; wireMax: the largest meter share a report may carry. Rev 124 (no overheat without a visibly full bar): when the server's replay overheats while the meter share the client last reported is under shownMin, the server holds the meter at holdAt of capacity and re-syncs instead; overheats within holdTime s of that hold are held too; once per attempt.",
+    "movingSpeed": 0.4,
+    "slip": 0.10,
+    "shortEnd": 0.40,
+    "shortRate": 2,
+    "longRate": 4,
+    "tracePerUnit": 0.35,
+    "overdriveHeatPerSecond": 0.18,
+    "capacity": { "birch": 0, "amber": 10, "coral": 8, "pine": 7, "forge": 6, "grotto": 5, "polar": 4, "sanctum": 3 },
+    "cooldown": 4,
+    "instantFrom": 30,
+    "brittle": 100,
+    "shatter": 1000,
+    "petCaps": { "cooling": 0.4, "limit": 0.6, "emergency": 0.6, "mastery": 0.5 },
+    "caps": { "cooling": 0.6, "limit": 1.0, "emergency": 0.6, "mastery": 0.5 },
+    "auraCap": 0.2,
+    "syncGap": 0.02,
+    "wireMax": 1.5,
+    "shownMin": 0.75,
+    "holdAt": 0.95,
+    "holdTime": 0.75
+  },
+  "zoneGate": {
+    "_comment": "Spec rev 150 (R13; owner 2026-12-08, design/owner-input/2026-12-08-afk-zone-unlock.md: AFK must not open zones, push towards active play). Unlocking a zone needs its Coins AND need[zone] species found of the zone before it in the chain (the Bestiary's found flag: catches, trades, Embers, Core Ice and comet pets all count; inner-only and event-only species never count). Every count is at most the previous zone's unconditioned Common-Rare species (from Pine on exactly that; Amber, Coral and Pine smaller for the first session and Amber's short stretch), so it never needs an Epic+, night, weather or inner-only species (no luck wall; tests/ZoneGate.spec). Tuned with tools/sim/economy_sim.mjs and docs/notes/ACTIVE-PLAY-150.md: the gate binds for an AFK player, rarely for an active one. Read by Logic/ZoneGateLogic; zones already unlocked are never locked again.",
+    "need": { "amber": 4, "coral": 5, "pine": 7, "forge": 7, "grotto": 9, "polar": 8, "sanctum": 6 }
+  },
+  "activity": {
+    "_comment": "Spec rev 150 (R8 active play; owner 2026-12-08: AFK income unchanged, active play pays more). Exhibit income (the collector accrual) x mult for window seconds after the player's last own catch, refreshed by every catch; the server keeps the time (session only, never saved, never sold). From the zone `from` on (Amber: the guided Birch start keeps its pacing), inside the x6 coin multiplier cap (at most COIN_MULT_CAP / the capped coin multiplier, so G4's x24 holds). Applies to the accrual and its shown rate only; milestone and Core Ice amounts keep the steady income. Read by Logic/ActivityLogic and tools/sim/economy_model.mjs.",
+    "mult": 1.25,
+    "window": 180,
+    "from": "amber"
+  }
+}

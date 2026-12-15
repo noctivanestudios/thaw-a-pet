@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Grass",
+    "ColorMap": "rbxassetid://13521506749",
+    "NormalMap": "rbxassetid://13521505756",
+    "RoughnessMap": "rbxassetid://13569545271",
+    "StudsPerTile": 4,
+    "MaterialPattern": "Organic"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Grass)"
+  }
+}

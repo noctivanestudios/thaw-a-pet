@@ -1,0 +1,450 @@
+[
+  {
+    "ok": true,
+    "radius": 8.4,
+    "pet": "cloud_courier",
+    "stars": 1,
+    "uid": "507fb742-ec50-4b87-8995-0101dd505bd4",
+    "income": 450,
+    "walk": 16,
+    "followers": "1619300364=cloud_courier:1:normal:1::1;1392928727=snow_penguin:1:normal:1::1",
+    "grade": 1,
+    "synced": {
+      "id": "airMail",
+      "bonuses": [
+        {
+          "mult": 1.1,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 1.2,
+          "source": "pet",
+          "id": "pet.wideNet",
+          "stat": "netRadius",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 8.4,
+    "pet": "cloud_courier",
+    "stars": 5,
+    "uid": "3c7f477f-6570-44b9-9d04-bea054b6feaa",
+    "income": 450,
+    "walk": 16,
+    "followers": "1409460036=cloud_courier:1:normal:5::1;1225701195=snow_penguin:1:normal:5::1",
+    "grade": 1,
+    "synced": {
+      "id": "airMail",
+      "bonuses": [
+        {
+          "mult": 1.1,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 1.2,
+          "source": "pet",
+          "id": "pet.wideNet",
+          "stat": "netRadius",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 8.4,
+    "pet": "cloud_courier",
+    "stars": 1,
+    "uid": "c5bc0c12-aa04-442a-a042-7e2d54d850cf",
+    "income": 450,
+    "walk": 16,
+    "followers": "402018558=cloud_courier:1:normal:1::9;568650311=snow_penguin:1:normal:1::9",
+    "grade": 9,
+    "synced": {
+      "id": "airMail",
+      "bonuses": [
+        {
+          "mult": 1.1,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 1.2,
+          "source": "pet",
+          "id": "pet.wideNet",
+          "stat": "netRadius",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 8.4,
+    "pet": "cloud_courier",
+    "stars": 5,
+    "uid": "38b3dc66-d422-41c9-955f-3c7242eaa0df",
+    "income": 450,
+    "walk": 16,
+    "followers": "661263220=cloud_courier:1:normal:5::9;1424947666=snow_penguin:1:normal:5::9",
+    "grade": 9,
+    "synced": {
+      "id": "airMail",
+      "bonuses": [
+        {
+          "mult": 1.1,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 1.2,
+          "source": "pet",
+          "id": "pet.wideNet",
+          "stat": "netRadius",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "aurora_princess",
+    "stars": 1,
+    "uid": "91a1ee09-d81d-4484-a6d2-1a0e6dfd57d4",
+    "income": 450,
+    "walk": 16,
+    "followers": "1289252709=aurora_princess:1:normal:1::1;590221378=shrine_sparrow:1:normal:1::1",
+    "grade": 1,
+    "hearth": 4,
+    "synced": {
+      "id": "dawnChorus",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 0.8928571428571428,
+          "source": "pet",
+          "id": "pet.hearth",
+          "stat": "lineWidth",
+          "when": "always"
+        }
+      ],
+      "value": 0.08
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "aurora_princess",
+    "stars": 5,
+    "uid": "9fef16f4-37c6-40a3-8a56-f21b2ec5d308",
+    "income": 450,
+    "walk": 16,
+    "followers": "1196819655=aurora_princess:1:normal:5::1;370670887=shrine_sparrow:1:normal:5::1",
+    "grade": 1,
+    "hearth": 4,
+    "synced": {
+      "id": "dawnChorus",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 0.8928571428571428,
+          "source": "pet",
+          "id": "pet.hearth",
+          "stat": "lineWidth",
+          "when": "always"
+        }
+      ],
+      "value": 0.08
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "aurora_princess",
+    "stars": 1,
+    "uid": "64b438fe-8a66-4fe1-822c-1ac9f33d090b",
+    "income": 450,
+    "walk": 16,
+    "followers": "1281067142=aurora_princess:1:normal:1::9;1206643867=shrine_sparrow:1:normal:1::9",
+    "grade": 9,
+    "hearth": 4,
+    "synced": {
+      "id": "dawnChorus",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 0.8928571428571428,
+          "source": "pet",
+          "id": "pet.hearth",
+          "stat": "lineWidth",
+          "when": "always"
+        }
+      ],
+      "value": 0.08
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "aurora_princess",
+    "stars": 5,
+    "uid": "18e28dc5-6866-406c-8ada-ddaf3a582220",
+    "income": 450,
+    "walk": 16,
+    "followers": "244891343=aurora_princess:1:normal:5::9;1815061641=shrine_sparrow:1:normal:5::9",
+    "grade": 9,
+    "hearth": 4,
+    "synced": {
+      "id": "dawnChorus",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        },
+        {
+          "mult": 0.8928571428571428,
+          "source": "pet",
+          "id": "pet.hearth",
+          "stat": "lineWidth",
+          "when": "always"
+        }
+      ],
+      "value": 0.08
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "sir_briar",
+    "stars": 1,
+    "uid": "43a85660-11dd-4562-bb20-e81f870fdfdb",
+    "income": 450,
+    "frost": 2,
+    "walk": 16,
+    "followers": "866909509=sir_briar:1:normal:1::1;14771690=cinder_chick:1:normal:1::1",
+    "grade": 1,
+    "synced": {
+      "id": "temperedBloom",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "sir_briar",
+    "stars": 5,
+    "uid": "7ef98883-9dcc-4e06-a1ea-12d0474076d4",
+    "income": 450,
+    "frost": 2,
+    "walk": 16,
+    "followers": "1987864460=sir_briar:1:normal:5::1;465441596=cinder_chick:1:normal:5::1",
+    "grade": 1,
+    "synced": {
+      "id": "temperedBloom",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "sir_briar",
+    "stars": 1,
+    "uid": "1ace0ed7-5046-4075-bddb-612e863a311f",
+    "income": 450,
+    "frost": 2,
+    "walk": 16,
+    "followers": "87251446=sir_briar:1:normal:1::9;1524059757=cinder_chick:1:normal:1::9",
+    "grade": 9,
+    "synced": {
+      "id": "temperedBloom",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "sir_briar",
+    "stars": 5,
+    "uid": "5a8bdcf3-4012-479e-8d61-f256d48658e4",
+    "income": 450,
+    "frost": 2,
+    "walk": 16,
+    "followers": "85193555=sir_briar:1:normal:5::9;1065125409=cinder_chick:1:normal:5::9",
+    "grade": 9,
+    "synced": {
+      "id": "temperedBloom",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.05
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "puddlehop",
+    "stars": 1,
+    "uid": "a1b8f46a-9844-443d-95af-4834e178e227",
+    "income": 450,
+    "walk": 16,
+    "followers": "480949789=puddlehop:1:normal:1::1;1226289981=lilynewt:1:normal:1::1",
+    "grade": 1,
+    "synced": {
+      "id": "pondPals",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.15000000000000002
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "puddlehop",
+    "stars": 5,
+    "uid": "cddf121d-be66-49bd-8929-6865a56579a5",
+    "income": 450,
+    "walk": 16,
+    "followers": "2145099904=puddlehop:1:normal:5::1;1530094832=lilynewt:1:normal:5::1",
+    "grade": 1,
+    "synced": {
+      "id": "pondPals",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.15000000000000002
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "puddlehop",
+    "stars": 1,
+    "uid": "c4ccbfba-664f-40bf-be16-73ecf1fd7584",
+    "income": 450,
+    "walk": 16,
+    "followers": "1827058604=puddlehop:1:normal:1::9;1144902036=lilynewt:1:normal:1::9",
+    "grade": 9,
+    "synced": {
+      "id": "pondPals",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.15000000000000002
+    }
+  },
+  {
+    "ok": true,
+    "radius": 7,
+    "pet": "puddlehop",
+    "stars": 5,
+    "uid": "227ff28e-fe20-4f06-98d3-fd20927d907e",
+    "income": 450,
+    "walk": 16,
+    "followers": "142409855=puddlehop:1:normal:5::9;28341138=lilynewt:1:normal:5::9",
+    "grade": 9,
+    "synced": {
+      "id": "pondPals",
+      "bonuses": [
+        {
+          "mult": 1.05,
+          "source": "pet",
+          "id": "pet.catch",
+          "stat": "ringRate",
+          "when": "always"
+        }
+      ],
+      "value": 0.15000000000000002
+    }
+  }
+]

@@ -1,0 +1,382 @@
+{
+  "base": "ae95df02",
+  "worktree": "dbaf811176301dd537f9b47c38754101abebeb23",
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "forge_golem_pup",
+    "snow_penguin"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [],
+  "beforeAfterIoU": [
+    [
+      "snow_penguin",
+      "elderbark_bear",
+      0.7669,
+      0.7074
+    ],
+    [
+      "forge_golem_pup",
+      "polar_cub",
+      0.7391,
+      0.7375
+    ],
+    [
+      "snow_penguin",
+      "capling",
+      0.7832,
+      0.7857
+    ],
+    [
+      "forge_golem_pup",
+      "shardling",
+      0.6917,
+      0.6916
+    ],
+    [
+      "snow_penguin",
+      "moon_owl",
+      0.6919,
+      0.6595
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "forge_golem_pup": {
+      "Height": 3.3462,
+      "Length": 3.6891,
+      "PartCount": 31,
+      "Width": 2.5718
+    },
+    "snow_penguin": {
+      "Height": 3.19,
+      "Length": 2.1363,
+      "PartCount": 16,
+      "Width": 2.1319
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.019,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.002,
+          "sink": 0.002
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.02,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0.013,
+          "sink": 0.002
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q34f64": [
+        {
+          "left": "elderbark_bear",
+          "right": "snow_penguin",
+          "iou": 0.81427,
+          "bright": 0.29556,
+          "dark": 0.2674,
+          "rms": 0.28148,
+          "panel": 0.26371
+        }
+      ],
+      "above80": 1
+    },
+    {
+      "q34f64": [],
+      "above80": 0
+    }
+  ],
+  "newPairs": [],
+  "sheet": "blind.png: before then after. Order follows ids.txt. Alpha >=128 silhouette and RGB, light/dark.",
+  "maxAbsoluteDimensionDelta": {
+    "afterforge_golem_pup": 3.337860107421875e-06,
+    "aftersnow_penguin": 0.0,
+    "fiveforge_golem_pup": 2.47955322265625e-05,
+    "fivesnow_penguin": 0.0
+  },
+  "panel": [
+    [
+      "snow_penguin",
+      "elderbark_bear",
+      0.81427,
+      0.7618,
+      0.26371,
+      0.27965
+    ],
+    [
+      "forge_golem_pup",
+      "polar_cub",
+      0.77437,
+      0.77016,
+      0.40477,
+      0.39399
+    ],
+    [
+      "snow_penguin",
+      "capling",
+      0.7707,
+      0.76534,
+      0.33866,
+      0.33323
+    ],
+    [
+      "forge_golem_pup",
+      "shardling",
+      0.73112,
+      0.73803,
+      0.39473,
+      0.38849
+    ],
+    [
+      "snow_penguin",
+      "moon_owl",
+      0.5801,
+      0.54802,
+      0.26418,
+      0.26415
+    ]
+  ],
+  "panelSheet": "panel.png and panel5.png, Pets color #4A7FA8, before left after right.",
+  "max3view": [
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ],
+    [
+      0.7896,
+      "cloud_courier",
+      "sir_briar"
+    ]
+  ],
+  "maxChanged3view": [
+    [
+      0.7832,
+      "snow_penguin",
+      "capling"
+    ],
+    [
+      0.7857,
+      "snow_penguin",
+      "capling"
+    ]
+  ],
+  "fiveMaxParts": 40,
+  "fivePanel": [
+    [
+      "forge_golem_pup",
+      "polar_cub",
+      0.81672,
+      0.79217,
+      0.40951,
+      0.377
+    ],
+    [
+      "forge_golem_pup",
+      "shardling",
+      0.79324,
+      0.78322,
+      0.4126,
+      0.3869
+    ],
+    [
+      "snow_penguin",
+      "elderbark_bear",
+      0.70911,
+      0.69734,
+      0.26433,
+      0.27759
+    ],
+    [
+      "snow_penguin",
+      "capling",
+      0.65453,
+      0.66092,
+      0.32261,
+      0.32309
+    ],
+    [
+      "snow_penguin",
+      "moon_owl",
+      0.52108,
+      0.51613,
+      0.26514,
+      0.26754
+    ]
+  ],
+  "fivePairs": [
+    1,
+    0
+  ],
+  "newPairsFive": [],
+  "reusedCards": "154 unchanged models, qa227, geometry verified at both star tiers. 12090 pairs per tier. No Studio.",
+  "partCounts": {
+    "forge": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.2
+    },
+    "sanctum": {
+      "species": 27,
+      "checked": 162,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1249.3333333333333
+    },
+    "polar": {
+      "species": 20,
+      "checked": 120,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1193.3999999999999
+    },
+    "birch": {
+      "species": 17,
+      "checked": 102,
+      "max": 37,
+      "changedCounts": 0,
+      "meanAt36": 1126.5882352941176
+    },
+    "grotto": {
+      "species": 21,
+      "checked": 126,
+      "max": 40,
+      "changedCounts": 0,
+      "meanAt36": 1158.857142857143
+    }
+  },
+  "intersectionAudit": "All block and wedge pairs checked at rest for 24 builds using SAT at 0.0001 studs. No new intersections. Removed pairs listed in sat.json.",
+  "selectedPass": {
+    "forge_golem_pup": 1,
+    "snow_penguin": 3
+  },
+  "pairSheet": "pair.png. Top base, bottom max. Before left, after right. Masks under color views.",
+  "overlap": {
+    "scores": [
+      {
+        "highest": {
+          "left": "elderbark_bear",
+          "right": "snow_penguin",
+          "iou": 0.81427,
+          "bright": 0.29556,
+          "dark": 0.2674,
+          "rms": 0.28148,
+          "panel": 0.26371
+        },
+        "highPairs": [
+          {
+            "left": "elderbark_bear",
+            "right": "snow_penguin",
+            "iou": 0.81427,
+            "bright": 0.29556,
+            "dark": 0.2674,
+            "rms": 0.28148,
+            "panel": 0.26371
+          }
+        ]
+      },
+      {
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "seraph_owl",
+          "iou": 0.79796,
+          "bright": 0.39799,
+          "dark": 0.39101,
+          "rms": 0.3945,
+          "panel": 0.3826
+        },
+        "highPairs": []
+      }
+    ],
+    "scores5": [
+      {
+        "highest": {
+          "left": "forge_golem_pup",
+          "right": "polar_cub",
+          "iou": 0.81672,
+          "bright": 0.42434,
+          "dark": 0.41637,
+          "rms": 0.42035,
+          "panel": 0.40951
+        },
+        "highPairs": [
+          {
+            "left": "forge_golem_pup",
+            "right": "polar_cub",
+            "iou": 0.81672,
+            "bright": 0.42434,
+            "dark": 0.41637,
+            "rms": 0.42035,
+            "panel": 0.40951
+          }
+        ]
+      },
+      {
+        "highest": {
+          "left": "guardian_lion_pup",
+          "right": "dream_tapir",
+          "iou": 0.79924,
+          "bright": 0.29443,
+          "dark": 0.30716,
+          "rms": 0.3008,
+          "panel": 0.28862
+        },
+        "highPairs": []
+      }
+    ]
+  },
+  "specs": "32 passed, 0 failed, 1 trade preview skipped (Model:GetBoundingBox unavailable in Lune). See finalcheck.log.",
+  "clearance": "Pass three penguin feet fitted to clear the automatic belly overlay by 0.0214 studs."
+}

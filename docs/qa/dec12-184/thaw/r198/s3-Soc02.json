@@ -1,0 +1,88 @@
+{
+ "before": 1,
+ "name": "Soc02.spec",
+ "res": {
+  "skipped": 0,
+  "passed": 15,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02 unit: zones from the players on the server, chain order, uniform pick",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02 unit: a comet fades after 3 minutes unclaimed, never while reserved or cracked",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02 unit: plain announcement texts; the comet titles are live",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC2 rev 110 comet odds: one tier up, never below Rare, in every zone",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC2 rev 110 comet roll: sampled tiers follow the comet odds; Starfall 1 in 10",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > CNT-02-AC5 rev 110 Starfall is comet-only: never in an ordinary roll; rev 122 earns as Normal",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC2 rev 110 rests: a comet obeys them; all resting gives Rare or Epic",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC2 rev 110 the Bestiary shows the comet odds and Starfall's source",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > CNT-02-AC5 rev 110 Starfall: a look like the others, counted in titles and the album",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC3 rev 110 fall: one shared path, it lands at the impact time, shake only near",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC3 impact cleanup follows server time even on late frames",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC3 unit (closing fix 2026-12-10): the shockwave is a square frame of 4 bars that butt",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC1 engine: one comet in an unlocked zone, one announcement, reserve, 3 min fade",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02 engine: a comet grant pays `Comet`, counts stats.comets, logs CometClaimed, Stargazer",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "Soc02.spec > SOC-02-AC3 engine rev 110: it falls first; the block appears only at the impact",
+    "ok": true
+   }
+  ]
+ },
+ "ok": true,
+ "after": 1
+}

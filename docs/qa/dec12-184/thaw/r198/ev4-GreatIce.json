@@ -1,0 +1,128 @@
+{
+ "before": 1,
+ "res": {
+  "skipped": 1,
+  "passed": 22,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC1 gap(u) = min(120, 10 - 50 ln(1 - u)) minutes, always 10..120",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC1 the clock counts only while an open player stands in the Heartwood",
+    "ok": true
+   },
+   {
+    "skipped": true,
+    "err": "needs the sources (the offline runner)",
+    "name": "GreatIce.spec > SCAR-06-AC1 before the announcement nothing about the next event is replicated",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC2 eligibility: 600 s of presence, an open Heartwood, under 2 this UTC day",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC2 presence grows only inside with an open Heartwood; a rejoin starts at 0",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC2 leaving at 99 %: nothing for the leaver, their melt stays in the total",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC3 100,000 reward rolls: Legendary 58.0, Mythic 26.4, Celestial 10.6, Transcendent 4.0, Divine 1.1",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC3 the roll passes the area inner; inner-only species are in its pools",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC3 Coins: max(300 s income, 400 x Scar base x mult) x clamp(share x n); half otherwise",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC3 outcomes: full, coins (presence / cap / share), nothing for a watcher",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC3 greatIce.n counts to 2 and resets on a new UTC day; sanitize repairs it",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC4 work = 165 x n^0.9, lines clamp(n + 4, 8, 20) (built: at most 10 a face)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC4 at a burst n is the last layer's melters: idle players do not raise later phases",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC9 the Great Ice melts at the reference pace: every kit at the canon's seconds per spot",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC9 a starter and a zone 8 kit spend the same beam time (165 x n^-0.1 s each)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC9 never a meter, brittle, shatter or an instant layer, in any mode or kit",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC9 Twin Beam still applies at the reference pace (owner answer 2)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06 exploits: AFK and watchers get nothing; alts are separate players; no client input",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06 a forged trace from outside the court is out of reach (Systems/Ice reach + R21)",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC7 Radiant: a known event-only, visual-only look, kept on load",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC7 Radiant reads pearl and warm gold, apart from Golden; pale gold ice",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06-AC7 the Radiant swatch reads Great Ice; Scar Legendary+ species show X% of Great Ice",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "GreatIce.spec > SCAR-06 config and text: lead 45 s, presence 600 s, cap 2, the minimal toasts",
+    "ok": true
+   }
+  ]
+ },
+ "name": "GreatIce.spec",
+ "after": 1
+}

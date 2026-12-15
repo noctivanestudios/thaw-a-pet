@@ -1,0 +1,1 @@
+[{"ok":false,"frac":0.27,"after":0,"taken":14,"reason":"too far","before":0,"post":0.27,"seq":14,"case":"range"},{"ok":false,"frac":0.53,"after":0,"taken":15,"reason":"face","before":0,"post":0.53,"seq":15,"case":"face"},{"ok":false,"frac":0.84,"after":0,"taken":16,"reason":"moved","before":0,"post":0.8400000000000001,"seq":16,"case":"movement"}]

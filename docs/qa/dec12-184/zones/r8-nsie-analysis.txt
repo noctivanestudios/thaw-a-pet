@@ -1,0 +1,26 @@
+r8-nsie-amber dressing model OBBs 196 minimum bottom -0.909 beyond x=119.5 [('Edge/rock8', 119.9)]
+  Walls/WLedge9 vs Dressing/Edge/rock8 visible parts 1 4 worst penetration 0.703 ('WLedge9', 'Stone2') count>.60 1
+r8-nsie-birch dressing model OBBs 191 minimum bottom -0.546 beyond x=119.5 [('Edge/rock12', 119.52)]
+r8-nsie-coral dressing model OBBs 200 minimum bottom -0.634 beyond x=119.5 []
+r8-nsie-forge dressing model OBBs 185 minimum bottom -0.8 beyond x=119.5 []
+r8-nsie-grotto dressing model OBBs 184 minimum bottom -0.576 beyond x=119.5 []
+  Dressing/Cover vs Dressing/MushroomToad visible parts 12 19 worst penetration 1.400 ('CapCrown', 'Cap') count>.60 3
+  Walls/ELedge9 vs Dressing/Edge/rock15 visible parts 1 4 worst penetration 1.034 ('ELedge9', 'Pebble') count>.60 2
+  Dressing/HideoutCrag vs Dressing/CaveGrotto visible parts 13 24 worst penetration 0.721 ('BackB2', 'Roof') count>.60 2
+r8-nsie-pine dressing model OBBs 198 minimum bottom -0.658 beyond x=119.5 [('Edge/pine19', 120.63)]
+  Walls/ELedge1 vs Dressing/Edge/pine10 visible parts 1 7 worst penetration 0.000 ('-', '-') count>.60 0
+  Dressing/Edge/pine10 vs Boundary/East visible parts 7 0 worst penetration 0.000 ('-', '-') count>.60 0
+  Walls/E vs Dressing/Edge/pine10 visible parts 1 7 worst penetration 0.000 ('-', '-') count>.60 0
+  Walls/ELedge1Snow vs Dressing/Edge/pine10 visible parts 1 7 worst penetration 0.000 ('-', '-') count>.60 0
+  Landmark vs Dressing/Cluster38/log1 visible parts 211 5 worst penetration 0.000 ('Slab1', 'Trunk') count>.60 0
+r8-nsie-polar dressing model OBBs 187 minimum bottom -0.35 beyond x=119.5 [('Edge/drift13', 127.33), ('Edge/drift17', 120.31), ('Edge/drift22', 119.54)]
+  Dressing/Edge/drift13 vs Boundary/East visible parts 5 0 worst penetration 0.000 ('-', '-') count>.60 0
+  Walls/E vs Dressing/Edge/drift13 visible parts 1 5 worst penetration 1.357 ('E', 'Crest') count>.60 2
+  Walls/ELedge5 vs Dressing/Edge/drift13 visible parts 1 5 worst penetration 1.357 ('ELedge5', 'Crest') count>.60 3
+  Walls/ELedge2 vs Dressing/Edge/drift22 visible parts 1 5 worst penetration 1.172 ('ELedge2', 'Crest') count>.60 3
+  Walls/ELedge9 vs Dressing/Edge/drift17 visible parts 1 5 worst penetration 1.076 ('ELedge9', 'Crest') count>.60 3
+  Dressing/Edge/drift17 vs Boundary/East visible parts 5 0 worst penetration 0.000 ('-', '-') count>.60 0
+  Walls/ELedge4 vs Dressing/Edge/snowPine12 visible parts 1 10 worst penetration 0.000 ('-', '-') count>.60 0
+  Dressing/Edge/snowPine12 vs Boundary/East visible parts 10 0 worst penetration 0.000 ('-', '-') count>.60 0
+  Walls/E vs Dressing/Edge/snowPine12 visible parts 1 10 worst penetration 0.000 ('-', '-') count>.60 0
+r8-nsie-sanctum dressing model OBBs 273 minimum bottom -0.876 beyond x=119.5 [('Edge/willow19', 119.58)]

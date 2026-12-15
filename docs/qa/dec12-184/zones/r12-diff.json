@@ -1,0 +1,23 @@
+[
+    {
+        "part":  "NWFace13",
+        "from":  "e3d9c1",
+        "to":  "e6b24a",
+        "sameCF":  true,
+        "sameSize":  true
+    },
+    {
+        "part":  "NEFace83",
+        "from":  "cdc2a7",
+        "to":  "e6b24a",
+        "sameCF":  true,
+        "sameSize":  true
+    },
+    {
+        "part":  "NEFace102",
+        "from":  "d9d2c0",
+        "to":  "e6b24a",
+        "sameCF":  true,
+        "sameSize":  true
+    }
+]

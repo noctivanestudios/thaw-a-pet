@@ -1,0 +1,911 @@
+{
+  "sourceChecksums": {
+    "ReplicatedStorage.Shared.Config.Archetypes": 2172333236,
+    "ReplicatedStorage.Shared.Logic.CatchLogic": 1229510225,
+    "ServerScriptService.Server.Systems.AdminInbox": 2283476176,
+    "ServerScriptService.Server.Systems.Catch": 432296447,
+    "ServerScriptService.Server.Systems.Movement": 1703680054,
+    "ServerScriptService.Server.Systems.QA": 1583481859,
+    "ServerStorage.Tests.QA.spec": 179607543,
+    "StarterPlayer.StarterPlayerScripts.Client.Controllers.CatchController": 1183668105
+  },
+  "before": {
+    "sources": 690,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 690
+  },
+  "afterVsStart": {
+    "sources": 688,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [
+      "ServerStorage.WorldBuilders.Hub",
+      "StarterPlayer.StarterPlayerScripts.Client.Controllers.SpotlightController"
+    ],
+    "buffers": 688
+  },
+  "afterVsCurrent": {
+    "sources": 690,
+    "checked": 690,
+    "extra": [
+      "ReplicatedFirst.ScratchSilence",
+      "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+    ],
+    "missing": [],
+    "drafts": [],
+    "diff": [],
+    "buffers": 690
+  },
+  "tests": {
+    "Catch.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 59,
+      "fail": 0
+    },
+    "Movement.spec": {
+      "skip": 0,
+      "bad": [],
+      "pass": 6,
+      "fail": 0
+    },
+    "QA.spec": {
+      "skip": 0,
+      "a": [
+        {
+          "skipped": false,
+          "name": "QA.spec > the gate: Studio plus the UserId allowlist",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "QA.spec > a non-Studio call is refused before any command runs",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "QA.spec > a player off the allowlist cannot be changed",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "QA.spec > rev 160b engine: the QA species commands refuse a shelved species with nil",
+          "ok": true
+        },
+        {
+          "skipped": false,
+          "name": "QA.spec > audit 05c #3 engine: runTests refuses an unknown or unlisted target and a second run",
+          "ok": true
+        }
+      ],
+      "pass": 5,
+      "fail": 0
+    }
+  },
+  "pointer": {
+    "tap": [
+      781,
+      548
+    ],
+    "trace": [
+      1262,
+      463
+    ],
+    "confirmed": true,
+    "synced": true,
+    "before": 0,
+    "after": 0.03094088202321565
+  },
+  "groundAfterPMole": [
+    [
+      "Workspace.World.Biomes.Biome_amber.Ground.Base",
+      0,
+      9.028924942016602
+    ],
+    [
+      "Workspace.World.Biomes.Biome_amber.Ground.Base",
+      0,
+      9.651989936828613
+    ]
+  ],
+  "logServer": {
+    "logs": {
+      "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+      "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+      "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+      "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "logClient": {
+    "logs": {
+      "[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Custom back to Enum.CameraType.Scriptable": 1,
+      "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+    },
+    "sounds": {
+      "playing": 0,
+      "all": 0
+    }
+  },
+  "samples": {
+    "DFawn": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "birch_fawn",
+      "archetype": "runner",
+      "trial": 3.633640900021419,
+      "grant": 1,
+      "hold": 3.0364704000286293,
+      "target": 3,
+      "ratio": 1.0121568000095431,
+      "server": [
+        7,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        116,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 60.02709539051096,
+      "stuns": 0
+    },
+    "DMoss": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "moss_bun",
+      "archetype": "jumper",
+      "trial": 3.432274499995401,
+      "grant": 1,
+      "hold": 3.0510668999969495,
+      "target": 3,
+      "ratio": 1.017022299998983,
+      "server": [
+        17,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        159,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 59.953302603810386,
+      "stuns": 0
+    },
+    "DMole": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "dusty_mole",
+      "archetype": "runner",
+      "trial": 6.666184500005329,
+      "grant": 1,
+      "hold": 6.183795099995332,
+      "target": 4.597313551263947,
+      "ratio": 1.3450888287346012,
+      "server": [
+        25,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        356,
+        6
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.976749761974695,
+      "stuns": 0
+    },
+    "DMeerkat": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "lookout_meerkat",
+      "archetype": "jumper",
+      "trial": 5.849018600012641,
+      "grant": 1,
+      "hold": 4.68333919998724,
+      "target": 4.597313551263947,
+      "ratio": 1.0187121560807273,
+      "server": [
+        18,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        252,
+        13
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.98082881044588,
+      "stuns": 0
+    },
+    "DGrub": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "wiggle_grub",
+      "archetype": "trickster",
+      "trial": 5.765209000004688,
+      "grant": 1,
+      "hold": 5.034056799985701,
+      "target": 4.92357451296655,
+      "ratio": 1.0224394465297904,
+      "server": [
+        10,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        170,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 60.00179273857086,
+      "stuns": 0
+    },
+    "DForge": {
+      "zone": "forge",
+      "gear": "32/20",
+      "species": "cinder_chick",
+      "archetype": "jumper",
+      "trial": 3.4670857999881264,
+      "grant": 1,
+      "hold": 3.0862071999919136,
+      "target": 3.0658327580305142,
+      "ratio": 1.0066456468990461,
+      "server": [
+        5,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        162,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 33.50920083100083,
+      "score": 0,
+      "frequency": 60.048043619882655,
+      "stuns": 0
+    },
+    "DSlow": {
+      "zone": "forge",
+      "gear": "20/20",
+      "species": "cinder_chick",
+      "archetype": "jumper",
+      "trial": 3.899628399987705,
+      "grant": 1,
+      "hold": 3.518404000006849,
+      "target": 3.4574497372726682,
+      "ratio": 1.0176298333644795,
+      "server": [
+        17,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        192,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 32.26860986462191,
+      "score": 0,
+      "frequency": 59.95106355044346,
+      "stuns": 0
+    },
+    "DEmber": {
+      "zone": "forge",
+      "gear": "32/20",
+      "species": "ember_salamander",
+      "archetype": "runner",
+      "trial": 3.448321300005773,
+      "grant": 1,
+      "hold": 3.0673416999680923,
+      "target": 3.0658327580305142,
+      "ratio": 1.0004921801209234,
+      "server": [
+        15,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        163,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 30.999733308205833,
+      "score": 0,
+      "frequency": 59.98706622005259,
+      "stuns": 0
+    },
+    "DExpected": {
+      "zone": "forge",
+      "gear": "19/12",
+      "species": "ember_salamander",
+      "archetype": "runner",
+      "trial": 9.299056999996537,
+      "grant": 1,
+      "hold": 8.917827600006714,
+      "target": 8.893062120759557,
+      "ratio": 1.0027848089792766,
+      "server": [
+        11,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        512,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 34.729742952936675,
+      "score": 0,
+      "frequency": 59.99899269052279,
+      "stuns": 0
+    },
+    "PFawn": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "birch_fawn",
+      "archetype": "runner",
+      "trial": 3.4824390999856405,
+      "grant": 1,
+      "hold": 3.0495455999916885,
+      "target": 3,
+      "ratio": 1.0165151999972295,
+      "server": [
+        7,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        120,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 59.988900414255276,
+      "stuns": 0
+    },
+    "PMoss": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "moss_bun",
+      "archetype": "jumper",
+      "trial": 3.400881000008667,
+      "grant": 1,
+      "hold": 3.0181985999806784,
+      "target": 3,
+      "ratio": 1.0060661999935594,
+      "server": [
+        15,
+        0
+      ],
+      "floorEligible": null,
+      "render": [
+        158,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 60.0009620520093,
+      "stuns": 0
+    },
+    "PMole": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "dusty_mole",
+      "archetype": "runner",
+      "trial": 6.766906300006667,
+      "grant": 1,
+      "hold": 6.168927999974694,
+      "target": 4.597313551263947,
+      "ratio": 1.3418549618567264,
+      "server": [
+        20,
+        2
+      ],
+      "floorEligible": null,
+      "render": [
+        359,
+        13
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.97474398658588,
+      "stuns": 0
+    },
+    "PMeerkat": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "lookout_meerkat",
+      "archetype": "jumper",
+      "trial": 5.960843899985775,
+      "grant": 1,
+      "hold": 4.694970899993787,
+      "target": 4.597313551263947,
+      "ratio": 1.021242264126838,
+      "server": [
+        10,
+        2
+      ],
+      "floorEligible": [
+        8,
+        0
+      ],
+      "render": [
+        280,
+        41
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.984250663185776,
+      "stuns": 0
+    },
+    "PGrub": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "wiggle_grub",
+      "archetype": "trickster",
+      "trial": 5.727940399985528,
+      "grant": 1,
+      "hold": 4.997870499942219,
+      "target": 4.92357451296655,
+      "ratio": 1.0150898471791188,
+      "server": [
+        9,
+        0
+      ],
+      "floorEligible": [
+        9,
+        0
+      ],
+      "render": [
+        172,
+        7
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.973756399993356,
+      "stuns": 0
+    },
+    "PForge": {
+      "zone": "forge",
+      "gear": "32/20",
+      "species": "cinder_chick",
+      "archetype": "jumper",
+      "trial": 3.5609505000174977,
+      "grant": 1,
+      "hold": 3.0795545000047424,
+      "target": 3.0658327580305142,
+      "ratio": 1.004475698140509,
+      "server": [
+        9,
+        1
+      ],
+      "floorEligible": [
+        8,
+        0
+      ],
+      "render": [
+        169,
+        7
+      ],
+      "runningStalls": 0,
+      "runningMax": 33.51465723442906,
+      "score": 0,
+      "frequency": 59.9963899733283,
+      "stuns": 0
+    },
+    "PSlow": {
+      "zone": "forge",
+      "gear": "20/20",
+      "species": "cinder_chick",
+      "archetype": "jumper",
+      "trial": 3.84510620002402,
+      "grant": 1,
+      "hold": 3.4641477000014858,
+      "target": 3.4574497372726682,
+      "ratio": 1.001937255271309,
+      "server": [
+        20,
+        0
+      ],
+      "floorEligible": [
+        20,
+        0
+      ],
+      "render": [
+        187,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 32.52315786805264,
+      "score": 0,
+      "frequency": 59.996724871160005,
+      "stuns": 0
+    },
+    "PEmber": {
+      "zone": "forge",
+      "gear": "32/20",
+      "species": "ember_salamander",
+      "archetype": "runner",
+      "trial": 3.474251899984665,
+      "grant": 1,
+      "hold": 3.093353099980159,
+      "target": 3.0658327580305142,
+      "ratio": 1.0089764654896973,
+      "server": [
+        15,
+        0
+      ],
+      "floorEligible": [
+        15,
+        0
+      ],
+      "render": [
+        165,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 30.75590802870755,
+      "score": 0,
+      "frequency": 60.009627368332644,
+      "stuns": 0
+    },
+    "PExpected": {
+      "zone": "forge",
+      "gear": "19/12",
+      "species": "ember_salamander",
+      "archetype": "runner",
+      "trial": 10.045992100000149,
+      "grant": 1,
+      "hold": 8.982401899998077,
+      "target": 8.893062120759557,
+      "ratio": 1.01004600867793,
+      "server": [
+        11,
+        0
+      ],
+      "floorEligible": [
+        11,
+        0
+      ],
+      "render": [
+        496,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 35.2,
+      "score": 0,
+      "frequency": 59.98014394738784,
+      "stuns": 0
+    },
+    "PGround": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "dusty_mole",
+      "archetype": "runner",
+      "trial": 6.5121658999996725,
+      "grant": 1,
+      "hold": 6.131102899996331,
+      "target": 4.597313551263947,
+      "ratio": 1.3336273089989037,
+      "server": [
+        27,
+        0
+      ],
+      "floorEligible": [
+        27,
+        0
+      ],
+      "render": [
+        346,
+        0
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.99930572424801,
+      "stuns": 0
+    },
+    "PRepeat": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "dusty_mole",
+      "archetype": "runner",
+      "trial": 6.643943500006571,
+      "grant": 1,
+      "hold": 6.146398399990285,
+      "target": 4.597313551263947,
+      "ratio": 1.3369543607267,
+      "server": [
+        23,
+        0
+      ],
+      "floorEligible": [
+        23,
+        0
+      ],
+      "render": [
+        353,
+        6
+      ],
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 59.99926761200009,
+      "stuns": 0
+    },
+    "PZone8": {
+      "zone": "sanctum",
+      "gear": "34/21",
+      "species": "shrine_sparrow",
+      "archetype": "flyer",
+      "trial": 15.729128599981777,
+      "grant": 1,
+      "hold": 14.21420540003339,
+      "target": 14.0980866604559,
+      "ratio": 1.0082364892750442,
+      "server": [
+        41,
+        0
+      ],
+      "floorEligible": [
+        41,
+        0
+      ],
+      "render": [
+        623,
+        8
+      ],
+      "runningStalls": 0,
+      "runningMax": 49.6,
+      "score": 0,
+      "frequency": 60.00141049810641,
+      "stuns": 0
+    },
+    "KFawn": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "birch_fawn",
+      "archetype": "runner",
+      "trial": 4.611639799986733,
+      "grant": 1,
+      "hold": 3.083930999971926,
+      "target": 3,
+      "ratio": 1.027976999990642,
+      "server": [
+        6,
+        0
+      ],
+      "floorEligible": [
+        6,
+        0
+      ],
+      "render": [
+        69,
+        2
+      ],
+      "keys": 149,
+      "moved": 149,
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 59.9812987275598,
+      "stuns": 0
+    },
+    "KMoss": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "moss_bun",
+      "archetype": "jumper",
+      "trial": 34.01104549999582,
+      "grant": 0,
+      "hold": 2.4172971000371035,
+      "target": 3,
+      "ratio": 0.8057657000123678,
+      "server": [
+        0,
+        0
+      ],
+      "floorEligible": [
+        0,
+        0
+      ],
+      "render": [
+        107,
+        0
+      ],
+      "keys": 842,
+      "moved": 842,
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 60.007275270454485,
+      "stuns": 0
+    },
+    "KMole": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "dusty_mole",
+      "archetype": "runner",
+      "trial": 14.893141799984733,
+      "grant": 1,
+      "hold": 8.246990000018851,
+      "target": 4.597313551263947,
+      "ratio": 1.7938715530402516,
+      "server": [
+        10,
+        0
+      ],
+      "floorEligible": [
+        10,
+        0
+      ],
+      "render": [
+        307,
+        1
+      ],
+      "keys": 604,
+      "moved": 604,
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 60.00522241598961,
+      "stuns": 0
+    },
+    "KMeerkat": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "lookout_meerkat",
+      "archetype": "jumper",
+      "trial": 34.00649559998419,
+      "grant": 0,
+      "hold": 3.5766018999903464,
+      "target": 4.597313551263947,
+      "ratio": 0.77797649868955,
+      "server": [
+        5,
+        0
+      ],
+      "floorEligible": [
+        5,
+        0
+      ],
+      "render": [
+        156,
+        0
+      ],
+      "keys": 841,
+      "moved": 841,
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 60.0064161606522,
+      "stuns": 0
+    },
+    "KGrub": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "wiggle_grub",
+      "archetype": "trickster",
+      "trial": 15.460072000016226,
+      "grant": 1,
+      "hold": 6.914204399979208,
+      "target": 4.92357451296655,
+      "ratio": 1.404305831417846,
+      "server": [
+        14,
+        0
+      ],
+      "floorEligible": [
+        14,
+        0
+      ],
+      "render": [
+        277,
+        1
+      ],
+      "keys": 601,
+      "moved": 601,
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 60.00035961672498,
+      "stuns": 0
+    },
+    "HoldMoss": {
+      "zone": "birch",
+      "gear": "0/0",
+      "species": "moss_bun",
+      "archetype": "jumper",
+      "trial": 3.609424399997806,
+      "grant": 1,
+      "hold": 3.016248200001428,
+      "target": 3,
+      "ratio": 1.0054160666671426,
+      "server": [
+        4,
+        0
+      ],
+      "floorEligible": [
+        4,
+        0
+      ],
+      "render": [
+        170,
+        0
+      ],
+      "keys": 202,
+      "moved": 202,
+      "runningStalls": 0,
+      "runningMax": 16,
+      "score": 0,
+      "frequency": 59.98479207355331,
+      "stuns": 0
+    },
+    "HoldMeerkat": {
+      "zone": "amber",
+      "gear": "5/3",
+      "species": "lookout_meerkat",
+      "archetype": "jumper",
+      "trial": 14.86219230000279,
+      "grant": 1,
+      "hold": 7.463920800019987,
+      "target": 4.597313551263947,
+      "ratio": 1.6235396426175717,
+      "server": [
+        19,
+        0
+      ],
+      "floorEligible": [
+        19,
+        0
+      ],
+      "render": [
+        406,
+        0
+      ],
+      "keys": 812,
+      "moved": 812,
+      "runningStalls": 0,
+      "runningMax": 20.8,
+      "score": 0,
+      "frequency": 60.00681007446329,
+      "stuns": 0
+    }
+  }
+}

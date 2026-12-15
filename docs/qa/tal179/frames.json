@@ -1,0 +1,1994 @@
+{
+ "1": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "258, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "378, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": true,
+   "sz": "456.844452, 28.8533325",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": true,
+   "sz": "640.931091, 40.5866661",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "390, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": true,
+   "sz": "397.193909, 29.8829269",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": true,
+   "sz": "544.5, 36",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "328, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "335, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  }
+ ],
+ "2": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "258, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "378, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": true,
+   "sz": "456.844452, 28.8533325",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": true,
+   "sz": "640.931091, 40.5866661",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "390, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": true,
+   "sz": "397.193909, 29.8829269",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": true,
+   "sz": "544.5, 36",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "328, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "335, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  }
+ ],
+ "2-off": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "258, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "378, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": true,
+   "sz": "456.844452, 28.8533325",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": true,
+   "sz": "640.931091, 40.5866661",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "390, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": true,
+   "sz": "397.193909, 29.8829269",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": true,
+   "sz": "544.5, 36",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "328, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "335, 24",
+   "title": "Mosscoat Badger",
+   "txt": "On show: Cooling +5%"
+  }
+ ],
+ "3": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "258, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "378, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": true,
+   "sz": "456.844452, 28.8533325",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": true,
+   "sz": "640.931091, 40.5866661",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "390, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": true,
+   "sz": "397.193909, 29.8829269",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": true,
+   "sz": "544.5, 36",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "328, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "335, 24",
+   "title": "Dawnmane Qilin",
+   "txt": "On show: Thaw speed +48% (max)"
+  }
+ ],
+ "4": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "258, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "378, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "414, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "372, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": true,
+   "sz": "456.844452, 28.8533325",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": true,
+   "sz": "640.931091, 40.5866661",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "390, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": true,
+   "sz": "397.193909, 29.8829269",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": true,
+   "sz": "544.5, 36",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "328, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": true,
+   "sz": "335, 24",
+   "title": "Eclipse Owlbear",
+   "txt": "On show: Thaw speed +20% (max)"
+  }
+ ],
+ "5": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": false,
+   "sz": "310.17334, 28.8533325",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": false,
+   "sz": "436.306671, 40.5866661",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": false,
+   "sz": "321.241455, 29.8829269",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": false,
+   "sz": "387, 36",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "f2f7ff",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "258, 24",
+   "title": "Puddlehop",
+   "txt": ""
+  }
+ ],
+ "6": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": false,
+   "sz": "436.406677, 28.8533325",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": false,
+   "sz": "613.873352, 40.5866661",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": false,
+   "sz": "451.979279, 29.8829269",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": false,
+   "sz": "544.5, 36",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Barkquill",
+   "txt": ""
+  }
+ ],
+ "7": [
+  {
+   "body": "264, 452",
+   "card": "296, 532",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    320,
+    548
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "568, 220",
+   "card": "600, 300",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    666,
+    316
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    705,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "568, 184",
+   "card": "600, 264",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    685,
+    280
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "568, 227",
+   "card": "600, 307",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    750,
+    323
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "568, 265",
+   "card": "600, 345",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    832,
+    361
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "682.862244, 424.38446",
+   "card": "721.333313, 520.562195",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    959,
+    541
+   ],
+   "h": 21,
+   "overlaps": [],
+   "scale": 1.2022222222222223,
+   "seen": false,
+   "sz": "436.406677, 28.8533325",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "960.551086, 598.65332",
+   "card": "1014.66663, 733.9422",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1179,
+    761
+   ],
+   "h": 30,
+   "overlaps": [],
+   "scale": 1.691111111111111,
+   "seen": false,
+   "sz": "613.873352, 40.5866661",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "582, 431",
+   "card": "614, 511",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1365,
+    710
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "823.025635, 635.012207",
+   "card": "862.869507, 734.621948",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 22,
+   "overlaps": [],
+   "scale": 1.2451219512195122,
+   "seen": false,
+   "sz": "451.979279, 29.8829269",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "814.5, 615",
+   "card": "862.5, 735",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    1919,
+    1021
+   ],
+   "h": 27,
+   "overlaps": [],
+   "scale": 1.5,
+   "seen": false,
+   "sz": "544.5, 36",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "334, 654",
+   "card": "366, 734",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    390,
+    750
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  },
+  {
+   "body": "504, 704",
+   "card": "536, 784",
+   "color": "aeb8c9",
+   "detail": true,
+   "fit": true,
+   "font": 18,
+   "frame": [
+    560,
+    800
+   ],
+   "h": 18,
+   "overlaps": [],
+   "scale": 1,
+   "seen": false,
+   "sz": "363, 24",
+   "title": "Ripple Otter",
+   "txt": ""
+  }
+ ]
+}

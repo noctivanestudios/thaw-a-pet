@@ -1,0 +1,214 @@
+[
+ {
+  "view": [
+   666,
+   374
+  ],
+  "same": false,
+  "lore": false,
+  "id": "radiant_sentinel",
+  "lines": "Radiant Scar | Heartwood only",
+  "warnings": [],
+  "body": [
+   560,
+   240
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     391,
+     18
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     216,
+     18
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     254,
+     175
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#147 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   94,
+   64
+  ],
+  "detail": [
+   560,
+   240
+  ],
+  "n": 147
+ },
+ {
+  "view": [
+   666,
+   374
+  ],
+  "same": false,
+  "lore": false,
+  "id": "gildhorn_stag",
+  "lines": "Radiant Scar | Heartwood only",
+  "warnings": [],
+  "body": [
+   560,
+   240
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     391,
+     18
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     216,
+     18
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     254,
+     175
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#148 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   94,
+   64
+  ],
+  "detail": [
+   560,
+   240
+  ],
+  "n": 148
+ },
+ {
+  "view": [
+   666,
+   374
+  ],
+  "same": false,
+  "lore": false,
+  "id": "lumenbark_bear",
+  "lines": "Radiant Scar | Heartwood only",
+  "warnings": [],
+  "body": [
+   560,
+   240
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     391,
+     18
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     216,
+     18
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     254,
+     175
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#150 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   94,
+   64
+  ],
+  "detail": [
+   560,
+   240
+  ],
+  "n": 150
+ },
+ {
+  "view": [
+   666,
+   374
+  ],
+  "same": false,
+  "lore": false,
+  "id": "wandering_bellshrine",
+  "lines": "Radiant Scar | Heartwood only",
+  "warnings": [],
+  "body": [
+   560,
+   240
+  ],
+  "labels": [
+   {
+    "group": "Habitat",
+    "text": "Radiant Scar | Heartwood only",
+    "size": [
+     391,
+     18
+    ],
+    "color": "f2f7ff",
+    "px": 18,
+    "fit": true,
+    "name": "Line1",
+    "font": "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal }",
+    "bounds": [
+     216,
+     18
+    ],
+    "trunc": "None",
+    "clip": false,
+    "pos": [
+     254,
+     175
+    ]
+   }
+  ],
+  "found": "0 / 155 found",
+  "title": "#151 ???",
+  "heart": true,
+  "dex": false,
+  "pos": [
+   94,
+   64
+  ],
+  "detail": [
+   560,
+   240
+  ],
+  "n": 151
+ }
+]

@@ -1,0 +1,110 @@
+{
+  "report": {
+    "thaws": [
+      [
+        "36975bcc-8ecf",
+        "birch_fawn",
+        true,
+        117.49945909999951
+      ]
+    ],
+    "toasts": [
+      [
+        "achievement",
+        {
+          "items": [
+            {
+              "name": "Explorer",
+              "tier": 1,
+              "id": "gen.zones",
+              "scope": "general",
+              "reward": {
+                "id": "explorer",
+                "kind": "title",
+                "name": "Explorer"
+              }
+            },
+            {
+              "name": "Explorer",
+              "tier": 2,
+              "id": "gen.zones",
+              "scope": "general",
+              "reward": {
+                "id": "trailblazer",
+                "kind": "title",
+                "name": "Trailblazer"
+              }
+            },
+            {
+              "name": "Heat Seeker",
+              "tier": 1,
+              "id": "gen.heater",
+              "scope": "general",
+              "reward": {
+                "id": "warmedUp",
+                "kind": "title",
+                "name": "Warmed Up"
+              }
+            },
+            {
+              "name": "Heat Seeker",
+              "tier": 2,
+              "id": "gen.heater",
+              "scope": "general",
+              "reward": {
+                "id": "heatSeeker",
+                "kind": "title",
+                "name": "Heat Seeker"
+              }
+            },
+            {
+              "name": "Heat Seeker",
+              "tier": 3,
+              "id": "gen.heater",
+              "scope": "general",
+              "reward": {
+                "id": "furnaceHeart",
+                "kind": "title",
+                "name": "Furnace Heart"
+              }
+            },
+            {
+              "name": "Pet Rescuer",
+              "tier": 1,
+              "id": "gen.freed",
+              "scope": "general",
+              "reward": {
+                "id": "firstThaw",
+                "kind": "title",
+                "name": "First Thaw"
+              }
+            },
+            {
+              "name": "Bigger Block",
+              "tier": 1,
+              "id": "birch.medium",
+              "scope": "zone",
+              "zone": "birch",
+              "reward": {
+                "kind": "coins",
+                "coins": 20
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "banners": [],
+    "events": []
+  },
+  "last": {
+    "LastSkippable": false,
+    "LastTier": 1,
+    "LastSkipped": false,
+    "LastSeconds": 1.52
+  },
+  "state": {
+    "beacons": 0,
+    "queued": 0
+  }
+}

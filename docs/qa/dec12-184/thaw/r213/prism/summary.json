@@ -1,0 +1,126 @@
+{
+  "base": "9d9f0fd0",
+  "changes": [
+    "c04f7c6b"
+  ],
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "prismquill"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [
+    [
+      "aurora_princess",
+      "sir_briar",
+      0.8014
+    ]
+  ],
+  "beforeAfterIoU": [
+    [
+      "barkquill",
+      "prismquill",
+      0.8084,
+      0.691
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "prismquill": {
+      "Height": 3.4895,
+      "Length": 4.0387,
+      "PartCount": 36,
+      "Width": 2.6683
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (12 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "original": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 49,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.024,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      },
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 49,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.023,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 49,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.021,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.001
+        }
+      }
+    }
+  },
+  "Cnt02": {
+    "passed": 15,
+    "failed": 0,
+    "skipped": "engine trade preview only"
+  },
+  "nearest": [
+    0.6924,
+    "geode_tortoise",
+    "prismquill"
+  ]
+}

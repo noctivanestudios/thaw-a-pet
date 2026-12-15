@@ -1,0 +1,17 @@
+ok  Jui01.spec > JUI-01-AC1 timing: one table, Common <= 1.6 s, Divine <= 3.5 s, rarer never shorter
+ok  Jui01.spec > JUI-01-AC1 effects escalate with the tier; Low effects drops flash, rays, dim, jitter
+ok  Jui01.spec > rev 123: a card's pet turns only after the card has fully appeared, easing in
+ok  Jui01.spec > JUI-01-AC1 skip: per species, to the show then the out, never longer
+ok  Jui01.spec > JUI-01 rare find: payload without a grade, find and chase rules
+ok  Jui01.spec > JUI-01 rare find: parse checks what arrives and keeps no grade
+ok  Jui01.spec > JUI-01 rare find: the queue shows one at a time, once, at most 3 waiting
+ok  Jui01.spec > JUI-01 rare find: lines name who, rarity and species, never the grade
+ok  Jui01.spec > JUI-01 rare find: every rarity colour and the line read on the banner (>= 4.5:1)
+ok  Jui01.spec > JUI-01 banner layout: every HUD frame, inside, 12 px clear, text >= 18 px on phones
+ok  Jui01.spec > JUI-01 beacons: the nearest 3 within range, 1 with Low effects
+ok  Jui01.spec > fairy reactions wait for the colour tween, or the instant burst on skip
+ok  Jui01.spec > JUI-01 order: the banner and toasts wait for the reveal card (Studio round 4)
+SKIP  Jui01.spec > JUI-01 engine: a Mythic grant sends one rareFind; S+ Common, Common and Legendary S none  -- needs Play with a player
+SKIP  Jui01.spec > JUI-01 engine: a Mythic runner gets RareChase and one rareChase; a Legendary neither  -- needs Play with a player
+passed 13, failed 0, skipped 2
+[exit 0]

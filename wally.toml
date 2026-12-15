@@ -1,0 +1,13 @@
+[package]
+name = "noctivane/thaw-a-pet"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+# Add packages with: wally search <name>, then list them here and run `wally install`.
+
+[dev-dependencies]
+
+[server-dependencies]
+ProfileStore = "lm-loleris/profilestore@1.0.3"

@@ -1,0 +1,14 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Snow",
+    "ColorMap": "rbxassetid://13570949219",
+    "NormalMap": "rbxassetid://13570866153",
+    "RoughnessMap": "rbxassetid://13570906951",
+    "StudsPerTile": 10,
+    "MaterialPattern": "Organic"
+  },
+  "attributes": {
+    "Source": "Creator Store 13591987222 (Snow)"
+  }
+}

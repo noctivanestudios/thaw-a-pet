@@ -1,0 +1,232 @@
+{
+ "longsnout": {
+  "lastSample": {
+   "heater": 1,
+   "income": 1,
+   "held": 382.3847182000027,
+   "net": 7,
+   "area": "hub",
+   "speed": 16,
+   "coins": 45
+  },
+  "index": 6,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "held": 319.5204759000044,
+    "heater": 1,
+    "income": 1,
+    "area": "hub",
+    "net": 7,
+    "t": 0.3512088000134099,
+    "speed": 16,
+    "coins": 45
+   }
+  ],
+  "key": "magnet",
+  "duration": 63.282050000008894,
+  "start": 318.31700729999284,
+  "sp": "longsnout",
+  "last": "{\"heater\":1,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128440.857051
+ },
+ "sir_briar": {
+  "lastSample": {
+   "held": 318.5038016000035,
+   "heater": 1,
+   "income": 1,
+   "area": "hub",
+   "net": 7,
+   "speed": 16,
+   "frost": 2,
+   "coins": 45
+  },
+  "index": 5,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "heater": 1,
+    "net": 7,
+    "t": 0.36713079999026377,
+    "coins": 45,
+    "frost": 2,
+    "income": 1,
+    "speed": 16,
+    "held": 255.73911130000488,
+    "area": "hub"
+   }
+  ],
+  "key": "frostAura",
+  "duration": 63.380149099990376,
+  "start": 254.76997120000306,
+  "sp": "sir_briar",
+  "last": "{\"heater\":1,\"frost\":2,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128377.325903
+ },
+ "moon_maid": {
+  "lastSample": {
+   "heater": 1,
+   "income": 1,
+   "held": 128.42710230000375,
+   "net": 7,
+   "area": "hub",
+   "speed": 16,
+   "coins": 45
+  },
+  "index": 2,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "held": 64.7130654000066,
+    "heater": 1,
+    "income": 1,
+    "area": "hub",
+    "net": 7,
+    "t": 0.36570819999906234,
+    "speed": 16,
+    "coins": 45
+   }
+  ],
+  "key": "keenNose",
+  "duration": 63.28111039999931,
+  "start": 64.36097959999461,
+  "sp": "moon_maid",
+  "last": "{\"heater\":1,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128186.915496
+ },
+ "nightveil_kitsune": {
+  "lastSample": {
+   "heater": 1,
+   "income": 1,
+   "held": 64.7130654000066,
+   "net": 7,
+   "area": "hub",
+   "speed": 16,
+   "coins": 45
+  },
+  "index": 1,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "held": 1.0152851000020746,
+    "heater": 1,
+    "income": 1,
+    "area": "hub",
+    "net": 7,
+    "t": 0.3663937000092119,
+    "speed": 16,
+    "coins": 45
+   }
+  ],
+  "key": "keenNose",
+  "duration": 63.513749999998254,
+  "start": 0.6801494999963325,
+  "sp": "nightveil_kitsune",
+  "last": "{\"heater\":1,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128123.235348
+ },
+ "walrus_pup": {
+  "lastSample": {
+   "held": 191.0580917000043,
+   "heater": 1,
+   "income": 1,
+   "area": "hub",
+   "net": 7,
+   "speed": 16,
+   "frost": 1,
+   "coins": 45
+  },
+  "index": 3,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "heater": 1,
+    "net": 7,
+    "t": 0.35115699999732897,
+    "coins": 45,
+    "frost": 1,
+    "income": 1,
+    "speed": 16,
+    "held": 128.42710230000375,
+    "area": "hub"
+   }
+  ],
+  "key": "frostAura",
+  "duration": 63.4138399999938,
+  "start": 127.80811610000092,
+  "sp": "walrus_pup",
+  "last": "{\"heater\":1,\"frost\":1,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128250.348048
+ },
+ "golden_monkey": {
+  "lastSample": {
+   "heater": 1,
+   "income": 1,
+   "held": 445.19848950000596,
+   "net": 7,
+   "area": "hub",
+   "speed": 16,
+   "coins": 45
+  },
+  "index": 7,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "held": 382.3847182000027,
+    "heater": 1,
+    "income": 1,
+    "area": "hub",
+    "net": 7,
+    "t": 0.36593360001279507,
+    "speed": 16,
+    "coins": 45
+   }
+  ],
+  "key": "magnet",
+  "duration": 63.31390240001201,
+  "start": 381.7651884999941,
+  "sp": "golden_monkey",
+  "last": "{\"heater\":1,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128504.319956
+ },
+ "beluga": {
+  "lastSample": {
+   "held": 254.73843120000674,
+   "heater": 1,
+   "income": 1,
+   "area": "hub",
+   "net": 7,
+   "speed": 16,
+   "frost": 2,
+   "coins": 45
+  },
+  "index": 4,
+  "errors": 0,
+  "samples": 124,
+  "measure": [
+   {
+    "heater": 1,
+    "net": 7,
+    "t": 0.35110960000019986,
+    "coins": 45,
+    "frost": 2,
+    "income": 1,
+    "speed": 16,
+    "held": 192.0745009000093,
+    "area": "hub"
+   }
+  ],
+  "key": "frostAura",
+  "duration": 63.214621099992655,
+  "start": 191.38869190000696,
+  "sp": "beluga",
+  "last": "{\"heater\":1,\"frost\":2,\"income\":1,\"area\":\"hub\",\"speed\":16,\"coins\":45,\"net\":7}",
+  "serverStart": 1797128313.928581
+ }
+}

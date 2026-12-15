@@ -1,0 +1,382 @@
+SpatialAudit Workspace.World.Biomes.Biome_birch.Dressing: 191 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 9
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.3x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+
+[rows / grids] 1
+  Hero                 4 of 41 in an evenly spaced line (spacing CV 0.07)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 29 x 30 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 39%, cluttered cells (10+) 0, busiest cell 7
+    421..522
+    36.....6
+    .55353..
+    44..6223
+    11.22121
+    2.2...11
+    ......52
+    ......23
+    .164.441
+    .211..21
+    24.7653.
+    33.25621
+    122.2...
+    21...112
+
+[materials] 2
+  1390 visible parts, 6 materials, 24 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 52%, Glacier/TP_Glacier 18%, Snow/TP_Snow 15%, Wood 8%, Rock/TP_Rock 7%, Grass/TP_Grass 0%
+
+SpatialAudit Workspace.World.Biomes.Biome_amber.Dressing: 196 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 10
+  Hero                                     2.9x the Hero median
+  Hero                                     1.9x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     2.1x the Hero median
+  Hero                                     1.9x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     1.9x the Hero median
+  Hero                                     0.5x the Hero median
+
+[rows / grids] 1
+  rock                 4 of 74 in an evenly spaced line (spacing CV 0.11)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 40%, cluttered cells (10+) 0, busiest cell 9
+    441...33
+    1.....42
+    415.6435
+    .3.31333
+    ........
+    1....374
+    .2...13.
+    722..41.
+    12...922
+    1..13..1
+    .2.55321
+    1.4.2222
+    .242.473
+    2321.235
+
+[materials] 2
+  1159 visible parts, 7 materials, 21 colour buckets (8 levels per channel)
+  by surface area: Sandstone/TP_Sandstone 61%, Snow/TP_Snow 24%, Glacier/TP_Glacier 12%, SmoothPlastic 2%, Wood 0%, Neon 0%, Rock/TP_Rock 0%
+
+SpatialAudit Workspace.World.Biomes.Biome_coral.Dressing: 200 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 4
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+
+[rows / grids] 1
+  Hero                 4 of 40 in an evenly spaced line (spacing CV 0.15)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 39%, cluttered cells (10+) 0, busiest cell 8
+    21...611
+    45...523
+    1123541.
+    .8..2.21
+    7...32.1
+    36...12.
+    .2.....1
+    .2...41.
+    431....2
+    18..3.25
+    12241.57
+    6..71713
+    1.2134.1
+    244..142
+
+[materials] 2
+  1632 visible parts, 6 materials, 36 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 26%, Sandstone/TP_Sandstone 23%, Glacier/TP_Glacier 23%, Snow/TP_Snow 18%, Wood 9%, Grass/TP_Grass 0%
+
+SpatialAudit Workspace.World.Biomes.Biome_pine.Dressing: 198 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 8
+  pine1                                    0.5x the pine median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.4x the Hero median
+  Hero                                     0.4x the Hero median
+
+[rows / grids] 1
+  rock                 4 of 52 in an evenly spaced line (spacing CV 0.04)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 35%, cluttered cells (10+) 2, busiest cell 10
+    431..412
+    .4...2#3
+    113.1531
+    45.8421.
+    23212311
+    3.1...51
+    ....2.21
+    21.....1
+    21...46.
+    3..3.221
+    1...4221
+    .13..34.
+    2#222173
+    253..133
+
+[materials] 2
+  1106 visible parts, 6 materials, 19 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 52%, Glacier/TP_Glacier 18%, Rock/TP_Rock 12%, Snow/TP_Snow 10%, Wood 7%, Grass/TP_Grass 0%
+
+SpatialAudit Workspace.World.Biomes.Biome_forge.Dressing: 185 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 7
+  Hero                                     0.4x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     1.8x the Hero median
+  Hero                                     2.2x the Hero median
+  Hero                                     0.3x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+
+[rows / grids] 0
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 29 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 39%, cluttered cells (10+) 0, busiest cell 7
+    25...371
+    42...251
+    13.25.45
+    42.1..45
+    2.5221.1
+    .152....
+    1.5.....
+    .15.....
+    111...12
+    23...36.
+    .111241.
+    65111461
+    235.13.5
+    211...42
+
+[materials] 2
+  1021 visible parts, 5 materials, 10 colour buckets (8 levels per channel)
+  by surface area: Rock/TP_Rock 47%, Snow/TP_Snow 23%, Glacier/TP_Glacier 20%, SmoothPlastic 7%, Neon 3%
+
+SpatialAudit Workspace.World.Biomes.Biome_grotto.Dressing: 184 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 2
+  Cover <-> MushroomToad  1.4 studs
+  HideoutCrag <-> CaveGrotto  0.7 studs
+
+[tilted] 0
+
+[scale outliers] 3
+  Hero                                     0.5x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     0.4x the Hero median
+
+[rows / grids] 0
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 29 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 40%, cluttered cells (10+) 1, busiest cell 10
+    211..132
+    44.....1
+    .....4.1
+    1..3#415
+    363.1.11
+    .3122425
+    .1......
+    .11..2.2
+    .21..745
+    .15111.1
+    53......
+    1332.55.
+    13232.6.
+    4541.611
+
+[materials] 2
+  1376 visible parts, 7 materials, 28 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 37%, Glacier/TP_Glacier 24%, Rock/TP_Rock 21%, Snow/TP_Snow 14%, Neon 4%, Glass 0%, Grass/TP_Grass 0%
+
+SpatialAudit Workspace.World.Biomes.Biome_polar.Dressing: 187 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 8
+  Hero                                     2.1x the Hero median
+  Hero                                     1.9x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     2.1x the Hero median
+  Hero                                     2.1x the Hero median
+  Hero                                     0.5x the Hero median
+  Hero                                     2.1x the Hero median
+  snowPine1                                0.5x the snowPine median
+
+[rows / grids] 2
+  drift                4 of 76 in an evenly spaced line (spacing CV 0.09)
+  Hero                 4 of 44 in an evenly spaced line (spacing CV 0.13)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 31 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 34%, cluttered cells (10+) 0, busiest cell 6
+    43...452
+    12...161
+    1..11242
+    61.12.3.
+    5.2131.1
+    1....3.1
+    ..1..523
+    2....513
+    1....331
+    4..54.13
+    41.23123
+    3..41231
+    14221144
+    561..152
+
+[materials] 2
+  971 visible parts, 6 materials, 16 colour buckets (8 levels per channel)
+  by surface area: Snow/TP_Snow 59%, SmoothPlastic 26%, Glacier/TP_Glacier 11%, Rock/TP_Rock 3%, Wood 1%, Glass 0%
+
+SpatialAudit Workspace.World.Biomes.Biome_sanctum.Dressing: 273 placed objects
+
+[floating] 0
+
+[sunk] 0
+
+[clipping] 0
+
+[tilted] 0
+
+[scale outliers] 20
+  Under10                                  0.5x the Under median
+  Under14                                  0.4x the Under median
+  Under17                                  0.4x the Under median
+  Under4                                   0.4x the Under median
+  Under5                                   0.5x the Under median
+  Under11                                  0.5x the Under median
+  Under12                                  0.3x the Under median
+  Under4                                   0.5x the Under median
+  Under5                                   0.4x the Under median
+  Under10                                  0.5x the Under median
+  Under17                                  0.5x the Under median
+  crystalSprout2                           1.8x the crystalSprout median
+  drift26                                  1.9x the drift median
+  juniper2                                 1.9x the juniper median
+  juniper2                                 1.9x the juniper median
+  juniper1                                 2.0x the juniper median
+  juniper1                                 1.9x the juniper median
+  juniper8                                 2.0x the juniper median
+  juniper9                                 2.0x the juniper median
+  juniper3                                 1.9x the juniper median
+
+[rows / grids] 1
+  Hero                 4 of 42 in an evenly spaced line (spacing CV 0.10)
+
+[mirrored] 0
+
+[density] 16
+  density map, 8 x 14 cells of 30 x 31 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 31%, cluttered cells (10+) 5, busiest cell 13
+    211..111
+    .2..1792
+    11124#73
+    ..233664
+    .211.262
+    44...331
+    ......11
+    2....524
+    31..2238
+    3..161#8
+    1.1##4..
+    ..9#4.43
+    4142.431
+    341..162
+
+[materials] 3
+  3337 visible parts, 6 materials, 40 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 81%, Sandstone/TP_Sandstone 8%, Snow/TP_Snow 5%, Glacier/TP_Glacier 4%, Neon 0%, Grass/TP_Grass 0%
+  WARN default plastic covers 81% of the surface: give large surfaces a palette material

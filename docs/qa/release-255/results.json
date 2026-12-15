@@ -1,0 +1,862 @@
+{
+  "build": "faa53621",
+  "solo": {
+    "start": {
+      "trades": false,
+      "mock": true,
+      "hasSec": "table",
+      "mode": "memory",
+      "version": 7
+    },
+    "suites": [
+      {
+        "name": "Freeze.spec",
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0
+      },
+      {
+        "name": "TradeJournal.spec",
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0
+      },
+      {
+        "name": "Vouchers.spec",
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      },
+      {
+        "name": "Achievements.spec",
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0
+      },
+      {
+        "name": "AchievementsEngine.spec",
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    ],
+    "freeze": {
+      "bad": {
+        "ok": false,
+        "active": false,
+        "why": "reason (5-200 characters)"
+      },
+      "good": {
+        "ok": true,
+        "active": true
+      }
+    },
+    "visible": [
+      {
+        "txt": "Under review",
+        "fit": true,
+        "name": "Value",
+        "size": "357.5, 30"
+      },
+      {
+        "txt": "Release",
+        "fit": true,
+        "name": "Release",
+        "active": true,
+        "enabled": true,
+        "btn": "Release",
+        "size": "166.25, 60"
+      }
+    ],
+    "picker": {
+      "status": "Locked pets stay. Unlock it first.",
+      "selected": [],
+      "labels": [
+        "Tap pets to pick them for release. Locked, shown and following pets stay."
+      ]
+    },
+    "end": {
+      "valid": {
+        "ok": true,
+        "active": false
+      },
+      "denied": {
+        "ok": false,
+        "active": true,
+        "why": "reason (5-200 characters)"
+      },
+      "done": {
+        "earn": 0,
+        "done": [],
+        "freed": 0,
+        "mastery": 0,
+        "album": 1,
+        "balance": 0,
+        "follow": 0,
+        "exhibit": 1,
+        "pets": 1,
+        "huddles": []
+      },
+      "remains": true,
+      "release": false,
+      "follow": true,
+      "why": "nothing to release"
+    },
+    "cleared": [
+      {
+        "txt": "Release",
+        "fit": true,
+        "name": "Release",
+        "active": true,
+        "enabled": true,
+        "btn": "Release",
+        "size": "166.25, 60"
+      }
+    ],
+    "logs": {
+      "s": {
+        "playing": 0,
+        "gameSources": 0,
+        "logs": {
+          "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+          "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+          "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+          "[achievements] pay failed for <mock> birch.catch5 (+20): no balance; it stays open": 1,
+          "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+        }
+      },
+      "c": {
+        "playing": 0,
+        "gameSources": 0,
+        "logs": {
+          "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+        }
+      }
+    }
+  },
+  "multiplayer": {
+    "hashComparison": {
+      "up": {
+        "ReplicatedStorage.Shared.Config.Archetypes": 2333581723,
+        "ReplicatedStorage.Shared.Config.Pets": 3649612746,
+        "ReplicatedStorage.Shared.PetParts.Features": 1037498242,
+        "ReplicatedStorage.Shared.PetParts.Fx": 533185493,
+        "ServerStorage.Tests.Encounter.spec": 1301036595,
+        "ServerStorage.Tests.FollowFormation.spec": 1903258664
+      },
+      "check": {
+        "sources": 637,
+        "checked": 637,
+        "extra": [
+          "ReplicatedFirst.ScratchSilence",
+          "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+        ],
+        "missing": [],
+        "drafts": [],
+        "diff": [],
+        "buffers": 637
+      }
+    },
+    "before": {
+      "client-1": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "client-2": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 1,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "server": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "stages": [
+      {
+        "i": 0,
+        "server": {
+          "ready": {
+            "attr": true,
+            "revision": 2,
+            "busy": true,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "offers": [
+              1,
+              1
+            ],
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177567,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": true,
+            "ready": [
+              true,
+              true
+            ]
+          },
+          "init": {
+            "attr": true,
+            "busy": false,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177567,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": false
+          },
+          "v": 7,
+          "ids": [
+            -2,
+            -1
+          ]
+        },
+        "hud": [
+          {
+            "onB": true,
+            "id": -1,
+            "text": [
+              "Trade with Player2 (@Player2)",
+              "You   Ready",
+              "Player2   Ready",
+              "Birchling Fawn",
+              "Birchling Fawn",
+              "Not ready",
+              "Confirm"
+            ],
+            "open": true,
+            "trading": true,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          },
+          {
+            "onB": true,
+            "id": -2,
+            "text": [
+              "Trade request sent to Player1",
+              "Trade with Player1 (@Player1)",
+              "You   Ready",
+              "Player1   Ready",
+              "Birchling Fawn",
+              "Birchling Fawn",
+              "Not ready",
+              "Confirm"
+            ],
+            "open": true,
+            "trading": true,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "server": {
+          "after": {
+            "attr": true,
+            "revision": 3,
+            "busy": true,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "offers": [
+              0,
+              1
+            ],
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177567,
+            "blocked": false,
+            "locked": true,
+            "own": [
+              true,
+              true
+            ],
+            "session": true,
+            "ready": [
+              false,
+              false
+            ]
+          },
+          "afterBad": {
+            "attr": true,
+            "revision": 2,
+            "busy": true,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "offers": [
+              1,
+              1
+            ],
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177567,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": true,
+            "ready": [
+              true,
+              true
+            ]
+          },
+          "bad": {
+            "ok": false,
+            "why": "reason (5-200 characters)"
+          },
+          "stale": {
+            "ok": false,
+            "why": "changed"
+          },
+          "locked": {
+            "attr": true,
+            "revision": 3,
+            "busy": true,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "offers": [
+              0,
+              1
+            ],
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177567,
+            "blocked": false,
+            "locked": true,
+            "own": [
+              true,
+              true
+            ],
+            "session": true,
+            "ready": [
+              false,
+              false
+            ]
+          },
+          "wrong": {
+            "ok": false,
+            "why": "case changed"
+          },
+          "offer": {
+            "ok": false,
+            "why": "locked"
+          },
+          "yes": {
+            "ok": true
+          }
+        },
+        "hud": [
+          {
+            "onB": true,
+            "id": -1,
+            "text": [
+              "Trade with Player2 (@Player2)",
+              "Birchling Fawn",
+              "Ready",
+              "Confirm"
+            ],
+            "open": true,
+            "trading": true,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          },
+          {
+            "onB": true,
+            "id": -2,
+            "text": [
+              "Trade request sent to Player1",
+              "Trade with Player1 (@Player1)",
+              "Birchling Fawn",
+              "Ready",
+              "Confirm"
+            ],
+            "open": true,
+            "trading": true,
+            "otherOpen": true,
+            "public": true,
+            "lockType": "boolean",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "server": {
+          "ra": {
+            "ok": true
+          },
+          "yes": {
+            "ok": true
+          },
+          "offered": {
+            "ok": true
+          },
+          "status": {
+            "attr": true,
+            "revision": 4,
+            "busy": true,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "offers": [
+              1,
+              1
+            ],
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177568,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": true,
+            "ready": [
+              true,
+              true
+            ]
+          },
+          "rb": {
+            "ok": true
+          }
+        },
+        "hud": [
+          {
+            "onB": true,
+            "id": -1,
+            "text": [
+              "Trade with Player2 (@Player2)",
+              "You   Ready",
+              "Player2   Ready",
+              "Birchling Fawn",
+              "Birchling Fawn",
+              "Not ready",
+              "Confirm"
+            ],
+            "open": true,
+            "trading": true,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          },
+          {
+            "onB": true,
+            "id": -2,
+            "text": [
+              "Trade request sent to Player1",
+              "Trade with Player1 (@Player1)",
+              "You   Ready",
+              "Player1   Ready",
+              "Birchling Fawn",
+              "Birchling Fawn",
+              "Not ready",
+              "Confirm"
+            ],
+            "open": true,
+            "trading": true,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "server": {
+          "before": {
+            "attr": true,
+            "revision": 4,
+            "busy": true,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "offers": [
+              1,
+              1
+            ],
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177569,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": true,
+            "ready": [
+              true,
+              true
+            ]
+          },
+          "ab": {
+            "ok": false,
+            "why": "trade policy"
+          },
+          "bad": {
+            "ok": false,
+            "why": "reason (5-200 characters)"
+          },
+          "deadline": 1797177577,
+          "status": {
+            "attr": false,
+            "busy": false,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": false,
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177569,
+            "blocked": true,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": false
+          },
+          "past": {
+            "ok": false,
+            "why": "expired"
+          },
+          "ba": {
+            "ok": false,
+            "why": "trade policy"
+          },
+          "yes": {
+            "ok": true
+          }
+        },
+        "hud": [
+          {
+            "onB": false,
+            "id": -1,
+            "text": [
+              "Trade cancelled"
+            ],
+            "open": false,
+            "trading": false,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          },
+          {
+            "onB": false,
+            "id": -2,
+            "text": [
+              "Trade request sent to Player1",
+              "Trade cancelled"
+            ],
+            "open": false,
+            "trading": false,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": false,
+            "havePet": true,
+            "private": false
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "server": {
+          "status": {
+            "attr": true,
+            "busy": false,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177577,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": false
+          }
+        },
+        "hud": [
+          {
+            "onB": false,
+            "id": -1,
+            "text": [
+              "Trade"
+            ],
+            "open": true,
+            "trading": false,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": true,
+            "havePet": true,
+            "private": false
+          },
+          {
+            "onB": false,
+            "id": -2,
+            "text": [
+              "Trade"
+            ],
+            "open": true,
+            "trading": false,
+            "otherOpen": true,
+            "public": false,
+            "lockType": "nil",
+            "prompt": true,
+            "havePet": true,
+            "private": false
+          }
+        ]
+      },
+      {
+        "i": 5,
+        "server": {
+          "before": {
+            "attr": true,
+            "busy": false,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177578,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": false
+          },
+          "after": {
+            "attr": true,
+            "busy": false,
+            "trades": [
+              0,
+              0
+            ],
+            "coins": [
+              0,
+              0
+            ],
+            "open": true,
+            "otherOpen": true,
+            "held": false,
+            "now": 1797177578,
+            "blocked": false,
+            "locked": false,
+            "own": [
+              true,
+              true
+            ],
+            "session": false
+          },
+          "invite": {
+            "ok": true
+          },
+          "clear": {
+            "ok": true
+          },
+          "n": 1
+        },
+        "hud": []
+      }
+    ],
+    "after": {
+      "server": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "err": 0,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "client-1": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 10,
+        "gameSources": 0,
+        "playing": 0
+      },
+      "client-2": {
+        "s": true,
+        "warn": 1,
+        "place": 0,
+        "errors": [
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!",
+          "[Roblox][CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt] CoreGui.RobloxGui.CoreScripts/BlockPlayerPrompt:132: GetBlockedUserIds can not be called for guests!"
+        ],
+        "live": false,
+        "universe": 0,
+        "safe": true,
+        "count": 2,
+        "marker": true,
+        "err": 10,
+        "gameSources": 0,
+        "playing": 0
+      }
+    },
+    "remainingGroups": 0,
+    "restored": {
+      "restored": true,
+      "buffer": 1053756795,
+      "source": 1053756795
+    }
+  }
+}

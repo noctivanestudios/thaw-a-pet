@@ -1,0 +1,957 @@
+{
+  "rojo": {
+    "before": {
+      "sources": 677,
+      "checked": 677,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 677
+    },
+    "after": {
+      "sources": 678,
+      "checked": 678,
+      "extra": [
+        "ReplicatedFirst.ScratchSilence",
+        "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds"
+      ],
+      "missing": [],
+      "drafts": [],
+      "diff": [],
+      "buffers": 678
+    },
+    "drift": [
+      [
+        "ReplicatedStorage.Shared.Logic.IceLogic",
+        3006204276,
+        618444928
+      ],
+      [
+        "ReplicatedStorage.Shared.Logic.TrailGoals",
+        3503453149,
+        1189768787
+      ],
+      [
+        "ServerScriptService.Server.Systems.Ice",
+        104694486,
+        4257072421
+      ],
+      [
+        "ServerStorage.Tests.TrailGoals.spec",
+        null,
+        2375336651
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Controllers.BeamController",
+        2613008309,
+        2401517446
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Controllers.FollowerController",
+        3842551407,
+        3778155446
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Controllers.FtueController",
+        3437516450,
+        625062337
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Controllers.HudController",
+        3251160662,
+        2142147513
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Controllers.RevealController",
+        886166304,
+        2173664189
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Controllers.UpgradesController",
+        242251079,
+        61795770
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.Effects.CoreIceFx",
+        657344841,
+        4199973504
+      ],
+      [
+        "StarterPlayer.StarterPlayerScripts.Client.UI.TrailGoals",
+        505007100,
+        228749473
+      ]
+    ]
+  },
+  "tests": [
+    {
+      "suite": "PetFairyArt",
+      "passed": 3,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "Reveal",
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "BestiaryResearch",
+      "passed": 11,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "FollowerContinuity",
+      "passed": 5,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "Titles",
+      "passed": 11,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "FairyMotion",
+      "passed": 1,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "CatchCardHud",
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "BestiaryCatchRules",
+      "passed": 6,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "Conditions",
+      "passed": 8,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "SpeciesMastery",
+      "passed": 10,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "CrowdBudget",
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    },
+    {
+      "suite": "FairyEconomy",
+      "passed": 4,
+      "skipped": 0,
+      "failed": 0
+    }
+  ],
+  "device": {
+    "id": "default",
+    "view": "1967, 1124",
+    "screen": "Enum.ScreenOrientation.LandscapeSensor",
+    "devices": [
+      [
+        "iphone_7",
+        667,
+        375
+      ]
+    ]
+  },
+  "portrait": [
+    {
+      "h": 489,
+      "below": 9,
+      "bounds": [
+        12,
+        140,
+        296,
+        340
+      ],
+      "gap": 12,
+      "labels": [
+        [
+          "Cloud Courier",
+          true
+        ],
+        [
+          "Celestial",
+          true
+        ],
+        [
+          "New!",
+          true
+        ],
+        [
+          "+129 Coins",
+          true
+        ]
+      ]
+    },
+    {
+      "h": 490,
+      "below": 8.5,
+      "bounds": [
+        12,
+        140.5,
+        296,
+        341
+      ],
+      "gap": 11.5,
+      "labels": [
+        [
+          "Cloud Courier",
+          true
+        ],
+        [
+          "Celestial",
+          true
+        ],
+        [
+          "New!",
+          true
+        ],
+        [
+          "+129 Coins",
+          true
+        ]
+      ]
+    },
+    {
+      "h": 510,
+      "below": 8.5,
+      "bounds": [
+        12,
+        150.5,
+        296,
+        351
+      ],
+      "gap": 11.5,
+      "labels": [
+        [
+          "Cloud Courier",
+          true
+        ],
+        [
+          "Celestial",
+          true
+        ],
+        [
+          "New!",
+          true
+        ],
+        [
+          "+129 Coins",
+          true
+        ]
+      ]
+    },
+    {
+      "h": 548,
+      "below": 77,
+      "bounds": [
+        12,
+        77,
+        296,
+        394
+      ],
+      "gap": 17,
+      "labels": [
+        [
+          "Cloud Courier",
+          true
+        ],
+        [
+          "Celestial",
+          true
+        ],
+        [
+          "New!",
+          true
+        ],
+        [
+          "+129 Coins",
+          true
+        ]
+      ]
+    }
+  ],
+  "liveDisplayFakes": {
+    "desktop": {
+      "hud": {
+        "enabled": true,
+        "holds": [],
+        "rail": true
+      },
+      "settings": {
+        "y": -53,
+        "x": 236,
+        "h": 48,
+        "w": 48,
+        "v": true
+      },
+      "card": {
+        "y": 300,
+        "x": 720,
+        "h": 507.5,
+        "w": 525,
+        "v": true
+      },
+      "layout": {
+        "offsetY": 58,
+        "strip": [
+          1803,
+          58
+        ],
+        "stripShown": true,
+        "coins": "15",
+        "topbarInset": [
+          1803,
+          58
+        ],
+        "frame": [
+          1967,
+          1066
+        ],
+        "since": 273.46193839999614,
+        "real": true
+      },
+      "frame": "1967, 1124",
+      "text": [
+        [
+          "Cloud Courier",
+          true
+        ],
+        [
+          "Celestial",
+          true
+        ],
+        [
+          "New!",
+          true
+        ],
+        [
+          "+129 Coins",
+          true
+        ]
+      ]
+    },
+    "phone": {
+      "hud": {
+        "enabled": false,
+        "holds": [
+          "reveal"
+        ],
+        "rail": false
+      },
+      "settings": {
+        "y": -53,
+        "x": 236,
+        "h": 48,
+        "w": 48,
+        "v": true
+      },
+      "card": {
+        "y": 128,
+        "x": 87,
+        "h": 180,
+        "w": 492,
+        "v": true
+      },
+      "layout": {
+        "offsetY": 58,
+        "strip": [
+          502,
+          58
+        ],
+        "stripShown": true,
+        "coins": "15",
+        "topbarInset": [
+          502,
+          58
+        ],
+        "frame": [
+          666,
+          316
+        ],
+        "since": 7.14981900001294,
+        "real": true
+      },
+      "frame": "666, 374",
+      "text": [
+        [
+          "Cloud Courier",
+          true
+        ],
+        [
+          "Celestial",
+          true
+        ],
+        [
+          "New!",
+          true
+        ],
+        [
+          "+129 Coins",
+          true
+        ]
+      ]
+    }
+  },
+  "crowd": [
+    {
+      "low": {
+        "frames": 100,
+        "maxDrawn": 45,
+        "maxFull": 10,
+        "maxSilhouettes": 35,
+        "maxParts": 682,
+        "over": 0,
+        "first": [
+          10,
+          35
+        ],
+        "last": [
+          10,
+          35
+        ]
+      },
+      "restored": {
+        "frames": 50,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 957,
+        "over": 0,
+        "first": [
+          20,
+          25
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "reentry": {
+        "frames": 80,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 957,
+        "over": 0,
+        "first": [
+          20,
+          25
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "far": {
+        "frames": 55,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 955,
+        "over": 0,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "replace": {
+        "frames": 75,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 955,
+        "over": 0,
+        "first": [
+          20,
+          25
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "normal": {
+        "frames": 180,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 968,
+        "over": 0,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "bots": 15,
+      "clean": {
+        "frames": 10,
+        "maxDrawn": 0,
+        "maxFull": 0,
+        "maxSilhouettes": 0,
+        "maxParts": 0,
+        "over": 0,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "low": {
+        "frames": 100,
+        "maxDrawn": 45,
+        "maxFull": 10,
+        "maxSilhouettes": 35,
+        "maxParts": 682,
+        "over": 0,
+        "first": [
+          10,
+          35
+        ],
+        "last": [
+          10,
+          35
+        ]
+      },
+      "restored": {
+        "frames": 50,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 957,
+        "over": 0,
+        "first": [
+          20,
+          25
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "reentry": {
+        "frames": 80,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 957,
+        "over": 0,
+        "first": [
+          20,
+          25
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "far": {
+        "frames": 55,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 955,
+        "over": 0,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "replace": {
+        "frames": 75,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 955,
+        "over": 0,
+        "first": [
+          20,
+          25
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "normal": {
+        "frames": 180,
+        "maxDrawn": 45,
+        "maxFull": 20,
+        "maxSilhouettes": 25,
+        "maxParts": 970,
+        "over": 0,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          20,
+          25
+        ]
+      },
+      "bots": 15,
+      "clean": {
+        "frames": 10,
+        "maxDrawn": 0,
+        "maxFull": 0,
+        "maxSilhouettes": 0,
+        "maxParts": 0,
+        "over": 0,
+        "first": [
+          0,
+          0
+        ],
+        "last": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "area": {
+    "seed366": {
+      "outerDraw": {
+        "ex": [],
+        "all": 12000,
+        "rare": {
+          "transcendent": 6,
+          "legendary": 254,
+          "mythic": 89,
+          "common": 3573,
+          "epic": 1382,
+          "celestial": 19,
+          "uncommon": 3246,
+          "rare": 3431
+        }
+      },
+      "innerDraw": {
+        "ex": {
+          "radiant_sentinel": 457,
+          "gildhorn_stag": 439,
+          "lumenbark_bear": 20
+        },
+        "all": 12000,
+        "rare": {
+          "transcendent": 5,
+          "legendary": 277,
+          "celestial": 20,
+          "common": 3601,
+          "epic": 1389,
+          "mythic": 67,
+          "uncommon": 3239,
+          "rare": 3402
+        }
+      },
+      "inner": {
+        "classes": {
+          "small": 7,
+          "large": 3,
+          "titan": 1,
+          "medium": 5
+        },
+        "exclusive": 1,
+        "slots": 16
+      },
+      "sanctum": {
+        "classes": {
+          "small": 26,
+          "medium": 4
+        },
+        "exclusive": 0,
+        "slots": 30
+      },
+      "cometDraw": {
+        "ex": [],
+        "all": 12000,
+        "rare": {
+          "legendary": 1333,
+          "divine": 3,
+          "transcendent": 20,
+          "mythic": 267,
+          "epic": 3255,
+          "celestial": 78,
+          "rare": 7044
+        }
+      }
+    },
+    "titan367": {
+      "ex": {
+        "radiant_sentinel": 1339,
+        "gildhorn_stag": 1405,
+        "lumenbark_bear": 94
+      },
+      "all": 12000,
+      "rare": {
+        "legendary": 903,
+        "transcendent": 26,
+        "epic": 4045,
+        "mythic": 258,
+        "celestial": 95,
+        "rare": 6673
+      }
+    },
+    "core368": {
+      "inner": {
+        "classes": {
+          "small": 7,
+          "large": 3,
+          "titan": 1,
+          "medium": 5
+        },
+        "exclusive": 1,
+        "slots": 16
+      },
+      "outerDraw": {
+        "ex": [],
+        "all": 12000,
+        "rare": {
+          "legendary": 2871,
+          "epic": 7127,
+          "mythic": 1284,
+          "celestial": 508,
+          "transcendent": 172,
+          "divine": 38
+        }
+      },
+      "sanctum": {
+        "classes": {
+          "small": 26,
+          "medium": 4
+        },
+        "exclusive": 0,
+        "slots": 30
+      },
+      "innerDraw": {
+        "ex": {
+          "radiant_sentinel": 2428,
+          "gildhorn_stag": 2389,
+          "wandering_bellshrine": 17,
+          "lumenbark_bear": 385
+        },
+        "all": 12000,
+        "rare": {
+          "legendary": 2776,
+          "epic": 7125,
+          "mythic": 1294,
+          "celestial": 541,
+          "transcendent": 203,
+          "divine": 61
+        }
+      }
+    },
+    "classSample369": {
+      "small": 2667,
+      "titan": 60,
+      "core": 17,
+      "large": 256,
+      "medium": 1000
+    }
+  },
+  "moonMaid": {
+    "firstTitle": {
+      "owned": {
+        "epicEye": true,
+        "explorer": true,
+        "luckyFind": true,
+        "firstThaw": true,
+        "sheWasAFairy": true,
+        "legendSeeker": true,
+        "fiveStar": true,
+        "starCatcher": true,
+        "evolver": true,
+        "mythHunter": true
+      },
+      "equipped": "",
+      "backfilled": true
+    },
+    "repeatTitle": {
+      "owned": {
+        "epicEye": true,
+        "explorer": true,
+        "luckyFind": true,
+        "firstThaw": true,
+        "sheWasAFairy": true,
+        "legendSeeker": true,
+        "fiveStar": true,
+        "starCatcher": true,
+        "evolver": true,
+        "mythHunter": true
+      },
+      "equipped": "",
+      "backfilled": true
+    },
+    "runs": [
+      {
+        "server": {
+          "health": 3,
+          "net": 30,
+          "count": 1,
+          "cost": 0.47443945518824693,
+          "live": false,
+          "boots": 48,
+          "freed": 2,
+          "coins": 35
+        },
+        "n": 788,
+        "nshown": 787,
+        "time": 13.12192320000031,
+        "rate": 60.02078267724383,
+        "held": 12.096950811333954,
+        "max": 0.99,
+        "vis": 788,
+        "states": [
+          "breakout",
+          "running",
+          "rushTell",
+          "rush",
+          "rushRest",
+          "running",
+          "cutTell",
+          "cut",
+          "running",
+          "cutTell",
+          "cut",
+          "running",
+          "rushTell",
+          "rush",
+          "rushRest",
+          "running"
+        ]
+      },
+      {
+        "server": {
+          "health": 3,
+          "net": 30,
+          "count": 1,
+          "cost": 0.4306903168436978,
+          "live": false,
+          "boots": 48,
+          "freed": 2,
+          "coins": 35
+        },
+        "n": 1666,
+        "nshown": 1666,
+        "time": 27.75622859998839,
+        "rate": 59.99757581320889,
+        "held": 6.299034686759114,
+        "max": 0.51,
+        "vis": 583,
+        "states": [
+          "breakout",
+          "cutTell",
+          "cut",
+          "running",
+          "rushTell",
+          "rush",
+          "rushRest",
+          "running",
+          "cutTell",
+          "cut",
+          "running",
+          "tired",
+          "freezing"
+        ]
+      },
+      {
+        "server": {
+          "health": 3,
+          "net": 30,
+          "count": 1,
+          "cost": 0.3542680870972692,
+          "live": false,
+          "boots": 48,
+          "freed": 3,
+          "coins": 1100000035
+        },
+        "n": 796,
+        "nshown": 795,
+        "time": 13.255333400011295,
+        "rate": 60.00129325683252,
+        "held": 12.171613519079983,
+        "max": 0.99,
+        "vis": 796,
+        "states": [
+          "breakout",
+          "running",
+          "rushTell",
+          "rush",
+          "rushRest",
+          "running",
+          "cutTell",
+          "cut",
+          "running",
+          "cutTell",
+          "cut",
+          "running",
+          "rushTell",
+          "rush",
+          "rushRest",
+          "running"
+        ]
+      }
+    ]
+  },
+  "logs": {
+    "client": {
+      "logs": {
+        "[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Scriptable back to Enum.CameraType.Custom": 1,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      "sounds": {
+        "playing": 0,
+        "all": 0
+      }
+    },
+    "server": {
+      "logs": {
+        "[Suspicion] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+        "[LiveOps] experience config unavailable (attempt 1): ConfigService: Failed to load config; live ops held until it reads": 1,
+        "[PlayerData] store \"ThawPet_dev_v1\" channel=dev (Studio) mock": 1,
+        "[KillSwitch] experience config unavailable (attempt 1): ConfigService: Failed to load config": 1,
+        "[server] systems: PlayerData, KillSwitch, Journal, Perks, Sync, Heat, Exhibit, Away, Ice, Movement, Catch, Settings, Weather, PetActions, PetNames, HeaterTool, Upgrades, Zones, Activity, Purchases, Vouchers, Album, Titles, RareFind, Bonuses, Loadouts": 1,
+        "ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type": 1
+      },
+      "sounds": {
+        "playing": 0,
+        "all": 0
+      }
+    }
+  }
+}

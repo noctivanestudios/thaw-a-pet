@@ -1,0 +1,134 @@
+{
+  "base": "a10db745",
+  "changes": [
+    "9d9f0fd0"
+  ],
+  "species": 156,
+  "exports": 936,
+  "maxParts": 40,
+  "changedOnly": [
+    "barkquill",
+    "ember_ram"
+  ],
+  "pairs": 12090,
+  "mean3ViewIoU": [
+    [
+      "barkquill",
+      "prismquill",
+      0.8084
+    ],
+    [
+      "aurora_princess",
+      "sir_briar",
+      0.8014
+    ]
+  ],
+  "beforeAfterIoU": [
+    [
+      "barkquill",
+      "geode_tortoise",
+      0.8034,
+      0.7605
+    ],
+    [
+      "ember_ram",
+      "forge_golem_pup",
+      0.8021,
+      0.7403
+    ]
+  ],
+  "views": [
+    "q34f",
+    "front",
+    "left",
+    "back",
+    "q34b",
+    "top",
+    "under",
+    "right"
+  ],
+  "previews": [
+    "comparison.png",
+    "fiveviews.png"
+  ],
+  "dimensions": {
+    "barkquill": {
+      "Height": 2.68,
+      "Length": 3.6088,
+      "PartCount": 25,
+      "Width": 3.0504
+    },
+    "ember_ram": {
+      "Height": 4.5293,
+      "Length": 4.7025,
+      "PartCount": 36,
+      "Width": 4.0156
+    }
+  },
+  "focusedChecks": {
+    "geometry": "All six variants, 0 and 5 stars (24 models), no attachment/seam/edge/eye diagnostics",
+    "sleep": "Normal variant, 0 and 5 stars, sleep-wake and reduced motion",
+    "motion": {
+      "original": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.033,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.003
+        }
+      },
+      "final": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.033,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.003
+        }
+      },
+      "five": {
+        "states": 17,
+        "rates": [
+          60,
+          30,
+          10
+        ],
+        "lowRates": [
+          60
+        ],
+        "runs": 98,
+        "defects": 0,
+        "maxima": {
+          "cross": 0.031,
+          "detach": 0,
+          "tear": 0,
+          "tangle": 0,
+          "sink": 0.003
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,364 @@
+{
+ "test": {
+  "skipped": 0,
+  "passed": 1,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "ForgeObserved.spec > Forge isolated ordinary prize",
+    "ok": true
+   }
+  ]
+ },
+ "row": {
+  "firstFill": 0.43496449998929165,
+  "source": "thaw",
+  "archetype": "jumper",
+  "inRangeFor": 3.2202254000050017,
+  "hasFollowers": 0,
+  "freed": 1,
+  "forecastRate": 0.31572722426359545,
+  "gear": 12,
+  "sp": "cinder_chick",
+  "errors": 0,
+  "cls": "small",
+  "holdSeconds": 0.5,
+  "ringRateMultiplier": 1,
+  "rarity": "common",
+  "releasedToEnd": 3.601664300003904,
+  "id": "70d39a14-d5f0-49e1-909d-2bf96e20a64c",
+  "samples": [
+   {
+    "state": "running",
+    "runner": "breakout",
+    "ring": 0,
+    "inRangeFor": 0,
+    "phase": "break",
+    "d": 6.7082037925720215,
+    "age": 0.00009499999578110874,
+    "near": false
+   },
+   {
+    "state": "running",
+    "runner": "breakout",
+    "ring": 0,
+    "inRangeFor": 0,
+    "phase": "beat",
+    "d": 6.7082037925720215,
+    "age": 0.38384699999005534,
+    "near": false
+   },
+   {
+    "state": "running",
+    "runner": "breakout",
+    "ring": 0.01731375480560581,
+    "inRangeFor": 0.05483769999875221,
+    "phase": "beat",
+    "d": 6.7082037925720215,
+    "age": 0.43496449998929165,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "breakout",
+    "ring": 0.01731375480560581,
+    "inRangeFor": 0.05483769999875221,
+    "phase": "run",
+    "d": 6.7082037925720215,
+    "age": 0.5162817999953404,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.05363188898587615,
+    "inRangeFor": 0.1698678000003565,
+    "phase": "run",
+    "d": 7.212596893310547,
+    "age": 0.5500917000026675,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.08539392145658914,
+    "inRangeFor": 0.2704674000025261,
+    "phase": "run",
+    "d": 8.675427436828613,
+    "age": 0.6507395999942673,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.12228828939390489,
+    "inRangeFor": 0.3873226000042632,
+    "phase": "run",
+    "d": 10.879090309143066,
+    "age": 0.7674849999893922,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.15887365509628953,
+    "inRangeFor": 0.5031991000042763,
+    "phase": "run",
+    "d": 11.081297874450684,
+    "age": 0.8833454999985406,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.19586087840976474,
+    "inRangeFor": 0.6203484000044409,
+    "phase": "run",
+    "d": 8.744003295898438,
+    "age": 1.0005055999936303,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.23277185359688835,
+    "inRangeFor": 0.7372561999992467,
+    "phase": "run",
+    "d": 7.600815296173096,
+    "age": 1.1175185999891255,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.2698385770243207,
+    "inRangeFor": 0.854657299995888,
+    "phase": "run",
+    "d": 7.444219589233398,
+    "age": 1.2348783999914303,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.3062962942119771,
+    "inRangeFor": 0.9701295000023674,
+    "phase": "run",
+    "d": 8.42372989654541,
+    "age": 1.3503083999967203,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.343252891985817,
+    "inRangeFor": 1.087181800006074,
+    "phase": "run",
+    "d": 8.859066009521484,
+    "age": 1.4673662999994121,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.3801879571598075,
+    "inRangeFor": 1.204165899999789,
+    "phase": "run",
+    "d": 8.197473526000977,
+    "age": 1.5843469999963418,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.4119444328304112,
+    "inRangeFor": 1.3047478999989108,
+    "phase": "run",
+    "d": 7.478902816772461,
+    "age": 1.6849375999881886,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.44843391217517625,
+    "inRangeFor": 1.4203207000001568,
+    "phase": "run",
+    "d": 7.469071865081787,
+    "age": 1.8013445999968098,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.48015862568867135,
+    "inRangeFor": 1.520802100004512,
+    "phase": "run",
+    "d": 7.562283039093018,
+    "age": 1.9009821999934502,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.5168666198414487,
+    "inRangeFor": 1.6370669999934035,
+    "phase": "run",
+    "d": 8.144912719726562,
+    "age": 2.017249199998332,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.5535473035973107,
+    "inRangeFor": 1.7532454000075814,
+    "phase": "run",
+    "d": 6.730697154998779,
+    "age": 2.133404399995925,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.5855476153991553,
+    "inRangeFor": 1.8545996999938508,
+    "phase": "run",
+    "d": 6.40330696105957,
+    "age": 2.2347622999950545,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.6220792127593284,
+    "inRangeFor": 1.970305900006788,
+    "phase": "run",
+    "d": 6.405073165893555,
+    "age": 2.3504676000011386,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.6590574378427173,
+    "inRangeFor": 2.0874266999936664,
+    "phase": "run",
+    "d": 7.522765159606934,
+    "age": 2.467595699999947,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.6958545617987948,
+    "inRangeFor": 2.20397390000755,
+    "phase": "run",
+    "d": 8.026500701904297,
+    "age": 2.5843339999992168,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.7324484521322288,
+    "inRangeFor": 2.3198773999948754,
+    "phase": "run",
+    "d": 6.800435543060303,
+    "age": 2.700046099998872,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.7641546956048919,
+    "inRangeFor": 2.420300300004892,
+    "phase": "run",
+    "d": 6.516645431518555,
+    "age": 2.8006046999944374,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.8008095528701199,
+    "inRangeFor": 2.536396900007385,
+    "phase": "run",
+    "d": 6.5759406089782715,
+    "age": 2.9165516999928514,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.8326675348397837,
+    "inRangeFor": 2.6373003999952926,
+    "phase": "run",
+    "d": 6.81867790222168,
+    "age": 3.0174789000011515,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.8692887671568791,
+    "inRangeFor": 2.753290500001749,
+    "phase": "run",
+    "d": 6.121665954589844,
+    "age": 3.1334765999927185,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.9062356721046391,
+    "inRangeFor": 2.8703121000045213,
+    "phase": "run",
+    "d": 5.149442672729492,
+    "age": 3.250711999993655,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.9431869025115522,
+    "inRangeFor": 2.9873473999951967,
+    "phase": "run",
+    "d": 5.041595458984375,
+    "age": 3.3675595999957295,
+    "near": true
+   },
+   {
+    "state": "running",
+    "runner": "running",
+    "ring": 0.9799074626116497,
+    "inRangeFor": 3.103652099996107,
+    "phase": "run",
+    "d": 5.557494640350342,
+    "age": 3.4838229000015417,
+    "near": true
+   },
+   {
+    "state": "granted",
+    "runner": "running",
+    "ring": 1,
+    "inRangeFor": 3.2202254000050017,
+    "phase": "run",
+    "d": 6.900333881378174,
+    "age": 3.601529699997627,
+    "near": true
+   }
+  ],
+  "rate": 0.31572722426359545,
+  "biome": "forge",
+  "state": "granted",
+  "breakSeconds": 0.38,
+  "net": 20,
+  "radius": 13,
+  "release": 0.00013130001025274396,
+  "heater": 1,
+  "speed": 36,
+  "boots": 20
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "card": {
+    "index": 2,
+    "speciesLine": "Find 1 more Birch Backwater species first.",
+    "id": "amber",
+    "affordable": false,
+    "reason": "species",
+    "state": "next",
+    "line": "Unlock for 1,000 Coins",
+    "name": "Amber Quarry",
+    "gate": {
+      "met": false,
+      "found": 3,
+      "need": 4,
+      "zone": "birch"
+    },
+    "family": "Burrowers",
+    "canGuide": true,
+    "price": 1000
+  },
+  "id": -1,
+  "pos": "-2.5, 3.559999704360962, -635",
+  "seal": [
+    {
+      "prompt": "0, 5, -643",
+      "distance": 8.504328727722168,
+      "position": "0, 16.5, -646"
+    }
+  ],
+  "barrier": {
+    "countBacked": true,
+    "count": "3 / 4 species",
+    "prompt": {
+      "enabled": true,
+      "action": "Unlock",
+      "distance": 16,
+      "hold": 0.5,
+      "object": "Amber Quarry: 1,000 Coins"
+    },
+    "sign": "Unlock: 1,000 Coins",
+    "sheetTransparency": 0,
+    "collide": true,
+    "countHost": "Sheet"
+  }
+}

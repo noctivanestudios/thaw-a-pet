@@ -1,0 +1,45 @@
+{
+  "card": {
+    "index": 2,
+    "canGuide": true,
+    "id": "amber",
+    "need": "Need 1,000 more",
+    "reason": "not enough coins",
+    "state": "next",
+    "line": "Unlock for 1,000 Coins",
+    "name": "Amber Quarry",
+    "gate": {
+      "met": true,
+      "found": 4,
+      "need": 4,
+      "zone": "birch"
+    },
+    "family": "Burrowers",
+    "affordable": false,
+    "price": 1000
+  },
+  "id": -2,
+  "pos": "2.5, 3.559999704360962, -635",
+  "seal": [
+    {
+      "prompt": "0, 5, -643",
+      "distance": 8.504328727722168,
+      "position": "0, 16.5, -646"
+    }
+  ],
+  "barrier": {
+    "countBacked": true,
+    "count": "4 / 4 species",
+    "prompt": {
+      "enabled": true,
+      "action": "Unlock",
+      "distance": 16,
+      "hold": 0.5,
+      "object": "Amber Quarry: 1,000 Coins"
+    },
+    "sign": "Unlock: 1,000 Coins",
+    "sheetTransparency": 0,
+    "collide": true,
+    "countHost": "Sheet"
+  }
+}

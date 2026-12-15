@@ -1,0 +1,58 @@
+{
+ "before": 1,
+ "name": "ZoneGate.spec",
+ "res": {
+  "skipped": 0,
+  "passed": 9,
+  "failed": 0,
+  "results": [
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC1 every gate is a whole count within its zone's unconditioned Common-Rare species",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC1 the live counts never need a conditioned, inner-only, event-only or Epic+ species",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC2 synthetic catalogue: who counts towards a gate",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC3 ZoneLogic: species after the order, before the price; nothing changes",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC3 UnlockLogic: the species condition kind",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > ZON-10-AC3 the count reads on a dark plate on every host, above the player's name tag",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC4 never re-locks: unlocked zones stay open with an empty album",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC5 analytics: ZoneGateBlocked and ActivePlay are known events",
+    "ok": true
+   },
+   {
+    "skipped": false,
+    "name": "ZoneGate.spec > RV150-AC5 server: a short gate is refused 'species' before range, nothing spent; logged once",
+    "ok": true
+   }
+  ]
+ },
+ "ok": true,
+ "after": 1
+}

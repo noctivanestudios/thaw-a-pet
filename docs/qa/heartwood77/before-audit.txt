@@ -1,0 +1,89 @@
+SpatialAudit Workspace.World.Heartwood: 526 placed objects
+
+[floating] 13
+  Back39                                   gap 60.0 at (274, -2, -4226)
+  Ridge7Step                               gap 60.0 at (144, 70, -4322)
+  Ridge7Snow                               gap 60.0 at (144, 85, -4322)
+  Ridge7                                   gap 60.0 at (148, -2, -4317)
+  Ridge6Step                               gap 60.0 at (93, 59, -4316)
+  Ridge6Snow                               gap 60.0 at (93, 70, -4316)
+  Ridge6                                   gap 60.0 at (91, -2, -4312)
+  Ridge8                                   gap 60.0 at (207, -2, -4306)
+  Ridge8Snow                               gap 60.0 at (207, 70, -4310)
+  Ridge9Snow                               gap 60.0 at (273, 86, -4312)
+  Ridge1Step                               gap 60.0 at (-207, 45, -4312)
+  Ridge9Step                               gap 60.0 at (273, 71, -4312)
+  ... 102 more
+
+[sunk] 10
+  GreatRoots                               8.5 of 90.6 studs below ground at (-8, -9, -4070)
+  Base                                     BURIED (hidden) at (0, -8, -4080)
+  Outer                                    BURIED (hidden) at (0, -2, -4154)
+  GreatTree                                2.2 of 633.4 studs below ground at (36, -2, -4052)
+  Gate                                     2.2 of 37.1 studs below ground at (0, -2, -3895)
+  SouthE                                   2.0 of 202.0 studs below ground at (85, -2, -3902)
+  North                                    2.0 of 202.0 studs below ground at (0, -2, -4249)
+  SouthW                                   2.0 of 202.0 studs below ground at (-85, -2, -3902)
+  East                                     2.0 of 202.0 studs below ground at (151, -2, -4076)
+  West                                     2.0 of 202.0 studs below ground at (-150, -2, -4076)
+
+[clipping] 213
+  GreatTree <-> GreatRoots  26.0 studs
+  Backdrop/Back34 <-> Backdrop/Back35  24.6 studs
+  Backdrop/Ridge8 <-> Backdrop/Ridge9  24.1 studs
+  Backdrop/Ridge4 <-> Backdrop/Ridge5  21.9 studs
+  Backdrop/Ridge1 <-> Backdrop/Ridge2  19.7 studs
+  Backdrop/Ridge6 <-> Backdrop/Ridge7  18.7 studs
+  Walls/Far <-> Walls/W  17.0 studs
+  Walls/Far <-> Walls/E  17.0 studs
+  Backdrop/Ridge7 <-> Backdrop/Ridge8  16.8 studs
+  Backdrop/Ridge3 <-> Backdrop/Ridge4  16.3 studs
+  Backdrop/Ridge5 <-> Backdrop/Ridge6  14.3 studs
+  Backdrop/Ridge2 <-> Backdrop/Ridge3  10.5 studs
+
+[tilted] 0
+
+[scale outliers] 12
+  Grove5_1                                 0.3x the Grove median
+  Grove14_1                                0.2x the Grove median
+  Grove16_1                                0.1x the Grove median
+  Grove18_1                                0.2x the Grove median
+  Grove1                                   1.9x the Grove median
+  Litter1_1                                3.3x the Litter median
+  Litter3_2                                0.4x the Litter median
+  Litter4_2                                1.8x the Litter median
+  Litter8_1                                0.5x the Litter median
+  Litter9_1                                1.9x the Litter median
+  Litter11_1                               1.8x the Litter median
+  Litter11_3                               1.8x the Litter median
+
+[rows / grids] 2
+  Flag                 9 of 76 in an evenly spaced line (spacing CV 0.13)
+  Crack                6 of 15 in an evenly spaced line (spacing CV 0.13)
+
+[mirrored] 2
+  FarLedge             4 of 6 mirrored across x = -51
+  StubECrest           4 of 4 mirrored across x = 153
+
+[density] 17
+  density map, 41 x 15 cells of 40 x 40 studs, rows = +z down, '.' empty, 1-9 objects, '#' 10+
+  empty cells 84%, cluttered cells (10+) 14, busiest cell 33
+    .........................................
+    .........................................
+    ...............333.3.33.33.3.............
+    .............1..222444442................
+    ................4#686#5#2..1.............
+    .............1..##43.35##................
+    ................462825134..1.............
+    .............1..53..517.#................
+    ................7.5.2...7.1..............
+    ..............1.#.33.4426................
+    ................834##.448.1..............
+    ............1...235##.388.1..............
+    ..............1.#53.6.118................
+    ................4...1...6.1..............
+    .........................................
+
+[materials] 2
+  2934 visible parts, 7 materials, 54 colour buckets (8 levels per channel)
+  by surface area: SmoothPlastic 53%, Snow/TP_Snow 34%, Sandstone/TP_Sandstone 12%, Neon 1%, Cobblestone/TP_Cobble 0%, Glacier/TP_Glacier 0%, Grass/TP_Grass 0%

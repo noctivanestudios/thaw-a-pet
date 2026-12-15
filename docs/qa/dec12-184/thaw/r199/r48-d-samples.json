@@ -1,0 +1,140 @@
+[
+  {
+    "t": 0.29848694801330566,
+    "chip": "Follow the arrows to a frozen pet",
+    "focus": false,
+    "freed": 0,
+    "arrows": 12,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 13.815888166427612,
+    "chip": "Follow the arrows to a frozen pet",
+    "focus": false,
+    "freed": 0,
+    "arrows": 10,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 18.14820909500122,
+    "chip": "Click the ice to start thawing",
+    "focus": false,
+    "freed": 0,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 20.299813985824585,
+    "chip": "Trace the crack",
+    "focus": true,
+    "freed": 0,
+    "progress": 0,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 20.799328088760376,
+    "chip": "Trace the crack",
+    "focus": true,
+    "freed": 0,
+    "progress": 0,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 28.397488117218018,
+    "focus": true,
+    "freed": 0,
+    "progress": 0.5691451187086175,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 34.814454078674316,
+    "focus": false,
+    "freed": 0,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 70.83130502700806,
+    "focus": false,
+    "freed": 1,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 72.29762005805969,
+    "chip": "Nice! Your pet follows you. Catch another!",
+    "focus": false,
+    "freed": 1,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 76.39557194709778,
+    "chip": "Follow the arrows to your 2nd pet",
+    "focus": false,
+    "freed": 1,
+    "arrows": 3,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 78.84600400924683,
+    "chip": "Click the ice for your 2nd pet",
+    "focus": false,
+    "freed": 1,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 80.79658102989197,
+    "chip": "Trace the crack for your 2nd pet",
+    "focus": true,
+    "freed": 1,
+    "progress": 0,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 86.1621720790863,
+    "focus": true,
+    "freed": 1,
+    "progress": 0.4306084389384275,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 92.66196012496948,
+    "focus": true,
+    "freed": 1,
+    "progress": 0.9994762742991715,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 99.47870707511902,
+    "focus": false,
+    "freed": 1,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 137.24431705474854,
+    "focus": false,
+    "freed": 2,
+    "screen": "1967, 1124",
+    "touch": false
+  },
+  {
+    "t": 138.393226146698,
+    "chip": "Your 2nd pet earns Coins at base over time",
+    "focus": false,
+    "freed": 2,
+    "screen": "1967, 1124",
+    "touch": false
+  }
+]

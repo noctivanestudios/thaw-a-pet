@@ -1,0 +1,36 @@
+{
+  "events": [
+    [
+      "achievement",
+      {
+        "items": [
+          {
+            "name": "Pet Rescuer",
+            "tier": 1,
+            "id": "gen.freed",
+            "scope": "general",
+            "reward": {
+              "id": "firstThaw",
+              "kind": "title",
+              "name": "First Thaw"
+            }
+          },
+          {
+            "name": "Rare Looks",
+            "tier": 1,
+            "id": "gen.looks",
+            "scope": "general",
+            "reward": {
+              "id": "frostbitten",
+              "kind": "title",
+              "name": "Frostbitten"
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "text": [
+    "2 trophies: title First Thaw"
+  ]
+}

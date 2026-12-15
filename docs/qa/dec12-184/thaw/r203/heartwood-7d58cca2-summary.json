@@ -1,0 +1,231 @@
+{
+  "revision": "7d58cca2",
+  "case": "Soc02",
+  "scenarios": [
+    {
+      "name": "fresh",
+      "pre": {
+        "coins": 0,
+        "earn": 0,
+        "freed": 0,
+        "comets": 0,
+        "petCount": 0,
+        "albumCount": 0,
+        "titleIds": [],
+        "ftue": 0,
+        "items": [],
+        "hasFirst": false,
+        "followers": 0,
+        "stamp1": "absent",
+        "stamp2": "absent"
+      },
+      "post": {
+        "coins": 0,
+        "earn": 0,
+        "freed": 0,
+        "comets": 0,
+        "petCount": 0,
+        "albumCount": 0,
+        "titleIds": [],
+        "ftue": 0,
+        "items": [],
+        "hasFirst": false,
+        "followers": 0,
+        "stamp1": "absent",
+        "stamp2": "absent"
+      },
+      "changes": {
+        "sv": [],
+        "cl": []
+      }
+    },
+    {
+      "name": "near",
+      "pre": {
+        "coins": 0,
+        "earn": 0,
+        "freed": 0,
+        "comets": 0,
+        "petCount": 0,
+        "albumCount": 106,
+        "titleIds": [],
+        "ftue": 0,
+        "items": {
+          "incomeRush10": 1
+        },
+        "hasFirst": false,
+        "followers": 0,
+        "stamp1": "absent",
+        "stamp2": "absent",
+        "hw": {
+          "found": 106,
+          "open": false,
+          "meets": false,
+          "need": 107,
+          "size": 152
+        },
+        "position": "-140, 3.7998046875, -104",
+        "health": 3
+      },
+      "post": {
+        "coins": 0,
+        "earn": 0,
+        "freed": 0,
+        "comets": 0,
+        "petCount": 0,
+        "albumCount": 106,
+        "titleIds": [],
+        "ftue": 0,
+        "items": {
+          "incomeRush10": 1
+        },
+        "hasFirst": false,
+        "followers": 0,
+        "stamp1": "absent",
+        "stamp2": "absent",
+        "hw": {
+          "found": 106,
+          "open": false,
+          "meets": false,
+          "need": 107,
+          "size": 152
+        },
+        "position": "-140, 3.7998046875, -104",
+        "health": 3
+      },
+      "changes": {
+        "sv": [],
+        "cl": []
+      }
+    },
+    {
+      "name": "near-late",
+      "pre": {
+        "coins": 0,
+        "earn": 0,
+        "freed": 0,
+        "comets": 0,
+        "petCount": 0,
+        "albumCount": 106,
+        "titleIds": [],
+        "ftue": 0,
+        "items": {
+          "incomeRush10": 1
+        },
+        "hasFirst": false,
+        "followers": 0,
+        "stamp1": "absent",
+        "stamp2": "absent",
+        "hw": {
+          "found": 106,
+          "open": false,
+          "meets": false,
+          "need": 107,
+          "size": 152
+        },
+        "position": "-140, 3.7998046875, -104",
+        "health": 3
+      },
+      "post": {
+        "coins": 0,
+        "earn": 0,
+        "freed": 0,
+        "comets": 0,
+        "petCount": 0,
+        "albumCount": 106,
+        "titleIds": [],
+        "ftue": 0,
+        "items": {
+          "incomeRush10": 1
+        },
+        "hasFirst": false,
+        "followers": 0,
+        "stamp1": "absent",
+        "stamp2": "absent",
+        "hw": {
+          "found": 106,
+          "open": false,
+          "meets": false,
+          "need": 107,
+          "size": 152
+        },
+        "position": "-140, 3.7998046875, -104",
+        "health": 3
+      },
+      "changes": {
+        "sv": [],
+        "cl": []
+      }
+    }
+  ],
+  "server_gate": {
+    "empty": {
+      "at": "-140, 3.7998046875, -104",
+      "humanoidState": "Running",
+      "health": 3,
+      "heart": {
+        "progress": {
+          "found": 0,
+          "need": 107,
+          "meets": false,
+          "open": false,
+          "size": 152
+        },
+        "need": 107,
+        "toasts": 1,
+        "opened": 1
+      }
+    },
+    "pre": {
+      "at": "-140, 3.7998046875, -104",
+      "humanoidState": "Running",
+      "health": 3,
+      "heart": {
+        "progress": {
+          "found": 106,
+          "need": 107,
+          "meets": false,
+          "open": false,
+          "size": 152
+        },
+        "need": 107,
+        "toasts": 1,
+        "opened": 1
+      }
+    },
+    "post": {
+      "at": "-140, 3.7998046875, -104",
+      "humanoidState": "Running",
+      "health": 3,
+      "heart": {
+        "progress": {
+          "found": 106,
+          "need": 107,
+          "meets": false,
+          "open": false,
+          "size": 152
+        },
+        "need": 107,
+        "toasts": 1,
+        "opened": 1
+      }
+    },
+    "late": {
+      "at": "-140, 3.7998046875, -104",
+      "humanoidState": "Running",
+      "health": 3,
+      "heart": {
+        "progress": {
+          "found": 106,
+          "need": 107,
+          "meets": false,
+          "open": false,
+          "size": 152
+        },
+        "need": 107,
+        "toasts": 1,
+        "opened": 1
+      }
+    }
+  }
+}
