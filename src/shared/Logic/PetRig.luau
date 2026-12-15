@@ -25,6 +25,9 @@ export type Part = {
 	cf: CFrame, -- rest, in the model's pivot space (bottom centre, facing -Z)
 	size: Vector3,
 	rig: string?, -- PetBuilder's `Rig` attribute (wings)
+	-- PetBuilder's `RigSet` attribute: the motion group a hand-made form's scene puts the part in
+	-- (PetParts/FiveStarForms). A part with a set only joins parts of the same set in step 2.
+	set: string?,
 }
 
 export type Group = {
@@ -435,6 +438,7 @@ function PetRig.build(parts: { Part }, opts: Options): Rig
 			cf = CFrame.new(p.cf.Position * u) * p.cf.Rotation,
 			size = p.size * u,
 			rig = p.rig,
+			set = p.set,
 		}
 		rig.index[p.name] = i
 		if p.name == "Body" then
@@ -822,11 +826,16 @@ function PetRig.build(parts: { Part }, opts: Options): Rig
 	end
 
 	-- 2. everything else joins the part it overlaps most (deepest first, ties to the body) -----------
+	-- A part of a hand-made form joins only parts its scene put in the same motion group.
+	local function sameSet(i: number, j: number): boolean
+		local set = rig.parts[i].set
+		return set == nil or set == rig.parts[j].set
+	end
 	local best = table.create(n, math.huge)
 	local from = table.create(n, 0)
 	local function offer(j: number)
 		for i = 1, n do
-			if partGroup[i] == 0 then
+			if partGroup[i] == 0 and sameSet(i, j) then
 				local g = gaps[i][j]
 				local cur = from[i]
 				if
@@ -884,7 +893,7 @@ function PetRig.build(parts: { Part }, opts: Options): Rig
 				local pick, pickGap = 0, PetRig.TOUCH
 				for j = 1, n do
 					local gj = partGroup[j]
-					if j ~= i and rig.groups[gj].kind == want and gaps[i][j] <= pickGap then
+					if j ~= i and rig.groups[gj].kind == want and gaps[i][j] <= pickGap and sameSet(i, j) then
 						pick, pickGap = gj, gaps[i][j]
 					end
 				end
@@ -1147,11 +1156,13 @@ function PetRig.describe(model: Model, scale: number?): Described?
 		if child:IsA("BasePart") then
 			local cf = pivot:ToObjectSpace(child.CFrame)
 			local rig = child:GetAttribute("Rig")
+			local set = child:GetAttribute("RigSet")
 			table.insert(parts, {
 				name = child.Name,
 				cf = CFrame.new(cf.Position / s) * cf.Rotation,
 				size = child.Size / s,
 				rig = if type(rig) == "string" then rig else nil,
+				set = if type(set) == "string" then set else nil,
 			})
 			table.insert(instances, child)
 		end
@@ -1194,7 +1205,12 @@ function PetRig.fits(rig: Rig, d: Described): boolean
 	local u = 1 / d.height
 	for i, p in d.parts do
 		local known = rig.parts[i]
-		if known.name ~= p.name or known.rig ~= p.rig or (known.size - p.size * u).Magnitude > 1e-4 then
+		if
+			known.name ~= p.name
+			or known.rig ~= p.rig
+			or known.set ~= p.set
+			or (known.size - p.size * u).Magnitude > 1e-4
+		then
 			return false
 		end
 	end

@@ -1,0 +1,55 @@
+# Five-star scene overrides: species = Blender scene that replaces its giant-review FiveStar scene.
+# Used by: python tools/fivestar/build.py --overrides tools/fivestar/overrides.txt
+# Reworked forms: the 2026-12-15 art pass marked them "ship" in
+# C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/FINAL_SHIP.json (review: FINAL_REVIEW.md there): its
+# fivestar-fix/<id>.blend. Budget copies: C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/<id>.blend, the
+# scene brought under PetBuilder.MAX_PARTS by removing hidden boxes, merging boxes whose join is hidden
+# and minimal detail simplification (REPORT.md there; the originals are unchanged). A reworked form
+# still over 40 parts is reported by build.py and the species keeps its default scene (the
+# giant-review form when that fits, else the procedural one). The "owner" species of FINAL_SHIP.json
+# keep their giant-review scene (owner decides); listed here only as budget copies of that scene.
+abyss_lantern = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/abyss_lantern.blend
+antler_moose = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/antler_moose.blend
+anvil_bull = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/anvil_bull.blend
+arctic_kit = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/arctic_kit.blend
+auric_scarab = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/auric_scarab.blend
+aurora_leviathan = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/aurora_leviathan.blend
+aurora_reindeer = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/aurora_reindeer.blend
+axolotl_king = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/axolotl_king.blend
+cinder_griffin = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/cinder_griffin.blend
+cloud_courier = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/cloud_courier.blend
+coal_piglet = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/coal_piglet.blend
+comet_seal = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/comet_seal.blend
+drillhorn = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/drillhorn.blend
+firefly_beetle = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/firefly_beetle.blend
+flare_fennec = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/flare_fennec.blend
+glimmeye = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/glimmeye.blend
+honey_queen = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/honey_queen.blend
+hootlet = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/hootlet.blend
+jade_carp = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/jade_carp.blend
+kilncoil = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/kilncoil.blend
+lanternwhale = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/lanternwhale.blend
+longsnout = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/longsnout.blend
+manta_glider = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/manta_glider.blend
+# Left out: a recolour of the base parts (no new proportion). A five-star form must change the anatomy
+# (EVO-01, tests/EvolutionArt.spec), so Mist Steed keeps its default (procedural) five-star form.
+# mist_steed = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/mist_steed.blend
+night_moth = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/night_moth.blend
+pale_cavefish = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/pale_cavefish.blend
+pearl_leviathan = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/pearl_leviathan.blend
+pine_bat = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/pine_bat.blend
+puffin_scout = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/puffin_scout.blend
+ripple_otter = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/ripple_otter.blend
+rollshell = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/rollshell.blend
+seraph_owl = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/seraph_owl.blend
+sir_briar = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/sir_briar.blend
+sphinx_cat = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/sphinx_cat.blend
+star_koi_dragon = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/star_koi_dragon.blend
+starback_boar = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/starback_boar.blend
+starlight_moth = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/starlight_moth.blend
+striped_skunk = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/striped_skunk.blend
+stripefin = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/stripefin.blend
+sugar_glider = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/sugar_glider.blend
+sundial_mantis = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/sundial_mantis.blend
+sunpatch_lynx = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/sunpatch_lynx.blend
+veiled_eye = C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/veiled_eye.blend

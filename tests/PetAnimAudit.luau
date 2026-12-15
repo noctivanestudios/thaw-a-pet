@@ -240,11 +240,13 @@ local function describe(model: Model): any
 	for _, child in model:GetChildren() do
 		if child:IsA("BasePart") then
 			local rig = child:GetAttribute("Rig")
+			local set = child:GetAttribute("RigSet")
 			table.insert(parts, {
 				name = child.Name,
 				cf = pivot:ToObjectSpace(child.CFrame),
 				size = child.Size,
 				rig = if type(rig) == "string" then rig else nil,
+				set = if type(set) == "string" then set else nil,
 			})
 			table.insert(instances, child)
 		end

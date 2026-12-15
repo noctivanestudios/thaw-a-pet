@@ -1,6 +1,13 @@
 --!strict
 local Shared = game:GetService("ReplicatedStorage"):WaitForChild("Shared")
 local PetBuilder = require(Shared:WaitForChild("PetBuilder"))
+local FiveStarForms = require(Shared:WaitForChild("PetParts"):WaitForChild("FiveStarForms"))
+
+-- An imported five-star form (PetParts/FiveStarForms) is the owner-approved Blender scene, checked part
+-- for part against it in FiveStarForms.spec; the profile below is the base and procedural one.
+local function drawn(id: string, stars: number): boolean
+	return stars == 5 and FiveStarForms.get(id) ~= nil
+end
 
 local function part(model: Model, name: string): BasePart
 	local found = model:FindFirstChild(name)
@@ -21,6 +28,19 @@ return function(t: any)
 					local front, low, crest = part(sky, "AuroraFin"), part(sky, "AuroraFin3"), part(sky, "AuroraFin4")
 					t.expect(crest.Size.Y > low.Size.Y and front.Size.Y > low.Size.Y).toBe(true)
 					t.expect(front.CFrame.UpVector.X * crest.CFrame.UpVector.X < 0).toBe(true)
+				elseif drawn("aurora_leviathan", stars) then
+					-- The five-star scene raises the ribbon into a sail of plates along the spine, higher
+					-- than the body from neck to tail.
+					local body = part(sky, "Body")
+					local top = body.CFrame.Position.Y + body.Size.Y / 2
+					local plates = 0
+					for _, p in sky:GetChildren() do
+						if p:IsA("BasePart") and string.match(p.Name, "^AuroraSail%d*$") then
+							plates += 1
+							t.expect(p.CFrame.Position.Y > top).toBe(true)
+						end
+					end
+					t.expect(plates >= 3).toBe(true)
 				else
 					-- At five stars the veil splits into a rear fan (AscendedApex, 907b1e80): the ribbon is
 					-- retired, the streams rise over the back from behind the body, as many on each side.

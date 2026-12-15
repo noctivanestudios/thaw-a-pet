@@ -1,6 +1,13 @@
 --!strict
 local Shared = game:GetService("ReplicatedStorage"):WaitForChild("Shared")
 local PetBuilder = require(Shared:WaitForChild("PetBuilder"))
+local FiveStarForms = require(Shared:WaitForChild("PetParts"):WaitForChild("FiveStarForms"))
+
+-- An imported five-star form (PetParts/FiveStarForms) is the owner-approved Blender scene, checked part
+-- for part against it in FiveStarForms.spec; the profile below is the base and procedural one.
+local function drawn(id: string, stars: number): boolean
+	return stars == 5 and FiveStarForms.get(id) ~= nil
+end
 
 local function part(model: Model, name: string): BasePart
 	local found = model:FindFirstChild(name)
@@ -18,7 +25,9 @@ return function(t: any)
 				local fish = PetBuilder.build("puff_blowfish", variant, options)
 				-- The flared lip overhangs a slim shoulder while the jar keeps its two amber beads.
 				t.expect(part(jar, "Lip").Size.X > part(jar, "Shoulder").Size.X).toBe(true)
-				for _, suffix in { "", "2" } do
+				-- (the five-star scene lifts the lid over the beads)
+				local beads: { string } = if drawn("jarling", stars) then {} else { "", "2" }
+				for _, suffix in beads do
 					t.expect(part(jar, "Bead" .. suffix).CFrame.Position.Y > part(jar, "Lid").CFrame.Position.Y)
 						.toBe(true)
 				end

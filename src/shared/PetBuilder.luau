@@ -35,6 +35,7 @@ local ascendedMyth = require(script.Parent.PetParts.AscendedMyth)
 local ascendedCelestial = require(script.Parent.PetParts.AscendedCelestial)
 local ascendedApex = require(script.Parent.PetParts.AscendedApex)
 local ascendedWild = require(script.Parent.PetParts.AscendedWild)
+local FiveStarForms = require(script.Parent.PetParts.FiveStarForms)
 local Fx = require(script.Parent.PetParts.Fx)
 
 type Ctx = Kit.Ctx
@@ -336,6 +337,11 @@ function PetBuilder.buildSpecies(sp: Pets.Species, variant: string?, opts: Optio
 		table.insert(handlers, h)
 	end
 
+	-- A hand-made five-star form (FiveStarForms, from its Blender scene) replaces the procedural
+	-- five-star changes: the base is built as for stars 1-4, then turned into the form. Ice keeps the
+	-- base silhouette.
+	local form = if o.stars == 5 and not o.tint then FiveStarForms.get(sp.id) else nil
+
 	-- A bespoke silhouette supplies its own face and details. Keep the catalog plan
 	-- for motion and the common finish below for variants, evolution and scaling.
 	local signature = Divine[sp.id]
@@ -387,12 +393,35 @@ function PetBuilder.buildSpecies(sp: Pets.Species, variant: string?, opts: Optio
 		apexWings(ctx)
 	end
 
+	local formRest: Vector3? = nil
+	if form then
+		local low, high = bounds(ctx)
+		formRest = high - low -- the outline the pedestal was sized on, as the procedural path measures it
+		if sp.id == "howl_wolf" and sp.p.headUp then
+			levelWolfHead(ctx) -- as the base does below: the form was drawn on the levelled head
+			low, high = bounds(ctx)
+		end
+		-- the form's origin: the base's pivot (bottom centre), as below
+		FiveStarForms.apply(
+			ctx,
+			form,
+			CFrame.new((low.X + high.X) / 2, low.Y, (low.Z + high.Z) / 2),
+			tonumber(sp.p.s) or 1
+		)
+	end
+
 	-- finish: bottom-centre pivot, scale, placement
 	local body = model:FindFirstChild("Body") :: BasePart?
 	assert(body, `PetBuilder: plan {sp.plan} made no Body part`)
 	local lo, hi = bounds(ctx)
 	local fit = 1
-	if o.stars == 5 and not o.tint then
+	if formRest then
+		if o.fitExhibit then
+			-- the pedestal was sized on the base form: fit the five-star outline inside it
+			local ratios = formRest / (hi - lo)
+			fit = math.min(1, ratios.X, ratios.Y, ratios.Z)
+		end
+	elseif o.stars == 5 and not o.tint then
 		local rest = hi - lo
 		evolve(ctx)
 		if sp.rarity == "legendary" then
@@ -414,7 +443,7 @@ function PetBuilder.buildSpecies(sp: Pets.Species, variant: string?, opts: Optio
 			fit = math.min(1, ratios.X, ratios.Y, ratios.Z)
 		end
 	end
-	if sp.id == "howl_wolf" and sp.p.headUp then
+	if sp.id == "howl_wolf" and sp.p.headUp and not form then
 		-- Keep the assembled face and ★5 ear shapes. Clearing headUp earlier
 		-- also changes face spacing during Kit's coplanar-face correction.
 		levelWolfHead(ctx)

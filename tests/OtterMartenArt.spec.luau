@@ -1,6 +1,7 @@
 --!strict
 local Shared = game:GetService("ReplicatedStorage"):WaitForChild("Shared")
 local PetBuilder = require(Shared:WaitForChild("PetBuilder"))
+local FiveStarForms = require(Shared:WaitForChild("PetParts"):WaitForChild("FiveStarForms"))
 
 local function part(model: Model, name: string): BasePart
 	local found = model:FindFirstChild(name)
@@ -16,12 +17,24 @@ return function(t: any)
 				local otter = PetBuilder.build("ripple_otter", variant, options)
 				local marten = PetBuilder.build("pine_marten", variant, options)
 				local muzzle = part(otter, "Muzzle")
-				for _, suffix in { "", "2" } do
-					local cheek = part(otter, "Cheek" .. suffix)
-					local eye = part(otter, "Eye" .. suffix)
-					t.expect(cheek.CFrame.Position.Y + cheek.Size.Y / 2 < eye.CFrame.Position.Y - eye.Size.Y / 2)
-						.toBe(true)
-					t.expect(math.abs(cheek.CFrame.Position.X) > muzzle.Size.X / 2).toBe(true)
+				if stars == 5 and FiveStarForms.get("ripple_otter") ~= nil then
+					-- The imported five-star form (budget pass 2026-12-15) draws the two pads as one bar
+					-- through the muzzle: its ends show on both sides, below the eyes.
+					local cheek = part(otter, "Cheek")
+					for sign, suffix in { [-1] = "", [1] = "2" } do
+						local eye = part(otter, "Eye" .. suffix)
+						t.expect(cheek.CFrame.Position.Y + cheek.Size.Y / 2 < eye.CFrame.Position.Y - eye.Size.Y / 2)
+							.toBe(true)
+						t.expect(sign * cheek.CFrame.Position.X + cheek.Size.X / 2 > muzzle.Size.X / 2 + 0.1).toBe(true)
+					end
+				else
+					for _, suffix in { "", "2" } do
+						local cheek = part(otter, "Cheek" .. suffix)
+						local eye = part(otter, "Eye" .. suffix)
+						t.expect(cheek.CFrame.Position.Y + cheek.Size.Y / 2 < eye.CFrame.Position.Y - eye.Size.Y / 2)
+							.toBe(true)
+						t.expect(math.abs(cheek.CFrame.Position.X) > muzzle.Size.X / 2).toBe(true)
+					end
 				end
 				local clam = part(otter, "Clam")
 				t.expect(clam.CFrame.Position.Y < muzzle.CFrame.Position.Y - muzzle.Size.Y / 2).toBe(true)

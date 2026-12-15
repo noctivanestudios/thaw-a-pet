@@ -18,7 +18,7 @@ end
 -- shorter face dimension. Keep eyes, moving joints and wedge slopes clear.
 local panels: { [string]: Panel } = {
 	elderbark_bear = top("LeavesCore", "leaf"),
-	drillhorn = front("Drill2", "sun"),
+	drillhorn = front("DrillBit1", "sun"), -- the imported five-star drill (PetParts/FiveStarForms)
 	amberheart_wyrm = top("AmberCrystal", "sun"),
 	tusk_narwhal = top("Speckle6", "ice"),
 	highfin_orca = front("Body", "tide", 0.39, 0.23),

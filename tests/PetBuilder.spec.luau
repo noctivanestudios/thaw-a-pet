@@ -20,6 +20,7 @@ local Pets = require(Shared:WaitForChild("Config"):WaitForChild("Pets"))
 local RECIPES = table.clone(Pets.list)
 table.move(Pets.shelved, 1, #Pets.shelved, #RECIPES + 1, RECIPES)
 local PetBuilder = require(Shared:WaitForChild("PetBuilder"))
+local FiveStarForms = require(Shared:WaitForChild("PetParts"):WaitForChild("FiveStarForms"))
 local PetSymmetry = require(script.Parent:WaitForChild("PetSymmetry"))
 local Breath = require(script.Parent:WaitForChild("Breath")) :: any
 local PetAnim = require(Shared:WaitForChild("Logic"):WaitForChild("PetAnim"))
@@ -1052,15 +1053,33 @@ return function(runner: any)
 			if eyes ~= "" then
 				table.insert(bad, `{sp.id} eyes {eyes}`)
 			end
+			-- A hand-made form (PetParts/FiveStarForms) places, layers and mirrors its new detail as its
+			-- reviewed Blender scene does (one-sided sprouts, layered feathers; art review in
+			-- Archive/2026-12-14/Art/evo213/final-validation). The wing-panel and symmetry rules hold for
+			-- the parts it keeps from the base form.
+			local ruled = m
+			local form = FiveStarForms.get(sp.id)
+			if form then
+				ruled = m:Clone()
+				for _, spec in form.parts do
+					local part = if spec.inherited then nil else ruled:FindFirstChild(spec.name)
+					if part then
+						part:Destroy()
+					end
+				end
+			end
 			if isWinged(sp) then
-				check("wings", panelOverlaps(m))
+				check("wings", panelOverlaps(ruled))
 				for _, group in { "WingL", "WingR" } do
 					check(group, looseWingParts(m, group))
 				end
 			end
-			local misses = PetSymmetry.check(m, PetBuilder.speciesScale(sp.id))
+			local misses = PetSymmetry.check(ruled, PetBuilder.speciesScale(sp.id))
 			if #misses > 0 then
 				table.insert(bad, `{sp.id} {PetSymmetry.describe(misses)}`)
+			end
+			if ruled ~= m then
+				ruled:Destroy()
 			end
 			m:Destroy()
 		end

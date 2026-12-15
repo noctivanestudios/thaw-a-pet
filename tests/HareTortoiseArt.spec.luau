@@ -1,6 +1,13 @@
 --!strict
 local Shared = game:GetService("ReplicatedStorage"):WaitForChild("Shared")
 local PetBuilder = require(Shared:WaitForChild("PetBuilder"))
+local FiveStarForms = require(Shared:WaitForChild("PetParts"):WaitForChild("FiveStarForms"))
+
+-- An imported five-star form (PetParts/FiveStarForms) is the owner-approved Blender scene, checked part
+-- for part against it in FiveStarForms.spec; the profile below is the base and procedural one.
+local function drawn(id: string, stars: number): boolean
+	return stars == 5 and FiveStarForms.get(id) ~= nil
+end
 
 local function part(model: Model, name: string): BasePart
 	local found = model:FindFirstChild(name)
@@ -20,9 +27,12 @@ return function(t: any)
 					t.expect(paw.CFrame.Position.Y > part(hare, "Foot" .. suffix).CFrame.Position.Y).toBe(true)
 					t.expect(paw.CFrame.Position.Z < part(hare, "Body").CFrame.Position.Z).toBe(true)
 				end
-				local head = part(rabbit, "Head")
-				t.expect(part(rabbit, "Crescent2").CFrame.Position.X > head.CFrame.Position.X + head.Size.X / 2)
-					.toBe(true)
+				-- (the five-star scene draws waxing arcs in place of the crescents)
+				if not drawn("moon_rabbit", stars) then
+					local head = part(rabbit, "Head")
+					t.expect(part(rabbit, "Crescent2").CFrame.Position.X > head.CFrame.Position.X + head.Size.X / 2)
+						.toBe(true)
+				end
 				hare:Destroy()
 				rabbit:Destroy()
 			end

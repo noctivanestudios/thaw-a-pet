@@ -1,5 +1,27 @@
 # Asset log
 
+## 2026-12-15 | Five-star forms imported from Blender
+
+[Five-star forms](../assets/models/FiveStarForms.luau.meta.json): the owner-approved FiveStar scenes from
+`C:/Noctivane/Sandbox/thaw-a-pet/giant-review/Blender/FiveStar/` (2026-12-14 entry below), with 23
+reworked forms from `C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/` (`tools/fivestar/overrides.txt`; 5 of
+them as budget copies in `C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/`, report `REPORT.md` there), now
+drive the five-star look of 120 species in game. The other 49 have 41 to 56 meshes, over the forty-part
+budget without a change the budget pass could make invisibly, and keep the procedural five-star form
+(list in `docs/PETBUILDER.md`, "Five-star forms").
+
+- Source and rights | Noctivane originals, studio-made Blender block scenes on the game's own base forms.
+  No new external asset, mesh, texture, upload or purchase. Each data module header lists every
+  species' scene file and its SHA-256 prefix.
+- Pipeline | `tools/fivestar/build.py` reads the scenes with Blender in background mode, fits every mesh
+  as a native Block or Wedge and writes `src/shared/PetParts/FiveStarData/` (generated). Base scenes:
+  168 of 169 equal the live base; Howl Wolf's differs only by a uniform 0.0023-stud shift.
+- Review | Scene and in-game renders side by side: `C:/Noctivane/Sandbox/thaw-a-pet/fivestar-import/`
+  (`index.md`, `sheets/`, `pages/`), linked to the archive final renders. Studio visual check pending.
+- Budget copies | Aurora Leviathan, Axolotl King, Coal Piglet, Ripple Otter, Sunpatch Lynx: hidden boxes
+  removed, hidden-join merges, minimal detail; before/after renders and pixel differences in
+  `C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/renders/<id>/`. The source scenes are unchanged.
+
 ## 2026-12-14 | Public pet collection | Separate Blender studies
 
 The owner rejected both the old five-star silhouette recipes and the first faceted studies. The replacement artwork is stored locally under `C:/Noctivane/Sandbox/thaw-a-pet/giant-review/Blender/`. Open [the comparison gallery](file:///C:/Noctivane/Sandbox/thaw-a-pet/giant-review/Blender/index.html) for paired editable files and matching views. The binaries are outside Git and Rojo. Their local relative preview paths depend on the sibling Archive tree.

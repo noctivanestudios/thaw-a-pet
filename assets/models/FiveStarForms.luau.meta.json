@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "asset_id": "thaw-a-pet-model-five-star-forms-v1",
+  "category": "model",
+  "title": "Hand-made five-star pet forms imported from Blender",
+  "file_path": "src/shared/PetParts/FiveStarData",
+  "project": "thaw-a-pet",
+  "status": "candidate",
+  "source_type": "handmade",
+  "created_at": "2026-12-15T00:00:00Z",
+  "created_by": "noctivanestudios",
+  "license": {
+    "id": "LicenseRef-Noctivane-Original",
+    "commercial_use": "yes",
+    "attribution_required": false,
+    "notes": "Noctivane original block art drawn in Blender on the game's own base forms. Exported as native Roblox Block and Wedge parts: no meshes, textures, external assets or uploads."
+  },
+  "optimization": {
+    "status": "optimized",
+    "steps": [
+      "Only forms within the forty-part species budget are imported; parts merge only where the result is the same geometry.",
+      "Native blocks and wedges, anchored, no collision or queries; parts keep their scene motion group for the animator."
+    ]
+  },
+  "roblox": {
+    "moderation": "not_uploaded"
+  },
+  "notes": "Blender scenes C:/Noctivane/Sandbox/thaw-a-pet/giant-review/Blender/FiveStar/<species>.blend and the reworked forms listed in tools/fivestar/overrides.txt (C:/Noctivane/Sandbox/thaw-a-pet/fivestar-fix/, all outside Git), exported by tools/fivestar/build.py; 120 of 169 species imported (23 from overrides, 5 of them as budget copies in C:/Noctivane/Sandbox/thaw-a-pet/fivestar-budget/), 49 over the forty-part budget keep the procedural five-star form (docs/PETBUILDER.md, Five-star forms). Per-species art review in C:/Noctivane/Sandbox/thaw-a-pet/Archive/2026-12-14/Art/evo213/final-validation/ and fivestar-fix/FINAL_REVIEW.md; import comparison sheets in C:/Noctivane/Sandbox/thaw-a-pet/fivestar-import/."
+}

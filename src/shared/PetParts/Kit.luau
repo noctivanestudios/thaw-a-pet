@@ -19,7 +19,14 @@ export type Paint = string | Color3
 -- "solid" = matte and never see-through (it takes the variant's full tint)
 export type Finish = string?
 
-export type Rec = { part: BasePart, shape: Shape, role: string, finish: string? }
+export type Rec = {
+	part: BasePart,
+	shape: Shape,
+	role: string,
+	finish: string?,
+	-- where a hand-made part was drawn before Kit.settle moved it (PetParts/FiveStarForms)
+	drawn: { cf: CFrame, size: Vector3 }?,
+}
 
 export type Eye = { cf: CFrame, d: number, part: BasePart }
 
@@ -426,6 +433,192 @@ local function unflush(ctx: Ctx, shape: Shape, cf: CFrame, size: Vector3): (CFra
 						moved = true
 					end
 				end
+			end
+		end
+		if not moved then
+			break
+		end
+	end
+	return cf, size
+end
+
+-- the mean of a polygon's corners
+local function polyMid(poly: { Vector3 }): Vector3
+	local sum = Vector3.zero
+	for _, v in poly do
+		sum += v
+	end
+	return sum / #poly
+end
+
+-- area of a convex polygon given in order around it
+local function polyArea(poly: { Vector3 }): number
+	local sum = Vector3.zero
+	for k = 1, #poly do
+		sum += poly[k]:Cross(poly[k % #poly + 1])
+	end
+	return sum.Magnitude / 2
+end
+
+-- The z-fight guard for hand-made parts (PetParts/FiveStarForms), which must keep their drawn look
+-- and their drawn layering. Where a face of the new part lies within FLUSH (or `closest`) of a
+-- same-facing face of an earlier part that it overlaps, both faces on that axis move to the cheapest
+-- place clear of every such face: at least `closest` (the least gap, in build units, that still
+-- reads clear at the built size), preferably FLUSH + 0.002, then 0.026; on the side each face was
+-- drawn on against the earlier part's drawn place (`rec.drawn`; exactly flush, the smaller face in
+-- front) unless `alike(rec)` says the two parts look the same there; with at least half the drawn
+-- thickness. The cost is the distance moved, plus 0.05 for each smaller gap and 1 for each drawn
+-- side given up, so a face keeps every drawn side it can. Kit.add's rule (STEP clear, growing first)
+-- would hide markings under grown panels and thicken details.
+function Kit.settle(
+	ctx: Ctx,
+	shape: Shape,
+	cf: CFrame,
+	size: Vector3,
+	closest: number?,
+	alike: ((Rec) -> boolean)?
+): (CFrame, Vector3)
+	local drawnCf, drawnSize = cf, size
+	local least = closest or 0.026
+	local gaps = { math.max(Kit.FLUSH + 0.002, least), math.max(0.026, least), least }
+	local near = math.max(Kit.FLUSH, least)
+	local window = gaps[1] + near + 0.04
+	for _ = 1, 4 do
+		local moved = false
+		for i = 1, 3 do
+			local axisN = axisVec(cf, i)
+			local centre = cf.Position:Dot(axisN)
+			local half = axis(size, i) / 2
+			-- the two faces on this axis, in coordinates along it: where they are, and the earlier faces
+			-- each must keep clear of, with the side (+1 beyond, -1 short of) it was drawn on (0: either)
+			local at: { [number]: number } = { [1] = centre + half, [-1] = centre - half }
+			local planes: { [number]: { number } } = { [1] = {}, [-1] = {} }
+			local sides: { [number]: { number } } = { [1] = {}, [-1] = {} }
+			local flush = false
+			for _, s in { 1, -1 } do
+				if not hasFace(shape, i, s) then
+					continue
+				end
+				local n = axisN * s
+				local mine = s * at[s]
+				local poly: { Vector3 }? = nil
+				local drawnPoly = faceVerts(drawnCf, drawnSize, shape, i, s)
+				-- how far a face lies in front of this one: a nearly parallel face is measured at both
+				-- faces' middles, each along its own normal, and the nearer reading counts
+				local function ahead(verts: { Vector3 }, other: { Vector3 }, on: Vector3): number
+					local a, b = polyMid(verts), polyMid(other)
+					local x, y = on:Dot(b) - on:Dot(a), n:Dot(b) - n:Dot(a)
+					return if math.abs(x) < math.abs(y) then x else y
+				end
+				for _, rec in ctx.recs do
+					local o = rec.part
+					local ocf = o.CFrame
+					for j = 1, 3 do
+						local dot = axisVec(ocf, j):Dot(n)
+						if math.abs(dot) > 0.9999 then
+							local os = if dot > 0 then 1 else -1
+							local theirs = ocf.Position:Dot(n) + axis(o.Size, j) / 2
+							if hasFace(rec.shape, j, os) and math.abs(theirs - mine) < window then
+								poly = poly or faceVerts(cf, size, shape, i, s)
+								local other = faceVerts(ocf, o.Size, rec.shape, j, os)
+								if overlapDepth(poly :: { Vector3 }, other, n) > 0.005 then
+									local on = axisVec(ocf, j) * os
+									theirs = mine + ahead(poly :: { Vector3 }, other, on)
+									local side = 0
+									if not (alike and alike(rec)) then
+										local d = rec.drawn
+										local was = if d
+											then ahead(drawnPoly, faceVerts(d.cf, d.size, rec.shape, j, os), on)
+											else ahead(drawnPoly, other, on)
+										side = if was < -1e-4
+											then 1
+											elseif was > 1e-4 then -1
+											elseif polyArea(poly :: { Vector3 }) <= polyArea(other) then 1
+											else -1
+									end
+									table.insert(planes[s], s * theirs)
+									table.insert(sides[s], s * side)
+									flush = flush
+										or (
+											if side == 0
+												then math.abs(mine - theirs) < near
+												else side * (mine - theirs) < near
+										)
+								end
+							end
+							break
+						end
+					end
+				end
+			end
+			if not flush then
+				continue
+			end
+			local thick = at[1] - at[-1]
+			local minT = math.min(thick, math.max(0.01, 0.5 * axis(drawnSize, i)))
+			-- what a place costs a face (nil: not clear of every face)
+			local function cost(s: number, x: number): number?
+				local c = math.abs(x - at[s])
+				local gap = math.huge
+				for k, q in planes[s] do
+					local d = x - q
+					if math.abs(d) < least - 1e-6 then
+						return nil
+					end
+					gap = math.min(gap, math.abs(d))
+					if sides[s][k] * d < 0 then
+						c += 1
+					end
+				end
+				if gap < gaps[1] - 1e-6 then
+					c += 0.05
+				end
+				if gap < gaps[2] - 1e-6 then
+					c += 0.05
+				end
+				return c
+			end
+			-- the places worth trying: where each face is, clear of each earlier face at each gap, and
+			-- the other face's places at the current and at the least thickness
+			local own: { [number]: { number } } = { [1] = { at[1] }, [-1] = { at[-1] } }
+			for _, s in { 1, -1 } do
+				for _, q in planes[s] do
+					for _, gap in gaps do
+						table.insert(own[s], q + gap)
+						table.insert(own[s], q - gap)
+					end
+				end
+			end
+			local tries: { [number]: { number } } = { [1] = table.clone(own[1]), [-1] = table.clone(own[-1]) }
+			for _, b in own[-1] do
+				table.insert(tries[1], b + thick)
+				table.insert(tries[1], b + minT)
+			end
+			for _, t in own[1] do
+				table.insert(tries[-1], t - thick)
+				table.insert(tries[-1], t - minT)
+			end
+			local priced: { [number]: { { x: number, c: number } } } = { [1] = {}, [-1] = {} }
+			for _, s in { 1, -1 } do
+				for _, x in tries[s] do
+					local c = cost(s, x)
+					if c then
+						table.insert(priced[s], { x = x, c = c })
+					end
+				end
+			end
+			local top, bottom, best = at[1], at[-1], math.huge
+			for _, t in priced[1] do
+				for _, b in priced[-1] do
+					if t.x - b.x >= minT - 1e-9 and t.c + b.c < best then
+						top, bottom, best = t.x, b.x, t.c + b.c
+					end
+				end
+			end
+			if math.abs(top - at[1]) > 1e-6 or math.abs(bottom - at[-1]) > 1e-6 then
+				size = withAxis(size, i, top - bottom)
+				cf = cf + axisN * ((top + bottom) / 2 - centre)
+				moved = true
 			end
 		end
 		if not moved then
